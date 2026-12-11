@@ -70,8 +70,34 @@ with wave.open(os.path.join(B, 'narration.wav'), 'wb') as w:
 json.dump(TL, open(os.path.join(B, 'timeline.json'), 'w'), ensure_ascii=False, indent=1)
 open(os.path.join(B, 'timeline.js'), 'w').write('window.TIMELINE=' + json.dumps(TL, ensure_ascii=False) + ';')
 def ts(x): ms = int(round(x * 1000)); return f'{ms//3600000:02}:{ms//60000%60:02}:{ms//1000%60:02},{ms%1000:03}'
+SPLIT = int(subprocess.check_output(['node', '-e', f"global.L=require('{ROOT}/episodes/_lib.js');const e=require('{EP}/spec.js');console.log(e.splitSubs||0)"]).decode().strip() or 0)
+def split_sub(s, mx):
+    if not mx or len(s) <= mx: return [s]
+    parts = [x.strip() for x in re.findall(r'[^.?!:;]+[.?!:;]+["”\']?\s*|[^.?!:;]+$', s) if x.strip()]
+    out = []
+    for p in parts:
+        if len(p) <= mx: out.append(p); continue
+        cur = ''
+        for c in re.split(r'(?<=,)\s+', p):
+            if cur and len(cur + ' ' + c) > mx: out.append(cur); cur = c
+            else: cur = (cur + ' ' + c) if cur else c
+        if cur: out.append(cur)
+    o2 = []
+    for p in out:
+        if len(p) > mx: w = p.split(' '); h = (len(w) + 1) // 2; o2 += [' '.join(w[:h]), ' '.join(w[h:])]
+        else: o2.append(p)
+    out = o2
+    merged = []
+    for p in out:
+        if merged and len(merged[-1] + ' ' + p) <= mx: merged[-1] += ' ' + p
+        else: merged.append(p)
+    return merged
 n = 0; srt = []
 for s in tl:
-    for c in s['cues']: n += 1; srt.append(f"{n}\n{ts(c['start'])} --> {ts(c['end'] + .3)}\n{c['text']}\n")
+    for c in s['cues']:
+        parts = split_sub(c['text'], SPLIT); tot = sum(len(p) for p in parts); a = c['start']
+        for j, p in enumerate(parts):
+            b = a + (c['end'] - c['start']) * len(p) / tot; n += 1
+            srt.append(f"{n}\n{ts(a)} --> {ts(b + (.3 if j == len(parts) - 1 else 0))}\n{p}\n"); a = b
 open(os.path.join(B, 'subtitles.srt'), 'w').write('\n'.join(srt))
 print(f'TOTAL {t:.1f}s ({t/60:.1f} min) · {n} cues')

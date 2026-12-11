@@ -1,0 +1,647 @@
+1
+00:00:00,750 --> 00:00:04,295
+Bayangkan anda menyimpan seratus ringgit di dalam laci selama sepuluh tahun.
+
+2
+00:00:04,375 --> 00:00:06,661
+Apabila dikeluarkan, ia masih seratus ringgit.
+
+3
+00:00:06,661 --> 00:00:10,390
+Tetapi ia mungkin tidak lagi mampu membeli apa yang pernah dibelinya.
+
+4
+00:00:10,470 --> 00:00:14,437
+Wang anda tidak hilang. Kuasa belinya yang berkurang.
+
+5
+00:00:14,437 --> 00:00:20,275
+Memahami sebabnya, dan apa yang orang lakukan, ialah permulaan ilmu saham.
+
+6
+00:00:22,055 --> 00:00:27,869
+Selamat kembali. Ini Video Dua, Modul Satu: Why You Should Understand Stock.
+
+7
+00:00:27,949 --> 00:00:30,525
+Dalam Video Satu, kita belajar apa itu saham.
+
+8
+00:00:30,525 --> 00:00:35,003
+Sekarang kita lihat mengapa ilmu itu penting untuk kewangan anda sendiri.
+
+9
+00:00:35,083 --> 00:00:41,564
+Kita akan bincang penciptaan kekayaan, inflasi, pemilikan perniagaan, istilah kewangan asas, kepelbagaian,
+
+10
+00:00:41,564 --> 00:00:44,310
+dan peranan pasaran saham dalam ekonomi.
+
+11
+00:00:46,690 --> 00:00:52,096
+Mari mulakan dengan idea yang mudah tetapi penting: memperoleh pendapatan tidak sama dengan membina kekayaan.
+
+12
+00:00:52,176 --> 00:00:55,550
+Pendapatan ialah apa yang anda peroleh daripada kerja, seperti gaji.
+
+13
+00:00:55,550 --> 00:00:58,380
+Ia biasanya berhenti apabila anda berhenti bekerja.
+
+14
+00:00:58,460 --> 00:01:04,428
+Kebanyakan orang membelanjakan sebahagian besar pendapatan untuk kos sara hidup. Bakinya menjadi simpanan.
+
+15
+00:01:04,508 --> 00:01:06,716
+Aset ialah sesuatu yang anda miliki yang bernilai,
+
+16
+00:01:06,716 --> 00:01:10,373
+dan berpotensi menjana pendapatan atau meningkat nilainya dari masa ke masa.
+
+17
+00:01:10,453 --> 00:01:18,094
+Contohnya simpanan, hartanah, sukuk, unit amanah, dan saham, yang mewakili pemilikan dalam perniagaan.
+
+18
+00:01:18,174 --> 00:01:22,965
+Membina kekayaan biasanya bermaksud menukar sebahagian pendapatan kepada aset.
+
+19
+00:01:22,965 --> 00:01:28,301
+Melabur dalam saham ialah satu cara, bukan satu-satunya, dan tidak pernah dijamin.
+
+20
+00:01:30,081 --> 00:01:34,876
+Bagaimana perniagaan yang berkembang boleh memberi manfaat kepada pemegang saham? Ikuti rantaian ini.
+
+21
+00:01:34,956 --> 00:01:39,967
+Syarikat menjual produk dan perkhidmatan, dan jika diurus dengan baik, ia memperoleh keuntungan.
+
+22
+00:01:40,047 --> 00:01:43,776
+Sebahagian keuntungan mungkin dilabur semula untuk mengembangkan perniagaan,
+
+23
+00:01:43,776 --> 00:01:46,726
+contohnya membuka kedai baharu atau menambah kapasiti.
+
+24
+00:01:46,806 --> 00:01:49,409
+Sebahagian lagi mungkin dibayar kepada pemegang saham sebagai dividen,
+
+25
+00:01:49,409 --> 00:01:51,865
+jika lembaga pengarah memutuskan untuk mengisytiharkannya.
+
+26
+00:01:51,945 --> 00:01:56,966
+Dari masa ke masa, perniagaan yang lebih besar dan menguntungkan mungkin dinilai lebih tinggi oleh pasaran,
+
+27
+00:01:56,966 --> 00:01:58,815
+yang boleh menaikkan harga saham.
+
+28
+00:01:58,895 --> 00:02:02,482
+Perhatikan perkataan "mungkin" dalam setiap langkah.
+
+29
+00:02:02,482 --> 00:02:08,277
+Perniagaan juga boleh mengecil, rugi, memotong dividen, dan harga saham boleh jatuh.
+
+30
+00:02:08,277 --> 00:02:10,647
+Pulangan tidak pernah dijamin.
+
+31
+00:02:12,427 --> 00:02:14,951
+Sekarang mari kita lihat inflasi dengan lebih dekat.
+
+32
+00:02:15,031 --> 00:02:19,537
+Inflation, atau inflasi, ialah kenaikan umum harga barang dan perkhidmatan dari masa ke masa.
+
+33
+00:02:19,617 --> 00:02:23,440
+Apabila harga naik, setiap ringgit membeli sedikit kurang.
+
+34
+00:02:23,440 --> 00:02:28,289
+Ini dipanggil penurunan purchasing power, iaitu kuasa beli wang anda.
+
+35
+00:02:28,369 --> 00:02:32,070
+Bayangkan sebakul barang dapur yang berharga seratus ringgit hari ini.
+
+36
+00:02:32,150 --> 00:02:37,597
+Jika harga naik tiga peratus setahun, bakul yang sama berharga kira-kira seratus tiga ringgit tahun depan,
+
+37
+00:02:37,597 --> 00:02:41,443
+dan kira-kira seratus tiga puluh empat ringgit selepas sepuluh tahun.
+
+38
+00:02:41,523 --> 00:02:45,372
+Dengan kata lain, seratus ringgit yang disimpan sebagai tunai selama sepuluh tahun hanya mampu
+
+39
+00:02:45,372 --> 00:02:48,620
+membeli kira-kira tujuh puluh empat ringgit nilai barang dapur hari ini.
+
+40
+00:02:48,700 --> 00:02:55,900
+Tiga peratus di sini hanyalah ilustrasi. Inflasi sebenar berubah setiap tahun dan berbeza antara barangan.
+
+41
+00:02:57,680 --> 00:03:03,134
+Inilah sebabnya pelabur menilai pulangan berbanding inflasi, bukan pulangan semata-mata.
+
+42
+00:03:03,214 --> 00:03:07,244
+Jika inflasi tiga peratus, dan wang anda memperoleh dua setengah peratus,
+
+43
+00:03:07,244 --> 00:03:11,187
+kuasa beli anda masih menyusut kira-kira setengah peratus setahun.
+
+44
+00:03:11,267 --> 00:03:14,861
+Pulangan selepas mengambil kira inflasi dipanggil real return, iaitu pulangan benar.
+
+45
+00:03:14,941 --> 00:03:17,461
+Sesetengah orang melabur dalam aset seperti saham dengan
+
+46
+00:03:17,461 --> 00:03:20,732
+harapan memperoleh pulangan melebihi inflasi dalam jangka panjang.
+
+47
+00:03:20,812 --> 00:03:25,821
+Tetapi ini harapan, bukan janji. Harga saham boleh jatuh, kadangkala dengan mendadak,
+
+48
+00:03:25,821 --> 00:03:30,364
+dan pelaburan boleh berprestasi lebih rendah daripada inflasi atau rugi.
+
+49
+00:03:30,444 --> 00:03:33,369
+Jadi matlamatnya bukan mengejar pulangan tinggi.
+
+50
+00:03:33,369 --> 00:03:38,484
+Ia ialah memahami pertukaran antara melindungi kuasa beli dan mengambil risiko.
+
+51
+00:03:40,264 --> 00:03:43,892
+Apabila anda membeli saham, anda menjadi pemilik sebahagian perniagaan.
+
+52
+00:03:43,892 --> 00:03:47,564
+Dan syarikat tersenarai merangkumi banyak sektor yang anda kenali.
+
+53
+00:03:47,644 --> 00:03:53,460
+Teknologi: syarikat yang mereka peranti, perisian atau semikonduktor. Apple Inc.
+
+54
+00:03:53,460 --> 00:03:57,177
+di Amerika Syarikat ialah satu contoh terkenal.
+
+55
+00:03:57,257 --> 00:03:58,911
+Perbankan: di Bursa Malaysia,
+
+56
+00:03:58,911 --> 00:04:04,745
+Malayan Banking Berhad dan CIMB Group Holdings Berhad ialah contoh kumpulan perbankan tersenarai.
+
+57
+00:04:04,825 --> 00:04:05,861
+Produk pengguna:
+
+58
+00:04:05,861 --> 00:04:12,987
+Nestlé (Malaysia) Berhad, pengeluar makanan dan minuman, tersenarai di Bursa Malaysia, begitu juga MR D. I. Y.
+
+59
+00:04:12,987 --> 00:04:13,676
+Group.
+
+60
+00:04:13,756 --> 00:04:20,161
+Telekomunikasi: Maxis Berhad dan Telekom Malaysia Berhad ialah syarikat telekomunikasi tersenarai.
+
+61
+00:04:20,241 --> 00:04:25,284
+Perladangan: Malaysia mempunyai banyak syarikat perladangan tersenarai, seperti SD Guthrie Berhad,
+
+62
+00:04:25,284 --> 00:04:28,723
+yang mengusahakan kelapa sawit dan menghasilkan minyak sawit.
+
+63
+00:04:28,803 --> 00:04:35,250
+Nama-nama ini contoh untuk membantu anda mengenali sektor. Ia bukan cadangan untuk membeli atau menjual.
+
+64
+00:04:37,030 --> 00:04:41,687
+Memiliki saham tidak bermakna anda perlu menjalankan syarikat. Jadi siapa yang menguruskannya?
+
+65
+00:04:41,767 --> 00:04:45,826
+Pemegang saham mengundi di mesyuarat agung, termasuk mesyuarat agung tahunan,
+
+66
+00:04:45,826 --> 00:04:48,287
+atas perkara seperti pelantikan pengarah.
+
+67
+00:04:48,367 --> 00:04:53,788
+Lembaga pengarah menyelia syarikat dan menetapkan hala tuju keseluruhannya bagi pihak pemegang saham.
+
+68
+00:04:53,868 --> 00:04:57,412
+Lembaga pengarah melantik pasukan pengurusan, diketuai oleh ketua pegawai eksekutif,
+
+69
+00:04:57,412 --> 00:04:59,399
+yang menjalankan perniagaan setiap hari.
+
+70
+00:04:59,479 --> 00:05:02,808
+Jadi sebagai pemegang saham, anda memiliki sebahagian perniagaan,
+
+71
+00:05:02,808 --> 00:05:05,830
+manakala pengurus profesional mengendalikan operasi harian.
+
+72
+00:05:05,830 --> 00:05:09,306
+Peranan anda ialah memahami dan memantau apa yang anda miliki.
+
+73
+00:05:11,086 --> 00:05:17,710
+Untuk memahami perniagaan, anda perlukan beberapa istilah kewangan asas. Kita mulakan dengan penyata pendapatan.
+
+74
+00:05:17,790 --> 00:05:24,526
+Revenue, atau hasil, ialah wang yang diperoleh syarikat daripada jualan produk atau perkhidmatan,
+
+75
+00:05:24,526 --> 00:05:26,840
+sebelum ditolak sebarang kos.
+
+76
+00:05:26,920 --> 00:05:31,028
+Expenses, atau perbelanjaan, ialah kos menjalankan perniagaan:
+
+77
+00:05:31,028 --> 00:05:34,774
+bahan mentah, gaji, sewa, utiliti, faedah dan cukai.
+
+78
+00:05:34,854 --> 00:05:39,477
+Profit, atau keuntungan, ialah baki selepas semua perbelanjaan ditolak daripada hasil.
+
+79
+00:05:39,477 --> 00:05:43,110
+Jika perbelanjaan melebihi hasil, syarikat mengalami kerugian.
+
+80
+00:05:43,190 --> 00:05:47,398
+Contohnya, syarikat dengan hasil lima puluh juta ringgit dan jumlah perbelanjaan
+
+81
+00:05:47,398 --> 00:05:50,960
+empat puluh dua juta memperoleh keuntungan lapan juta ringgit.
+
+82
+00:05:51,040 --> 00:05:54,786
+Ingat: hasil yang tinggi tidak semestinya keuntungan yang tinggi.
+
+83
+00:05:54,786 --> 00:05:59,409
+Syarikat boleh menjual banyak tetapi masih rugi jika kosnya terlalu tinggi.
+
+84
+00:06:01,189 --> 00:06:03,302
+Seterusnya, penyata kedudukan kewangan, atau balance sheet,
+
+85
+00:06:03,302 --> 00:06:06,682
+yang menunjukkan apa yang dimiliki dan apa yang dihutang syarikat pada satu-satu masa.
+
+86
+00:06:06,762 --> 00:06:11,170
+Assets, atau aset, ialah semua yang dimiliki atau dikawal syarikat yang bernilai:
+
+87
+00:06:11,170 --> 00:06:15,442
+tunai, bangunan, mesin, inventori, dan wang yang dihutang oleh pelanggan.
+
+88
+00:06:15,522 --> 00:06:18,752
+Liabilities, atau liabiliti, ialah apa yang dihutang syarikat:
+
+89
+00:06:18,752 --> 00:06:24,521
+jumlah kepada pembekal, dan debt, iaitu pinjaman seperti pinjaman bank atau bon yang mesti dibayar balik.
+
+90
+00:06:24,601 --> 00:06:28,433
+Baki selepas liabiliti ditolak daripada aset adalah milik pemegang saham.
+
+91
+00:06:28,433 --> 00:06:31,725
+Inilah shareholders' equity, iaitu ekuiti pemegang saham.
+
+92
+00:06:31,805 --> 00:06:36,034
+Dalam contoh ini, aset seratus juta, ditolak liabiliti enam puluh juta,
+
+93
+00:06:36,034 --> 00:06:39,907
+meninggalkan empat puluh juta ringgit ekuiti pemegang saham.
+
+94
+00:06:39,987 --> 00:06:43,052
+Syarikat dengan hutang yang terlalu tinggi boleh berisiko.
+
+95
+00:06:43,052 --> 00:06:47,633
+Jika perniagaan perlahan, ia masih perlu membayar faedah dan melunaskan pinjaman.
+
+96
+00:06:49,413 --> 00:06:50,924
+Mengapa semua ini penting?
+
+97
+00:06:50,924 --> 00:06:57,268
+Kerana apabila anda membeli saham, anda membeli sebahagian perniagaan, termasuk kekuatan dan masalahnya.
+
+98
+00:06:57,348 --> 00:06:59,447
+Sebelum melabur, sekurang-kurangnya tanya:
+
+99
+00:06:59,447 --> 00:07:03,246
+adakah hasil meningkat, dan adakah syarikat benar-benar menguntungkan?
+
+100
+00:07:03,326 --> 00:07:08,369
+Berapa banyak hutangnya berbanding ekuiti, dan mampukah ia menunaikan tanggungjawabnya dengan selesa?
+
+101
+00:07:08,449 --> 00:07:12,380
+Syarikat tersenarai menerbitkan laporan suku tahunan dan laporan tahunan,
+
+102
+00:07:12,380 --> 00:07:17,418
+yang boleh didapati melalui laman Bursa Malaysia dan laman perhubungan pelabur syarikat.
+
+103
+00:07:17,498 --> 00:07:19,193
+Anda tidak perlu menjadi akauntan.
+
+104
+00:07:19,193 --> 00:07:23,632
+Tetapi jangan sekali-kali melabur dalam perniagaan yang langsung tidak anda fahami.
+
+105
+00:07:25,412 --> 00:07:32,516
+Saham hanya satu jenis pelaburan. Untuk memahami kepelbagaian, kita perlu bandingkan pilihan utama.
+
+106
+00:07:32,596 --> 00:07:35,219
+Tunai dan simpanan tetap paling stabil.
+
+107
+00:07:35,219 --> 00:07:42,080
+Pulangan rendah tetapi boleh dijangka, dan deposit layak dilindungi PIDM sehingga had yang ditetapkan.
+
+108
+00:07:42,080 --> 00:07:45,071
+Risiko utama ialah kalah kepada inflasi.
+
+109
+00:07:45,151 --> 00:07:47,468
+Saham memberi pemilikan dalam syarikat.
+
+110
+00:07:47,468 --> 00:07:52,104
+Pulangan datang daripada dividen dan perubahan harga, berpotensi lebih tinggi,
+
+111
+00:07:52,104 --> 00:07:54,721
+tetapi harga boleh jatuh dengan ketara.
+
+112
+00:07:54,801 --> 00:08:02,376
+Bon dan sukuk ialah instrumen jenis hutang. Pelabur menyediakan pembiayaan dan menerima bayaran berkala.
+
+113
+00:08:02,376 --> 00:08:08,575
+Sukuk distrukturkan mematuhi Shariah. Risikonya termasuk penerbit gagal membayar.
+
+114
+00:08:08,655 --> 00:08:11,488
+Unit amanah mengumpul wang daripada ramai pelabur,
+
+115
+00:08:11,488 --> 00:08:16,378
+dan pengurus dana profesional melaburkannya dalam portfolio aset, dengan bayaran.
+
+116
+00:08:16,458 --> 00:08:21,359
+ETF, atau exchange-traded fund, ialah dana yang tersenarai di bursa saham.
+
+117
+00:08:21,359 --> 00:08:25,963
+Banyak yang menjejak indeks, dan boleh dijual beli seperti saham.
+
+118
+00:08:26,043 --> 00:08:30,548
+Setiap pilihan mempunyai keseimbangan berbeza antara potensi pulangan, risiko dan kecairan.
+
+119
+00:08:30,548 --> 00:08:33,125
+Tiada satu pun yang terbaik untuk semua orang.
+
+120
+00:08:34,905 --> 00:08:38,947
+Diversification, atau kepelbagaian, bermaksud menyebarkan wang merentas pelaburan berbeza,
+
+121
+00:08:38,947 --> 00:08:41,896
+supaya satu hasil buruk tidak merosakkan seluruh portfolio.
+
+122
+00:08:41,976 --> 00:08:46,840
+Bayangkan anda mempunyai sepuluh ribu ringgit, dan meletakkan semuanya dalam satu syarikat.
+
+123
+00:08:46,840 --> 00:08:49,813
+Harga saham syarikat itu jatuh lima puluh peratus.
+
+124
+00:08:49,893 --> 00:08:55,394
+Portfolio anda kini bernilai lima ribu ringgit. Kerugian lima puluh peratus.
+
+125
+00:08:55,474 --> 00:09:00,394
+Sekarang bayangkan anda sebarkan sepuluh ribu itu sama rata kepada lima pelaburan.
+
+126
+00:09:00,394 --> 00:09:04,834
+Syarikat yang sama jatuh lima puluh peratus, yang lain tidak berubah.
+
+127
+00:09:04,914 --> 00:09:11,782
+Anda rugi seribu ringgit, iaitu sepuluh peratus portfolio. Menyakitkan, tetapi kesannya jauh lebih kecil.
+
+128
+00:09:11,862 --> 00:09:15,565
+Kepelbagaian membantu mengurus risiko, tetapi tidak menghapuskannya.
+
+129
+00:09:15,565 --> 00:09:19,895
+Apabila seluruh pasaran jatuh, kebanyakan pelaburan mungkin jatuh bersama.
+
+130
+00:09:21,675 --> 00:09:26,198
+Akhir sekali, mari kita lihat gambaran besar peranan pasaran saham dalam ekonomi.
+
+131
+00:09:26,278 --> 00:09:30,106
+Di satu pihak, perniagaan yang memerlukan modal untuk berkembang.
+
+132
+00:09:30,106 --> 00:09:33,939
+Di pihak lain, pelabur dengan simpanan yang mencari peluang.
+
+133
+00:09:34,019 --> 00:09:35,924
+Pasaran saham menghubungkan mereka.
+
+134
+00:09:35,924 --> 00:09:40,168
+Pelabur menyediakan modal, dan perniagaan menggunakannya untuk membina kilang,
+
+135
+00:09:40,168 --> 00:09:42,754
+membangunkan produk dan mengambil pekerja.
+
+136
+00:09:42,834 --> 00:09:45,761
+Aktiviti ini menyumbang kepada pertumbuhan ekonomi:
+
+137
+00:09:45,761 --> 00:09:50,020
+lebih banyak pekerjaan, barangan dan perkhidmatan, serta hasil cukai.
+
+138
+00:09:50,100 --> 00:09:55,203
+Jika perniagaan berjaya, pelabur mungkin diberi ganjaran melalui dividen dan nilai saham yang lebih tinggi,
+
+139
+00:09:55,203 --> 00:09:57,459
+yang menggalakkan lebih banyak pelaburan.
+
+140
+00:09:57,539 --> 00:10:00,117
+Proses ini dipanggil capital allocation, iaitu peruntukan modal:
+
+141
+00:10:00,117 --> 00:10:04,606
+wang cenderung mengalir kepada perniagaan yang dipercayai pelabur dapat menggunakannya secara produktif.
+
+142
+00:10:06,386 --> 00:10:13,875
+Dalam Video Satu, kita lihat beza pasaran primer dan sekunder. Inilah sebab kedua-duanya penting kepada ekonomi.
+
+143
+00:10:13,955 --> 00:10:21,493
+Dalam transaksi pasaran primer, seperti IPO saham baharu, modal mengalir terus daripada pelabur kepada syarikat.
+
+144
+00:10:21,493 --> 00:10:23,947
+Di sinilah dana baharu dikumpul.
+
+145
+00:10:24,027 --> 00:10:31,365
+Dalam transaksi pasaran sekunder, saham bertukar tangan antara pelabur. Syarikat tidak menerima wang baharu.
+
+146
+00:10:31,445 --> 00:10:33,870
+Tetapi pasaran sekunder tetap penting.
+
+147
+00:10:33,870 --> 00:10:41,000
+Ia memberi pelabur kecairan, iaitu keupayaan menjual apabila perlu, dan sentiasa mendedahkan harga pasaran.
+
+148
+00:10:41,080 --> 00:10:46,657
+Kerana pelabur tahu mereka boleh menjual kemudian, mereka lebih bersedia melabur dalam terbitan baharu.
+
+149
+00:10:46,657 --> 00:10:50,098
+Jadi pasaran sekunder yang sihat menyokong pasaran primer.
+
+150
+00:10:51,878 --> 00:10:53,088
+Ringkasnya.
+
+151
+00:10:53,168 --> 00:10:58,902
+Pendapatan tidak sama dengan kekayaan. Aset boleh menjana pendapatan atau meningkat nilai.
+
+152
+00:10:58,982 --> 00:11:03,413
+Inflasi mengurangkan kuasa beli, jadi nilai pulangan selepas inflasi.
+
+153
+00:11:03,493 --> 00:11:07,601
+Saham menjadikan anda pemilik sebahagian, manakala pengurusan menjalankan operasi harian.
+
+154
+00:11:07,681 --> 00:11:13,843
+Revenue tolak expenses bersamaan profit. Assets tolak liabilities bersamaan equity.
+
+155
+00:11:13,923 --> 00:11:17,560
+Kepelbagaian membantu mengurus risiko, tetapi tidak menghapuskannya.
+
+156
+00:11:17,640 --> 00:11:24,586
+Memahami saham bukan hanya untuk pedagang profesional. Ia sebahagian penting daripada literasi kewangan.
+
+157
+00:11:26,366 --> 00:11:31,580
+Dalam Video Tiga, kita lihat bagaimana keuntungan sebenarnya diperoleh daripada saham:
+
+158
+00:11:31,580 --> 00:11:35,154
+capital gain, dividen, jumlah pulangan, dan risikonya.
+
+159
+00:11:37,334 --> 00:11:42,575
+Kandungan ini disediakan semata-mata untuk tujuan pendidikan dan maklumat.
+
+160
+00:11:42,575 --> 00:11:50,665
+Ia bukan nasihat pelaburan, cadangan membeli atau menjual mana-mana instrumen kewangan, atau jaminan pulangan.
+
+161
+00:11:50,745 --> 00:11:56,760
+Pelabur hendaklah membuat kajian sendiri dan memahami risiko sebelum membuat keputusan pelaburan.
+
+162
+00:11:56,840 --> 00:12:02,629
+Capital Market Institute. Understanding Markets. Building Knowledge.

@@ -1,0 +1,779 @@
+1
+00:00:00,750 --> 00:00:04,181
+Dua orang membeli saham syarikat yang sama, dalam tahun yang sama.
+
+2
+00:00:04,261 --> 00:00:08,255
+Seorang menjual dengan untung. Seorang lagi menjual dengan rugi.
+
+3
+00:00:08,335 --> 00:00:11,384
+Syarikat yang sama, keputusan yang sangat berbeza.
+
+4
+00:00:11,384 --> 00:00:18,027
+Untuk memahaminya, kita perlu faham bagaimana untung, dan rugi, sebenarnya terhasil dalam pasaran saham.
+
+5
+00:00:19,807 --> 00:00:26,074
+Selamat datang ke Video Tiga, Modul Satu: How Profits Are Made. Saya Remisier Danial.
+
+6
+00:00:26,154 --> 00:00:29,133
+Kita akan belajar dua sumber utama pulangan saham:
+
+7
+00:00:29,133 --> 00:00:33,127
+capital gain dan pendapatan dividen, dengan pengiraan lengkap.
+
+8
+00:00:33,207 --> 00:00:37,156
+Kemudian kita gabungkan menjadi jumlah pulangan, termasuk kos transaksi,
+
+9
+00:00:37,156 --> 00:00:39,870
+dan lihat apa yang menggerakkan harga saham.
+
+10
+00:00:39,950 --> 00:00:42,386
+Akhir sekali, kita bandingkan pelabur dan pedagang,
+
+11
+00:00:42,386 --> 00:00:46,554
+dan lihat bagaimana platform dagangan digunakan untuk memerhati saham tersenarai.
+
+12
+00:00:48,934 --> 00:00:52,789
+Ada dua cara utama pemegang saham berpotensi memperoleh pulangan.
+
+13
+00:00:52,869 --> 00:00:54,705
+Pertama ialah capital gain, iaitu keuntungan modal:
+
+14
+00:00:54,705 --> 00:00:57,742
+untung daripada menjual saham pada harga lebih tinggi daripada harga belian.
+
+15
+00:00:57,822 --> 00:01:02,895
+Kedua ialah pendapatan dividen: sebahagian keuntungan syarikat yang dibayar kepada pemegang saham.
+
+16
+00:01:02,975 --> 00:01:06,804
+Sesuatu saham boleh memberi satu, kedua-dua, atau tiada langsung.
+
+17
+00:01:06,804 --> 00:01:11,050
+Dan sama penting, harga boleh jatuh dan menyebabkan kerugian modal.
+
+18
+00:01:12,830 --> 00:01:14,684
+Kita mulakan dengan capital gain.
+
+19
+00:01:14,764 --> 00:01:18,891
+Andaikan anda membeli seribu unit saham sebuah syarikat pada harga satu ringgit sesaham.
+
+20
+00:01:18,971 --> 00:01:24,289
+Dalam beberapa bulan berikutnya, syarikat berprestasi baik, dan permintaan untuk sahamnya meningkat.
+
+21
+00:01:24,369 --> 00:01:28,812
+Harga saham naik ke satu ringgit lima puluh sen, dan anda memutuskan untuk menjual.
+
+22
+00:01:28,892 --> 00:01:35,486
+Perbezaan antara harga jual dan harga beli, didarab dengan bilangan saham, ialah capital gain anda.
+
+23
+00:01:35,566 --> 00:01:40,233
+Jika harga jual lebih rendah daripada harga beli, hasilnya ialah capital loss, iaitu kerugian modal.
+
+24
+00:01:42,013 --> 00:01:44,179
+Mari kita kira langkah demi langkah.
+
+25
+00:01:44,259 --> 00:01:48,866
+Kos anda ialah seribu unit darab satu ringgit, iaitu seribu ringgit.
+
+26
+00:01:48,946 --> 00:01:55,054
+Hasil jualan anda ialah seribu unit darab satu ringgit lima puluh, iaitu seribu lima ratus ringgit.
+
+27
+00:01:55,134 --> 00:02:00,452
+Capital gain anda ialah seribu lima ratus tolak seribu, iaitu lima ratus ringgit.
+
+28
+00:02:00,532 --> 00:02:05,430
+Untuk menyatakannya sebagai peratus pulangan, bahagikan untung dengan jumlah pelaburan:
+
+29
+00:02:05,430 --> 00:02:08,714
+lima ratus dibahagi seribu, iaitu lima puluh peratus.
+
+30
+00:02:08,794 --> 00:02:16,349
+Peratus pulangan membolehkan perbandingan yang adil, sama ada anda melabur seribu atau seratus ribu ringgit.
+
+31
+00:02:16,349 --> 00:02:20,356
+Kos transaksi belum dimasukkan. Kita tambah kemudian.
+
+32
+00:02:22,136 --> 00:02:23,546
+Sekarang sisi sebaliknya.
+
+33
+00:02:23,546 --> 00:02:29,540
+Andaikan anda membeli seribu unit yang sama pada satu ringgit, tetapi harga jatuh ke lapan puluh sen.
+
+34
+00:02:29,620 --> 00:02:32,897
+Jika anda menjual pada lapan puluh sen, anda menerima lapan ratus ringgit.
+
+35
+00:02:32,977 --> 00:02:36,551
+Lapan ratus tolak seribu ialah kerugian dua ratus ringgit.
+
+36
+00:02:36,631 --> 00:02:42,360
+Dalam peratus, itu negatif dua ratus dibahagi seribu, atau kerugian dua puluh peratus.
+
+37
+00:02:42,440 --> 00:02:44,059
+Perhatikan sesuatu yang penting:
+
+38
+00:02:44,059 --> 00:02:49,874
+untuk kembali dari lapan puluh sen ke satu ringgit, harga perlu naik dua puluh lima peratus, bukan dua puluh.
+
+39
+00:02:49,954 --> 00:02:55,649
+Dalam kes serius, seperti perniagaan gagal, harga saham boleh jatuh lebih jauh.
+
+40
+00:02:55,649 --> 00:02:59,409
+Sebab itu risiko mesti difahami sebelum melabur.
+
+41
+00:03:01,189 --> 00:03:06,292
+Satu lagi perbezaan penting: untung dan rugi realised berbanding unrealised.
+
+42
+00:03:06,372 --> 00:03:11,209
+Unrealised profit or loss ialah untung atau rugi atas saham yang masih dipegang,
+
+43
+00:03:11,209 --> 00:03:15,680
+berdasarkan harga pasaran semasa. Ia untung atau rugi di atas kertas.
+
+44
+00:03:15,760 --> 00:03:19,800
+Jika anda beli pada satu ringgit dan harga kini satu ringgit lima puluh,
+
+45
+00:03:19,800 --> 00:03:24,253
+anda ada unrealised gain lima ratus ringgit. Tetapi ia boleh berubah esok.
+
+46
+00:03:24,333 --> 00:03:30,476
+Realised profit or loss hanya berlaku apabila anda benar-benar menjual. Hasilnya kemudian dikunci.
+
+47
+00:03:30,556 --> 00:03:34,537
+Ramai pemula menganggap untung kertas sebagai wang yang sudah diperoleh.
+
+48
+00:03:34,537 --> 00:03:37,633
+Selagi belum dijual, pasaran boleh mengambilnya kembali,
+
+49
+00:03:37,633 --> 00:03:41,251
+dan rugi kertas tetap penurunan nilai sebenar pegangan anda.
+
+50
+00:03:43,031 --> 00:03:46,300
+Sekarang, sumber pulangan kedua: dividen.
+
+51
+00:03:46,380 --> 00:03:51,205
+Dividen ialah bayaran oleh syarikat kepada pemegang sahamnya, biasanya daripada keuntungan.
+
+52
+00:03:51,285 --> 00:03:56,089
+Selepas memperoleh keuntungan, lembaga pengarah memutuskan berapa banyak disimpan untuk perniagaan,
+
+53
+00:03:56,089 --> 00:03:58,573
+dan berapa banyak, jika ada, untuk diagihkan.
+
+54
+00:03:58,653 --> 00:04:03,611
+Jika lembaga pengarah mengisytiharkan dividen, ia diumumkan kepada pasaran, bersama tarikh-tarikh penting.
+
+55
+00:04:03,691 --> 00:04:07,890
+Dividen kemudian dibayar kepada pemegang saham yang layak pada tarikh kelayakan,
+
+56
+00:04:07,890 --> 00:04:10,080
+biasanya terus ke akaun bank mereka.
+
+57
+00:04:10,160 --> 00:04:13,028
+Sesetengah syarikat membayar dividen setahun sekali.
+
+58
+00:04:13,028 --> 00:04:16,668
+Ada yang membayar dividen interim dan akhir beberapa kali setahun.
+
+59
+00:04:16,668 --> 00:04:20,442
+Ada yang tidak membayar langsung, memilih untuk melabur semula.
+
+60
+00:04:22,222 --> 00:04:28,037
+Dividen biasanya diumumkan sebagai jumlah sesaham, dipanggil dividend per share, atau DPS.
+
+61
+00:04:28,117 --> 00:04:33,978
+Untuk mengira jumlah yang diterima, darabkan DPS dengan bilangan saham yang layak.
+
+62
+00:04:34,058 --> 00:04:39,988
+Jika anda memegang seribu unit, dan syarikat mengisytiharkan sepuluh sen sesaham, anda menerima seratus ringgit.
+
+63
+00:04:40,068 --> 00:04:46,742
+Jika anda memegang sepuluh ribu unit, anda menerima seribu ringgit. Dividen meningkat mengikut pegangan.
+
+64
+00:04:46,822 --> 00:04:49,929
+Layanan cukai dividen boleh berubah mengikut dasar negara,
+
+65
+00:04:49,929 --> 00:04:53,390
+jadi sentiasa rujuk peraturan terkini pihak berkuasa cukai.
+
+66
+00:04:55,170 --> 00:05:01,081
+Dividend yield menunjukkan berapa banyak dividen diterima berbanding harga saham, dalam bentuk peratus.
+
+67
+00:05:01,161 --> 00:05:06,409
+Formulanya: dividend per share dibahagi harga saham, darab seratus.
+
+68
+00:05:06,489 --> 00:05:10,812
+Jika saham berharga dua ringgit dan membayar dividen sepuluh sen setahun,
+
+69
+00:05:10,812 --> 00:05:14,962
+yield ialah sepuluh sen dibahagi dua ringgit, iaitu lima peratus.
+
+70
+00:05:15,042 --> 00:05:20,123
+Jika saham yang sama berharga satu ringgit, yield bagi dividen yang sama menjadi sepuluh peratus.
+
+71
+00:05:20,203 --> 00:05:23,191
+Sebab itu yield yang sangat tinggi perlu diteliti.
+
+72
+00:05:23,191 --> 00:05:29,468
+Kadangkala ia tinggi hanya kerana harga saham telah jatuh, mungkin kerana pasaran menjangka masalah.
+
+73
+00:05:29,548 --> 00:05:32,336
+Dan yield biasanya dikira daripada dividen lepas.
+
+74
+00:05:32,336 --> 00:05:36,733
+Syarikat boleh mengurangkan atau menghentikan dividen pada masa hadapan.
+
+75
+00:05:38,513 --> 00:05:40,870
+Dua perkara penting tentang dividen.
+
+76
+00:05:40,950 --> 00:05:42,760
+Pertama, dividen tidak dijamin.
+
+77
+00:05:42,760 --> 00:05:47,783
+Lembaga pengarah boleh menaikkan, mengurangkan, menggantung atau menghentikan dividen,
+
+78
+00:05:47,783 --> 00:05:52,112
+bergantung kepada keuntungan, keperluan tunai dan keadaan perniagaan.
+
+79
+00:05:52,192 --> 00:05:57,661
+Kedua, untuk menerima dividen yang diisytiharkan, anda mesti memiliki saham tepat pada masanya.
+
+80
+00:05:57,661 --> 00:06:00,954
+Di sinilah tarikh ex-dividen, atau ex-date, penting.
+
+81
+00:06:01,034 --> 00:06:07,614
+Apabila dividen diumumkan, syarikat menetapkan tarikh kelayakan, dan peraturan bursa menentukan ex-date.
+
+82
+00:06:07,694 --> 00:06:12,556
+Secara mudah, jika anda membeli sebelum ex-date, anda layak menerima dividen.
+
+83
+00:06:12,636 --> 00:06:17,053
+Jika anda membeli pada atau selepas ex-date, dividen menjadi hak penjual.
+
+84
+00:06:17,053 --> 00:06:23,525
+Sebab itu harga saham sering menyesuaikan ke bawah sekitar ex-date, lebih kurang mencerminkan dividen.
+
+85
+00:06:23,605 --> 00:06:27,269
+Dividen kemudian dibayar pada tarikh pembayaran kepada mereka yang layak.
+
+86
+00:06:29,049 --> 00:06:32,234
+Sekarang mari kita gabungkan kedua-dua sumber menjadi total return, iaitu jumlah pulangan.
+
+87
+00:06:32,314 --> 00:06:36,439
+Anda membeli seribu unit pada dua ringgit, kos dua ribu ringgit.
+
+88
+00:06:36,439 --> 00:06:43,120
+Setahun kemudian, anda menjual pada dua ringgit dua puluh sen. Capital gain anda dua ratus ringgit.
+
+89
+00:06:43,200 --> 00:06:48,631
+Dalam tahun itu, anda juga menerima dividen sepuluh sen sesaham, iaitu seratus ringgit.
+
+90
+00:06:48,711 --> 00:06:54,004
+Jumlah pulangan kasar anda ialah tiga ratus ringgit, atau lima belas peratus daripada dua ribu yang dilaburkan.
+
+91
+00:06:54,084 --> 00:06:56,118
+Tetapi setiap dagangan ada kos.
+
+92
+00:06:56,118 --> 00:07:02,877
+Di Malaysia, ia lazimnya termasuk brokerage, yuran penjelasan, duti setem, dan cukai ke atas brokerage.
+
+93
+00:07:02,877 --> 00:07:08,230
+Kadar berbeza dan boleh berubah, jadi semak jadual yuran terkini broker anda.
+
+94
+00:07:08,310 --> 00:07:14,963
+Andaikan jumlah kos membeli dan menjual ialah empat puluh ringgit. Angka ini hanyalah ilustrasi.
+
+95
+00:07:15,043 --> 00:07:19,875
+Pulangan bersih anda menjadi dua ratus enam puluh ringgit, atau tiga belas peratus.
+
+96
+00:07:19,875 --> 00:07:23,959
+Kos penting, terutama untuk jumlah kecil dan dagangan yang kerap.
+
+97
+00:07:25,739 --> 00:07:31,718
+Jadi apa yang menggerakkan harga saham? Pada tahap paling asas, ia ialah penawaran dan permintaan.
+
+98
+00:07:31,798 --> 00:07:36,656
+Apabila lebih ramai mahu membeli daripada menjual pada harga semasa, harga cenderung naik.
+
+99
+00:07:36,656 --> 00:07:39,979
+Apabila lebih ramai mahu menjual, harga cenderung turun.
+
+100
+00:07:40,059 --> 00:07:42,908
+Tetapi apa yang mengubah penawaran dan permintaan?
+
+101
+00:07:42,908 --> 00:07:47,254
+Pertama, pendapatan syarikat, serta hasil dan keuntungan di sebaliknya.
+
+102
+00:07:47,334 --> 00:07:53,875
+Lebih penting lagi ialah jangkaan pendapatan masa hadapan. Pasaran melihat ke hadapan, bukan hanya ke belakang.
+
+103
+00:07:53,955 --> 00:07:55,508
+Kadar faedah juga penting.
+
+104
+00:07:55,508 --> 00:08:01,301
+Apabila kadar naik, kos pinjaman meningkat dan simpanan yang lebih selamat menjadi lebih menarik,
+
+105
+00:08:01,301 --> 00:08:03,453
+yang boleh menekan harga saham.
+
+106
+00:08:03,533 --> 00:08:07,324
+Keadaan ekonomi, seperti pertumbuhan, pekerjaan dan perbelanjaan pengguna,
+
+107
+00:08:07,324 --> 00:08:09,980
+memberi kesan kepada hampir setiap perniagaan.
+
+108
+00:08:10,060 --> 00:08:16,008
+Prospek industri juga penting. Contohnya, syarikat perladangan dipengaruhi harga komoditi,
+
+109
+00:08:16,008 --> 00:08:19,876
+dan bank oleh pertumbuhan pinjaman dan kualiti kredit.
+
+110
+00:08:19,956 --> 00:08:22,907
+Sentimen pelabur, iaitu suasana umum optimis atau takut,
+
+111
+00:08:22,907 --> 00:08:28,108
+boleh menolak harga melebihi apa yang dijustifikasikan oleh asas syarikat, ke mana-mana arah.
+
+112
+00:08:28,188 --> 00:08:33,666
+Dan pengumuman korporat, seperti keputusan suku tahunan, kontrak, penggabungan, atau perubahan dividen,
+
+113
+00:08:33,666 --> 00:08:36,040
+boleh menggerakkan harga dengan pantas.
+
+114
+00:08:37,820 --> 00:08:44,230
+Ini sesuatu yang mengejutkan ramai pemula: syarikat yang menguntungkan tidak semestinya harga sahamnya naik.
+
+115
+00:08:44,310 --> 00:08:50,812
+Bayangkan syarikat melaporkan keuntungan meningkat sepuluh peratus tahun ini. Bunyinya seperti berita baik.
+
+116
+00:08:50,892 --> 00:08:55,240
+Tetapi andaikan pasaran menjangka pertumbuhan dua puluh lima peratus.
+
+117
+00:08:55,240 --> 00:08:58,816
+Berbanding jangkaan itu, keputusan ini mengecewakan.
+
+118
+00:08:58,896 --> 00:09:03,618
+Harga saham mungkin jatuh, walaupun syarikat masih menguntungkan dan masih berkembang.
+
+119
+00:09:03,698 --> 00:09:09,363
+Ini berlaku kerana harga saham mencerminkan jangkaan masa hadapan, bukan hanya keputusan semasa.
+
+120
+00:09:09,443 --> 00:09:16,432
+Berita baik yang telah dijangka pelabur mungkin sudah dicerminkan dalam harga. Kita sebut ia sudah "priced in".
+
+121
+00:09:16,512 --> 00:09:20,149
+Dan faktor luar, seperti kadar faedah meningkat atau ekonomi lemah,
+
+122
+00:09:20,149 --> 00:09:23,652
+boleh menurunkan harga saham syarikat yang kukuh sekalipun.
+
+123
+00:09:25,432 --> 00:09:32,473
+Peserta pasaran saham sering digambarkan sebagai pelabur atau pedagang. Mari bandingkan kedua-dua pendekatan.
+
+124
+00:09:32,553 --> 00:09:37,825
+Objektif pelabur biasanya mengembangkan kekayaan dalam jangka panjang dengan memiliki perniagaan yang baik.
+
+125
+00:09:37,825 --> 00:09:41,820
+Pedagang bertujuan mendapat untung daripada pergerakan harga jangka pendek.
+
+126
+00:09:41,900 --> 00:09:45,871
+Tempoh pegangan berbeza. Pelabur mungkin memegang bertahun-tahun.
+
+127
+00:09:45,871 --> 00:09:51,548
+Pedagang mungkin memegang beberapa hari, minggu, atau kadangkala dalam satu hari sahaja.
+
+128
+00:09:51,628 --> 00:09:58,739
+Strategi juga berbeza. Pelabur sering memberi tumpuan kepada kualiti perniagaan, penilaian dan dividen.
+
+129
+00:09:58,739 --> 00:10:03,113
+Pedagang lebih fokus kepada trend harga, momentum dan masa.
+
+130
+00:10:03,193 --> 00:10:07,135
+Berdagang lebih kerap juga bermakna membayar kos transaksi lebih kerap,
+
+131
+00:10:07,135 --> 00:10:11,377
+dan biasanya memerlukan lebih banyak masa, disiplin dan kawalan risiko.
+
+132
+00:10:11,457 --> 00:10:14,093
+Kedua-dua pendekatan tidak menjamin keuntungan.
+
+133
+00:10:14,093 --> 00:10:19,329
+Setiap satu ada risikonya, dan ramai pemula kerugian kerana berdagang tanpa perancangan.
+
+134
+00:10:21,109 --> 00:10:26,909
+Dua pendekatan analisis biasa digunakan: fundamental analysis dan technical analysis.
+
+135
+00:10:26,989 --> 00:10:31,536
+Fundamental analysis, atau analisis asas, mengkaji perniagaan itu sendiri:
+
+136
+00:10:31,536 --> 00:10:37,004
+hasil, keuntungan, hutang, aliran tunai, pengurusan, industri dan penilaian. Ia bertanya:
+
+137
+00:10:37,004 --> 00:10:39,024
+berapa nilai perniagaan ini?
+
+138
+00:10:39,104 --> 00:10:44,337
+Technical analysis, atau analisis teknikal, mengkaji data pasaran, terutamanya harga dan volum,
+
+139
+00:10:44,337 --> 00:10:50,752
+menggunakan carta untuk mengenal pasti trend, corak dan paras. Ia bertanya: apa yang pasaran lakukan, dan bila?
+
+140
+00:10:50,832 --> 00:10:55,216
+Mitos biasa ialah pelabur hanya guna analisis asas dan pedagang hanya guna carta.
+
+141
+00:10:55,216 --> 00:11:00,278
+Hakikatnya, kedua-duanya boleh menggunakan kedua-dua alat, bergantung kepada pendekatan.
+
+142
+00:11:00,358 --> 00:11:04,987
+Pelabur mungkin guna analisis asas untuk memilih syarikat dan carta untuk merancang masa.
+
+143
+00:11:04,987 --> 00:11:08,927
+Pedagang mungkin menyemak asas syarikat untuk mengelak syarikat lemah.
+
+144
+00:11:09,007 --> 00:11:12,661
+Kita akan mempelajari kedua-dua pendekatan dengan lebih terperinci dalam modul seterusnya.
+
+145
+00:11:14,441 --> 00:11:16,347
+Setakat ini kita bincang konsep.
+
+146
+00:11:16,347 --> 00:11:21,947
+Sekarang mari lihat persekitaran praktikal di mana pelabur memerhati dan berdagang saham.
+
+147
+00:11:22,027 --> 00:11:26,003
+Hari ini, kebanyakan pelabur runcit mengakses pasaran melalui platform dagangan dalam
+
+148
+00:11:26,003 --> 00:11:28,829
+talian yang disediakan oleh firma broker saham mereka.
+
+149
+00:11:28,909 --> 00:11:32,252
+Sebagai contoh dunia sebenar, Phillip Capital Sdn Bhd,
+
+150
+00:11:32,252 --> 00:11:36,648
+firma Malaysia yang dahulunya dikenali sebagai Phillip Futures Sdn Bhd,
+
+151
+00:11:36,648 --> 00:11:39,920
+berkembang ke perniagaan broker saham pada 2022.
+
+152
+00:11:40,000 --> 00:11:43,466
+Platform pelaburan dan dagangannya dinamakan POEMS MY.
+
+153
+00:11:43,466 --> 00:11:49,563
+Menurut maklumat rasmi firma, pengguna boleh mengikuti harga pasaran, berita pasaran dan carta,
+
+154
+00:11:49,563 --> 00:11:51,403
+serta membina watchlist.
+
+155
+00:11:51,483 --> 00:11:56,005
+Paparan yang anda lihat ialah ilustrasi umum, bukan paparan platform sebenar.
+
+156
+00:11:56,005 --> 00:12:00,004
+Tetapi kebanyakan platform mempunyai komponen asas yang serupa.
+
+157
+00:12:00,084 --> 00:12:05,137
+Watchlist ialah senarai saham yang ingin anda pantau, supaya anda boleh mengikutinya tanpa membelinya.
+
+158
+00:12:05,217 --> 00:12:07,515
+Panel harga menunjukkan harga pasaran:
+
+159
+00:12:07,515 --> 00:12:13,620
+harga dagangan terakhir, perubahan hari itu, volum dagangan, dan harga bida dan tawaran terbaik.
+
+160
+00:12:13,700 --> 00:12:16,624
+Dan carta menunjukkan bagaimana harga bergerak dari masa ke masa,
+
+161
+00:12:16,624 --> 00:12:19,084
+yang akan anda pelajari dalam modul akan datang.
+
+162
+00:12:19,164 --> 00:12:23,772
+Ciri, akses pasaran dan yuran berbeza antara platform dan jenis akaun,
+
+163
+00:12:23,772 --> 00:12:27,035
+jadi sentiasa rujuk dokumentasi rasmi broker.
+
+164
+00:12:28,815 --> 00:12:32,706
+Inilah cara pemula boleh menggunakan platform sekadar untuk memerhati saham tersenarai,
+
+165
+00:12:32,706 --> 00:12:34,571
+sebelum membuat sebarang keputusan.
+
+166
+00:12:34,651 --> 00:12:37,573
+Cari syarikat menggunakan nama atau kod sahamnya.
+
+167
+00:12:37,573 --> 00:12:42,107
+Di Bursa Malaysia, setiap sekuriti tersenarai mempunyai kodnya sendiri.
+
+168
+00:12:42,187 --> 00:12:48,297
+Tambah ke watchlist, dan perhatikan harga, perubahan harian dan volumnya selama beberapa hari atau minggu.
+
+169
+00:12:48,377 --> 00:12:54,275
+Buka carta untuk melihat pergerakan harga, dan baca pengumuman serta laporan kewangan terkini syarikat.
+
+170
+00:12:54,355 --> 00:13:02,837
+Memerhati tidak sama dengan melabur. Platform memberi akses dan maklumat. Ia tidak menjamin sebarang pulangan.
+
+171
+00:13:02,837 --> 00:13:06,453
+Keputusan, dan risikonya, tetap milik anda.
+
+172
+00:13:08,233 --> 00:13:13,002
+Semakan pengetahuan. Berhenti seketika dan cuba jawab sebelum jawapan dipaparkan.
+
+173
+00:13:13,082 --> 00:13:19,228
+Soalan satu. Anda membeli dua ribu unit pada lima puluh sen dan menjual pada enam puluh sen.
+
+174
+00:13:19,228 --> 00:13:22,468
+Berapakah capital gain dan peratus pulangan?
+
+175
+00:13:22,548 --> 00:13:25,914
+Sepuluh sen darab dua ribu ialah dua ratus ringgit.
+
+176
+00:13:25,914 --> 00:13:31,163
+Dibahagi seribu ringgit yang dilaburkan, ia dua puluh peratus, sebelum kos.
+
+177
+00:13:31,243 --> 00:13:39,485
+Soalan dua. Saham berharga empat ringgit dan membayar dividen dua puluh sen sesaham. Berapakah dividend yield?
+
+178
+00:13:39,565 --> 00:13:43,471
+Dua puluh sen dibahagi empat ringgit ialah lima peratus.
+
+179
+00:13:43,471 --> 00:13:47,677
+Ingat, ia berdasarkan dividen lepas, yang tidak dijamin.
+
+180
+00:13:47,757 --> 00:13:54,609
+Soalan tiga. Anda membeli saham pada ex-date. Adakah anda layak menerima dividen tersebut?
+
+181
+00:13:54,689 --> 00:14:01,729
+Tidak. Hanya pembelian sebelum ex-date yang layak. Dividen menjadi hak penjual.
+
+182
+00:14:03,909 --> 00:14:05,118
+Ringkasnya.
+
+183
+00:14:05,198 --> 00:14:12,161
+Capital gain ialah harga jual tolak harga beli, darab bilangan saham. Ia juga boleh menjadi kerugian.
+
+184
+00:14:12,241 --> 00:14:17,286
+Untung unrealised hanya di atas kertas. Ia menjadi realised hanya apabila dijual.
+
+185
+00:14:17,366 --> 00:14:26,655
+Dividen ialah DPS darab saham. Yield ialah DPS dibahagi harga. Beli sebelum ex-date untuk layak.
+
+186
+00:14:26,735 --> 00:14:31,677
+Total return menggabungkan capital gain dan dividen, selepas kos transaksi.
+
+187
+00:14:31,757 --> 00:14:38,183
+Harga dipacu oleh jangkaan. Syarikat yang untung tidak semestinya harganya naik.
+
+188
+00:14:38,263 --> 00:14:41,575
+Ada peluang memperoleh pulangan melalui capital gain dan dividen,
+
+189
+00:14:41,575 --> 00:14:44,677
+tetapi tiada pulangan yang dijamin dalam pasaran saham.
+
+190
+00:14:46,457 --> 00:14:50,391
+Dalam Video Empat, kita beralih kepada topik penting untuk pelabur Muslim:
+
+191
+00:14:50,391 --> 00:14:54,040
+hukum Shariah dan kriteria saringan yang digunakan di Malaysia.
+
+192
+00:14:56,220 --> 00:15:01,461
+Kandungan ini disediakan semata-mata untuk tujuan pendidikan dan maklumat.
+
+193
+00:15:01,461 --> 00:15:09,551
+Ia bukan nasihat pelaburan, cadangan membeli atau menjual mana-mana instrumen kewangan, atau jaminan pulangan.
+
+194
+00:15:09,631 --> 00:15:15,646
+Pelabur hendaklah membuat kajian sendiri dan memahami risiko sebelum membuat keputusan pelaburan.
+
+195
+00:15:15,726 --> 00:15:21,515
+Capital Market Institute. Understanding Markets. Building Knowledge.

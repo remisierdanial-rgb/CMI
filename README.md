@@ -1,3 +1,17 @@
+# CMI · Equity Series — Modul 1: Introduction to Stock Market & Equity
+Empat video motion graphics (**narasi English, sari kata BM**), gaya dipadankan pada video rujukan **EQ06**. Pengajar: Remisier Danial · CMT MSTA CFTE.
+
+| Video | Tajuk | Durasi | MP4 | Skrip bertarikh masa |
+|---|---|---|---|---|
+| 01 | Stocks in Everyday Life | 13:31 | `episodes/eq01/build/EQ01.mp4` | `episodes/eq01/STORYBOARD.md` |
+| 02 | Why You Should Understand Stock | 12:06 | `episodes/eq02/build/EQ02.mp4` | `episodes/eq02/STORYBOARD.md` |
+| 03 | How Profits Are Made | 15:25 | `episodes/eq03/build/EQ03.mp4` | `episodes/eq03/STORYBOARD.md` |
+| 04 | Shariah Ruling & Screening Criteria | 14:37 | `episodes/eq04/build/EQ04.mp4` | `episodes/eq04/STORYBOARD.md` |
+
+Nota produksi, sumber, log semakan fakta & QC: `docs/EQ_M1_PRODUCTION_NOTES.md`. Templat babak: `episodes/_eq.js`. Semak pengiraan: `python3 -I tools/validate_eq_math.py`.
+
+---
+
 # CMI · Smart Money Concept — Level 9: SMC Trading Strategy
 Siri video motion graphics pendidikan (**narasi suara English, sari kata Bahasa Melayu**), dengan gaya visual dipadankan pada video rujukan *ILMU L1 EP03*.
 

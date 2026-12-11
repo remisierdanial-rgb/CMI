@@ -279,6 +279,23 @@
     });
   }
 
+  /* split a long subtitle into readable chunks (sentence, then clause boundaries) */
+  function splitSub(s, max) {
+    if (s.length <= max) return [s];
+    let parts = s.match(/[^.?!:;]+[.?!:;]+["”']?\s*|[^.?!:;]+$/g).map(x => x.trim()).filter(Boolean);
+    const out = [];
+    for (const p of parts) {
+      if (p.length <= max) { out.push(p); continue; }
+      const cs = p.split(/(?<=,)\s+/); let cur = '';
+      for (const c of cs) { if (cur && (cur + ' ' + c).length > max) { out.push(cur); cur = c; } else cur = cur ? cur + ' ' + c : c; }
+      if (cur) out.push(cur);
+    }
+    for (let i = 0; i < out.length; i++) if (out[i].length > max) { const w = out[i].split(' '), h = Math.ceil(w.length / 2); out.splice(i, 1, w.slice(0, h).join(' '), w.slice(h).join(' ')); }
+    const merged = []; for (const p of out) { const l = merged.length - 1; if (l >= 0 && (merged[l] + ' ' + p).length <= max) merged[l] += ' ' + p; else merged.push(p); }
+    return merged;
+  }
+  window.splitSub = splitSub;
+
   /* ---------- player ---------- */
   const P = {
     init(ep, tl) {
@@ -287,6 +304,7 @@
       document.getElementById('hl1').textContent = ep.hl1 || 'LEVEL 9 · CMI SMC';
       document.getElementById('hl2').textContent = ep.hl2 || 'SMC TRADING STRATEGY';
       document.getElementById('hr1').textContent = `${ep.video} — ${ep.title.toUpperCase()}`;
+      if (ep.grid) document.getElementById('stage').classList.add('grid');
     },
     render(t) {
       const tl = this.tl; let k = tl.scenes.findIndex(s => t >= s.start && t < s.end); if (k < 0) k = t < 0 ? 0 : tl.scenes.length - 1;
@@ -301,7 +319,8 @@
       S.root.style.opacity = Math.min(ease((t - sc.start) / .35), k === tl.scenes.length - 1 ? 1 : ease((sc.end - t) / .35));
       for (const f of S.anims) f(t);
       const cue = sc.cues.find(c => t >= c.start - .05 && t < c.end + .3);
-      const subs = document.querySelector('#subs span'); const txt = cue ? cue.text : '';
+      const subs = document.querySelector('#subs span'); let txt = cue ? cue.text : '';
+      if (cue && this.ep.splitSubs) { const parts = splitSub(txt, this.ep.splitSubs); if (parts.length > 1) { const tot = parts.reduce((a, p) => a + p.length, 0); let acc = cue.start; for (const p of parts) { acc += (cue.end - cue.start) * p.length / tot; txt = p; if (t < acc) break; } } }
       if (subs.textContent !== txt) subs.textContent = txt;
       document.getElementById('prog').style.width = (clamp(t / tl.total) * 100) + '%';
     }

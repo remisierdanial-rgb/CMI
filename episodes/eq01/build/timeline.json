@@ -1,0 +1,700 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "cues": [
+    {
+     "start": 0.75,
+     "end": 6.21,
+     "text": "Pagi tadi, anda mungkin menyemak telefon, membeli kopi, atau singgah di kedai perkakasan."
+    },
+    {
+     "start": 6.59,
+     "end": 10.365,
+     "text": "Setiap kali, anda membayar sebuah perniagaan. Anda ialah pelanggan."
+    },
+    {
+     "start": 10.745,
+     "end": 15.936,
+     "text": "Tetapi inilah soalan yang mengubah cara anda melihat wang: bagaimana jika anda juga boleh memiliki sebahagian kecil perniagaan itu?"
+    },
+    {
+     "start": 16.316,
+     "end": 22.347,
+     "text": "Itulah sebenarnya saham. Dan di akhir video ini, anda akan faham bagaimana ia berfungsi."
+    }
+   ],
+   "end": 23.677
+  },
+  {
+   "start": 23.677,
+   "cues": [
+    {
+     "start": 24.427,
+     "end": 32.59,
+     "text": "Selamat datang ke Capital Market Institute. Saya Remisier Danial, dan ini Video Satu, Modul Satu: Stocks in Everyday Life."
+    },
+    {
+     "start": 32.97,
+     "end": 38.216,
+     "text": "Pertama, kita akan takrifkan apa sebenarnya saham, dan apa maksud menjadi seorang shareholder, iaitu pemegang saham."
+    },
+    {
+     "start": 38.596,
+     "end": 43.74,
+     "text": "Kedua, kita gunakan contoh perniagaan mudah untuk memahami equity, iaitu ekuiti, dan peratus pemilikan."
+    },
+    {
+     "start": 44.12,
+     "end": 50.324,
+     "text": "Ketiga, kita lihat syarikat awam dan persendirian, Bursa Malaysia, serta pasaran primer dan sekunder."
+    },
+    {
+     "start": 50.704,
+     "end": 55.929,
+     "text": "Akhir sekali, kita belajar mengukur saiz syarikat tersenarai menggunakan market capitalisation, iaitu permodalan pasaran."
+    }
+   ],
+   "end": 57.859
+  },
+  {
+   "start": 57.859,
+   "cues": [
+    {
+     "start": 58.609,
+     "end": 60.456,
+     "text": "Mari kita lalui satu hari yang biasa."
+    },
+    {
+     "start": 60.836,
+     "end": 70.003,
+     "text": "Anda bangun dan menyemak iPhone. iPhone ialah produk Apple Inc., syarikat yang sahamnya tersenarai di bursa NASDAQ, Amerika Syarikat."
+    },
+    {
+     "start": 70.383,
+     "end": 77.552,
+     "text": "Anda membayar bil melalui bank. Malayan Banking Berhad, atau Maybank, tersenarai di Bursa Malaysia."
+    },
+    {
+     "start": 77.932,
+     "end": 84.265,
+     "text": "Lampu di rumah menggunakan elektrik yang dibekalkan oleh Tenaga Nasional Berhad, yang juga tersenarai di Bursa Malaysia."
+    },
+    {
+     "start": 84.645,
+     "end": 89.338,
+     "text": "Pelan telefon bimbit anda mungkin daripada Maxis Berhad, satu lagi syarikat tersenarai di Bursa Malaysia."
+    },
+    {
+     "start": 89.718,
+     "end": 98.349,
+     "text": "Selepas kerja, anda membeli barang di MR.DIY, yang dikendalikan oleh MR D.I.Y. Group (M) Berhad, tersenarai di Bursa Malaysia."
+    },
+    {
+     "start": 98.729,
+     "end": 103.439,
+     "text": "Dalam satu hari, anda mungkin telah membayar kepada beberapa syarikat tersenarai tanpa menyedarinya."
+    },
+    {
+     "start": 103.819,
+     "end": 109.861,
+     "text": "Setiap syarikat ini dimiliki oleh ribuan pemegang saham. Orang biasa juga boleh menjadi salah seorang daripadanya."
+    }
+   ],
+   "end": 111.191
+  },
+  {
+   "start": 111.191,
+   "cues": [
+    {
+     "start": 111.941,
+     "end": 114.729,
+     "text": "Ada dua cara yang sangat berbeza untuk berhubung dengan sesebuah syarikat."
+    },
+    {
+     "start": 115.109,
+     "end": 120.939,
+     "text": "Sebagai pelanggan, anda membayar wang dan menerima produk atau perkhidmatan. Urus niaga tamat di situ."
+    },
+    {
+     "start": 121.319,
+     "end": 125.498,
+     "text": "Anda tiada pemilikan, dan anda tidak berkongsi keuntungan atau kerugian syarikat."
+    },
+    {
+     "start": 125.878,
+     "end": 128.984,
+     "text": "Sebagai shareholder, anda memiliki sebahagian daripada syarikat itu sendiri."
+    },
+    {
+     "start": 129.364,
+     "end": 136.059,
+     "text": "Anda mungkin berkongsi kejayaannya melalui dividen atau kenaikan harga saham, tetapi anda juga menanggung risiko jika perniagaan merosot."
+    },
+    {
+     "start": 136.439,
+     "end": 140.674,
+     "text": "Syarikatnya sama. Yang berubah ialah hubungan anda dengannya."
+    }
+   ],
+   "end": 142.004
+  },
+  {
+   "start": 142.004,
+   "cues": [
+    {
+     "start": 142.754,
+     "end": 144.831,
+     "text": "Jadi, apakah sebenarnya saham?"
+    },
+    {
+     "start": 145.211,
+     "end": 152.721,
+     "text": "Share ialah satu unit pemilikan dalam syarikat. Apabila pemilikan syarikat dibahagikan kepada unit, setiap unit dipanggil saham."
+    },
+    {
+     "start": 153.101,
+     "end": 159.97,
+     "text": "Perkataan stock dan share sering digunakan secara bergilir. Dalam penggunaan harian, kedua-duanya bermaksud pemilikan dalam syarikat."
+    },
+    {
+     "start": 160.35,
+     "end": 167.636,
+     "text": "Secara tepat, \"share\" biasanya merujuk kepada unit dalam satu syarikat tertentu, manakala \"stocks\" lebih kerap digunakan secara umum."
+    },
+    {
+     "start": 168.016,
+     "end": 173.822,
+     "text": "Contohnya: saya memiliki seribu unit saham sebuah syarikat, atau saya melabur dalam saham."
+    },
+    {
+     "start": 174.202,
+     "end": 180.64,
+     "text": "Idea utamanya mudah: saham bukan sekadar harga di skrin. Ia ialah sebahagian daripada perniagaan sebenar."
+    }
+   ],
+   "end": 181.97
+  },
+  {
+   "start": 181.97,
+   "cues": [
+    {
+     "start": 182.72,
+     "end": 184.824,
+     "text": "Mari kita takrifkan tiga istilah penting."
+    },
+    {
+     "start": 185.204,
+     "end": 191.906,
+     "text": "Shareholder, atau pemegang saham, ialah individu atau institusi yang memiliki saham syarikat. Merekalah pemilik syarikat."
+    },
+    {
+     "start": 192.286,
+     "end": 199.979,
+     "text": "Equity bermaksud kepentingan pemilikan dalam perniagaan. Pelaburan ekuiti bermakna melabur sebagai pemilik, bukan sebagai pemberi pinjaman."
+    },
+    {
+     "start": 200.359,
+     "end": 205.919,
+     "text": "Ini berbeza daripada meletakkan wang dalam simpanan atau memberi pinjaman, di mana anda menjangka wang dipulangkan dengan pulangan tetap."
+    },
+    {
+     "start": 206.299,
+     "end": 210.534,
+     "text": "Issued shares ialah jumlah keseluruhan saham yang telah diterbitkan oleh syarikat kepada para pemegang sahamnya."
+    },
+    {
+     "start": 210.914,
+     "end": 216.223,
+     "text": "Peratus pemilikan anda bergantung kepada bilangan saham yang anda pegang berbanding jumlah issued shares."
+    }
+   ],
+   "end": 217.553
+  },
+  {
+   "start": 217.553,
+   "cues": [
+    {
+     "start": 218.303,
+     "end": 223.576,
+     "text": "Contoh mudah. Bayangkan sebuah syarikat yang telah menerbitkan satu juta unit saham."
+    },
+    {
+     "start": 223.956,
+     "end": 225.932,
+     "text": "Anda membeli sepuluh ribu unit daripada saham tersebut."
+    },
+    {
+     "start": 226.312,
+     "end": 234.37,
+     "text": "Sepuluh ribu dibahagi satu juta bersamaan 0.01. Darab seratus, dan anda memiliki satu peratus syarikat itu."
+    },
+    {
+     "start": 234.75,
+     "end": 238.89,
+     "text": "Jika pelabur lain memegang dua ratus ribu unit, mereka memiliki dua puluh peratus."
+    },
+    {
+     "start": 239.27,
+     "end": 246.314,
+     "text": "Semakin banyak saham yang anda pegang berbanding jumlah keseluruhan, semakin besar pemilikan anda. Ia sentiasa relatif."
+    }
+   ],
+   "end": 247.644
+  },
+  {
+   "start": 247.644,
+   "cues": [
+    {
+     "start": 248.394,
+     "end": 251.056,
+     "text": "Sekarang mari fahami ekuiti melalui sebuah perniagaan kecil."
+    },
+    {
+     "start": 251.436,
+     "end": 257.887,
+     "text": "Bayangkan seorang rakan ingin membuka kedai kopi. Dia memerlukan modal seratus ribu ringgit untuk bermula."
+    },
+    {
+     "start": 258.267,
+     "end": 262.86,
+     "text": "Dia menyumbang sembilan puluh ribu ringgit wang sendiri, tetapi masih kurang sepuluh ribu."
+    },
+    {
+     "start": 263.24,
+     "end": 269.297,
+     "text": "Anda melabur sepuluh ribu ringgit. Sebagai pertukaran, anda menerima sepuluh peratus pemilikan perniagaan itu."
+    },
+    {
+     "start": 269.677,
+     "end": 275.928,
+     "text": "Sepuluh ribu daripada seratus ribu ialah sepuluh peratus. Sepuluh peratus itulah ekuiti anda dalam kedai kopi tersebut."
+    },
+    {
+     "start": 276.308,
+     "end": 283.179,
+     "text": "Jika kedai itu untung dan pemilik memutuskan untuk mengagihkan sebahagiannya, anda berhak kepada sepuluh peratus daripada jumlah yang diagihkan."
+    },
+    {
+     "start": 283.559,
+     "end": 288.439,
+     "text": "Jika perniagaan berkembang dan nilainya meningkat, nilai sepuluh peratus anda juga meningkat."
+    },
+    {
+     "start": 288.819,
+     "end": 297.21,
+     "text": "Tetapi jika kedai itu bermasalah atau tutup, anda boleh kehilangan sebahagian atau keseluruhan sepuluh ribu ringgit. Pemilikan bermakna berkongsi potensi untung dan risiko."
+    }
+   ],
+   "end": 298.54
+  },
+  {
+   "start": 298.54,
+   "cues": [
+    {
+     "start": 299.29,
+     "end": 303.732,
+     "text": "Syarikat tersenarai awam beroperasi dengan prinsip yang sama, cuma dalam skala yang jauh lebih besar."
+    },
+    {
+     "start": 304.112,
+     "end": 311.63,
+     "text": "Andaikan kedai kopi kita membahagikan pemilikannya kepada seratus ribu unit saham. Sepuluh peratus anda bersamaan sepuluh ribu unit."
+    },
+    {
+     "start": 312.01,
+     "end": 317.329,
+     "text": "Syarikat tersenarai yang besar mungkin mempunyai ratusan juta, malah berbilion, issued shares."
+    },
+    {
+     "start": 317.709,
+     "end": 325.115,
+     "text": "Jadi jika anda membeli seribu unit dalam syarikat yang mempunyai satu bilion issued shares, anda memiliki 0.0001 peratus."
+    },
+    {
+     "start": 325.495,
+     "end": 333.087,
+     "text": "Itu bahagian yang sangat kecil. Tetapi ia tetap pemilikan sebenar, dengan jenis hak yang sama seperti pemegang saham biasa yang lain."
+    },
+    {
+     "start": 333.467,
+     "end": 340.577,
+     "text": "Hak ini lazimnya termasuk menerima dividen apabila diisytiharkan, dan mengundi di mesyuarat agung, mengikut kadar saham yang dipegang."
+    }
+   ],
+   "end": 341.907
+  },
+  {
+   "start": 341.907,
+   "cues": [
+    {
+     "start": 342.657,
+     "end": 348.68,
+     "text": "Bukan setiap syarikat boleh dibeli di pasaran saham. Ia bergantung sama ada syarikat itu tersenarai awam."
+    },
+    {
+     "start": 349.06,
+     "end": 359.01,
+     "text": "Syarikat persendirian di Malaysia biasanya menggunakan \"Sdn Bhd\". Sahamnya dipegang secara persendirian dan tidak boleh dibeli oleh orang awam di bursa."
+    },
+    {
+     "start": 359.39,
+     "end": 367.482,
+     "text": "Syarikat awam menggunakan \"Berhad\". Hanya syarikat awam boleh memohon untuk disenaraikan, tetapi bukan setiap syarikat Berhad tersenarai."
+    },
+    {
+     "start": 367.862,
+     "end": 374.528,
+     "text": "Syarikat tersenarai awam ialah syarikat awam yang sahamnya diterima untuk didagangkan di bursa saham, seperti Bursa Malaysia."
+    },
+    {
+     "start": 374.908,
+     "end": 381.701,
+     "text": "Syarikat tersenarai mesti mematuhi keperluan penyenaraian, termasuk menerbitkan laporan kewangan dan membuat pengumuman tepat pada masanya."
+    },
+    {
+     "start": 382.081,
+     "end": 388.245,
+     "text": "Pendedahan ini penting kerana ia membolehkan orang awam menilai syarikat sebelum membuat keputusan melabur."
+    }
+   ],
+   "end": 389.575
+  },
+  {
+   "start": 389.575,
+   "cues": [
+    {
+     "start": 390.325,
+     "end": 396.251,
+     "text": "Inilah kesilapan biasa pemula: menganggap setiap jenama terkenal ialah syarikat tersenarai yang boleh dilaburkan."
+    },
+    {
+     "start": 396.631,
+     "end": 402.83,
+     "text": "Jenama ialah nama atau logo. Yang anda labur ialah syarikat yang memiliki atau mengendalikan jenama itu."
+    },
+    {
+     "start": 403.21,
+     "end": 409.188,
+     "text": "Jenama iPhone milik Apple Inc., yang tersenarai di Amerika Syarikat, bukan di Bursa Malaysia."
+    },
+    {
+     "start": 409.568,
+     "end": 422.148,
+     "text": "McDonald's Corporation tersenarai di New York Stock Exchange. Tetapi restoran McDonald's di Malaysia dikendalikan oleh pemegang lesen tempatan, Gerbang Alaf Restaurants Sdn Bhd, sebuah syarikat persendirian."
+    },
+    {
+     "start": 422.528,
+     "end": 429.808,
+     "text": "Jadi membeli burger di Kuala Lumpur menyokong syarikat persendirian Malaysia, walaupun pemilik jenama global tersenarai di luar negara."
+    },
+    {
+     "start": 430.188,
+     "end": 437.902,
+     "text": "Kedai MR.DIY dikendalikan oleh MR D.I.Y. Group (M) Berhad, yang tersenarai di Pasaran Utama Bursa Malaysia."
+    },
+    {
+     "start": 438.282,
+     "end": 451.707,
+     "text": "PETRONAS ialah contoh syarikat induk dan subsidiari. Syarikat induk, Petroliam Nasional Berhad, tidak tersenarai, tetapi beberapa subsidiarinya, seperti PETRONAS Dagangan Berhad, tersenarai di Bursa Malaysia."
+    },
+    {
+     "start": 452.087,
+     "end": 459.509,
+     "text": "Pengajarannya: sentiasa semak syarikat mana yang memiliki perniagaan, dan sama ada ia benar-benar tersenarai, sebelum menganggap anda boleh membeli sahamnya."
+    }
+   ],
+   "end": 460.839
+  },
+  {
+   "start": 460.839,
+   "cues": [
+    {
+     "start": 461.589,
+     "end": 466.015,
+     "text": "Jadi di mana saham tersenarai dibeli dan dijual? Di bursa saham."
+    },
+    {
+     "start": 466.395,
+     "end": 473.032,
+     "text": "Bursa saham ialah pasaran tersusun dan dikawal selia di mana pembeli dan penjual memperdagangkan sekuriti tersenarai melalui sistem berpusat."
+    },
+    {
+     "start": 473.412,
+     "end": 480.168,
+     "text": "Di Malaysia, bursa saham dikendalikan oleh Bursa Malaysia, melalui subsidiarinya Bursa Malaysia Securities Berhad."
+    },
+    {
+     "start": 480.548,
+     "end": 493.617,
+     "text": "Bursa Malaysia menawarkan tiga pasaran: Main Market untuk syarikat besar dan mantap, ACE Market untuk syarikat pertumbuhan, dan LEAP Market untuk syarikat kecil, yang terbuka hanya kepada pelabur sofistikated."
+    },
+    {
+     "start": 493.997,
+     "end": 501.645,
+     "text": "Pasaran modal secara keseluruhan dikawal selia oleh Suruhanjaya Sekuriti Malaysia, yang melindungi pelabur dan menyelia institusi pasaran."
+    },
+    {
+     "start": 502.025,
+     "end": 511.008,
+     "text": "Anggaplah bursa sebagai pasaran yang dikawal selia. Ia tidak menetapkan harga. Harga terhasil apabila pembeli dan penjual bersetuju untuk berdagang."
+    }
+   ],
+   "end": 512.338
+  },
+  {
+   "start": 512.338,
+   "cues": [
+    {
+     "start": 513.088,
+     "end": 516.342,
+     "text": "Mengapa sesebuah syarikat memilih untuk menyenaraikan sahamnya di bursa?"
+    },
+    {
+     "start": 516.722,
+     "end": 525.675,
+     "text": "Sebab utama ialah mengumpul modal. Dengan menjual saham baharu kepada orang awam, syarikat boleh membiayai pengembangan, kilang atau cawangan baharu."
+    },
+    {
+     "start": 526.055,
+     "end": 534.152,
+     "text": "Berbeza dengan pinjaman, wang daripada penjualan saham tidak perlu dibayar balik dengan faedah. Sebaliknya, pemegang saham baharu menjadi pemilik bersama."
+    },
+    {
+     "start": 534.532,
+     "end": 540.577,
+     "text": "Penyenaraian juga memberi pemilik sedia ada cara menjual sebahagian pegangan, dan boleh meningkatkan profil syarikat."
+    },
+    {
+     "start": 540.957,
+     "end": 548.372,
+     "text": "Sebagai balasan, syarikat menerima lebih banyak peraturan: laporan kewangan berkala, pendedahan tepat pada masanya, dan tadbir urus korporat yang lebih kukuh."
+    }
+   ],
+   "end": 549.702
+  },
+  {
+   "start": 549.702,
+   "cues": [
+    {
+     "start": 550.452,
+     "end": 555.007,
+     "text": "Sekarang, perbezaan yang sangat penting: pasaran primer dan pasaran sekunder."
+    },
+    {
+     "start": 555.387,
+     "end": 560.961,
+     "text": "Pasaran primer ialah tempat syarikat menerbitkan saham baharu dan menjualnya terus kepada pelabur buat kali pertama."
+    },
+    {
+     "start": 561.341,
+     "end": 569.765,
+     "text": "Contoh paling dikenali ialah IPO, atau Initial Public Offering, iaitu tawaran awam permulaan. Ia kali pertama syarikat menawarkan sahamnya kepada orang awam sebelum disenaraikan."
+    },
+    {
+     "start": 570.145,
+     "end": 577.18,
+     "text": "Dalam IPO untuk saham baharu, wang yang dibayar pelabur mengalir kepada syarikat, yang kemudian menggunakannya untuk rancangan perniagaan."
+    },
+    {
+     "start": 577.56,
+     "end": 585.451,
+     "text": "Selepas disenaraikan, saham didagangkan di pasaran sekunder. Di sini, pelabur membeli dan menjual saham sedia ada sesama mereka."
+    },
+    {
+     "start": 585.831,
+     "end": 590.409,
+     "text": "Apabila anda membeli saham di pasaran sekunder, wang anda pergi kepada penjual, bukan kepada syarikat."
+    },
+    {
+     "start": 590.789,
+     "end": 598.635,
+     "text": "Jadi kebanyakan dagangan harian di Bursa Malaysia ialah aktiviti pasaran sekunder. Syarikat tidak menerima wang baharu daripada dagangan ini."
+    }
+   ],
+   "end": 599.965
+  },
+  {
+   "start": 599.965,
+   "cues": [
+    {
+     "start": 600.715,
+     "end": 606.517,
+     "text": "Bagaimana pelabur biasa sebenarnya membeli saham di pasaran sekunder? Inilah aliran asasnya."
+    },
+    {
+     "start": 606.897,
+     "end": 613.635,
+     "text": "Pertama, buka akaun dagangan dengan firma broker saham berlesen, dikenali sebagai Participating Organisation Bursa Malaysia."
+    },
+    {
+     "start": 614.015,
+     "end": 620.656,
+     "text": "Anda juga memerlukan akaun CDS, iaitu Central Depository System, yang merekodkan pegangan saham anda secara elektronik."
+    },
+    {
+     "start": 621.036,
+     "end": 627.582,
+     "text": "Seterusnya, anda membuat pesanan beli melalui broker, sama ada melalui remisier atau dealer, atau platform dalam talian."
+    },
+    {
+     "start": 627.962,
+     "end": 632.588,
+     "text": "Di Bursa Malaysia, saham biasanya didagangkan dalam board lot, iaitu satu lot bersamaan seratus unit saham."
+    },
+    {
+     "start": 632.968,
+     "end": 641.597,
+     "text": "Pesanan anda dipadankan dengan pesanan penjual dalam sistem dagangan bursa. Dagangan kemudian diselesaikan, dan saham dikreditkan ke akaun CDS anda."
+    }
+   ],
+   "end": 642.927
+  },
+  {
+   "start": 642.927,
+   "cues": [
+    {
+     "start": 643.677,
+     "end": 651.028,
+     "text": "Akhir sekali, bagaimana kita mengukur saiz syarikat tersenarai? Satu ukuran biasa ialah market capitalisation, atau market cap."
+    },
+    {
+     "start": 651.408,
+     "end": 656.041,
+     "text": "Market capitalisation ialah jumlah nilai pasaran bagi semua issued shares sesebuah syarikat."
+    },
+    {
+     "start": 656.421,
+     "end": 660.742,
+     "text": "Formulanya mudah: harga saham didarab dengan jumlah issued shares."
+    },
+    {
+     "start": 661.122,
+     "end": 666.537,
+     "text": "Bayangkan syarikat dengan empat ratus juta issued shares, didagangkan pada harga dua ringgit lima puluh sen sesaham."
+    },
+    {
+     "start": 666.917,
+     "end": 673.933,
+     "text": "Dua ringgit lima puluh darab empat ratus juta bersamaan satu bilion ringgit. Itulah market capitalisation syarikat tersebut."
+    },
+    {
+     "start": 674.313,
+     "end": 682.515,
+     "text": "Jika harga saham naik ke tiga ringgit, market cap menjadi satu perpuluhan dua bilion ringgit, walaupun perniagaannya mungkin tidak berubah pada hari itu."
+    },
+    {
+     "start": 682.895,
+     "end": 691.309,
+     "text": "Ingat, market cap bukan hasil syarikat, dan bukan keuntungannya. Ia ialah nilai yang diletakkan pasaran ke atas sahamnya pada satu-satu masa."
+    }
+   ],
+   "end": 692.639
+  },
+  {
+   "start": 692.639,
+   "cues": [
+    {
+     "start": 693.389,
+     "end": 702.064,
+     "text": "Inilah salah faham biasa. Ramai pemula menyangka harga saham yang tinggi bermaksud syarikat lebih besar. Itu tidak semestinya benar."
+    },
+    {
+     "start": 702.444,
+     "end": 710.195,
+     "text": "Syarikat A berharga sepuluh ringgit sesaham, dengan lima puluh juta issued shares. Market capnya lima ratus juta ringgit."
+    },
+    {
+     "start": 710.575,
+     "end": 717.739,
+     "text": "Syarikat B hanya berharga satu ringgit, tetapi mempunyai dua bilion issued shares. Market capnya dua bilion ringgit."
+    },
+    {
+     "start": 718.119,
+     "end": 723.018,
+     "text": "Syarikat B mempunyai harga saham lebih rendah, namun pasaran menilainya empat kali ganda Syarikat A."
+    },
+    {
+     "start": 723.398,
+     "end": 729.06,
+     "text": "Jadi jangan menilai saiz syarikat, atau sama ada ia murah atau mahal, berdasarkan harga saham semata-mata."
+    }
+   ],
+   "end": 730.39
+  },
+  {
+   "start": 730.39,
+   "cues": [
+    {
+     "start": 731.14,
+     "end": 732.05,
+     "text": "Ringkasnya."
+    },
+    {
+     "start": 732.43,
+     "end": 736.913,
+     "text": "Saham ialah satu unit pemilikan dalam syarikat, dan shareholder ialah salah seorang pemiliknya."
+    },
+    {
+     "start": 737.293,
+     "end": 743.735,
+     "text": "Equity ialah kepentingan pemilikan. Peratus anda ialah saham dipegang dibahagi jumlah issued shares."
+    },
+    {
+     "start": 744.115,
+     "end": 749.673,
+     "text": "Jenama tidak semestinya syarikat tersenarai. Semak siapa pemiliknya dan sama ada syarikat itu tersenarai."
+    },
+    {
+     "start": 750.053,
+     "end": 756.044,
+     "text": "Di pasaran primer, wang pergi kepada syarikat. Di pasaran sekunder, wang pergi kepada penjual."
+    },
+    {
+     "start": 756.424,
+     "end": 762.729,
+     "text": "Market cap bersamaan harga saham darab issued shares. Ia bukan revenue, dan bukan profit."
+    },
+    {
+     "start": 763.109,
+     "end": 768.666,
+     "text": "Saham bukan sekadar nombor di skrin dagangan. Ia mewakili pemilikan dalam sebuah perniagaan."
+    }
+   ],
+   "end": 769.996
+  },
+  {
+   "start": 769.996,
+   "cues": [
+    {
+     "start": 770.746,
+     "end": 779.495,
+     "text": "Dalam Video Dua, kita tanya soalan yang lebih mendalam: mengapa anda perlu memahami saham? Kita akan lihat kekayaan, inflasi dan literasi kewangan."
+    }
+   ],
+   "end": 781.225
+  },
+  {
+   "start": 781.225,
+   "cues": [
+    {
+     "start": 781.975,
+     "end": 795.007,
+     "text": "Kandungan ini disediakan semata-mata untuk tujuan pendidikan dan maklumat. Ia bukan nasihat pelaburan, cadangan membeli atau menjual mana-mana instrumen kewangan, atau jaminan pulangan."
+    },
+    {
+     "start": 795.387,
+     "end": 801.101,
+     "text": "Pelabur hendaklah membuat kajian sendiri dan memahami risiko sebelum membuat keputusan pelaburan."
+    },
+    {
+     "start": 801.481,
+     "end": 806.97,
+     "text": "Capital Market Institute. Understanding Markets. Building Knowledge."
+    }
+   ],
+   "end": 810.7
+  }
+ ],
+ "total": 810.7
+}

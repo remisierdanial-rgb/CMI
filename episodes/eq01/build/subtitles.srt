@@ -1,0 +1,719 @@
+1
+00:00:00,750 --> 00:00:06,510
+Pagi tadi, anda mungkin menyemak telefon, membeli kopi, atau singgah di kedai perkakasan.
+
+2
+00:00:06,590 --> 00:00:10,665
+Setiap kali, anda membayar sebuah perniagaan. Anda ialah pelanggan.
+
+3
+00:00:10,745 --> 00:00:13,061
+Tetapi inilah soalan yang mengubah cara anda melihat wang:
+
+4
+00:00:13,061 --> 00:00:16,236
+bagaimana jika anda juga boleh memiliki sebahagian kecil perniagaan itu?
+
+5
+00:00:16,316 --> 00:00:22,647
+Itulah sebenarnya saham. Dan di akhir video ini, anda akan faham bagaimana ia berfungsi.
+
+6
+00:00:24,427 --> 00:00:30,971
+Selamat datang ke Capital Market Institute. Saya Remisier Danial, dan ini Video Satu, Modul Satu:
+
+7
+00:00:30,971 --> 00:00:32,890
+Stocks in Everyday Life.
+
+8
+00:00:32,970 --> 00:00:37,258
+Pertama, kita akan takrifkan apa sebenarnya saham, dan apa maksud menjadi seorang shareholder,
+
+9
+00:00:37,258 --> 00:00:38,516
+iaitu pemegang saham.
+
+10
+00:00:38,596 --> 00:00:44,040
+Kedua, kita gunakan contoh perniagaan mudah untuk memahami equity, iaitu ekuiti, dan peratus pemilikan.
+
+11
+00:00:44,120 --> 00:00:50,624
+Ketiga, kita lihat syarikat awam dan persendirian, Bursa Malaysia, serta pasaran primer dan sekunder.
+
+12
+00:00:50,704 --> 00:00:54,840
+Akhir sekali, kita belajar mengukur saiz syarikat tersenarai menggunakan market capitalisation,
+
+13
+00:00:54,840 --> 00:00:56,229
+iaitu permodalan pasaran.
+
+14
+00:00:58,609 --> 00:01:00,756
+Mari kita lalui satu hari yang biasa.
+
+15
+00:01:00,836 --> 00:01:05,178
+Anda bangun dan menyemak iPhone. iPhone ialah produk Apple Inc.
+
+16
+00:01:05,178 --> 00:01:10,303
+, syarikat yang sahamnya tersenarai di bursa NASDAQ, Amerika Syarikat.
+
+17
+00:01:10,383 --> 00:01:17,852
+Anda membayar bil melalui bank. Malayan Banking Berhad, atau Maybank, tersenarai di Bursa Malaysia.
+
+18
+00:01:17,932 --> 00:01:22,189
+Lampu di rumah menggunakan elektrik yang dibekalkan oleh Tenaga Nasional Berhad,
+
+19
+00:01:22,189 --> 00:01:24,565
+yang juga tersenarai di Bursa Malaysia.
+
+20
+00:01:24,645 --> 00:01:29,638
+Pelan telefon bimbit anda mungkin daripada Maxis Berhad, satu lagi syarikat tersenarai di Bursa Malaysia.
+
+21
+00:01:29,718 --> 00:01:35,180
+Selepas kerja, anda membeli barang di MR. DIY, yang dikendalikan oleh MR D. I. Y.
+
+22
+00:01:35,180 --> 00:01:38,649
+Group (M) Berhad, tersenarai di Bursa Malaysia.
+
+23
+00:01:38,729 --> 00:01:43,739
+Dalam satu hari, anda mungkin telah membayar kepada beberapa syarikat tersenarai tanpa menyedarinya.
+
+24
+00:01:43,819 --> 00:01:46,813
+Setiap syarikat ini dimiliki oleh ribuan pemegang saham.
+
+25
+00:01:46,813 --> 00:01:50,161
+Orang biasa juga boleh menjadi salah seorang daripadanya.
+
+26
+00:01:51,941 --> 00:01:55,029
+Ada dua cara yang sangat berbeza untuk berhubung dengan sesebuah syarikat.
+
+27
+00:01:55,109 --> 00:02:01,239
+Sebagai pelanggan, anda membayar wang dan menerima produk atau perkhidmatan. Urus niaga tamat di situ.
+
+28
+00:02:01,319 --> 00:02:05,798
+Anda tiada pemilikan, dan anda tidak berkongsi keuntungan atau kerugian syarikat.
+
+29
+00:02:05,878 --> 00:02:09,284
+Sebagai shareholder, anda memiliki sebahagian daripada syarikat itu sendiri.
+
+30
+00:02:09,364 --> 00:02:13,155
+Anda mungkin berkongsi kejayaannya melalui dividen atau kenaikan harga saham,
+
+31
+00:02:13,155 --> 00:02:16,359
+tetapi anda juga menanggung risiko jika perniagaan merosot.
+
+32
+00:02:16,439 --> 00:02:20,974
+Syarikatnya sama. Yang berubah ialah hubungan anda dengannya.
+
+33
+00:02:22,754 --> 00:02:25,131
+Jadi, apakah sebenarnya saham?
+
+34
+00:02:25,211 --> 00:02:27,990
+Share ialah satu unit pemilikan dalam syarikat.
+
+35
+00:02:27,990 --> 00:02:33,021
+Apabila pemilikan syarikat dibahagikan kepada unit, setiap unit dipanggil saham.
+
+36
+00:02:33,101 --> 00:02:36,171
+Perkataan stock dan share sering digunakan secara bergilir.
+
+37
+00:02:36,171 --> 00:02:40,270
+Dalam penggunaan harian, kedua-duanya bermaksud pemilikan dalam syarikat.
+
+38
+00:02:40,350 --> 00:02:44,766
+Secara tepat, "share" biasanya merujuk kepada unit dalam satu syarikat tertentu,
+
+39
+00:02:44,766 --> 00:02:47,936
+manakala "stocks" lebih kerap digunakan secara umum.
+
+40
+00:02:48,016 --> 00:02:54,122
+Contohnya: saya memiliki seribu unit saham sebuah syarikat, atau saya melabur dalam saham.
+
+41
+00:02:54,202 --> 00:03:00,940
+Idea utamanya mudah: saham bukan sekadar harga di skrin. Ia ialah sebahagian daripada perniagaan sebenar.
+
+42
+00:03:02,720 --> 00:03:05,124
+Mari kita takrifkan tiga istilah penting.
+
+43
+00:03:05,204 --> 00:03:10,398
+Shareholder, atau pemegang saham, ialah individu atau institusi yang memiliki saham syarikat.
+
+44
+00:03:10,398 --> 00:03:12,206
+Merekalah pemilik syarikat.
+
+45
+00:03:12,286 --> 00:03:15,408
+Equity bermaksud kepentingan pemilikan dalam perniagaan.
+
+46
+00:03:15,408 --> 00:03:20,279
+Pelaburan ekuiti bermakna melabur sebagai pemilik, bukan sebagai pemberi pinjaman.
+
+47
+00:03:20,359 --> 00:03:23,384
+Ini berbeza daripada meletakkan wang dalam simpanan atau memberi pinjaman,
+
+48
+00:03:23,384 --> 00:03:26,219
+di mana anda menjangka wang dipulangkan dengan pulangan tetap.
+
+49
+00:03:26,299 --> 00:03:30,834
+Issued shares ialah jumlah keseluruhan saham yang telah diterbitkan oleh syarikat kepada para pemegang sahamnya.
+
+50
+00:03:30,914 --> 00:03:36,523
+Peratus pemilikan anda bergantung kepada bilangan saham yang anda pegang berbanding jumlah issued shares.
+
+51
+00:03:38,303 --> 00:03:43,876
+Contoh mudah. Bayangkan sebuah syarikat yang telah menerbitkan satu juta unit saham.
+
+52
+00:03:43,956 --> 00:03:46,232
+Anda membeli sepuluh ribu unit daripada saham tersebut.
+
+53
+00:03:46,312 --> 00:03:54,670
+Sepuluh ribu dibahagi satu juta bersamaan 0.01. Darab seratus, dan anda memiliki satu peratus syarikat itu.
+
+54
+00:03:54,750 --> 00:03:59,190
+Jika pelabur lain memegang dua ratus ribu unit, mereka memiliki dua puluh peratus.
+
+55
+00:03:59,270 --> 00:04:05,120
+Semakin banyak saham yang anda pegang berbanding jumlah keseluruhan, semakin besar pemilikan anda.
+
+56
+00:04:05,120 --> 00:04:06,614
+Ia sentiasa relatif.
+
+57
+00:04:08,394 --> 00:04:11,356
+Sekarang mari fahami ekuiti melalui sebuah perniagaan kecil.
+
+58
+00:04:11,436 --> 00:04:18,187
+Bayangkan seorang rakan ingin membuka kedai kopi. Dia memerlukan modal seratus ribu ringgit untuk bermula.
+
+59
+00:04:18,267 --> 00:04:23,160
+Dia menyumbang sembilan puluh ribu ringgit wang sendiri, tetapi masih kurang sepuluh ribu.
+
+60
+00:04:23,240 --> 00:04:29,597
+Anda melabur sepuluh ribu ringgit. Sebagai pertukaran, anda menerima sepuluh peratus pemilikan perniagaan itu.
+
+61
+00:04:29,677 --> 00:04:32,697
+Sepuluh ribu daripada seratus ribu ialah sepuluh peratus.
+
+62
+00:04:32,697 --> 00:04:36,228
+Sepuluh peratus itulah ekuiti anda dalam kedai kopi tersebut.
+
+63
+00:04:36,308 --> 00:04:40,008
+Jika kedai itu untung dan pemilik memutuskan untuk mengagihkan sebahagiannya,
+
+64
+00:04:40,008 --> 00:04:43,479
+anda berhak kepada sepuluh peratus daripada jumlah yang diagihkan.
+
+65
+00:04:43,559 --> 00:04:48,739
+Jika perniagaan berkembang dan nilainya meningkat, nilai sepuluh peratus anda juga meningkat.
+
+66
+00:04:48,819 --> 00:04:50,991
+Tetapi jika kedai itu bermasalah atau tutup,
+
+67
+00:04:50,991 --> 00:04:54,495
+anda boleh kehilangan sebahagian atau keseluruhan sepuluh ribu ringgit.
+
+68
+00:04:54,495 --> 00:04:57,510
+Pemilikan bermakna berkongsi potensi untung dan risiko.
+
+69
+00:04:59,290 --> 00:05:04,032
+Syarikat tersenarai awam beroperasi dengan prinsip yang sama, cuma dalam skala yang jauh lebih besar.
+
+70
+00:05:04,112 --> 00:05:08,818
+Andaikan kedai kopi kita membahagikan pemilikannya kepada seratus ribu unit saham.
+
+71
+00:05:08,818 --> 00:05:11,930
+Sepuluh peratus anda bersamaan sepuluh ribu unit.
+
+72
+00:05:12,010 --> 00:05:17,629
+Syarikat tersenarai yang besar mungkin mempunyai ratusan juta, malah berbilion, issued shares.
+
+73
+00:05:17,709 --> 00:05:24,319
+Jadi jika anda membeli seribu unit dalam syarikat yang mempunyai satu bilion issued shares, anda memiliki 0.
+
+74
+00:05:24,319 --> 00:05:25,415
+0001 peratus.
+
+75
+00:05:25,495 --> 00:05:27,278
+Itu bahagian yang sangat kecil.
+
+76
+00:05:27,278 --> 00:05:33,387
+Tetapi ia tetap pemilikan sebenar, dengan jenis hak yang sama seperti pemegang saham biasa yang lain.
+
+77
+00:05:33,467 --> 00:05:38,706
+Hak ini lazimnya termasuk menerima dividen apabila diisytiharkan, dan mengundi di mesyuarat agung,
+
+78
+00:05:38,706 --> 00:05:40,877
+mengikut kadar saham yang dipegang.
+
+79
+00:05:42,657 --> 00:05:48,980
+Bukan setiap syarikat boleh dibeli di pasaran saham. Ia bergantung sama ada syarikat itu tersenarai awam.
+
+80
+00:05:49,060 --> 00:05:53,343
+Syarikat persendirian di Malaysia biasanya menggunakan "Sdn Bhd".
+
+81
+00:05:53,343 --> 00:05:59,310
+Sahamnya dipegang secara persendirian dan tidak boleh dibeli oleh orang awam di bursa.
+
+82
+00:05:59,390 --> 00:06:01,472
+Syarikat awam menggunakan "Berhad".
+
+83
+00:06:01,472 --> 00:06:07,782
+Hanya syarikat awam boleh memohon untuk disenaraikan, tetapi bukan setiap syarikat Berhad tersenarai.
+
+84
+00:06:07,862 --> 00:06:13,292
+Syarikat tersenarai awam ialah syarikat awam yang sahamnya diterima untuk didagangkan di bursa saham,
+
+85
+00:06:13,292 --> 00:06:14,828
+seperti Bursa Malaysia.
+
+86
+00:06:14,908 --> 00:06:17,763
+Syarikat tersenarai mesti mematuhi keperluan penyenaraian,
+
+87
+00:06:17,763 --> 00:06:22,001
+termasuk menerbitkan laporan kewangan dan membuat pengumuman tepat pada masanya.
+
+88
+00:06:22,081 --> 00:06:28,545
+Pendedahan ini penting kerana ia membolehkan orang awam menilai syarikat sebelum membuat keputusan melabur.
+
+89
+00:06:30,325 --> 00:06:31,912
+Inilah kesilapan biasa pemula:
+
+90
+00:06:31,912 --> 00:06:36,551
+menganggap setiap jenama terkenal ialah syarikat tersenarai yang boleh dilaburkan.
+
+91
+00:06:36,631 --> 00:06:43,130
+Jenama ialah nama atau logo. Yang anda labur ialah syarikat yang memiliki atau mengendalikan jenama itu.
+
+92
+00:06:43,210 --> 00:06:49,488
+Jenama iPhone milik Apple Inc., yang tersenarai di Amerika Syarikat, bukan di Bursa Malaysia.
+
+93
+00:06:49,568 --> 00:06:53,311
+McDonald's Corporation tersenarai di New York Stock Exchange.
+
+94
+00:06:53,311 --> 00:06:58,282
+Tetapi restoran McDonald's di Malaysia dikendalikan oleh pemegang lesen tempatan,
+
+95
+00:06:58,282 --> 00:07:02,448
+Gerbang Alaf Restaurants Sdn Bhd, sebuah syarikat persendirian.
+
+96
+00:07:02,528 --> 00:07:06,711
+Jadi membeli burger di Kuala Lumpur menyokong syarikat persendirian Malaysia,
+
+97
+00:07:06,711 --> 00:07:10,108
+walaupun pemilik jenama global tersenarai di luar negara.
+
+98
+00:07:10,188 --> 00:07:18,202
+Kedai MR.DIY dikendalikan oleh MR D.I.Y. Group (M) Berhad, yang tersenarai di Pasaran Utama Bursa Malaysia.
+
+99
+00:07:18,282 --> 00:07:21,671
+PETRONAS ialah contoh syarikat induk dan subsidiari.
+
+100
+00:07:21,671 --> 00:07:27,601
+Syarikat induk, Petroliam Nasional Berhad, tidak tersenarai, tetapi beberapa subsidiarinya,
+
+101
+00:07:27,601 --> 00:07:32,007
+seperti PETRONAS Dagangan Berhad, tersenarai di Bursa Malaysia.
+
+102
+00:07:32,087 --> 00:07:37,273
+Pengajarannya: sentiasa semak syarikat mana yang memiliki perniagaan, dan sama ada ia benar-benar tersenarai,
+
+103
+00:07:37,273 --> 00:07:39,809
+sebelum menganggap anda boleh membeli sahamnya.
+
+104
+00:07:41,589 --> 00:07:46,315
+Jadi di mana saham tersenarai dibeli dan dijual? Di bursa saham.
+
+105
+00:07:46,395 --> 00:07:49,239
+Bursa saham ialah pasaran tersusun dan dikawal selia di mana
+
+106
+00:07:49,239 --> 00:07:53,332
+pembeli dan penjual memperdagangkan sekuriti tersenarai melalui sistem berpusat.
+
+107
+00:07:53,412 --> 00:07:56,880
+Di Malaysia, bursa saham dikendalikan oleh Bursa Malaysia,
+
+108
+00:07:56,880 --> 00:08:00,468
+melalui subsidiarinya Bursa Malaysia Securities Berhad.
+
+109
+00:08:00,548 --> 00:08:03,010
+Bursa Malaysia menawarkan tiga pasaran:
+
+110
+00:08:03,010 --> 00:08:08,251
+Main Market untuk syarikat besar dan mantap, ACE Market untuk syarikat pertumbuhan,
+
+111
+00:08:08,251 --> 00:08:13,917
+dan LEAP Market untuk syarikat kecil, yang terbuka hanya kepada pelabur sofistikated.
+
+112
+00:08:13,997 --> 00:08:18,575
+Pasaran modal secara keseluruhan dikawal selia oleh Suruhanjaya Sekuriti Malaysia,
+
+113
+00:08:18,575 --> 00:08:21,945
+yang melindungi pelabur dan menyelia institusi pasaran.
+
+114
+00:08:22,025 --> 00:08:26,791
+Anggaplah bursa sebagai pasaran yang dikawal selia. Ia tidak menetapkan harga.
+
+115
+00:08:26,791 --> 00:08:31,308
+Harga terhasil apabila pembeli dan penjual bersetuju untuk berdagang.
+
+116
+00:08:33,088 --> 00:08:36,642
+Mengapa sesebuah syarikat memilih untuk menyenaraikan sahamnya di bursa?
+
+117
+00:08:36,722 --> 00:08:38,793
+Sebab utama ialah mengumpul modal.
+
+118
+00:08:38,793 --> 00:08:43,970
+Dengan menjual saham baharu kepada orang awam, syarikat boleh membiayai pengembangan,
+
+119
+00:08:43,970 --> 00:08:45,975
+kilang atau cawangan baharu.
+
+120
+00:08:46,055 --> 00:08:51,083
+Berbeza dengan pinjaman, wang daripada penjualan saham tidak perlu dibayar balik dengan faedah.
+
+121
+00:08:51,083 --> 00:08:54,452
+Sebaliknya, pemegang saham baharu menjadi pemilik bersama.
+
+122
+00:08:54,532 --> 00:08:58,545
+Penyenaraian juga memberi pemilik sedia ada cara menjual sebahagian pegangan,
+
+123
+00:08:58,545 --> 00:09:00,877
+dan boleh meningkatkan profil syarikat.
+
+124
+00:09:00,957 --> 00:09:03,696
+Sebagai balasan, syarikat menerima lebih banyak peraturan:
+
+125
+00:09:03,696 --> 00:09:08,672
+laporan kewangan berkala, pendedahan tepat pada masanya, dan tadbir urus korporat yang lebih kukuh.
+
+126
+00:09:10,452 --> 00:09:15,307
+Sekarang, perbezaan yang sangat penting: pasaran primer dan pasaran sekunder.
+
+127
+00:09:15,387 --> 00:09:18,344
+Pasaran primer ialah tempat syarikat menerbitkan saham baharu
+
+128
+00:09:18,344 --> 00:09:21,261
+dan menjualnya terus kepada pelabur buat kali pertama.
+
+129
+00:09:21,341 --> 00:09:25,767
+Contoh paling dikenali ialah IPO, atau Initial Public Offering, iaitu tawaran awam permulaan.
+
+130
+00:09:25,767 --> 00:09:30,065
+Ia kali pertama syarikat menawarkan sahamnya kepada orang awam sebelum disenaraikan.
+
+131
+00:09:30,145 --> 00:09:34,304
+Dalam IPO untuk saham baharu, wang yang dibayar pelabur mengalir kepada syarikat,
+
+132
+00:09:34,304 --> 00:09:37,480
+yang kemudian menggunakannya untuk rancangan perniagaan.
+
+133
+00:09:37,560 --> 00:09:41,288
+Selepas disenaraikan, saham didagangkan di pasaran sekunder.
+
+134
+00:09:41,288 --> 00:09:45,751
+Di sini, pelabur membeli dan menjual saham sedia ada sesama mereka.
+
+135
+00:09:45,831 --> 00:09:50,709
+Apabila anda membeli saham di pasaran sekunder, wang anda pergi kepada penjual, bukan kepada syarikat.
+
+136
+00:09:50,789 --> 00:09:55,385
+Jadi kebanyakan dagangan harian di Bursa Malaysia ialah aktiviti pasaran sekunder.
+
+137
+00:09:55,385 --> 00:09:58,935
+Syarikat tidak menerima wang baharu daripada dagangan ini.
+
+138
+00:10:00,715 --> 00:10:06,817
+Bagaimana pelabur biasa sebenarnya membeli saham di pasaran sekunder? Inilah aliran asasnya.
+
+139
+00:10:06,897 --> 00:10:10,403
+Pertama, buka akaun dagangan dengan firma broker saham berlesen,
+
+140
+00:10:10,403 --> 00:10:13,935
+dikenali sebagai Participating Organisation Bursa Malaysia.
+
+141
+00:10:14,015 --> 00:10:17,617
+Anda juga memerlukan akaun CDS, iaitu Central Depository System,
+
+142
+00:10:17,617 --> 00:10:20,956
+yang merekodkan pegangan saham anda secara elektronik.
+
+143
+00:10:21,036 --> 00:10:26,097
+Seterusnya, anda membuat pesanan beli melalui broker, sama ada melalui remisier atau dealer,
+
+144
+00:10:26,097 --> 00:10:27,882
+atau platform dalam talian.
+
+145
+00:10:27,962 --> 00:10:32,888
+Di Bursa Malaysia, saham biasanya didagangkan dalam board lot, iaitu satu lot bersamaan seratus unit saham.
+
+146
+00:10:32,968 --> 00:10:37,371
+Pesanan anda dipadankan dengan pesanan penjual dalam sistem dagangan bursa.
+
+147
+00:10:37,371 --> 00:10:41,897
+Dagangan kemudian diselesaikan, dan saham dikreditkan ke akaun CDS anda.
+
+148
+00:10:43,677 --> 00:10:47,352
+Akhir sekali, bagaimana kita mengukur saiz syarikat tersenarai?
+
+149
+00:10:47,352 --> 00:10:51,328
+Satu ukuran biasa ialah market capitalisation, atau market cap.
+
+150
+00:10:51,408 --> 00:10:56,341
+Market capitalisation ialah jumlah nilai pasaran bagi semua issued shares sesebuah syarikat.
+
+151
+00:10:56,421 --> 00:11:01,042
+Formulanya mudah: harga saham didarab dengan jumlah issued shares.
+
+152
+00:11:01,122 --> 00:11:03,806
+Bayangkan syarikat dengan empat ratus juta issued shares,
+
+153
+00:11:03,806 --> 00:11:06,837
+didagangkan pada harga dua ringgit lima puluh sen sesaham.
+
+154
+00:11:06,917 --> 00:11:11,252
+Dua ringgit lima puluh darab empat ratus juta bersamaan satu bilion ringgit.
+
+155
+00:11:11,252 --> 00:11:14,233
+Itulah market capitalisation syarikat tersebut.
+
+156
+00:11:14,313 --> 00:11:19,331
+Jika harga saham naik ke tiga ringgit, market cap menjadi satu perpuluhan dua bilion ringgit,
+
+157
+00:11:19,331 --> 00:11:22,815
+walaupun perniagaannya mungkin tidak berubah pada hari itu.
+
+158
+00:11:22,895 --> 00:11:26,741
+Ingat, market cap bukan hasil syarikat, dan bukan keuntungannya.
+
+159
+00:11:26,741 --> 00:11:31,609
+Ia ialah nilai yang diletakkan pasaran ke atas sahamnya pada satu-satu masa.
+
+160
+00:11:33,389 --> 00:11:40,276
+Inilah salah faham biasa. Ramai pemula menyangka harga saham yang tinggi bermaksud syarikat lebih besar.
+
+161
+00:11:40,276 --> 00:11:42,364
+Itu tidak semestinya benar.
+
+162
+00:11:42,444 --> 00:11:47,741
+Syarikat A berharga sepuluh ringgit sesaham, dengan lima puluh juta issued shares.
+
+163
+00:11:47,741 --> 00:11:50,495
+Market capnya lima ratus juta ringgit.
+
+164
+00:11:50,575 --> 00:11:55,683
+Syarikat B hanya berharga satu ringgit, tetapi mempunyai dua bilion issued shares.
+
+165
+00:11:55,683 --> 00:11:58,039
+Market capnya dua bilion ringgit.
+
+166
+00:11:58,119 --> 00:12:03,318
+Syarikat B mempunyai harga saham lebih rendah, namun pasaran menilainya empat kali ganda Syarikat A.
+
+167
+00:12:03,398 --> 00:12:09,360
+Jadi jangan menilai saiz syarikat, atau sama ada ia murah atau mahal, berdasarkan harga saham semata-mata.
+
+168
+00:12:11,140 --> 00:12:12,350
+Ringkasnya.
+
+169
+00:12:12,430 --> 00:12:17,213
+Saham ialah satu unit pemilikan dalam syarikat, dan shareholder ialah salah seorang pemiliknya.
+
+170
+00:12:17,293 --> 00:12:24,035
+Equity ialah kepentingan pemilikan. Peratus anda ialah saham dipegang dibahagi jumlah issued shares.
+
+171
+00:12:24,115 --> 00:12:29,973
+Jenama tidak semestinya syarikat tersenarai. Semak siapa pemiliknya dan sama ada syarikat itu tersenarai.
+
+172
+00:12:30,053 --> 00:12:36,344
+Di pasaran primer, wang pergi kepada syarikat. Di pasaran sekunder, wang pergi kepada penjual.
+
+173
+00:12:36,424 --> 00:12:43,029
+Market cap bersamaan harga saham darab issued shares. Ia bukan revenue, dan bukan profit.
+
+174
+00:12:43,109 --> 00:12:48,966
+Saham bukan sekadar nombor di skrin dagangan. Ia mewakili pemilikan dalam sebuah perniagaan.
+
+175
+00:12:50,746 --> 00:12:56,139
+Dalam Video Dua, kita tanya soalan yang lebih mendalam: mengapa anda perlu memahami saham?
+
+176
+00:12:56,139 --> 00:12:59,795
+Kita akan lihat kekayaan, inflasi dan literasi kewangan.
+
+177
+00:13:01,975 --> 00:13:07,216
+Kandungan ini disediakan semata-mata untuk tujuan pendidikan dan maklumat.
+
+178
+00:13:07,216 --> 00:13:15,307
+Ia bukan nasihat pelaburan, cadangan membeli atau menjual mana-mana instrumen kewangan, atau jaminan pulangan.
+
+179
+00:13:15,387 --> 00:13:21,401
+Pelabur hendaklah membuat kajian sendiri dan memahami risiko sebelum membuat keputusan pelaburan.
+
+180
+00:13:21,481 --> 00:13:27,270
+Capital Market Institute. Understanding Markets. Building Knowledge.

@@ -19,6 +19,7 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:var(--bg0)}
 body{font-family:Inter,sans-serif;color:var(--text);-webkit-font-smoothing:antialiased}
 .mono{font-family:JBM,monospace}
 #stage{position:absolute;inset:0;background:radial-gradient(1200px 700px at 45% 40%,#0c1830 0%,#071021 55%,#040b17 100%)}
+#stage.grid::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(148,170,210,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(148,170,210,.035) 1px,transparent 1px);background-size:64px 64px;pointer-events:none}
 
 /* header */
 #hdr{position:absolute;left:0;right:0;top:0;height:78px;border-bottom:1px solid var(--line);z-index:5}
