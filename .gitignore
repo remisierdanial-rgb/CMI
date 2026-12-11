@@ -4,3 +4,4 @@ episodes/*/build/stills/
 node_modules/
 __pycache__/
 episodes/*/build/*.rendering.mp4
+episodes/*/build/*.body.mp4
