@@ -1,0 +1,195 @@
+1
+00:00:00,750 --> 00:00:07,164
+Anda membaca di forum: “Saham ini pasti naik 50 peratus. Ada sumber dalaman!”
+
+2
+00:00:07,244 --> 00:00:13,460
+Pada masa yang sama, syarikat itu membuat pengumuman rasmi di Bursa Malaysia yang menunjukkan untungnya merosot.
+
+3
+00:00:13,540 --> 00:00:20,253
+Mana satu yang patut anda percayai? Dalam video ini, kita belajar membezakan perbincangan pelabur daripada maklumat rasmi.
+
+4
+00:00:22,033 --> 00:00:26,430
+Selamat datang ke Video 10: i3investor untuk Kajian Saham Malaysia.
+
+5
+00:00:26,510 --> 00:00:32,507
+Kita akan belajar mencari profil syarikat, membaca keputusan suku tahunan, dan memahami pengumuman syarikat.
+
+6
+00:00:32,587 --> 00:00:40,900
+Kita juga akan menyemak maklumat dividen dan urus niaga pengarah, membezakan perbincangan pelabur daripada pengumuman rasmi, dan menyemak silang dengan Bursa Malaysia.
+
+7
+00:00:43,080 --> 00:00:50,728
+i3investor ialah portal maklumat pelaburan yang popular dalam kalangan pelabur Malaysia, di klse.i3investor.com.
+
+8
+00:00:50,808 --> 00:01:01,033
+Halaman setiap saham mengumpulkan maklumat seperti harga, keputusan suku tahunan, pengumuman, entitlement atau dividen, dan urus niaga pengarah serta pemegang saham utama.
+
+9
+00:01:01,113 --> 00:01:05,068
+Ia juga mempunyai forum dan blog, di mana pengguna berkongsi pendapat.
+
+10
+00:01:05,148 --> 00:01:16,906
+Banyak maklumat asas boleh dibaca secara percuma. Sesetengah ciri mungkin memerlukan akaun. Paparan dalam video ini ialah ilustrasi ringkas — nama menu sebenar mungkin berbeza.
+
+11
+00:01:18,686 --> 00:01:26,378
+Langkah pertama: cari syarikat menggunakan nama atau kod saham. Setiap saham di Bursa Malaysia mempunyai kod saham yang unik.
+
+12
+00:01:26,458 --> 00:01:34,830
+Halaman profil biasanya menunjukkan pasaran — Pasaran Utama atau Pasaran ACE — sektor, harga terkini dan ringkasan maklumat syarikat.
+
+13
+00:01:34,910 --> 00:01:40,988
+Pastikan anda memilih saham biasa syarikat itu, dan bukan waran atau sekuriti lain yang mempunyai nama hampir sama.
+
+14
+00:01:42,768 --> 00:01:50,409
+Langkah kedua: keputusan suku tahunan. Jadual ini biasanya menyenaraikan revenue, untung dan EPS bagi setiap suku.
+
+15
+00:01:50,489 --> 00:02:00,888
+Bagi ABC Berhad, jumlah empat suku memberikan revenue RM500 juta, dan untung bersih RM57 juta — sama dengan angka tahunan yang kita kaji sebelum ini.
+
+16
+00:02:00,968 --> 00:02:17,224
+Bandingkan suku keempat dengan suku yang sama tahun lepas. Revenue naik daripada 120 kepada 137 juta, iaitu 14.2 peratus. Untung bersih naik daripada 13 kepada 16.5 juta, iaitu 26.9 peratus.
+
+17
+00:02:17,304 --> 00:02:26,904
+Jumlah EPS empat suku terkini, kira-kira 14.25 sen, ialah EPS 12 bulan lepas — asas kepada trailing P/E.
+
+18
+00:02:28,684 --> 00:02:36,542
+Langkah ketiga: pengumuman syarikat. Syarikat tersenarai wajib membuat pengumuman kepada Bursa Malaysia mengikut Keperluan Penyenaraian.
+
+19
+00:02:36,622 --> 00:02:46,252
+Jenis pengumuman biasa termasuk keputusan kewangan, entitlement seperti dividen, perubahan kepentingan pengarah, dan perubahan kepentingan pemegang saham utama.
+
+20
+00:02:46,332 --> 00:02:51,457
+Ada juga pengumuman tentang kontrak baharu, cadangan korporat dan perubahan lembaga pengarah.
+
+21
+00:02:51,537 --> 00:02:59,900
+i3investor memaparkan semula pengumuman ini. Untuk butiran penuh, buka dokumen asal yang difailkan di laman Bursa Malaysia.
+
+22
+00:03:01,680 --> 00:03:06,045
+Langkah keempat: maklumat dividen, biasanya di bahagian entitlement.
+
+23
+00:03:06,125 --> 00:03:12,493
+Anda boleh melihat jenis dividen, jumlah sesaham, tarikh ex, tarikh kelayakan dan tarikh bayaran.
+
+24
+00:03:12,573 --> 00:03:19,410
+Gunakan sejarah dividen untuk menilai konsistensi. Adakah dividen stabil, meningkat, atau tidak menentu?
+
+25
+00:03:19,490 --> 00:03:25,762
+Ingat apa yang kita pelajari: jumlahkan dividen bagi tempoh 12 bulan yang betul, dan asingkan dividen khas.
+
+26
+00:03:27,542 --> 00:03:31,692
+Langkah kelima: urus niaga pengarah dan pemegang saham utama.
+
+27
+00:03:31,772 --> 00:03:38,460
+Bahagian ini menyenaraikan siapa yang membeli atau menjual, jumlah saham, tarikh, dan sama ada kepentingan itu langsung atau tidak langsung.
+
+28
+00:03:38,540 --> 00:03:43,556
+Maklumat ini berasal daripada pengumuman rasmi yang diwajibkan oleh undang-undang dan Keperluan Penyenaraian.
+
+29
+00:03:43,636 --> 00:03:49,145
+Cara mentafsir urus niaga ini dengan betul — dan hadnya — akan dibincangkan dalam Video 12.
+
+30
+00:03:50,925 --> 00:03:55,893
+Sekarang, bahagian yang sangat penting: forum dan blog berbanding pengumuman rasmi.
+
+31
+00:03:55,973 --> 00:04:05,965
+Perbincangan pelabur ialah pendapat peribadi. Ia boleh berguna untuk idea, tetapi boleh juga berat sebelah, tidak tepat, atau bertujuan mempengaruhi harga.
+
+32
+00:04:06,045 --> 00:04:10,163
+Penulis mungkin sudah memegang saham itu, dan tiada siapa yang mengesahkan dakwaan mereka.
+
+33
+00:04:10,243 --> 00:04:17,372
+Pengumuman rasmi pula difailkan oleh syarikat kepada Bursa Malaysia, dan tertakluk kepada Keperluan Penyenaraian dan undang-undang sekuriti.
+
+34
+00:04:17,452 --> 00:04:22,538
+Jadi, gunakan forum untuk mencari soalan — dan pengumuman rasmi untuk mencari jawapan.
+
+35
+00:04:24,318 --> 00:04:26,977
+Akhir sekali, semak silang maklumat penting.
+
+36
+00:04:27,057 --> 00:04:35,833
+Gunakan i3investor untuk akses pantas. Kemudian buka pengumuman asal di laman Bursa Malaysia untuk mengesahkan angka dan butiran.
+
+37
+00:04:35,913 --> 00:04:41,352
+Untuk maklumat lebih mendalam, rujuk laporan tahunan dan laman perhubungan pelabur syarikat.
+
+38
+00:04:41,432 --> 00:04:51,537
+Seperti dalam video sebelum ini, selepas kajian selesai, syarikat yang ingin dipantau boleh dimasukkan ke dalam senarai pantauan di platform equity anda — contohnya POEMS MY daripada Phillip Capital.
+
+39
+00:04:53,317 --> 00:04:55,068
+Beberapa kesilapan biasa.
+
+40
+00:04:55,148 --> 00:04:58,304
+Satu, membuat keputusan berdasarkan khabar angin di forum.
+
+41
+00:04:58,384 --> 00:05:02,678
+Dua, membaca tajuk pengumuman sahaja tanpa membuka dokumen penuh.
+
+42
+00:05:02,758 --> 00:05:07,472
+Tiga, tersilap memilih waran atau sekuriti lain dengan nama yang hampir sama.
+
+43
+00:05:07,552 --> 00:05:13,380
+Empat, membandingkan suku semasa dengan suku sebelumnya sahaja, tanpa melihat suku yang sama tahun lepas.
+
+44
+00:05:15,160 --> 00:05:16,372
+Ringkasnya.
+
+45
+00:05:16,452 --> 00:05:24,299
+i3investor mengumpulkan profil, keputusan suku tahunan, pengumuman, dividen dan urus niaga insider bagi saham Bursa Malaysia.
+
+46
+00:05:24,379 --> 00:05:31,918
+Forum ialah pendapat; pengumuman rasmi ialah sumber utama. Sentiasa sahkan dengan laman Bursa Malaysia.
+
+47
+00:05:31,998 --> 00:05:38,069
+Dalam video seterusnya, kita belajar membaca sentimen pasaran — dan mengapa harga boleh jatuh walaupun keputusan baik.
+
+48
+00:05:40,449 --> 00:05:47,112
+Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak sumber rasmi untuk maklumat terkini.
+
+49
+00:05:51,092 --> 00:05:56,880
+Capital Market Institute. Understanding Markets. Building Knowledge.
