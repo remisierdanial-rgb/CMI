@@ -1,0 +1,203 @@
+1
+00:00:00,750 --> 00:00:04,273
+Seorang pengarah membeli 200,000 saham syarikatnya sendiri.
+
+2
+00:00:04,353 --> 00:00:09,272
+Pada minggu yang sama, seorang pemegang saham utama menjual 1.5 juta saham.
+
+3
+00:00:09,352 --> 00:00:18,154
+Apa maksudnya? Patutkah kita ikut? Dalam video ini, kita belajar membaca urus niaga insider dengan betul — dan memahami hadnya.
+
+4
+00:00:19,934 --> 00:00:24,416
+Selamat datang ke Video 12: Insider Moves dan Perubahan Pegangan Saham.
+
+5
+00:00:24,496 --> 00:00:29,637
+Kita akan memahami siapa insider, urus niaga pengarah, dan pemegang saham utama.
+
+6
+00:00:29,717 --> 00:00:37,655
+Kita juga akan membaca pengumuman berkaitan, memahami closed period, dan membezakan urus niaga sah yang didedahkan daripada insider trading yang menyalahi undang-undang.
+
+7
+00:00:39,835 --> 00:00:45,201
+Dalam konteks ini, insider merujuk kepada orang yang dekat dengan syarikat dan urus niaga mereka wajib didedahkan.
+
+8
+00:00:45,281 --> 00:00:47,523
+Pertama, pengarah syarikat.
+
+9
+00:00:47,603 --> 00:00:52,827
+Kedua, pegawai utama atau pengurusan kanan, seperti ketua pegawai eksekutif.
+
+10
+00:00:52,907 --> 00:00:58,754
+Ketiga, pemegang saham utama — mereka yang memegang sekurang-kurangnya 5 peratus saham mengundi syarikat.
+
+11
+00:01:00,534 --> 00:01:08,475
+Pengarah boleh membeli dan menjual saham syarikat mereka secara sah, tetapi mereka wajib memaklumkan syarikat, dan syarikat tersenarai perlu mengumumkannya kepada Bursa Malaysia.
+
+12
+00:01:08,555 --> 00:01:12,923
+Pembelian oleh pengarah dengan wang sendiri mungkin menunjukkan keyakinan terhadap syarikat.
+
+13
+00:01:13,003 --> 00:01:24,102
+Tetapi jualan tidak semestinya negatif. Pengarah mungkin menjual atas sebab peribadi — contohnya keperluan kewangan, cukai, atau untuk mempelbagaikan pelaburan.
+
+14
+00:01:24,182 --> 00:01:37,267
+Pengarah A membeli 200,000 saham pada RM2.00. Nilainya RM400,000. Bandingkan dengan pegangan sedia ada dan saiz syarikat sebelum membuat kesimpulan.
+
+15
+00:01:39,047 --> 00:01:49,946
+Sekarang, pemegang saham utama. Di bawah Akta Syarikat 2016, seseorang ialah pemegang saham utama jika dia mempunyai kepentingan dalam sekurang-kurangnya 5 peratus saham mengundi.
+
+16
+00:01:50,026 --> 00:01:58,965
+Mereka wajib memberi notis kepada syarikat dalam tempoh 3 hari apabila menjadi pemegang saham utama, apabila kepentingan mereka berubah, dan apabila mereka berhenti menjadi pemegang saham utama.
+
+17
+00:01:59,045 --> 00:02:08,453
+Contoh: ABC mempunyai 400 juta saham. Pemegang saham B memegang 24.8 juta saham, iaitu 6.20 peratus.
+
+18
+00:02:08,533 --> 00:02:22,027
+B menjual 1.5 juta saham. Pegangan menjadi 23.3 juta, atau kira-kira 5.83 peratus. B masih pemegang saham utama, dan perubahan ini perlu dimaklumkan.
+
+19
+00:02:22,107 --> 00:02:28,800
+Jika pegangan jatuh di bawah 5 peratus, B berhenti menjadi pemegang saham utama — dan itu juga perlu dimaklumkan.
+
+20
+00:02:30,580 --> 00:02:34,022
+Dalam pengumuman, anda akan melihat kepentingan langsung dan tidak langsung.
+
+21
+00:02:34,102 --> 00:02:37,885
+Kepentingan langsung bermaksud saham dipegang atas nama orang itu sendiri.
+
+22
+00:02:37,965 --> 00:02:48,009
+Kepentingan tidak langsung, atau deemed interest di bawah seksyen 8 Akta Syarikat 2016, ialah kepentingan melalui pihak lain — contohnya melalui syarikat yang dikawalnya.
+
+23
+00:02:48,089 --> 00:02:52,967
+Jadi, untuk melihat jumlah kepentingan sebenar seseorang, jumlahkan kepentingan langsung dan tidak langsung.
+
+24
+00:02:54,747 --> 00:03:01,272
+Urus niaga ini muncul sebagai pengumuman di laman Bursa Malaysia. Tajuknya biasanya dalam bahasa Inggeris.
+
+25
+00:03:01,352 --> 00:03:09,379
+Changes in Director's Interest — perubahan kepentingan pengarah, berkaitan seksyen 219 Akta Syarikat 2016.
+
+26
+00:03:09,459 --> 00:03:20,912
+Notice of Interest of Substantial Shareholder, Notice of Change in Interest, dan Notice of Person Ceasing — berkaitan seksyen 137, 138 dan 139.
+
+27
+00:03:20,992 --> 00:03:29,487
+Baca butiran: tarikh urus niaga, bilangan saham, harga jika dinyatakan, kepentingan langsung dan tidak langsung, serta pegangan selepas urus niaga.
+
+28
+00:03:31,267 --> 00:03:34,007
+Satu lagi peraturan penting: closed period.
+
+29
+00:03:34,087 --> 00:03:44,119
+Di bawah Keperluan Penyenaraian Bursa Malaysia, pengarah dan pegawai utama tidak boleh berurus niaga dalam saham syarikat semasa closed period, kecuali dalam keadaan tertentu yang dibenarkan.
+
+30
+00:03:44,199 --> 00:03:51,422
+Closed period ialah tempoh 30 hari kalendar sebelum tarikh sasaran pengumuman keputusan suku tahunan, sehingga pengumuman dibuat.
+
+31
+00:03:51,502 --> 00:03:56,735
+Tujuannya: mengelakkan urus niaga apabila insider mungkin mengetahui keputusan yang belum diumumkan.
+
+32
+00:03:58,515 --> 00:04:00,877
+Sekarang, perbezaan yang sangat penting.
+
+33
+00:04:00,957 --> 00:04:07,300
+Urus niaga insider yang kita lihat dalam pengumuman adalah sah, kerana ia dibuat secara terbuka dan didedahkan mengikut peraturan.
+
+34
+00:04:07,380 --> 00:04:15,625
+Insider trading pula ialah berurus niaga — atau menyampaikan maklumat kepada orang lain — berdasarkan maklumat material yang belum diumumkan kepada umum.
+
+35
+00:04:15,705 --> 00:04:26,980
+Ini satu kesalahan di bawah seksyen 188 Akta Pasaran Modal dan Perkhidmatan 2007. Hukumannya penjara sehingga 10 tahun dan denda tidak kurang daripada RM1 juta.
+
+36
+00:04:27,060 --> 00:04:33,805
+Jadi, jangan sekali-kali berdagang berdasarkan maklumat dalaman yang anda terima — termasuk khabar angin “sumber dalaman” di media sosial.
+
+37
+00:04:35,585 --> 00:04:38,145
+Bagaimana menggunakan maklumat urus niaga insider?
+
+38
+00:04:38,225 --> 00:04:46,366
+Lihat corak, bukan satu urus niaga. Beberapa pengarah membeli dalam tempoh yang sama lebih bermakna daripada satu pembelian kecil.
+
+39
+00:04:46,446 --> 00:04:55,464
+Fahami konteks. Jualan mungkin sebahagian daripada penstrukturan semula, pemindahan antara syarikat berkaitan, atau penggunaan saham sebagai cagaran.
+
+40
+00:04:55,544 --> 00:05:05,139
+Dan yang paling penting, gabungkan dengan analisis fundamental: untung, aliran tunai, hutang dan penilaian. Insider juga boleh salah.
+
+41
+00:05:06,919 --> 00:05:08,671
+Beberapa kesilapan biasa.
+
+42
+00:05:08,751 --> 00:05:11,466
+Satu, membeli hanya kerana pengarah membeli.
+
+43
+00:05:11,546 --> 00:05:16,153
+Dua, panik setiap kali insider menjual, tanpa memahami sebabnya.
+
+44
+00:05:16,233 --> 00:05:20,426
+Tiga, melihat kepentingan langsung sahaja dan terlepas kepentingan tidak langsung.
+
+45
+00:05:20,506 --> 00:05:25,591
+Empat, mempercayai atau bertindak atas “maklumat dalaman” daripada forum atau media sosial.
+
+46
+00:05:27,371 --> 00:05:28,583
+Ringkasnya.
+
+47
+00:05:28,663 --> 00:05:37,347
+Pengarah dan pemegang saham utama — iaitu yang berkepentingan dalam sekurang-kurangnya 5 peratus — wajib mendedahkan urus niaga mereka, dan ia diumumkan di Bursa Malaysia.
+
+48
+00:05:37,427 --> 00:05:43,545
+Urus niaga yang didedahkan adalah sah. Insider trading menggunakan maklumat belum diumumkan adalah satu kesalahan.
+
+49
+00:05:43,625 --> 00:05:51,124
+Ini melengkapkan siri kita untuk Modul 2. Gunakan semua alat ini bersama-sama — dan sentiasa rujuk sumber rasmi.
+
+50
+00:05:53,504 --> 00:06:00,167
+Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak sumber rasmi untuk maklumat terkini.
+
+51
+00:06:04,147 --> 00:06:09,935
+Capital Market Institute. Understanding Markets. Building Knowledge.

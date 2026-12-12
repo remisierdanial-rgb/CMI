@@ -1,0 +1,323 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "cues": [
+    {
+     "start": 0.75,
+     "end": 4.961,
+     "text": "ABC Berhad mengumumkan untung bersih naik 18.8 peratus."
+    },
+    {
+     "start": 5.341,
+     "end": 7.719,
+     "text": "Keesokan harinya, harga sahamnya jatuh."
+    },
+    {
+     "start": 8.099,
+     "end": 13.853,
+     "text": "Bagaimana keputusan yang baik boleh menyebabkan harga jatuh? Jawapannya terletak pada sentimen dan jangkaan pasaran."
+    }
+   ],
+   "end": 15.183
+  },
+  {
+   "start": 15.183,
+   "cues": [
+    {
+     "start": 15.933,
+     "end": 18.379,
+     "text": "Selamat datang ke Video 11: Sentimen Pasaran."
+    },
+    {
+     "start": 18.759,
+     "end": 24.988,
+     "text": "Kita akan memahami maksud sentimen bullish, bearish dan neutral, serta kesan berita dan pengumuman syarikat."
+    },
+    {
+     "start": 25.368,
+     "end": 33.9,
+     "text": "Kita juga akan melihat keputusan berbanding jangkaan, faktor ekonomi seperti OPR dan inflasi, dan hubungan volume dengan harga."
+    }
+   ],
+   "end": 35.63
+  },
+  {
+   "start": 35.63,
+   "cues": [
+    {
+     "start": 36.38,
+     "end": 42.376,
+     "text": "Sentimen pasaran ialah sikap atau perasaan keseluruhan pelabur terhadap sesuatu saham, sektor atau pasaran."
+    },
+    {
+     "start": 42.756,
+     "end": 47.015,
+     "text": "Bullish bermaksud pelabur secara umumnya optimis dan menjangkakan harga naik."
+    },
+    {
+     "start": 47.395,
+     "end": 51.481,
+     "text": "Bearish bermaksud pelabur secara umumnya pesimis dan menjangkakan harga jatuh."
+    },
+    {
+     "start": 51.861,
+     "end": 56.658,
+     "text": "Neutral bermaksud tiada arah yang jelas. Harga mungkin bergerak mendatar."
+    },
+    {
+     "start": 57.038,
+     "end": 62.715,
+     "text": "Sentimen boleh berubah dengan cepat, dan dalam jangka pendek ia boleh menggerakkan harga jauh daripada nilai asas syarikat."
+    }
+   ],
+   "end": 64.045
+  },
+  {
+   "start": 64.045,
+   "cues": [
+    {
+     "start": 64.795,
+     "end": 67.889,
+     "text": "Berita dan pengumuman syarikat ialah pemacu utama sentimen."
+    },
+    {
+     "start": 68.269,
+     "end": 74.513,
+     "text": "Contohnya, kontrak baharu yang besar, keputusan suku tahunan, cadangan dividen, atau cadangan korporat."
+    },
+    {
+     "start": 74.893,
+     "end": 82.053,
+     "text": "Berita negatif pula termasuk kerugian, kehilangan pelanggan utama, tindakan kawal selia, atau peletakan jawatan pengurusan kanan."
+    },
+    {
+     "start": 82.433,
+     "end": 88.277,
+     "text": "Soalan penting: adakah berita itu mengubah keuntungan jangka panjang syarikat, atau hanya reaksi sementara?"
+    }
+   ],
+   "end": 89.607
+  },
+  {
+   "start": 89.607,
+   "cues": [
+    {
+     "start": 90.357,
+     "end": 93.801,
+     "text": "Sekarang, mengapa harga ABC boleh jatuh walaupun untung naik?"
+    },
+    {
+     "start": 94.181,
+     "end": 102.85,
+     "text": "Harga saham hari ini sudah mencerminkan jangkaan pasaran. Katakan penganalisis secara purata menjangkakan untung bersih RM62 juta."
+    },
+    {
+     "start": 103.23,
+     "end": 113.019,
+     "text": "Untung sebenar ialah RM57 juta. Ia naik 18.8 peratus berbanding tahun lepas, tetapi kira-kira 8.1 peratus lebih rendah daripada jangkaan."
+    },
+    {
+     "start": 113.399,
+     "end": 121.707,
+     "text": "Bagi pasaran, ini satu kekecewaan. Jadi yang penting bukan sahaja sama ada untung naik — tetapi sama ada ia lebih baik atau lebih buruk daripada yang dijangka."
+    }
+   ],
+   "end": 123.037
+  },
+  {
+   "start": 123.037,
+   "cues": [
+    {
+     "start": 123.787,
+     "end": 127.313,
+     "text": "Ada beberapa sebab lain mengapa harga boleh jatuh selepas berita baik."
+    },
+    {
+     "start": 127.693,
+     "end": 135.841,
+     "text": "Pertama, berita itu sudah dijangka dan sudah dicerminkan dalam harga. Ada pelabur yang membeli lebih awal dan kini mengambil untung."
+    },
+    {
+     "start": 136.221,
+     "end": 144.453,
+     "text": "Kedua, kualiti untung. Kenaikan mungkin datang daripada keuntungan sekali sahaja, seperti jualan aset, dan bukan daripada perniagaan teras."
+    },
+    {
+     "start": 144.833,
+     "end": 149.899,
+     "text": "Ketiga, prospek. Pengurusan mungkin memberi gambaran yang lebih berhati-hati untuk tahun hadapan."
+    },
+    {
+     "start": 150.279,
+     "end": 154.603,
+     "text": "Keempat, pasaran keseluruhan sedang jatuh, dan menarik turun hampir semua saham."
+    }
+   ],
+   "end": 155.933
+  },
+  {
+   "start": 155.933,
+   "cues": [
+    {
+     "start": 156.683,
+     "end": 159.547,
+     "text": "Sentimen juga dipengaruhi oleh faktor ekonomi."
+    },
+    {
+     "start": 159.927,
+     "end": 166.503,
+     "text": "OPR, atau Kadar Dasar Semalaman, ditetapkan oleh Bank Negara Malaysia melalui Jawatankuasa Dasar Monetari."
+    },
+    {
+     "start": 166.883,
+     "end": 179.052,
+     "text": "Apabila OPR naik, kos pinjaman biasanya meningkat, dan simpanan tetap menjadi alternatif yang lebih menarik. Ini boleh memberi tekanan kepada harga saham, terutamanya syarikat berhutang tinggi."
+    },
+    {
+     "start": 179.432,
+     "end": 183.863,
+     "text": "Inflasi yang tinggi boleh meningkatkan kos syarikat dan mengurangkan kuasa beli pengguna."
+    },
+    {
+     "start": 184.243,
+     "end": 192.6,
+     "text": "Pertumbuhan ekonomi yang kukuh pula biasanya menyokong jualan dan keuntungan. Tetapi ingat: kesan ini tidak automatik, dan berbeza mengikut sektor."
+    }
+   ],
+   "end": 193.93
+  },
+  {
+   "start": 193.93,
+   "cues": [
+    {
+     "start": 194.68,
+     "end": 198.466,
+     "text": "Satu lagi petunjuk sentimen ialah volume — bilangan saham yang didagangkan."
+    },
+    {
+     "start": 198.846,
+     "end": 203.229,
+     "text": "Kenaikan harga dengan volume tinggi menunjukkan ramai pelabur menyertai pergerakan itu."
+    },
+    {
+     "start": 203.609,
+     "end": 208.911,
+     "text": "Kenaikan harga dengan volume rendah menunjukkan penyertaan yang terhad, jadi pergerakan itu mungkin kurang meyakinkan."
+    },
+    {
+     "start": 209.291,
+     "end": 216.889,
+     "text": "Volume membantu memahami sentimen, tetapi ia bukan isyarat beli atau jual. Analisis teknikal dibincangkan dalam modul lain."
+    }
+   ],
+   "end": 218.219
+  },
+  {
+   "start": 218.219,
+   "cues": [
+    {
+     "start": 218.969,
+     "end": 221.284,
+     "text": "Bagaimana sentimen berkait dengan analisis syarikat?"
+    },
+    {
+     "start": 221.664,
+     "end": 226.515,
+     "text": "Dalam jangka pendek, harga sering digerakkan oleh sentimen, berita dan aliran dana."
+    },
+    {
+     "start": 226.895,
+     "end": 235.692,
+     "text": "Dalam jangka panjang, harga cenderung mengikuti prestasi perniagaan — untung, aliran tunai dan pertumbuhan. Namun, ini bukan satu jaminan."
+    },
+    {
+     "start": 236.072,
+     "end": 242.117,
+     "text": "Memahami sentimen membantu kita tidak panik apabila harga jatuh, dan tidak terlalu teruja apabila harga naik."
+    }
+   ],
+   "end": 243.447
+  },
+  {
+   "start": 243.447,
+   "cues": [
+    {
+     "start": 244.197,
+     "end": 245.649,
+     "text": "Beberapa kesilapan biasa."
+    },
+    {
+     "start": 246.029,
+     "end": 248.95,
+     "text": "Satu, menganggap berita baik pasti menaikkan harga."
+    },
+    {
+     "start": 249.33,
+     "end": 254.716,
+     "text": "Dua, mengikut sentimen ramai tanpa kajian sendiri — membeli ketika euforia dan menjual ketika panik."
+    },
+    {
+     "start": 255.096,
+     "end": 259.587,
+     "text": "Tiga, membaca tajuk berita tanpa menyemak butiran dalam pengumuman rasmi."
+    },
+    {
+     "start": 259.967,
+     "end": 265.686,
+     "text": "Empat, menganggap kesan OPR atau inflasi sama untuk semua syarikat dan sektor."
+    }
+   ],
+   "end": 267.016
+  },
+  {
+   "start": 267.016,
+   "cues": [
+    {
+     "start": 267.766,
+     "end": 268.677,
+     "text": "Ringkasnya."
+    },
+    {
+     "start": 269.057,
+     "end": 275.882,
+     "text": "Sentimen boleh bullish, bearish atau neutral, dan dipengaruhi oleh berita, faktor ekonomi dan aliran pasaran."
+    },
+    {
+     "start": 276.262,
+     "end": 281.818,
+     "text": "Pasaran membandingkan keputusan dengan jangkaan — sebab itu harga boleh jatuh walaupun keputusan baik."
+    },
+    {
+     "start": 282.198,
+     "end": 286.6,
+     "text": "Dalam video seterusnya, kita belajar tentang urus niaga insider dan perubahan pegangan saham."
+    }
+   ],
+   "end": 288.53
+  },
+  {
+   "start": 288.53,
+   "cues": [
+    {
+     "start": 289.28,
+     "end": 295.642,
+     "text": "Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak sumber rasmi untuk maklumat terkini."
+    }
+   ],
+   "end": 299.172
+  },
+  {
+   "start": 299.172,
+   "cues": [
+    {
+     "start": 299.922,
+     "end": 305.411,
+     "text": "Capital Market Institute. Understanding Markets. Building Knowledge."
+    }
+   ],
+   "end": 309.341
+  }
+ ],
+ "total": 309.341
+}

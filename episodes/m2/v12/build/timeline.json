@@ -1,0 +1,344 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "cues": [
+    {
+     "start": 0.75,
+     "end": 3.973,
+     "text": "Seorang pengarah membeli 200,000 saham syarikatnya sendiri."
+    },
+    {
+     "start": 4.353,
+     "end": 8.972,
+     "text": "Pada minggu yang sama, seorang pemegang saham utama menjual 1.5 juta saham."
+    },
+    {
+     "start": 9.352,
+     "end": 17.854,
+     "text": "Apa maksudnya? Patutkah kita ikut? Dalam video ini, kita belajar membaca urus niaga insider dengan betul — dan memahami hadnya."
+    }
+   ],
+   "end": 19.184
+  },
+  {
+   "start": 19.184,
+   "cues": [
+    {
+     "start": 19.934,
+     "end": 24.116,
+     "text": "Selamat datang ke Video 12: Insider Moves dan Perubahan Pegangan Saham."
+    },
+    {
+     "start": 24.496,
+     "end": 29.337,
+     "text": "Kita akan memahami siapa insider, urus niaga pengarah, dan pemegang saham utama."
+    },
+    {
+     "start": 29.717,
+     "end": 37.355,
+     "text": "Kita juga akan membaca pengumuman berkaitan, memahami closed period, dan membezakan urus niaga sah yang didedahkan daripada insider trading yang menyalahi undang-undang."
+    }
+   ],
+   "end": 39.085
+  },
+  {
+   "start": 39.085,
+   "cues": [
+    {
+     "start": 39.835,
+     "end": 44.901,
+     "text": "Dalam konteks ini, insider merujuk kepada orang yang dekat dengan syarikat dan urus niaga mereka wajib didedahkan."
+    },
+    {
+     "start": 45.281,
+     "end": 47.223,
+     "text": "Pertama, pengarah syarikat."
+    },
+    {
+     "start": 47.603,
+     "end": 52.527,
+     "text": "Kedua, pegawai utama atau pengurusan kanan, seperti ketua pegawai eksekutif."
+    },
+    {
+     "start": 52.907,
+     "end": 58.454,
+     "text": "Ketiga, pemegang saham utama — mereka yang memegang sekurang-kurangnya 5 peratus saham mengundi syarikat."
+    }
+   ],
+   "end": 59.784
+  },
+  {
+   "start": 59.784,
+   "cues": [
+    {
+     "start": 60.534,
+     "end": 68.175,
+     "text": "Pengarah boleh membeli dan menjual saham syarikat mereka secara sah, tetapi mereka wajib memaklumkan syarikat, dan syarikat tersenarai perlu mengumumkannya kepada Bursa Malaysia."
+    },
+    {
+     "start": 68.555,
+     "end": 72.623,
+     "text": "Pembelian oleh pengarah dengan wang sendiri mungkin menunjukkan keyakinan terhadap syarikat."
+    },
+    {
+     "start": 73.003,
+     "end": 83.802,
+     "text": "Tetapi jualan tidak semestinya negatif. Pengarah mungkin menjual atas sebab peribadi — contohnya keperluan kewangan, cukai, atau untuk mempelbagaikan pelaburan."
+    },
+    {
+     "start": 84.182,
+     "end": 96.967,
+     "text": "Pengarah A membeli 200,000 saham pada RM2.00. Nilainya RM400,000. Bandingkan dengan pegangan sedia ada dan saiz syarikat sebelum membuat kesimpulan."
+    }
+   ],
+   "end": 98.297
+  },
+  {
+   "start": 98.297,
+   "cues": [
+    {
+     "start": 99.047,
+     "end": 109.646,
+     "text": "Sekarang, pemegang saham utama. Di bawah Akta Syarikat 2016, seseorang ialah pemegang saham utama jika dia mempunyai kepentingan dalam sekurang-kurangnya 5 peratus saham mengundi."
+    },
+    {
+     "start": 110.026,
+     "end": 118.665,
+     "text": "Mereka wajib memberi notis kepada syarikat dalam tempoh 3 hari apabila menjadi pemegang saham utama, apabila kepentingan mereka berubah, dan apabila mereka berhenti menjadi pemegang saham utama."
+    },
+    {
+     "start": 119.045,
+     "end": 128.153,
+     "text": "Contoh: ABC mempunyai 400 juta saham. Pemegang saham B memegang 24.8 juta saham, iaitu 6.20 peratus."
+    },
+    {
+     "start": 128.533,
+     "end": 141.727,
+     "text": "B menjual 1.5 juta saham. Pegangan menjadi 23.3 juta, atau kira-kira 5.83 peratus. B masih pemegang saham utama, dan perubahan ini perlu dimaklumkan."
+    },
+    {
+     "start": 142.107,
+     "end": 148.5,
+     "text": "Jika pegangan jatuh di bawah 5 peratus, B berhenti menjadi pemegang saham utama — dan itu juga perlu dimaklumkan."
+    }
+   ],
+   "end": 149.83
+  },
+  {
+   "start": 149.83,
+   "cues": [
+    {
+     "start": 150.58,
+     "end": 153.722,
+     "text": "Dalam pengumuman, anda akan melihat kepentingan langsung dan tidak langsung."
+    },
+    {
+     "start": 154.102,
+     "end": 157.585,
+     "text": "Kepentingan langsung bermaksud saham dipegang atas nama orang itu sendiri."
+    },
+    {
+     "start": 157.965,
+     "end": 167.709,
+     "text": "Kepentingan tidak langsung, atau deemed interest di bawah seksyen 8 Akta Syarikat 2016, ialah kepentingan melalui pihak lain — contohnya melalui syarikat yang dikawalnya."
+    },
+    {
+     "start": 168.089,
+     "end": 172.667,
+     "text": "Jadi, untuk melihat jumlah kepentingan sebenar seseorang, jumlahkan kepentingan langsung dan tidak langsung."
+    }
+   ],
+   "end": 173.997
+  },
+  {
+   "start": 173.997,
+   "cues": [
+    {
+     "start": 174.747,
+     "end": 180.972,
+     "text": "Urus niaga ini muncul sebagai pengumuman di laman Bursa Malaysia. Tajuknya biasanya dalam bahasa Inggeris."
+    },
+    {
+     "start": 181.352,
+     "end": 189.079,
+     "text": "Changes in Director's Interest — perubahan kepentingan pengarah, berkaitan seksyen 219 Akta Syarikat 2016."
+    },
+    {
+     "start": 189.459,
+     "end": 200.612,
+     "text": "Notice of Interest of Substantial Shareholder, Notice of Change in Interest, dan Notice of Person Ceasing — berkaitan seksyen 137, 138 dan 139."
+    },
+    {
+     "start": 200.992,
+     "end": 209.187,
+     "text": "Baca butiran: tarikh urus niaga, bilangan saham, harga jika dinyatakan, kepentingan langsung dan tidak langsung, serta pegangan selepas urus niaga."
+    }
+   ],
+   "end": 210.517
+  },
+  {
+   "start": 210.517,
+   "cues": [
+    {
+     "start": 211.267,
+     "end": 213.707,
+     "text": "Satu lagi peraturan penting: closed period."
+    },
+    {
+     "start": 214.087,
+     "end": 223.819,
+     "text": "Di bawah Keperluan Penyenaraian Bursa Malaysia, pengarah dan pegawai utama tidak boleh berurus niaga dalam saham syarikat semasa closed period, kecuali dalam keadaan tertentu yang dibenarkan."
+    },
+    {
+     "start": 224.199,
+     "end": 231.122,
+     "text": "Closed period ialah tempoh 30 hari kalendar sebelum tarikh sasaran pengumuman keputusan suku tahunan, sehingga pengumuman dibuat."
+    },
+    {
+     "start": 231.502,
+     "end": 236.435,
+     "text": "Tujuannya: mengelakkan urus niaga apabila insider mungkin mengetahui keputusan yang belum diumumkan."
+    }
+   ],
+   "end": 237.765
+  },
+  {
+   "start": 237.765,
+   "cues": [
+    {
+     "start": 238.515,
+     "end": 240.577,
+     "text": "Sekarang, perbezaan yang sangat penting."
+    },
+    {
+     "start": 240.957,
+     "end": 247.0,
+     "text": "Urus niaga insider yang kita lihat dalam pengumuman adalah sah, kerana ia dibuat secara terbuka dan didedahkan mengikut peraturan."
+    },
+    {
+     "start": 247.38,
+     "end": 255.325,
+     "text": "Insider trading pula ialah berurus niaga — atau menyampaikan maklumat kepada orang lain — berdasarkan maklumat material yang belum diumumkan kepada umum."
+    },
+    {
+     "start": 255.705,
+     "end": 266.68,
+     "text": "Ini satu kesalahan di bawah seksyen 188 Akta Pasaran Modal dan Perkhidmatan 2007. Hukumannya penjara sehingga 10 tahun dan denda tidak kurang daripada RM1 juta."
+    },
+    {
+     "start": 267.06,
+     "end": 273.505,
+     "text": "Jadi, jangan sekali-kali berdagang berdasarkan maklumat dalaman yang anda terima — termasuk khabar angin “sumber dalaman” di media sosial."
+    }
+   ],
+   "end": 274.835
+  },
+  {
+   "start": 274.835,
+   "cues": [
+    {
+     "start": 275.585,
+     "end": 277.845,
+     "text": "Bagaimana menggunakan maklumat urus niaga insider?"
+    },
+    {
+     "start": 278.225,
+     "end": 286.066,
+     "text": "Lihat corak, bukan satu urus niaga. Beberapa pengarah membeli dalam tempoh yang sama lebih bermakna daripada satu pembelian kecil."
+    },
+    {
+     "start": 286.446,
+     "end": 295.164,
+     "text": "Fahami konteks. Jualan mungkin sebahagian daripada penstrukturan semula, pemindahan antara syarikat berkaitan, atau penggunaan saham sebagai cagaran."
+    },
+    {
+     "start": 295.544,
+     "end": 304.839,
+     "text": "Dan yang paling penting, gabungkan dengan analisis fundamental: untung, aliran tunai, hutang dan penilaian. Insider juga boleh salah."
+    }
+   ],
+   "end": 306.169
+  },
+  {
+   "start": 306.169,
+   "cues": [
+    {
+     "start": 306.919,
+     "end": 308.371,
+     "text": "Beberapa kesilapan biasa."
+    },
+    {
+     "start": 308.751,
+     "end": 311.166,
+     "text": "Satu, membeli hanya kerana pengarah membeli."
+    },
+    {
+     "start": 311.546,
+     "end": 315.853,
+     "text": "Dua, panik setiap kali insider menjual, tanpa memahami sebabnya."
+    },
+    {
+     "start": 316.233,
+     "end": 320.126,
+     "text": "Tiga, melihat kepentingan langsung sahaja dan terlepas kepentingan tidak langsung."
+    },
+    {
+     "start": 320.506,
+     "end": 325.291,
+     "text": "Empat, mempercayai atau bertindak atas “maklumat dalaman” daripada forum atau media sosial."
+    }
+   ],
+   "end": 326.621
+  },
+  {
+   "start": 326.621,
+   "cues": [
+    {
+     "start": 327.371,
+     "end": 328.283,
+     "text": "Ringkasnya."
+    },
+    {
+     "start": 328.663,
+     "end": 337.047,
+     "text": "Pengarah dan pemegang saham utama — iaitu yang berkepentingan dalam sekurang-kurangnya 5 peratus — wajib mendedahkan urus niaga mereka, dan ia diumumkan di Bursa Malaysia."
+    },
+    {
+     "start": 337.427,
+     "end": 343.245,
+     "text": "Urus niaga yang didedahkan adalah sah. Insider trading menggunakan maklumat belum diumumkan adalah satu kesalahan."
+    },
+    {
+     "start": 343.625,
+     "end": 350.824,
+     "text": "Ini melengkapkan siri kita untuk Modul 2. Gunakan semua alat ini bersama-sama — dan sentiasa rujuk sumber rasmi."
+    }
+   ],
+   "end": 352.754
+  },
+  {
+   "start": 352.754,
+   "cues": [
+    {
+     "start": 353.504,
+     "end": 359.867,
+     "text": "Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak sumber rasmi untuk maklumat terkini."
+    }
+   ],
+   "end": 363.397
+  },
+  {
+   "start": 363.397,
+   "cues": [
+    {
+     "start": 364.147,
+     "end": 369.635,
+     "text": "Capital Market Institute. Understanding Markets. Building Knowledge."
+    }
+   ],
+   "end": 373.565
+  }
+ ],
+ "total": 373.565
+}

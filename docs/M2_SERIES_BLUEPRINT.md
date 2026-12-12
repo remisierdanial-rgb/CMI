@@ -22,7 +22,7 @@ Sumber kebenaran: `episodes/m2/vNN/spec.js` (setiap cue = `[sari kata BM, narasi
 | 6 · Platform kajian | V09 · V10 | TradingView · i3investor (+ aliran kerja POEMS MY) |
 | 7 · Sentimen & insider | V11 · V12 | Sentimen Pasaran · Insider Moves & Perubahan Pegangan Saham |
 
-12 video (had: 14; maksimum 2 setiap subtopik). Semua video antara ~6–12 minit; tiada yang melebihi 15 minit.
+12 video (had: 14; maksimum 2 setiap subtopik). Durasi sebenar 5:09–7:12 (jumlah 74:54); tiada yang melebihi 15 minit. V03, V04, V08 dan V11 sedikit di bawah sasaran 6 minit kerana kandungan dikekalkan padat untuk pemula, tanpa tambahan yang tidak perlu.
 
 ---
 

@@ -1,6 +1,14 @@
 # CMI · Smart Money Concept — Level 9: SMC Trading Strategy
 Siri video motion graphics pendidikan (**narasi suara English, sari kata Bahasa Melayu**), dengan gaya visual dipadankan pada video rujukan *ILMU L1 EP03*.
 
+## Modul 2 · Company Analysis (Fundamentals) · CMI Equity Series
+12 video (narasi English, sari kata BM), gaya dipadankan pada video rujukan EQ06. Jenama: CMI sahaja.
+- Blueprint, nota ketepatan, rujukan & QC: `docs/M2_SERIES_BLUEPRINT.md`
+- Indeks & durasi: `docs/M2_VIDEO_INDEX.md` (`node tools/m2_index.js`)
+- Video: `episodes/m2/vNN/build/VNN.mp4` · skrip bermasa: `episodes/m2/vNN/STORYBOARD.md`
+- Hasilkan semula: `python3 -I tools/build_audio.py episodes/m2/v05 && node tools/render.mjs m2/v05 && node tools/storyboard.js m2/v05`
+- Semak pengiraan: `node tools/validate_m2_math.js`
+
 ## Status
 | Fasa | Hasil | Fail |
 |---|---|---|
