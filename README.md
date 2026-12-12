@@ -3,10 +3,10 @@ Empat video motion graphics (**narasi English, sari kata BM**), gaya dipadankan 
 
 | Video | Tajuk | Durasi | MP4 | Skrip bertarikh masa |
 |---|---|---|---|---|
-| 01 | Stocks in Everyday Life | 13:33 | `episodes/eq01/build/EQ01.mp4` | `episodes/eq01/STORYBOARD.md` |
-| 02 | Why You Should Understand Stock | 12:08 | `episodes/eq02/build/EQ02.mp4` | `episodes/eq02/STORYBOARD.md` |
-| 03 | How Profits Are Made | 15:27 | `episodes/eq03/build/EQ03.mp4` | `episodes/eq03/STORYBOARD.md` |
-| 04 | Shariah Ruling & Screening Criteria | 14:39 | `episodes/eq04/build/EQ04.mp4` | `episodes/eq04/STORYBOARD.md` |
+| 01 | Stocks in Everyday Life | 13:32 | `episodes/eq01/build/EQ01.mp4` | `episodes/eq01/STORYBOARD.md` |
+| 02 | Why You Should Understand Stock | 12:09 | `episodes/eq02/build/EQ02.mp4` | `episodes/eq02/STORYBOARD.md` |
+| 03 | How Profits Are Made | 15:25 | `episodes/eq03/build/EQ03.mp4` | `episodes/eq03/STORYBOARD.md` |
+| 04 | Shariah Ruling & Screening Criteria | 14:37 | `episodes/eq04/build/EQ04.mp4` | `episodes/eq04/STORYBOARD.md` |
 
 Nota produksi, sumber, log semakan fakta & QC: `docs/EQ_M1_PRODUCTION_NOTES.md`. Templat babak: `episodes/_eq.js`. Semak pengiraan: `python3 -I tools/validate_eq_math.py`.
 

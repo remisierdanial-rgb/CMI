@@ -9,10 +9,10 @@
 
 | Video | Tajuk (asal) | Durasi | Sasaran blueprint | Babak | Cue | Fail |
 |---|---|---|---|---|---|---|
-| 01 | Stocks in Everyday Life | **13:33** | 12–15 min | 20 | 115 | `episodes/eq01/build/EQ01.mp4` |
-| 02 | Why You Should Understand Stock | **12:08** | 10–12 min | 18 | 95 | `episodes/eq02/build/EQ02.mp4` |
-| 03 | How Profits Are Made | **15:27** | 15–18 min | 22 | 125 | `episodes/eq03/build/EQ03.mp4` |
-| 04 | Shariah Ruling & Screening Criteria | **14:39** | 15–18 min | 21 | 112 | `episodes/eq04/build/EQ04.mp4` |
+| 01 | Stocks in Everyday Life | **13:32** | 12–15 min | 20 | 115 | `episodes/eq01/build/EQ01.mp4` |
+| 02 | Why You Should Understand Stock | **12:09** | 10–12 min | 18 | 95 | `episodes/eq02/build/EQ02.mp4` |
+| 03 | How Profits Are Made | **15:25** | 15–18 min | 22 | 125 | `episodes/eq03/build/EQ03.mp4` |
+| 04 | Shariah Ruling & Screening Criteria | **14:37** | 15–18 min | 21 | 112 | `episodes/eq04/build/EQ04.mp4` |
 
 Semua ≤ 20 min (termasuk intro logo CMI 2.7 s). V2 lebih ~8 s daripada 12 min; V4 ~21 s di bawah 15 min — kedua-duanya jauh di bawah had 20 min.
 
@@ -25,7 +25,7 @@ Semua ≤ 20 min (termasuk intro logo CMI 2.7 s). V2 lebih ~8 s daripada 12 min;
 
 ---
 
-## VIDEO 01 — Stocks in Everyday Life (13:33)
+## VIDEO 01 — Stocks in Everyday Life (13:32)
 **Objektif:** (1) takrif saham, shareholder & equity; (2) peratus pemilikan melalui contoh perniagaan; (3) syarikat awam vs persendirian, jenama vs syarikat; (4) Bursa Malaysia, primary vs secondary market, IPO; (5) market capitalisation.
 
 | # | Masa | Seksyen | Visual / motion graphics | Teks & istilah utama di skrin |
@@ -51,7 +51,7 @@ Semua ≤ 20 min (termasuk intro logo CMI 2.7 s). V2 lebih ~8 s daripada 12 min;
 
 **Pengiraan:** 1% · 20% · 10% · 0.0001% · RM1,000,000,000 · RM1.2 bilion · RM500 juta vs RM2,000 juta.
 
-## VIDEO 02 — Why You Should Understand Stock (12:08)
+## VIDEO 02 — Why You Should Understand Stock (12:09)
 **Objektif:** pendapatan vs aset; inflasi & kuasa beli; pemilikan perniagaan; istilah kewangan asas; kepelbagaian; peranan pasaran saham dalam ekonomi.
 
 | # | Masa | Seksyen | Visual | Teks / istilah |
@@ -73,7 +73,7 @@ Semua ≤ 20 min (termasuk intro logo CMI 2.7 s). V2 lebih ~8 s daripada 12 min;
 | 15 | 10:06–10:51 | F | Primer vs sekunder (peranan ekonomi) | Liquidity · price discovery |
 | 16–18 | 10:51–12:06 | Penutup | Rumusan · siri · penafian | "Literasi kewangan" |
 
-## VIDEO 03 — How Profits Are Made (15:27)
+## VIDEO 03 — How Profits Are Made (15:25)
 **Objektif:** capital gain (realised/unrealised); dividen, DPS, yield, ex-date; total return & kos transaksi; faktor harga; investor vs trader; platform dagangan.
 
 | # | Masa | Seksyen | Visual | Teks / istilah |
@@ -99,7 +99,7 @@ Semua ≤ 20 min (termasuk intro logo CMI 2.7 s). V2 lebih ~8 s daripada 12 min;
 | 19 | 13:05–14:01 | Semakan | 3 soalan + jawapan | — |
 | 20–22 | 14:01–15:22 | Penutup | Rumusan · siri · penafian | "Tiada pulangan yang dijamin" |
 
-## VIDEO 04 — Shariah Ruling & Screening Criteria (14:39)
+## VIDEO 04 — Shariah Ruling & Screening Criteria (14:37)
 **Objektif:** prinsip pelaburan patuh Shariah; peranan SC & SAC; metodologi tiga komponen; penanda aras 5%, nisbah 33%, penilaian kualitatif; contoh fiksyen; menyemak senarai rasmi; tanggungjawab pelabur.
 
 | # | Masa | Seksyen | Visual | Teks / istilah |
@@ -170,7 +170,7 @@ Rangkaian sesi produksi tidak dapat mengakses `sc.com.my` secara terus; fakta SC
 
 ## Kawalan kualiti (Master Prompt §9)
 - [x] Tepat empat video, tajuk subtopik asal digunakan tepat.
-- [x] Setiap video ≤ 20 min (13:33 · 12:08 · 15:27 · 14:39).
+- [x] Setiap video ≤ 20 min (13:32 · 12:09 · 15:25 · 14:37).
 - [x] Mesra pemula; setiap istilah diterangkan dalam BM pada sari kata.
 - [x] Semua pengiraan disahkan: `python3 -I tools/validate_eq_math.py` → 39 calculations OK.
 - [x] Contoh syarikat: jenama dibezakan daripada syarikat; subsidiari vs induk (PETRONAS); pemegang lesen persendirian (McDonald's Malaysia).
