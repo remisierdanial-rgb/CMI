@@ -19,733 +19,729 @@ Yang menentukan ialah apa yang dilakukan perniagaan, bagaimana ia dibiayai,
 dan penilaian pihak berkuasa Shariah yang berkaitan. Mari lihat bagaimana ia berfungsi di Malaysia.
 
 6
-00:00:25,949 --> 00:00:32,719
+00:00:25,949 --> 00:00:32,018
 Selamat datang ke Video Empat, video terakhir Modul Satu: Shariah Ruling and Screening Criteria.
 
 7
-00:00:32,719 --> 00:00:34,500
-Saya Remisier Danial.
-
-8
-00:00:34,580 --> 00:00:38,140
+00:00:32,098 --> 00:00:35,658
 Kita mulakan dengan prinsip Islam asas di sebalik pelaburan saham,
 
-9
-00:00:38,140 --> 00:00:41,299
+8
+00:00:35,658 --> 00:00:38,817
 dan siapa yang menentukan status Shariah di Malaysia.
 
-10
-00:00:41,379 --> 00:00:43,776
+9
+00:00:38,897 --> 00:00:41,294
 Kemudian kita kaji metodologi saringan:
 
-11
-00:00:43,776 --> 00:00:49,546
+10
+00:00:41,294 --> 00:00:47,064
 penanda aras aktiviti perniagaan, penanda aras nisbah kewangan, dan penilaian kualitatif.
 
-12
-00:00:49,626 --> 00:00:55,222
+11
+00:00:47,144 --> 00:00:52,740
 Kita akan aplikasikannya kepada syarikat fiksyen, dan akhiri dengan cara menyemak status Shariah rasmi sendiri.
 
-13
-00:00:57,602 --> 00:01:01,128
+12
+00:00:55,120 --> 00:00:58,646
 Dalam Islam, perniagaan dan pelaburan pada asasnya dibenarkan.
 
-14
-00:01:01,128 --> 00:01:05,124
+13
+00:00:58,646 --> 00:01:02,642
 Mencari keuntungan melalui perniagaan yang sah adalah digalakkan.
 
-15
-00:01:05,204 --> 00:01:11,849
+14
+00:01:02,722 --> 00:01:09,367
 Tetapi unsur tertentu mesti dielakkan. Yang paling utama termasuk riba, iaitu faedah atau usuri.
 
-16
-00:01:11,929 --> 00:01:15,848
+15
+00:01:09,447 --> 00:01:13,366
 Maisir, iaitu perjudian dan spekulasi berasaskan untung nasib.
 
-17
-00:01:15,928 --> 00:01:20,151
+16
+00:01:13,446 --> 00:01:17,668
 Gharar, iaitu ketidakpastian atau kesamaran yang berlebihan dalam kontrak.
 
-18
-00:01:20,231 --> 00:01:24,574
+17
+00:01:17,748 --> 00:01:22,092
 Dan urusan melibatkan barangan dan perkhidmatan yang diharamkan, seperti arak dan babi.
 
-19
-00:01:24,654 --> 00:01:28,410
+18
+00:01:22,172 --> 00:01:25,928
 Ingat daripada Video Satu: saham mewakili pemilikan dalam perniagaan.
 
-20
-00:01:28,410 --> 00:01:33,338
+19
+00:01:25,928 --> 00:01:30,856
 Apabila anda memiliki saham, anda memiliki sebahagian perniagaan itu dan aktivitinya.
 
-21
-00:01:33,418 --> 00:01:34,834
+20
+00:01:30,936 --> 00:01:32,351
 Jadi prinsipnya jelas:
 
-22
-00:01:34,834 --> 00:01:41,568
+21
+00:01:32,351 --> 00:01:39,085
 untuk sesuatu saham patuh Shariah, perniagaan asas dan aktivitinya mesti mematuhi keperluan Shariah.
 
-23
-00:01:43,348 --> 00:01:45,403
+22
+00:01:40,865 --> 00:01:42,920
 Ini membawa kepada perkara penting.
 
-24
-00:01:45,403 --> 00:01:50,752
+23
+00:01:42,920 --> 00:01:48,269
 Tersenarai di Bursa Malaysia tidak menjadikan syarikat patuh Shariah secara automatik.
 
-25
-00:01:50,832 --> 00:01:54,968
+24
+00:01:48,349 --> 00:01:52,485
 Bank konvensional memperoleh sebahagian besar pendapatannya daripada faedah.
 
-26
-00:01:54,968 --> 00:02:00,709
+25
+00:01:52,485 --> 00:01:58,227
 Syarikat yang membuat bir, atau mengendalikan operasi perjudian, dibina atas aktiviti yang dilarang.
 
-27
-00:02:00,789 --> 00:02:03,191
+26
+00:01:58,307 --> 00:02:00,709
 Syarikat lain mempunyai perniagaan teras yang dibenarkan,
 
-28
-00:02:03,191 --> 00:02:06,645
+27
+00:02:00,709 --> 00:02:04,163
 tetapi mungkin masih memperoleh sebahagian pendapatan daripada sumber tidak patuh,
 
-29
-00:02:06,645 --> 00:02:09,052
+28
+00:02:04,163 --> 00:02:06,570
 atau sangat bergantung kepada hutang konvensional.
 
-30
-00:02:09,132 --> 00:02:12,197
+29
+00:02:06,650 --> 00:02:09,715
 Sebab itu proses saringan yang sistematik diperlukan.
 
-31
-00:02:13,977 --> 00:02:18,046
+30
+00:02:11,495 --> 00:02:15,563
 Di Malaysia, siapa yang menentukan sama ada saham tersenarai patuh Shariah?
 
-32
-00:02:18,126 --> 00:02:24,311
+31
+00:02:15,643 --> 00:02:21,828
 Suruhanjaya Sekuriti Malaysia, atau SC, ialah pengawal selia berkanun pasaran modal Malaysia.
 
-33
-00:02:24,391 --> 00:02:32,038
+32
+00:02:21,908 --> 00:02:29,556
 SC mempunyai Majlis Penasihat Shariah, atau SAC, yang dianggotai oleh ulama Shariah dan pakar kewangan Islam.
 
-34
-00:02:32,118 --> 00:02:36,205
+33
+00:02:29,636 --> 00:02:33,722
 SAC memberi nasihat tentang perkara Shariah berkaitan pasaran modal Islam,
 
-35
-00:02:36,205 --> 00:02:39,542
+34
+00:02:33,722 --> 00:02:37,059
 dan resolusinya menjadi rujukan utama bagi perkara ini.
 
-36
-00:02:39,622 --> 00:02:43,162
+35
+00:02:37,139 --> 00:02:40,679
 Salah satu peranan paling ketara ialah menilai sekuriti tersenarai
 
-37
-00:02:43,162 --> 00:02:46,572
+36
+00:02:40,679 --> 00:02:44,090
 dan menerbitkan Senarai Sekuriti Patuh Shariah yang rasmi.
 
-38
-00:02:46,652 --> 00:02:51,644
+37
+00:02:44,170 --> 00:02:49,162
 Senarai ini dikemas kini secara berkala, dua kali setahun, lazimnya pada bulan Mei dan November,
 
-39
-00:02:51,644 --> 00:02:54,804
+38
+00:02:49,162 --> 00:02:52,322
 menggunakan penyata kewangan beraudit terkini syarikat.
 
-40
-00:02:54,884 --> 00:02:55,933
+39
+00:02:52,402 --> 00:02:53,451
 Di antara kemas kini,
 
-41
-00:02:55,933 --> 00:03:01,031
+40
+00:02:53,451 --> 00:02:58,549
 SAC juga boleh mengklasifikasikan semula sesuatu sekuriti apabila maklumat baharu memerlukannya.
 
-42
-00:03:02,811 --> 00:03:05,703
+41
+00:03:00,329 --> 00:03:03,221
 Jadi bagaimana SAC menyaring syarikat tersenarai?
 
-43
-00:03:05,703 --> 00:03:10,312
+42
+00:03:03,221 --> 00:03:07,830
 Rangka kerja Malaysia menggabungkan penilaian kuantitatif dan kualitatif.
 
-44
-00:03:10,392 --> 00:03:12,547
+43
+00:03:07,910 --> 00:03:10,065
 Pertama, penanda aras aktiviti perniagaan,
 
-45
-00:03:12,547 --> 00:03:17,209
+44
+00:03:10,065 --> 00:03:14,726
 yang mengukur berapa banyak pendapatan syarikat datang daripada aktiviti tidak patuh.
 
-46
-00:03:17,289 --> 00:03:21,997
+45
+00:03:14,806 --> 00:03:19,515
 Kedua, penanda aras nisbah kewangan, yang melihat berapa banyak tunai konvensional dipegang dan
 
-47
-00:03:21,997 --> 00:03:25,221
+46
+00:03:19,515 --> 00:03:22,739
 berapa banyak hutang berasaskan faedah ditanggung syarikat.
 
-48
-00:03:25,301 --> 00:03:32,256
+47
+00:03:22,819 --> 00:03:29,773
 Ketiga, penilaian kualitatif, di mana SAC menimbang faktor seperti persepsi awam dan imej syarikat.
 
-49
-00:03:32,336 --> 00:03:37,582
+48
+00:03:29,853 --> 00:03:35,100
 Syarikat mesti memenuhi ketiga-tiganya sebelum boleh diklasifikasikan patuh Shariah.
 
-50
-00:03:37,582 --> 00:03:39,693
+49
+00:03:35,100 --> 00:03:37,211
 Mari kita teliti setiap satu.
 
-51
-00:03:41,473 --> 00:03:47,250
+50
+00:03:38,991 --> 00:03:44,767
 Penanda aras aktiviti perniagaan bermula dengan mengenal pasti pendapatan daripada aktiviti tidak patuh Shariah.
 
-52
-00:03:47,330 --> 00:03:51,891
+51
+00:03:44,847 --> 00:03:49,408
 Ini termasuk perbankan dan pemberian pinjaman konvensional, serta insurans konvensional,
 
-53
-00:03:51,891 --> 00:03:55,041
+52
+00:03:49,408 --> 00:03:52,559
 kerana ia berasaskan faedah dan unsur tidak patuh lain.
 
-54
-00:03:55,121 --> 00:04:00,489
+53
+00:03:52,639 --> 00:03:58,006
 Perjudian, arak dan aktiviti berkaitan arak, serta babi dan aktiviti berkaitan babi.
 
-55
-00:04:00,569 --> 00:04:07,484
+54
+00:03:58,086 --> 00:04:05,002
 Makanan dan minuman tidak halal, tembakau dan aktiviti berkaitan tembakau, serta hiburan tidak patuh Shariah.
 
-56
-00:04:07,564 --> 00:04:11,493
+55
+00:04:05,082 --> 00:04:09,011
 Pendapatan faedah daripada akaun dan instrumen konvensional juga diambil kira,
 
-57
-00:04:11,493 --> 00:04:14,765
+56
+00:04:09,011 --> 00:04:12,283
 begitu juga dividen daripada pelaburan tidak patuh Shariah.
 
-58
-00:04:14,845 --> 00:04:19,624
+57
+00:04:12,363 --> 00:04:17,142
 Aktiviti yang sebelum ini dinilai di bawah penanda aras dua puluh peratus yang berasingan,
 
-59
-00:04:19,624 --> 00:04:25,712
+58
+00:04:17,142 --> 00:04:23,229
 seperti broker saham konvensional dan sewa daripada aktiviti tidak patuh, kini di bawah penanda aras tunggal.
 
-60
-00:04:25,792 --> 00:04:32,088
+59
+00:04:23,309 --> 00:04:29,606
 Dan akhir sekali, sebarang aktiviti lain yang ditentukan oleh SAC sebagai tidak patuh mengikut prinsip Shariah.
 
-61
-00:04:33,868 --> 00:04:40,885
+60
+00:04:31,386 --> 00:04:38,403
 Sekarang, penanda aras itu sendiri. Penting untuk menggunakan metodologi semasa, kerana ia telah disemak semula.
 
-62
-00:04:40,965 --> 00:04:45,443
+61
+00:04:38,483 --> 00:04:42,961
 Di bawah metodologi terdahulu, SAC menggunakan dua penanda aras aktiviti perniagaan:
 
-63
-00:04:45,443 --> 00:04:49,795
+62
+00:04:42,961 --> 00:04:47,312
 lima peratus bagi sesetengah aktiviti, dan dua puluh peratus bagi yang lain.
 
-64
-00:04:49,875 --> 00:04:55,611
+63
+00:04:47,392 --> 00:04:53,128
 Dalam mesyuarat ke-281 pada Julai 2024, SAC memutuskan untuk menggunakan jumlah pendapatan, atau total income,
 
-65
-00:04:55,611 --> 00:05:00,292
+64
+00:04:53,128 --> 00:04:57,809
 sebagai penyebut, menggantikan hasil kumpulan dan keuntungan sebelum cukai kumpulan.
 
-66
-00:05:00,372 --> 00:05:03,051
+65
+00:04:57,889 --> 00:05:00,568
 Total income bermaksud hasil, ditambah pendapatan lain,
 
-67
-00:05:03,051 --> 00:05:06,857
+66
+00:05:00,568 --> 00:05:04,375
 ditambah bahagian keuntungan daripada syarikat bersekutu dan usaha sama.
 
-68
-00:05:06,937 --> 00:05:09,710
+67
+00:05:04,455 --> 00:05:07,228
 Dalam mesyuarat ke-288 pada Februari 2025,
 
-69
-00:05:09,710 --> 00:05:14,332
+68
+00:05:07,228 --> 00:05:11,850
 SAC memutuskan untuk memperkenalkan penanda aras tunggal lima peratus,
 
-70
-00:05:14,332 --> 00:05:20,574
+69
+00:05:11,850 --> 00:05:18,092
 dan dalam mesyuarat ke-296 pada November 2025, penanda aras dua puluh peratus dimansuhkan.
 
-71
-00:05:20,654 --> 00:05:24,943
+70
+00:05:18,172 --> 00:05:22,461
 Penanda aras tunggal lima peratus terpakai kepada syarikat tersenarai dengan tahun
 
-72
-00:05:24,943 --> 00:05:28,695
+71
+00:05:22,461 --> 00:05:26,213
 kewangan berakhir pada atau selepas tiga puluh satu Disember 2025.
 
-73
-00:05:28,775 --> 00:05:34,477
+72
+00:05:26,293 --> 00:05:31,995
 Jadi penanda aras dua puluh peratus yang lama tidak patut dibentangkan sebagai peraturan umum semasa.
 
-74
-00:05:34,477 --> 00:05:38,278
+73
+00:05:31,995 --> 00:05:35,795
 Sentiasa semak resolusi SAC terkini untuk butiran pelaksanaan.
 
-75
-00:05:40,058 --> 00:05:42,622
+74
+00:05:37,575 --> 00:05:40,139
 Inilah cara penanda aras berfungsi secara praktikal.
 
-76
-00:05:42,702 --> 00:05:46,609
+75
+00:05:40,219 --> 00:05:44,126
 Jumlahkan semua pendapatan daripada aktiviti tidak patuh di seluruh kumpulan.
 
-77
-00:05:46,609 --> 00:05:49,599
+76
+00:05:44,126 --> 00:05:47,116
 Kemudian bahagikan dengan jumlah pendapatan kumpulan.
 
-78
-00:05:49,679 --> 00:05:52,150
+77
+00:05:47,196 --> 00:05:49,668
 Hasilnya mesti kurang daripada lima peratus.
 
-79
-00:05:52,230 --> 00:05:57,620
+78
+00:05:49,748 --> 00:05:55,138
 Ideanya, sumbangan yang sangat kecil daripada sumber tidak patuh diterima sebagai minimum.
 
-80
-00:05:57,700 --> 00:06:02,182
+79
+00:05:55,218 --> 00:05:59,700
 Ini mencerminkan realiti bahawa dalam perniagaan moden, sesetengah pendedahan,
 
-81
-00:06:02,182 --> 00:06:06,332
+80
+00:05:59,700 --> 00:06:03,850
 seperti faedah akaun bank konvensional, sukar dielakkan sepenuhnya.
 
-82
-00:06:08,112 --> 00:06:10,585
+81
+00:06:05,630 --> 00:06:08,103
 Seterusnya, penanda aras nisbah kewangan.
 
-83
-00:06:10,585 --> 00:06:15,168
+82
+00:06:08,103 --> 00:06:12,686
 Ada dua, dan setiap satu mesti kurang daripada tiga puluh tiga peratus.
 
-84
-00:06:15,248 --> 00:06:17,389
+83
+00:06:12,766 --> 00:06:14,907
 Pertama, tunai berbanding jumlah aset.
 
-85
-00:06:17,389 --> 00:06:22,196
+84
+00:06:14,907 --> 00:06:19,713
 Hanya tunai yang diletakkan dalam akaun dan instrumen konvensional diambil kira.
 
-86
-00:06:22,276 --> 00:06:27,759
+85
+00:06:19,793 --> 00:06:25,277
 Tunai dan kesetaraan tunai yang diletakkan dalam akaun dan instrumen Islam dikecualikan daripada pengiraan ini.
 
-87
-00:06:27,839 --> 00:06:33,142
+86
+00:06:25,357 --> 00:06:30,660
 Kedua, hutang berbanding jumlah aset. Hanya hutang berasaskan faedah diambil kira.
 
-88
-00:06:33,222 --> 00:06:37,367
+87
+00:06:30,740 --> 00:06:34,885
 Pembiayaan Islam dan sukuk dikecualikan daripada pengiraan hutang ini.
 
-89
-00:06:37,447 --> 00:06:40,841
+88
+00:06:34,965 --> 00:06:38,358
 Perhatikan kedua-dua nisbah menggunakan jumlah aset sebagai penyebut,
 
-90
-00:06:40,841 --> 00:06:45,272
+89
+00:06:38,358 --> 00:06:42,789
 dan kedua-duanya mengukur pendedahan kepada kewangan konvensional berasaskan faedah.
 
-91
-00:06:47,052 --> 00:06:48,660
+90
+00:06:44,569 --> 00:06:46,178
 Mengapa nisbah ini penting?
 
-92
-00:06:48,660 --> 00:06:54,977
+91
+00:06:46,178 --> 00:06:52,495
 Dalam bahasa mudah, ia mengukur sejauh mana syarikat terlibat dengan riba melalui kunci kira-kiranya.
 
-93
-00:06:55,057 --> 00:06:58,618
+92
+00:06:52,575 --> 00:06:56,136
 Syarikat dengan simpanan konvensional yang besar memperoleh faedah.
 
-94
-00:06:58,618 --> 00:07:02,373
+93
+00:06:56,136 --> 00:06:59,890
 Syarikat dengan pinjaman konvensional yang besar membayar faedah.
 
-95
-00:07:02,453 --> 00:07:07,951
+94
+00:06:59,970 --> 00:07:05,468
 Perniagaan mungkin menjual produk yang dibenarkan sepenuhnya, tetapi jika ia banyak dibiayai melalui faedah,
 
-96
-00:07:07,951 --> 00:07:10,389
+95
+00:07:05,468 --> 00:07:07,906
 kedudukan Shariah keseluruhannya terjejas.
 
-97
-00:07:10,469 --> 00:07:16,718
+96
+00:07:07,986 --> 00:07:14,236
 Penanda aras ini juga menggalakkan syarikat menggunakan produk kewangan Islam, seperti simpanan Islam,
 
-98
-00:07:16,718 --> 00:07:18,672
+97
+00:07:14,236 --> 00:07:16,190
 pembiayaan Islam dan sukuk.
 
-99
-00:07:20,452 --> 00:07:22,406
+98
+00:07:17,970 --> 00:07:19,924
 Nombor sahaja tidak mencukupi.
 
-100
-00:07:22,406 --> 00:07:28,828
+99
+00:07:19,924 --> 00:07:26,345
 Syarikat yang lulus semua penanda aras kuantitatif masih perlu lulus penilaian kualitatif SAC.
 
-101
-00:07:28,908 --> 00:07:33,032
+100
+00:07:26,425 --> 00:07:30,549
 SAC menimbang persepsi awam secara umum, dan imej syarikat.
 
-102
-00:07:33,032 --> 00:07:37,246
+101
+00:07:30,549 --> 00:07:34,763
 Imejnya tidak sepatutnya bercanggah dengan ajaran Islam.
 
-103
-00:07:37,326 --> 00:07:42,956
+102
+00:07:34,843 --> 00:07:40,472
 SAC juga menimbang sifat dan kebolehterimaan keseluruhan aktiviti syarikat dari perspektif Islam,
 
-104
-00:07:42,956 --> 00:07:48,885
+103
+00:07:40,472 --> 00:07:46,402
 termasuk sama ada aktiviti terasnya membawa manfaat, atau maslahah, kepada umat Islam dan negara.
 
-105
-00:07:48,965 --> 00:07:54,170
+104
+00:07:46,482 --> 00:07:51,688
 Jika wujud unsur tidak patuh yang kecil, SAC boleh menimbang sama ada ia sukar dielakkan,
 
-106
-00:07:54,170 --> 00:07:56,810
+105
+00:07:51,688 --> 00:07:54,328
 konsep yang dikenali sebagai umum balwa.
 
-107
-00:07:56,890 --> 00:07:59,608
+106
+00:07:54,408 --> 00:07:57,126
 Ini ialah penilaian ilmiah yang dibuat oleh SAC.
 
-108
-00:07:59,608 --> 00:08:04,325
+107
+00:07:57,126 --> 00:08:01,842
 Ia bukan sesuatu yang boleh dikira oleh pelabur individu menggunakan hamparan.
 
-109
-00:08:06,105 --> 00:08:13,668
+108
+00:08:03,622 --> 00:08:11,186
 Mari aplikasikan rangka kerja kepada syarikat fiksyen. Syarikat ini tidak wujud, dan angka hanyalah ilustrasi.
 
-110
-00:08:13,748 --> 00:08:19,162
+109
+00:08:11,266 --> 00:08:16,680
 Syarikat Contoh Berhad mengendalikan rangkaian pasar raya yang menjual barangan harian halal.
 
-111
-00:08:19,162 --> 00:08:21,781
+110
+00:08:16,680 --> 00:08:19,299
 Jumlah pendapatannya lima ratus juta ringgit:
 
-112
-00:08:21,781 --> 00:08:28,310
+111
+00:08:19,299 --> 00:08:25,828
 hasil empat ratus lapan puluh, pendapatan lain lima belas, dan bahagian keuntungan syarikat bersekutu lima.
 
-113
-00:08:28,390 --> 00:08:33,604
+112
+00:08:25,908 --> 00:08:31,121
 Sesetengah kedainya juga menjual rokok, menyumbang dua belas juta ringgit hasil.
 
-114
-00:08:33,604 --> 00:08:37,488
+113
+00:08:31,121 --> 00:08:35,005
 Itu berkaitan tembakau, jadi ia pendapatan tidak patuh.
 
-115
-00:08:37,568 --> 00:08:42,984
+114
+00:08:35,085 --> 00:08:40,502
 Ia memperoleh empat juta ringgit faedah daripada simpanan konvensional, yang juga tidak patuh.
 
-116
-00:08:43,064 --> 00:08:48,551
+115
+00:08:40,582 --> 00:08:46,069
 Dan ia menerima dua juta ringgit sewa daripada penyewa yang mengendalikan kedai arak di salah satu bangunannya.
 
-117
-00:08:48,631 --> 00:08:52,228
+116
+00:08:46,149 --> 00:08:49,746
 Jumlah pendapatan tidak patuh ialah lapan belas juta ringgit.
 
-118
-00:08:52,228 --> 00:08:57,364
+117
+00:08:49,746 --> 00:08:54,882
 Dibahagi jumlah pendapatan lima ratus juta, hasilnya tiga perpuluhan enam peratus.
 
-119
-00:08:57,444 --> 00:09:01,286
+118
+00:08:54,962 --> 00:08:58,804
 Tiga perpuluhan enam peratus berada di bawah penanda aras lima peratus.
 
-120
-00:09:01,286 --> 00:09:05,427
+119
+00:08:58,804 --> 00:09:02,945
 Jadi dari segi aktiviti perniagaan, syarikat berada dalam penanda aras.
 
-121
-00:09:07,207 --> 00:09:13,134
+120
+00:09:04,725 --> 00:09:10,652
 Sekarang nisbah kewangan. Syarikat mempunyai jumlah aset lapan ratus juta ringgit.
 
-122
-00:09:13,214 --> 00:09:19,515
+121
+00:09:10,732 --> 00:09:17,033
 Ia memegang seratus dua puluh juta dalam simpanan konvensional, dan enam puluh juta dalam simpanan Islam.
 
-123
-00:09:19,515 --> 00:09:22,156
+122
+00:09:17,033 --> 00:09:19,674
 Hanya jumlah konvensional diambil kira.
 
-124
-00:09:22,236 --> 00:09:26,508
+123
+00:09:19,754 --> 00:09:24,025
 Seratus dua puluh dibahagi lapan ratus memberi nisbah tunai lima belas peratus,
 
-125
-00:09:26,508 --> 00:09:28,592
+124
+00:09:24,025 --> 00:09:26,109
 di bawah tiga puluh tiga peratus.
 
-126
-00:09:28,672 --> 00:09:33,979
+125
+00:09:26,189 --> 00:09:31,496
 Ia mempunyai pinjaman bank konvensional dua ratus juta, dan sukuk seratus lima puluh juta.
 
-127
-00:09:33,979 --> 00:09:36,991
+126
+00:09:31,496 --> 00:09:34,509
 Hanya pinjaman berasaskan faedah diambil kira.
 
-128
-00:09:37,071 --> 00:09:41,077
+127
+00:09:34,589 --> 00:09:38,594
 Dua ratus dibahagi lapan ratus memberi nisbah hutang dua puluh lima peratus,
 
-129
-00:09:41,077 --> 00:09:43,380
+128
+00:09:38,594 --> 00:09:40,897
 juga di bawah tiga puluh tiga peratus.
 
-130
-00:09:45,160 --> 00:09:47,476
+129
+00:09:42,677 --> 00:09:44,993
 Sekarang pertimbangkan senario berbeza.
 
-131
-00:09:47,476 --> 00:09:52,110
+130
+00:09:44,993 --> 00:09:49,628
 Andaikan jualan rokok ialah dua puluh lima juta ringgit, bukan dua belas.
 
-132
-00:09:52,190 --> 00:09:55,419
+131
+00:09:49,708 --> 00:09:52,937
 Pendapatan tidak patuh menjadi tiga puluh satu juta.
 
-133
-00:09:55,419 --> 00:09:59,632
+132
+00:09:52,937 --> 00:09:57,149
 Dibahagi lima ratus juta, hasilnya enam perpuluhan dua peratus.
 
-134
-00:09:59,712 --> 00:10:01,404
+133
+00:09:57,229 --> 00:09:58,921
 Itu melebihi lima peratus.
 
-135
-00:10:01,404 --> 00:10:07,364
+134
+00:09:58,921 --> 00:10:04,882
 Walaupun nisbah kewangannya baik, syarikat akan gagal penanda aras aktiviti perniagaan.
 
-136
-00:10:07,444 --> 00:10:12,240
+135
+00:10:04,962 --> 00:10:09,758
 Dalam senario asal, syarikat berada dalam ketiga-tiga penanda aras kuantitatif.
 
-137
-00:10:12,240 --> 00:10:15,333
+136
+00:10:09,758 --> 00:10:12,850
 Tetapi adakah itu menjadikannya patuh Shariah?
 
-138
-00:10:15,413 --> 00:10:17,102
+137
+00:10:12,930 --> 00:10:14,619
 Tidak dengan sendirinya.
 
-139
-00:10:17,102 --> 00:10:24,651
+138
+00:10:14,619 --> 00:10:22,169
 SAC masih perlu melengkapkan penilaian kualitatif, menimbang persepsi awam, imej dan sifat aktivitinya.
 
-140
-00:10:24,731 --> 00:10:28,221
+139
+00:10:22,249 --> 00:10:25,739
 Jadi kita tidak mengisytiharkan status di sini. Dalam realiti,
 
-141
-00:10:28,221 --> 00:10:34,150
+140
+00:10:25,739 --> 00:10:31,668
 hanya senarai rasmi SAC yang menentukan sama ada sekuriti tersenarai diklasifikasikan patuh Shariah.
 
-142
-00:10:35,930 --> 00:10:42,226
+141
+00:10:33,448 --> 00:10:39,744
 Jadi bagaimana anda boleh menyemak sama ada saham tersenarai patuh Shariah? Sentiasa rujuk sumber rasmi.
 
-143
-00:10:42,306 --> 00:10:47,003
+142
+00:10:39,824 --> 00:10:44,521
 Pertama, Senarai Sekuriti Patuh Shariah yang rasmi oleh Suruhanjaya Sekuriti Malaysia,
 
-144
-00:10:47,003 --> 00:10:50,034
+143
+00:10:44,521 --> 00:10:47,552
 diterbitkan di laman SC selepas setiap kemas kini.
 
-145
-00:10:50,114 --> 00:10:54,380
+144
+00:10:47,632 --> 00:10:51,898
 Pastikan anda membaca edisi terkini, dan perhatikan tarikh berkuat kuasa.
 
-146
-00:10:54,380 --> 00:10:59,063
+145
+00:10:51,898 --> 00:10:56,581
 Senarai juga menunjukkan sekuriti yang baru ditambah, dan yang dikeluarkan.
 
-147
-00:10:59,143 --> 00:11:05,450
+146
+00:10:56,661 --> 00:11:02,968
 Kedua, halaman maklumat syarikat Bursa Malaysia, di mana syarikat tersenarai dan pengumumannya boleh dicari.
 
-148
-00:11:05,530 --> 00:11:08,503
+147
+00:11:03,048 --> 00:11:06,021
 Ketiga, pengumuman dan laporan kewangan syarikat sendiri,
 
-149
-00:11:08,503 --> 00:11:12,246
+148
+00:11:06,021 --> 00:11:09,764
 yang membantu anda memahami aktiviti perniagaan dan pembiayaannya.
 
-150
-00:11:12,326 --> 00:11:17,996
+149
+00:11:09,844 --> 00:11:15,514
 Aplikasi dan laman pihak ketiga mungkin memaparkan label Shariah, tetapi ia boleh ketinggalan.
 
-151
-00:11:17,996 --> 00:11:20,166
+150
+00:11:15,514 --> 00:11:17,684
 Senarai rasmi SC ialah rujukan.
 
-152
-00:11:21,946 --> 00:11:25,807
+151
+00:11:19,464 --> 00:11:23,324
 Akhir sekali, tanggungjawab penting bagi setiap pelabur Muslim.
 
-153
-00:11:25,887 --> 00:11:32,232
+152
+00:11:23,404 --> 00:11:29,750
 Status Shariah tidak kekal. Syarikat boleh ditambah atau dikeluarkan daripada senarai apabila ia dikemas kini,
 
-154
-00:11:32,232 --> 00:11:36,224
+153
+00:11:29,750 --> 00:11:33,742
 contohnya selepas perubahan dalam perniagaan atau pembiayaannya.
 
-155
-00:11:36,304 --> 00:11:38,824
+154
+00:11:33,822 --> 00:11:36,341
 Jadi sahkan status rasmi terkini sebelum melabur,
 
-156
-00:11:38,824 --> 00:11:42,775
+155
+00:11:36,341 --> 00:11:40,292
 dan semak semula selepas setiap kemas kini pada bulan Mei dan November.
 
-157
-00:11:42,855 --> 00:11:47,135
+156
+00:11:40,372 --> 00:11:44,652
 Jika saham yang anda pegang diklasifikasikan semula sebagai tidak patuh,
 
-158
-00:11:47,135 --> 00:11:53,258
+157
+00:11:44,652 --> 00:11:50,776
 SAC telah mengeluarkan panduan tentang cara pelabur menanganinya, termasuk layanan terhadap keuntungan.
 
-159
-00:11:53,258 --> 00:11:54,925
+158
+00:11:50,776 --> 00:11:52,443
 Rujuk panduan rasmi SC.
 
-160
-00:11:55,005 --> 00:12:02,352
+159
+00:11:52,523 --> 00:11:59,870
 Dan ingat, modul ini menerangkan rangka kerja saringan SAC untuk pendidikan. Ia bukan fatwa peribadi.
 
-161
-00:12:02,352 --> 00:12:07,234
+160
+00:11:59,870 --> 00:12:04,752
 Untuk soalan individu, rujuk penasihat Shariah yang bertauliah.
 
-162
-00:12:09,014 --> 00:12:13,783
+161
+00:12:06,532 --> 00:12:11,301
 Semakan pengetahuan. Berhenti seketika dan cuba jawab sebelum jawapan dipaparkan.
 
-163
-00:12:13,863 --> 00:12:20,967
+162
+00:12:11,381 --> 00:12:18,484
 Soalan satu. Syarikat mempunyai total income dua ratus juta ringgit dan pendapatan tidak patuh dua belas juta.
 
-164
-00:12:20,967 --> 00:12:23,979
+163
+00:12:18,484 --> 00:12:21,496
 Adakah ia dalam penanda aras lima peratus?
 
-165
-00:12:24,059 --> 00:12:26,996
+164
+00:12:21,576 --> 00:12:24,513
 Dua belas dibahagi dua ratus ialah enam peratus.
 
-166
-00:12:26,996 --> 00:12:31,823
+165
+00:12:24,513 --> 00:12:29,341
 Itu melebihi lima peratus, jadi ia gagal penanda aras aktiviti perniagaan.
 
-167
-00:12:31,903 --> 00:12:37,038
+166
+00:12:29,421 --> 00:12:34,555
 Soalan dua. Adakah sukuk diambil kira dalam nisbah hutang berbanding jumlah aset?
 
-168
-00:12:37,118 --> 00:12:44,246
+167
+00:12:34,635 --> 00:12:41,763
 Tidak. Hanya hutang berasaskan faedah diambil kira. Pembiayaan Islam dan sukuk dikecualikan.
 
-169
-00:12:44,326 --> 00:12:48,372
+168
+00:12:41,843 --> 00:12:45,890
 Soalan tiga. Syarikat lulus semua penanda aras kuantitatif.
 
-170
-00:12:48,372 --> 00:12:52,444
+169
+00:12:45,890 --> 00:12:49,962
 Bolehkah anda sendiri mengisytiharkannya patuh Shariah?
 
-171
-00:12:52,524 --> 00:13:00,812
+170
+00:12:50,042 --> 00:12:58,329
 Tidak. SAC juga membuat penilaian kualitatif. Sentiasa rujuk senarai rasmi SC yang terkini.
 
-172
-00:13:02,992 --> 00:13:04,201
+171
+00:13:00,509 --> 00:13:01,719
 Ringkasnya.
 
-173
-00:13:04,281 --> 00:13:09,295
+172
+00:13:01,799 --> 00:13:06,812
 Saham ialah pemilikan perniagaan, jadi aktiviti asasnya mesti mematuhi Shariah.
 
-174
-00:13:09,375 --> 00:13:15,767
+173
+00:13:06,892 --> 00:13:13,284
 Majlis Penasihat Shariah SC menilai dan menerbitkan senarai rasmi, lazimnya pada bulan Mei dan November.
 
-175
-00:13:15,847 --> 00:13:21,264
+174
+00:13:13,364 --> 00:13:18,782
 Aktiviti perniagaan: pendapatan tidak patuh berbanding total income mesti di bawah lima peratus.
 
-176
-00:13:21,344 --> 00:13:25,696
+175
+00:13:18,862 --> 00:13:23,214
 Tunai konvensional berbanding jumlah aset, dan hutang berfaedah berbanding jumlah aset,
 
-177
-00:13:25,696 --> 00:13:28,647
+176
+00:13:23,214 --> 00:13:26,165
 masing-masing mesti di bawah tiga puluh tiga peratus.
 
-178
-00:13:28,727 --> 00:13:33,922
+177
+00:13:26,245 --> 00:13:31,440
 Penilaian kualitatif menimbang persepsi awam, imej dan sifat aktiviti.
 
-179
-00:13:34,002 --> 00:13:38,754
+178
+00:13:31,520 --> 00:13:36,272
 Pelaburan patuh Shariah bukan sekadar memilih syarikat bereputasi baik.
 
-180
-00:13:38,754 --> 00:13:45,815
+179
+00:13:36,272 --> 00:13:43,333
 Ia memerlukan pemahaman aktiviti perniagaan, saringan kewangan, dan penilaian pihak berkuasa Shariah.
 
-181
-00:13:47,595 --> 00:13:54,092
+180
+00:13:45,113 --> 00:13:51,610
 Ini melengkapkan Modul Satu. Anda kini memahami apa itu saham, mengapa ia penting, bagaimana pulangan diperoleh,
 
-182
-00:13:54,092 --> 00:13:57,408
+181
+00:13:51,610 --> 00:13:54,926
 dan bagaimana status Shariah ditentukan di Malaysia.
 
-183
-00:13:59,588 --> 00:14:04,829
+182
+00:13:57,106 --> 00:14:02,347
 Kandungan ini disediakan semata-mata untuk tujuan pendidikan dan maklumat.
 
-184
-00:14:04,829 --> 00:14:12,920
+183
+00:14:02,347 --> 00:14:10,437
 Ia bukan nasihat pelaburan, cadangan membeli atau menjual mana-mana instrumen kewangan, atau jaminan pulangan.
 
-185
-00:14:13,000 --> 00:14:19,014
+184
+00:14:10,517 --> 00:14:16,532
 Pelabur hendaklah membuat kajian sendiri dan memahami risiko sebelum membuat keputusan pelaburan.
 
-186
-00:14:19,094 --> 00:14:23,965
+185
+00:14:16,612 --> 00:14:21,482
 Modul ini memberi maklumat pendidikan tentang rangka kerja saringan SAC Malaysia,
 
-187
-00:14:23,965 --> 00:14:27,271
+186
+00:14:21,482 --> 00:14:24,788
 dan bukan pengganti hukum Shariah secara individu.
 
-188
-00:14:27,351 --> 00:14:33,140
+187
+00:14:24,868 --> 00:14:30,658
 Capital Market Institute. Understanding Markets. Building Knowledge.

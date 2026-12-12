@@ -1,7 +1,7 @@
 # CMI Equity Series · Modul 1 — Introduction to Stock Market & Equity
 ## Nota Produksi, Semakan Fakta & Kawalan Kualiti
 
-**Pengajar:** Remisier Danial · CMT MSTA CFTE  **Dihasilkan:** Disember 2026
+**Dihasilkan:** Disember 2026
 **Format:** narasi suara **English** (TTS neural `en-US-ChristopherNeural`), **sari kata Bahasa Melayu** dibakar ke dalam video, 1920×1080 · 30 fps · H.264/AAC.
 **Gaya visual:** dipadankan dengan video rujukan **EQ06** (Modul 2 · Asas Membaca Carta): latar navy dengan grid halus, lencana kuning `M1`, pengepala dua baris kiri (modul / *Capital Market Institute · Equity Series*), kanan (`VIDEO 0X — TAJUK` / `SCENE n · LABEL`), kicker JetBrains Mono berjarak, tajuk Inter, panel bersempadan, kotak sari kata bawah, bar kemajuan kuning, penutup penafian + jenama *Capital Market Institute · Understanding Markets. Building Knowledge.*
 
@@ -31,23 +31,23 @@ Semua ≤ 20 min (termasuk intro logo CMI 2.7 s). V2 lebih ~8 s daripada 12 min;
 | # | Masa | Seksyen | Visual / motion graphics | Teks & istilah utama di skrin |
 |---|---|---|---|---|
 | 1 | 00:00–00:24 | Hook | 3 kad jenama (Apple, McDonald's, MR D.I.Y.) dengan kod bursa | Pelanggan → pemegang saham |
-| 2 | 00:24–00:58 | Pengenalan | Tajuk, objektif bertanda, garis meningkat, kad pengajar | Remisier Danial · CMT MSTA CFTE |
-| 3 | 00:58–01:51 | A | "Satu hari biasa": 6 kad bermasa (AAPL, 1155, 5347, 6012, 5296) | Syarikat tersenarai dalam hidup harian |
-| 4 | 01:51–02:22 | A | Dua panel: pelanggan vs pemegang saham | Pemilikan · untung & risiko |
-| 5 | 02:22–03:02 | B | Pernyataan besar "Saham = satu unit pemilikan" | Stock / Share |
-| 6 | 03:02–03:38 | B | Senarai istilah + panel formula | Shareholder · Equity · Issued shares |
-| 7 | 03:38–04:08 | B | Panel kiraan | 10,000 ÷ 1,000,000 = 1% · 20% |
-| 8 | 04:08–04:59 | C | Carta donut animasi 90/10, nilai tengah bertukar | RM100,000 · RM10,000 = 10% |
-| 9 | 04:59–05:42 | C | Panel kiraan skala | 1,000 ÷ 1 bilion = 0.0001% · hak dividen & undi AGM |
-| 10 | 05:42–06:30 | D | Jadual Sdn Bhd vs Berhad tersenarai | Bukan semua "Berhad" tersenarai |
-| 11 | 06:30–07:41 | D | Jadual jenama → syarikat → status | McDonald's Malaysia (Gerbang Alaf, Sdn Bhd) · PETRONAS induk vs PETRONAS Dagangan |
-| 12 | 07:41–08:32 | E | Senarai + panel tiga pasaran | Main · ACE · LEAP · SC |
-| 13 | 08:32–09:10 | E | 4 kad sebab penyenaraian | Modal · bukan pinjaman · tanggungjawab |
-| 14 | 09:10–10:00 | E | Carta aliran berlingkar primer → sekunder | IPO · wang → syarikat vs → penjual |
-| 15 | 10:00–10:43 | E | 5 langkah bernombor | PO · akaun CDS · board lot 100 |
-| 16 | 10:43–11:33 | F | Panel kiraan | RM2.50 × 400 juta = RM1 bilion · RM1.2 bilion |
-| 17 | 11:33–12:10 | F | Carta bar: A vs B | Harga tinggi ≠ syarikat besar |
-| 18–20 | 12:10–13:31 | Penutup | Rumusan · peta siri · penafian + jenama | "Saham ialah pemilikan dalam perniagaan" |
+| 2 | 00:24–00:56 | Pengenalan | Tajuk, objektif bertanda, garis meningkat | — |
+| 3 | 00:56–01:49 | A | "Satu hari biasa": 6 kad bermasa (AAPL, 1155, 5347, 6012, 5296) | Syarikat tersenarai dalam hidup harian |
+| 4 | 01:49–02:20 | A | Dua panel: pelanggan vs pemegang saham | Pemilikan · untung & risiko |
+| 5 | 02:20–03:00 | B | Pernyataan besar "Saham = satu unit pemilikan" | Stock / Share |
+| 6 | 03:00–03:36 | B | Senarai istilah + panel formula | Shareholder · Equity · Issued shares |
+| 7 | 03:36–04:06 | B | Panel kiraan | 10,000 ÷ 1,000,000 = 1% · 20% |
+| 8 | 04:06–04:57 | C | Carta donut animasi 90/10, nilai tengah bertukar | RM100,000 · RM10,000 = 10% |
+| 9 | 04:57–05:40 | C | Panel kiraan skala | 1,000 ÷ 1 bilion = 0.0001% · hak dividen & undi AGM |
+| 10 | 05:40–06:28 | D | Jadual Sdn Bhd vs Berhad tersenarai | Bukan semua "Berhad" tersenarai |
+| 11 | 06:28–07:39 | D | Jadual jenama → syarikat → status | McDonald's Malaysia (Gerbang Alaf, Sdn Bhd) · PETRONAS induk vs PETRONAS Dagangan |
+| 12 | 07:39–08:31 | E | Senarai + panel tiga pasaran | Main · ACE · LEAP · SC |
+| 13 | 08:31–09:08 | E | 4 kad sebab penyenaraian | Modal · bukan pinjaman · tanggungjawab |
+| 14 | 09:08–09:58 | E | Carta aliran berlingkar primer → sekunder | IPO · wang → syarikat vs → penjual |
+| 15 | 09:58–10:41 | E | 5 langkah bernombor | PO · akaun CDS · board lot 100 |
+| 16 | 10:41–11:31 | F | Panel kiraan | RM2.50 × 400 juta = RM1 bilion · RM1.2 bilion |
+| 17 | 11:31–12:09 | F | Carta bar: A vs B | Harga tinggi ≠ syarikat besar |
+| 18–20 | 12:09–13:29 | Penutup | Rumusan · peta siri · penafian + jenama | "Saham ialah pemilikan dalam perniagaan" |
 
 **Pengiraan:** 1% · 20% · 10% · 0.0001% · RM1,000,000,000 · RM1.2 bilion · RM500 juta vs RM2,000 juta.
 
@@ -79,25 +79,25 @@ Semua ≤ 20 min (termasuk intro logo CMI 2.7 s). V2 lebih ~8 s daripada 12 min;
 | # | Masa | Seksyen | Visual | Teks / istilah |
 |---|---|---|---|---|
 | 1 | 00:00–00:19 | Hook | Carta harga dua pelabur fiksyen (Aina untung, Ben rugi) | — |
-| 2 | 00:19–00:48 | Pengenalan | Tajuk & objektif | — |
-| 3 | 00:48–01:12 | A | 2 kad sumber pulangan | Capital gain · dividend income |
-| 4 | 01:12–01:41 | B | Carta harga RM1.00 → RM1.50 | — |
-| 5 | 01:41–02:21 | B | Kiraan | RM500 · 50% (sebelum kos) |
-| 6 | 02:21–03:00 | B | Kiraan rugi | −RM200 · −20% · pulih perlu +25% |
-| 7 | 03:00–03:42 | B | Unrealised vs realised | Untung kertas ≠ wang di tangan |
-| 8 | 03:42–04:21 | C | Aliran dividen | Lembaga pengarah · interim/akhir |
-| 9 | 04:21–04:54 | C | Kiraan DPS | RM0.10 × 1,000 = RM100 |
-| 10 | 04:54–05:38 | C | Kiraan yield | 5% · 10% · yield tinggi perlu diteliti |
-| 11 | 05:38–06:28 | C | Garis masa ex-date dengan zon layak/tidak layak | Dividen tidak dijamin |
-| 12 | 06:28–07:25 | D | Bar bertindan total return | RM300 (15%) → bersih RM260 (13%) selepas kos ilustrasi RM40 |
-| 13 | 07:25–08:37 | E | 9 kad faktor harga | Supply/demand … pengumuman korporat |
-| 14 | 08:37–09:25 | E | Kiraan untung vs jangkaan | +10% vs jangkaan +25% → mungkin jatuh · "priced in" |
-| 15 | 09:25–10:20 | F | Jadual investor vs trader | — |
-| 16 | 10:20–11:14 | F | FA vs TA | Kedua-duanya boleh guna kedua-dua alat |
-| 17 | 11:14–12:28 | G | **Ilustrasi platform generik** (watchlist, carta, panel harga, sorotan) | Phillip Capital Sdn Bhd · POEMS MY — konteks, bukan iklan |
-| 18 | 12:28–13:07 | G | 5 langkah memerhati saham | Memerhati ≠ melabur |
-| 19 | 13:07–14:03 | Semakan | 3 soalan + jawapan | — |
-| 20–22 | 14:03–15:25 | Penutup | Rumusan · siri · penafian | "Tiada pulangan yang dijamin" |
+| 2 | 00:19–00:46 | Pengenalan | Tajuk & objektif | — |
+| 3 | 00:46–01:10 | A | 2 kad sumber pulangan | Capital gain · dividend income |
+| 4 | 01:10–01:39 | B | Carta harga RM1.00 → RM1.50 | — |
+| 5 | 01:39–02:19 | B | Kiraan | RM500 · 50% (sebelum kos) |
+| 6 | 02:19–02:58 | B | Kiraan rugi | −RM200 · −20% · pulih perlu +25% |
+| 7 | 02:58–03:40 | B | Unrealised vs realised | Untung kertas ≠ wang di tangan |
+| 8 | 03:40–04:19 | C | Aliran dividen | Lembaga pengarah · interim/akhir |
+| 9 | 04:19–04:52 | C | Kiraan DPS | RM0.10 × 1,000 = RM100 |
+| 10 | 04:52–05:35 | C | Kiraan yield | 5% · 10% · yield tinggi perlu diteliti |
+| 11 | 05:35–06:26 | C | Garis masa ex-date dengan zon layak/tidak layak | Dividen tidak dijamin |
+| 12 | 06:26–07:23 | D | Bar bertindan total return | RM300 (15%) → bersih RM260 (13%) selepas kos ilustrasi RM40 |
+| 13 | 07:23–08:35 | E | 9 kad faktor harga | Supply/demand … pengumuman korporat |
+| 14 | 08:35–09:22 | E | Kiraan untung vs jangkaan | +10% vs jangkaan +25% → mungkin jatuh · "priced in" |
+| 15 | 09:22–10:18 | F | Jadual investor vs trader | — |
+| 16 | 10:18–11:11 | F | FA vs TA | Kedua-duanya boleh guna kedua-dua alat |
+| 17 | 11:11–12:26 | G | **Ilustrasi platform generik** (watchlist, carta, panel harga, sorotan) | Phillip Capital Sdn Bhd · POEMS MY — konteks, bukan iklan |
+| 18 | 12:26–13:05 | G | 5 langkah memerhati saham | Memerhati ≠ melabur |
+| 19 | 13:05–14:01 | Semakan | 3 soalan + jawapan | — |
+| 20–22 | 14:01–15:22 | Penutup | Rumusan · siri · penafian | "Tiada pulangan yang dijamin" |
 
 ## VIDEO 04 — Shariah Ruling & Screening Criteria (14:39)
 **Objektif:** prinsip pelaburan patuh Shariah; peranan SC & SAC; metodologi tiga komponen; penanda aras 5%, nisbah 33%, penilaian kualitatif; contoh fiksyen; menyemak senarai rasmi; tanggungjawab pelabur.
@@ -105,24 +105,24 @@ Semua ≤ 20 min (termasuk intro logo CMI 2.7 s). V2 lebih ~8 s daripada 12 min;
 | # | Masa | Seksyen | Visual | Teks / istilah |
 |---|---|---|---|---|
 | 1 | 00:00–00:25 | Hook | Syarikat P vs Q (ilustrasi) | Reputasi ≠ status |
-| 2 | 00:25–00:57 | Pengenalan | Tajuk & objektif | — |
-| 3 | 00:57–01:43 | A | Riba · maisir · gharar · haram + panel prinsip | Saham = pemilikan aktiviti |
-| 4 | 01:43–02:13 | A | Pernyataan "Tersenarai ≠ patuh Shariah" | — |
-| 5 | 02:13–03:02 | B | SC · SAC + panel kemas kini Mei & Nov | Senarai Sekuriti Patuh Shariah |
-| 6 | 03:02–03:41 | C | Aliran 3 komponen | <5% · <33% · kualitatif |
-| 7 | 03:41–04:33 | D | 12 kad aktiviti tidak patuh | Termasuk bekas kategori 20% |
-| 8 | 04:33–05:39 | D | Jadual garis masa semakan SAC (281/288/296) | Tunggal 5% · TK berakhir ≥ 31 Dis 2025 · total income |
-| 9 | 05:39–06:07 | D | Formula | Tidak patuh ÷ Group Total Income < 5% |
-| 10 | 06:07–06:46 | E | Dua panel nisbah | Islam/sukuk dikecualikan |
-| 11 | 06:46–07:20 | E | Senarai tujuan | Penglibatan riba |
-| 12 | 07:20–08:05 | F | Senarai kualitatif | Persepsi awam · imej · maslahah · umum balwa |
-| 13 | 08:05–09:06 | G | Kiraan aktiviti — *Syarikat Contoh Berhad (FIKSYEN)* | 18 ÷ 500 = 3.6% |
-| 14 | 09:06–09:44 | G | Bar nisbah vs ambang | 3.6% <5% · 15% <33% · 25% <33% |
-| 15 | 09:44–10:35 | G | Senario "what if" + kesimpulan | 6.2% > 5% · **tiada status diisytiharkan** |
-| 16 | 10:35–11:21 | H | 5 langkah sumber rasmi | Senarai SC · Bursa · laporan syarikat |
-| 17 | 11:21–12:08 | I | Senarai tanggungjawab | Bukan fatwa peribadi |
-| 18 | 12:08–13:02 | Semakan | 3 soalan + jawapan | — |
-| 19–21 | 13:02–14:37 | Penutup | Rumusan · Modul 1 selesai · penafian Shariah | — |
+| 2 | 00:25–00:54 | Pengenalan | Tajuk & objektif | — |
+| 3 | 00:54–01:40 | A | Riba · maisir · gharar · haram + panel prinsip | Saham = pemilikan aktiviti |
+| 4 | 01:40–02:11 | A | Pernyataan "Tersenarai ≠ patuh Shariah" | — |
+| 5 | 02:11–03:00 | B | SC · SAC + panel kemas kini Mei & Nov | Senarai Sekuriti Patuh Shariah |
+| 6 | 03:00–03:38 | C | Aliran 3 komponen | <5% · <33% · kualitatif |
+| 7 | 03:38–04:31 | D | 12 kad aktiviti tidak patuh | Termasuk bekas kategori 20% |
+| 8 | 04:31–05:37 | D | Jadual garis masa semakan SAC (281/288/296) | Tunggal 5% · TK berakhir ≥ 31 Dis 2025 · total income |
+| 9 | 05:37–06:05 | D | Formula | Tidak patuh ÷ Group Total Income < 5% |
+| 10 | 06:05–06:44 | E | Dua panel nisbah | Islam/sukuk dikecualikan |
+| 11 | 06:44–07:17 | E | Senarai tujuan | Penglibatan riba |
+| 12 | 07:17–08:03 | F | Senarai kualitatif | Persepsi awam · imej · maslahah · umum balwa |
+| 13 | 08:03–09:04 | G | Kiraan aktiviti — *Syarikat Contoh Berhad (FIKSYEN)* | 18 ÷ 500 = 3.6% |
+| 14 | 09:04–09:42 | G | Bar nisbah vs ambang | 3.6% <5% · 15% <33% · 25% <33% |
+| 15 | 09:42–10:33 | G | Senario "what if" + kesimpulan | 6.2% > 5% · **tiada status diisytiharkan** |
+| 16 | 10:33–11:19 | H | 5 langkah sumber rasmi | Senarai SC · Bursa · laporan syarikat |
+| 17 | 11:19–12:06 | I | Senarai tanggungjawab | Bukan fatwa peribadi |
+| 18 | 12:06–13:00 | Semakan | 3 soalan + jawapan | — |
+| 19–21 | 13:00–14:34 | Penutup | Rumusan · Modul 1 selesai · penafian Shariah | — |
 
 ---
 

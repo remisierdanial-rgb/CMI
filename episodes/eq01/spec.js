@@ -25,7 +25,7 @@
       E.title({
         kicker: 'VIDEO 01 · MODUL 1 · PENGENALAN PASARAN SAHAM & EKUITI', title: 'Stocks in Everyday Life', sub: 'Saham · Shareholder · Equity · Bursa Malaysia · Market Capitalisation',
         cues: [
-          q('Welcome to Capital Market Institute. I am Remisier Danial, and this is Video One of Module One: Stocks in Everyday Life.', 'Selamat datang ke Capital Market Institute. Saya Remisier Danial, dan ini Video Satu, Modul Satu: Stocks in Everyday Life.'),
+          q('Welcome to Capital Market Institute. This is Video One of Module One: Stocks in Everyday Life.', 'Selamat datang ke Capital Market Institute. Ini Video Satu, Modul Satu: Stocks in Everyday Life.'),
           q('First, we will define what a stock or share really is, and what it means to be a shareholder.', 'Pertama, kita akan takrifkan apa sebenarnya saham, dan apa maksud menjadi seorang shareholder, iaitu pemegang saham.'),
           q('Second, we will use a simple business example to understand equity and ownership percentages.', 'Kedua, kita gunakan contoh perniagaan mudah untuk memahami equity, iaitu ekuiti, dan peratus pemilikan.'),
           q('Third, we will look at public and private companies, Bursa Malaysia, and the primary and secondary markets.', 'Ketiga, kita lihat syarikat awam dan persendirian, Bursa Malaysia, serta pasaran primer dan sekunder.'),

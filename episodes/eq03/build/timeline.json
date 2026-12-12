@@ -26,737 +26,737 @@
    "cues": [
     {
      "start": 19.807,
-     "end": 25.774,
-     "text": "Selamat datang ke Video Tiga, Modul Satu: How Profits Are Made. Saya Remisier Danial."
+     "end": 23.304,
+     "text": "Selamat datang ke Video Tiga, Modul Satu: How Profits Are Made."
     },
     {
-     "start": 26.154,
-     "end": 32.827,
+     "start": 23.684,
+     "end": 30.356,
      "text": "Kita akan belajar dua sumber utama pulangan saham: capital gain dan pendapatan dividen, dengan pengiraan lengkap."
     },
     {
-     "start": 33.207,
-     "end": 39.57,
+     "start": 30.736,
+     "end": 37.099,
      "text": "Kemudian kita gabungkan menjadi jumlah pulangan, termasuk kos transaksi, dan lihat apa yang menggerakkan harga saham."
     },
     {
-     "start": 39.95,
-     "end": 46.254,
+     "start": 37.479,
+     "end": 43.783,
      "text": "Akhir sekali, kita bandingkan pelabur dan pedagang, dan lihat bagaimana platform dagangan digunakan untuk memerhati saham tersenarai."
     }
    ],
-   "end": 48.184
+   "end": 45.713
   },
   {
-   "start": 48.184,
+   "start": 45.713,
    "cues": [
     {
-     "start": 48.934,
-     "end": 52.489,
+     "start": 46.463,
+     "end": 50.018,
      "text": "Ada dua cara utama pemegang saham berpotensi memperoleh pulangan."
     },
     {
-     "start": 52.869,
-     "end": 57.442,
+     "start": 50.398,
+     "end": 54.972,
      "text": "Pertama ialah capital gain, iaitu keuntungan modal: untung daripada menjual saham pada harga lebih tinggi daripada harga belian."
     },
     {
-     "start": 57.822,
-     "end": 62.595,
+     "start": 55.352,
+     "end": 60.124,
      "text": "Kedua ialah pendapatan dividen: sebahagian keuntungan syarikat yang dibayar kepada pemegang saham."
     },
     {
-     "start": 62.975,
-     "end": 70.75,
+     "start": 60.504,
+     "end": 68.279,
      "text": "Sesuatu saham boleh memberi satu, kedua-dua, atau tiada langsung. Dan sama penting, harga boleh jatuh dan menyebabkan kerugian modal."
     }
    ],
-   "end": 72.08
+   "end": 69.609
   },
   {
-   "start": 72.08,
+   "start": 69.609,
    "cues": [
     {
-     "start": 72.83,
-     "end": 74.384,
+     "start": 70.359,
+     "end": 71.913,
      "text": "Kita mulakan dengan capital gain."
     },
     {
-     "start": 74.764,
-     "end": 78.591,
+     "start": 72.293,
+     "end": 76.121,
      "text": "Andaikan anda membeli seribu unit saham sebuah syarikat pada harga satu ringgit sesaham."
     },
     {
-     "start": 78.971,
-     "end": 83.989,
+     "start": 76.501,
+     "end": 81.519,
      "text": "Dalam beberapa bulan berikutnya, syarikat berprestasi baik, dan permintaan untuk sahamnya meningkat."
     },
     {
-     "start": 84.369,
-     "end": 88.512,
+     "start": 81.899,
+     "end": 86.042,
      "text": "Harga saham naik ke satu ringgit lima puluh sen, dan anda memutuskan untuk menjual."
     },
     {
-     "start": 88.892,
-     "end": 95.186,
+     "start": 86.422,
+     "end": 92.715,
      "text": "Perbezaan antara harga jual dan harga beli, didarab dengan bilangan saham, ialah capital gain anda."
     },
     {
-     "start": 95.566,
-     "end": 99.933,
+     "start": 93.095,
+     "end": 97.462,
      "text": "Jika harga jual lebih rendah daripada harga beli, hasilnya ialah capital loss, iaitu kerugian modal."
     }
    ],
-   "end": 101.263
+   "end": 98.792
   },
   {
-   "start": 101.263,
+   "start": 98.792,
    "cues": [
     {
-     "start": 102.013,
-     "end": 103.879,
+     "start": 99.542,
+     "end": 101.408,
      "text": "Mari kita kira langkah demi langkah."
     },
     {
-     "start": 104.259,
-     "end": 108.566,
+     "start": 101.788,
+     "end": 106.096,
      "text": "Kos anda ialah seribu unit darab satu ringgit, iaitu seribu ringgit."
     },
     {
-     "start": 108.946,
-     "end": 114.754,
+     "start": 106.476,
+     "end": 112.284,
      "text": "Hasil jualan anda ialah seribu unit darab satu ringgit lima puluh, iaitu seribu lima ratus ringgit."
     },
     {
-     "start": 115.134,
-     "end": 120.152,
+     "start": 112.664,
+     "end": 117.681,
      "text": "Capital gain anda ialah seribu lima ratus tolak seribu, iaitu lima ratus ringgit."
     },
     {
-     "start": 120.532,
-     "end": 128.414,
+     "start": 118.061,
+     "end": 125.943,
      "text": "Untuk menyatakannya sebagai peratus pulangan, bahagikan untung dengan jumlah pelaburan: lima ratus dibahagi seribu, iaitu lima puluh peratus."
     },
     {
-     "start": 128.794,
-     "end": 140.056,
+     "start": 126.323,
+     "end": 137.585,
      "text": "Peratus pulangan membolehkan perbandingan yang adil, sama ada anda melabur seribu atau seratus ribu ringgit. Kos transaksi belum dimasukkan. Kita tambah kemudian."
     }
    ],
-   "end": 141.386
+   "end": 138.915
   },
   {
-   "start": 141.386,
+   "start": 138.915,
    "cues": [
     {
-     "start": 142.136,
-     "end": 149.24,
+     "start": 139.665,
+     "end": 146.769,
      "text": "Sekarang sisi sebaliknya. Andaikan anda membeli seribu unit yang sama pada satu ringgit, tetapi harga jatuh ke lapan puluh sen."
     },
     {
-     "start": 149.62,
-     "end": 152.597,
+     "start": 147.149,
+     "end": 150.127,
      "text": "Jika anda menjual pada lapan puluh sen, anda menerima lapan ratus ringgit."
     },
     {
-     "start": 152.977,
-     "end": 156.251,
+     "start": 150.507,
+     "end": 153.78,
      "text": "Lapan ratus tolak seribu ialah kerugian dua ratus ringgit."
     },
     {
-     "start": 156.631,
-     "end": 162.06,
+     "start": 154.16,
+     "end": 159.59,
      "text": "Dalam peratus, itu negatif dua ratus dibahagi seribu, atau kerugian dua puluh peratus."
     },
     {
-     "start": 162.44,
-     "end": 169.574,
+     "start": 159.97,
+     "end": 167.104,
      "text": "Perhatikan sesuatu yang penting: untuk kembali dari lapan puluh sen ke satu ringgit, harga perlu naik dua puluh lima peratus, bukan dua puluh."
     },
     {
-     "start": 169.954,
-     "end": 179.109,
+     "start": 167.484,
+     "end": 176.638,
      "text": "Dalam kes serius, seperti perniagaan gagal, harga saham boleh jatuh lebih jauh. Sebab itu risiko mesti difahami sebelum melabur."
     }
    ],
-   "end": 180.439
+   "end": 177.968
   },
   {
-   "start": 180.439,
+   "start": 177.968,
    "cues": [
     {
-     "start": 181.189,
-     "end": 185.992,
+     "start": 178.718,
+     "end": 183.522,
      "text": "Satu lagi perbezaan penting: untung dan rugi realised berbanding unrealised."
     },
     {
-     "start": 186.372,
-     "end": 195.38,
+     "start": 183.902,
+     "end": 192.909,
      "text": "Unrealised profit or loss ialah untung atau rugi atas saham yang masih dipegang, berdasarkan harga pasaran semasa. Ia untung atau rugi di atas kertas."
     },
     {
-     "start": 195.76,
-     "end": 203.953,
+     "start": 193.289,
+     "end": 201.482,
      "text": "Jika anda beli pada satu ringgit dan harga kini satu ringgit lima puluh, anda ada unrealised gain lima ratus ringgit. Tetapi ia boleh berubah esok."
     },
     {
-     "start": 204.333,
-     "end": 210.176,
+     "start": 201.862,
+     "end": 207.705,
      "text": "Realised profit or loss hanya berlaku apabila anda benar-benar menjual. Hasilnya kemudian dikunci."
     },
     {
-     "start": 210.556,
-     "end": 220.951,
+     "start": 208.085,
+     "end": 218.48,
      "text": "Ramai pemula menganggap untung kertas sebagai wang yang sudah diperoleh. Selagi belum dijual, pasaran boleh mengambilnya kembali, dan rugi kertas tetap penurunan nilai sebenar pegangan anda."
     }
    ],
-   "end": 222.281
+   "end": 219.81
   },
   {
-   "start": 222.281,
+   "start": 219.81,
    "cues": [
     {
-     "start": 223.031,
-     "end": 226.0,
+     "start": 220.56,
+     "end": 223.529,
      "text": "Sekarang, sumber pulangan kedua: dividen."
     },
     {
-     "start": 226.38,
-     "end": 230.905,
+     "start": 223.909,
+     "end": 228.434,
      "text": "Dividen ialah bayaran oleh syarikat kepada pemegang sahamnya, biasanya daripada keuntungan."
     },
     {
-     "start": 231.285,
-     "end": 238.273,
+     "start": 228.814,
+     "end": 235.803,
      "text": "Selepas memperoleh keuntungan, lembaga pengarah memutuskan berapa banyak disimpan untuk perniagaan, dan berapa banyak, jika ada, untuk diagihkan."
     },
     {
-     "start": 238.653,
-     "end": 243.311,
+     "start": 236.183,
+     "end": 240.841,
      "text": "Jika lembaga pengarah mengisytiharkan dividen, ia diumumkan kepada pasaran, bersama tarikh-tarikh penting."
     },
     {
-     "start": 243.691,
-     "end": 249.78,
+     "start": 241.221,
+     "end": 247.309,
      "text": "Dividen kemudian dibayar kepada pemegang saham yang layak pada tarikh kelayakan, biasanya terus ke akaun bank mereka."
     },
     {
-     "start": 250.16,
-     "end": 260.142,
+     "start": 247.689,
+     "end": 257.671,
      "text": "Sesetengah syarikat membayar dividen setahun sekali. Ada yang membayar dividen interim dan akhir beberapa kali setahun. Ada yang tidak membayar langsung, memilih untuk melabur semula."
     }
    ],
-   "end": 261.472
+   "end": 259.001
   },
   {
-   "start": 261.472,
+   "start": 259.001,
    "cues": [
     {
-     "start": 262.222,
-     "end": 267.737,
+     "start": 259.751,
+     "end": 265.267,
      "text": "Dividen biasanya diumumkan sebagai jumlah sesaham, dipanggil dividend per share, atau DPS."
     },
     {
-     "start": 268.117,
-     "end": 273.678,
+     "start": 265.647,
+     "end": 271.208,
      "text": "Untuk mengira jumlah yang diterima, darabkan DPS dengan bilangan saham yang layak."
     },
     {
-     "start": 274.058,
-     "end": 279.688,
+     "start": 271.588,
+     "end": 277.217,
      "text": "Jika anda memegang seribu unit, dan syarikat mengisytiharkan sepuluh sen sesaham, anda menerima seratus ringgit."
     },
     {
-     "start": 280.068,
-     "end": 286.442,
+     "start": 277.597,
+     "end": 283.971,
      "text": "Jika anda memegang sepuluh ribu unit, anda menerima seribu ringgit. Dividen meningkat mengikut pegangan."
     },
     {
-     "start": 286.822,
-     "end": 293.09,
+     "start": 284.351,
+     "end": 290.619,
      "text": "Layanan cukai dividen boleh berubah mengikut dasar negara, jadi sentiasa rujuk peraturan terkini pihak berkuasa cukai."
     }
    ],
-   "end": 294.42
+   "end": 291.949
   },
   {
-   "start": 294.42,
+   "start": 291.949,
    "cues": [
     {
-     "start": 295.17,
-     "end": 300.781,
+     "start": 292.699,
+     "end": 298.31,
      "text": "Dividend yield menunjukkan berapa banyak dividen diterima berbanding harga saham, dalam bentuk peratus."
     },
     {
-     "start": 301.161,
-     "end": 306.109,
+     "start": 298.69,
+     "end": 303.638,
      "text": "Formulanya: dividend per share dibahagi harga saham, darab seratus."
     },
     {
-     "start": 306.489,
-     "end": 314.662,
+     "start": 304.018,
+     "end": 312.191,
      "text": "Jika saham berharga dua ringgit dan membayar dividen sepuluh sen setahun, yield ialah sepuluh sen dibahagi dua ringgit, iaitu lima peratus."
     },
     {
-     "start": 315.042,
-     "end": 319.823,
+     "start": 312.571,
+     "end": 317.353,
      "text": "Jika saham yang sama berharga satu ringgit, yield bagi dividen yang sama menjadi sepuluh peratus."
     },
     {
-     "start": 320.203,
-     "end": 329.168,
+     "start": 317.733,
+     "end": 326.697,
      "text": "Sebab itu yield yang sangat tinggi perlu diteliti. Kadangkala ia tinggi hanya kerana harga saham telah jatuh, mungkin kerana pasaran menjangka masalah."
     },
     {
-     "start": 329.548,
-     "end": 336.433,
+     "start": 327.077,
+     "end": 333.962,
      "text": "Dan yield biasanya dikira daripada dividen lepas. Syarikat boleh mengurangkan atau menghentikan dividen pada masa hadapan."
     }
    ],
-   "end": 337.763
+   "end": 335.292
   },
   {
-   "start": 337.763,
+   "start": 335.292,
    "cues": [
     {
-     "start": 338.513,
-     "end": 340.57,
+     "start": 336.042,
+     "end": 338.1,
      "text": "Dua perkara penting tentang dividen."
     },
     {
-     "start": 340.95,
-     "end": 351.812,
+     "start": 338.48,
+     "end": 349.341,
      "text": "Pertama, dividen tidak dijamin. Lembaga pengarah boleh menaikkan, mengurangkan, menggantung atau menghentikan dividen, bergantung kepada keuntungan, keperluan tunai dan keadaan perniagaan."
     },
     {
-     "start": 352.192,
-     "end": 360.654,
+     "start": 349.721,
+     "end": 358.183,
      "text": "Kedua, untuk menerima dividen yang diisytiharkan, anda mesti memiliki saham tepat pada masanya. Di sinilah tarikh ex-dividen, atau ex-date, penting."
     },
     {
-     "start": 361.034,
-     "end": 367.314,
+     "start": 358.563,
+     "end": 364.843,
      "text": "Apabila dividen diumumkan, syarikat menetapkan tarikh kelayakan, dan peraturan bursa menentukan ex-date."
     },
     {
-     "start": 367.694,
-     "end": 372.256,
+     "start": 365.223,
+     "end": 369.785,
      "text": "Secara mudah, jika anda membeli sebelum ex-date, anda layak menerima dividen."
     },
     {
-     "start": 372.636,
-     "end": 383.225,
+     "start": 370.165,
+     "end": 380.754,
      "text": "Jika anda membeli pada atau selepas ex-date, dividen menjadi hak penjual. Sebab itu harga saham sering menyesuaikan ke bawah sekitar ex-date, lebih kurang mencerminkan dividen."
     },
     {
-     "start": 383.605,
-     "end": 386.969,
+     "start": 381.134,
+     "end": 384.499,
      "text": "Dividen kemudian dibayar pada tarikh pembayaran kepada mereka yang layak."
     }
    ],
-   "end": 388.299
+   "end": 385.829
   },
   {
-   "start": 388.299,
+   "start": 385.829,
    "cues": [
     {
-     "start": 389.049,
-     "end": 391.934,
+     "start": 386.579,
+     "end": 389.463,
      "text": "Sekarang mari kita gabungkan kedua-dua sumber menjadi total return, iaitu jumlah pulangan."
     },
     {
-     "start": 392.314,
-     "end": 402.82,
+     "start": 389.843,
+     "end": 400.349,
      "text": "Anda membeli seribu unit pada dua ringgit, kos dua ribu ringgit. Setahun kemudian, anda menjual pada dua ringgit dua puluh sen. Capital gain anda dua ratus ringgit."
     },
     {
-     "start": 403.2,
-     "end": 408.331,
+     "start": 400.729,
+     "end": 405.86,
      "text": "Dalam tahun itu, anda juga menerima dividen sepuluh sen sesaham, iaitu seratus ringgit."
     },
     {
-     "start": 408.711,
-     "end": 413.704,
+     "start": 406.24,
+     "end": 411.234,
      "text": "Jumlah pulangan kasar anda ialah tiga ratus ringgit, atau lima belas peratus daripada dua ribu yang dilaburkan."
     },
     {
-     "start": 414.084,
-     "end": 427.93,
+     "start": 411.614,
+     "end": 425.459,
      "text": "Tetapi setiap dagangan ada kos. Di Malaysia, ia lazimnya termasuk brokerage, yuran penjelasan, duti setem, dan cukai ke atas brokerage. Kadar berbeza dan boleh berubah, jadi semak jadual yuran terkini broker anda."
     },
     {
-     "start": 428.31,
-     "end": 434.663,
+     "start": 425.839,
+     "end": 432.192,
      "text": "Andaikan jumlah kos membeli dan menjual ialah empat puluh ringgit. Angka ini hanyalah ilustrasi."
     },
     {
-     "start": 435.043,
-     "end": 443.659,
+     "start": 432.572,
+     "end": 441.189,
      "text": "Pulangan bersih anda menjadi dua ratus enam puluh ringgit, atau tiga belas peratus. Kos penting, terutama untuk jumlah kecil dan dagangan yang kerap."
     }
    ],
-   "end": 444.989
+   "end": 442.519
   },
   {
-   "start": 444.989,
+   "start": 442.519,
    "cues": [
     {
-     "start": 445.739,
-     "end": 451.418,
+     "start": 443.269,
+     "end": 448.947,
      "text": "Jadi apa yang menggerakkan harga saham? Pada tahap paling asas, ia ialah penawaran dan permintaan."
     },
     {
-     "start": 451.798,
-     "end": 459.679,
+     "start": 449.327,
+     "end": 457.208,
      "text": "Apabila lebih ramai mahu membeli daripada menjual pada harga semasa, harga cenderung naik. Apabila lebih ramai mahu menjual, harga cenderung turun."
     },
     {
-     "start": 460.059,
-     "end": 466.954,
+     "start": 457.588,
+     "end": 464.483,
      "text": "Tetapi apa yang mengubah penawaran dan permintaan? Pertama, pendapatan syarikat, serta hasil dan keuntungan di sebaliknya."
     },
     {
-     "start": 467.334,
-     "end": 473.575,
+     "start": 464.863,
+     "end": 471.104,
      "text": "Lebih penting lagi ialah jangkaan pendapatan masa hadapan. Pasaran melihat ke hadapan, bukan hanya ke belakang."
     },
     {
-     "start": 473.955,
-     "end": 483.153,
+     "start": 471.484,
+     "end": 480.683,
      "text": "Kadar faedah juga penting. Apabila kadar naik, kos pinjaman meningkat dan simpanan yang lebih selamat menjadi lebih menarik, yang boleh menekan harga saham."
     },
     {
-     "start": 483.533,
-     "end": 489.68,
+     "start": 481.063,
+     "end": 487.209,
      "text": "Keadaan ekonomi, seperti pertumbuhan, pekerjaan dan perbelanjaan pengguna, memberi kesan kepada hampir setiap perniagaan."
     },
     {
-     "start": 490.06,
-     "end": 499.576,
+     "start": 487.589,
+     "end": 497.105,
      "text": "Prospek industri juga penting. Contohnya, syarikat perladangan dipengaruhi harga komoditi, dan bank oleh pertumbuhan pinjaman dan kualiti kredit."
     },
     {
-     "start": 499.956,
-     "end": 507.808,
+     "start": 497.485,
+     "end": 505.337,
      "text": "Sentimen pelabur, iaitu suasana umum optimis atau takut, boleh menolak harga melebihi apa yang dijustifikasikan oleh asas syarikat, ke mana-mana arah."
     },
     {
-     "start": 508.188,
-     "end": 515.74,
+     "start": 505.717,
+     "end": 513.27,
      "text": "Dan pengumuman korporat, seperti keputusan suku tahunan, kontrak, penggabungan, atau perubahan dividen, boleh menggerakkan harga dengan pantas."
     }
    ],
-   "end": 517.07
+   "end": 514.6
   },
   {
-   "start": 517.07,
+   "start": 514.6,
    "cues": [
     {
-     "start": 517.82,
-     "end": 523.93,
+     "start": 515.35,
+     "end": 521.459,
      "text": "Ini sesuatu yang mengejutkan ramai pemula: syarikat yang menguntungkan tidak semestinya harga sahamnya naik."
     },
     {
-     "start": 524.31,
-     "end": 530.512,
+     "start": 521.839,
+     "end": 528.041,
      "text": "Bayangkan syarikat melaporkan keuntungan meningkat sepuluh peratus tahun ini. Bunyinya seperti berita baik."
     },
     {
-     "start": 530.892,
-     "end": 538.516,
+     "start": 528.421,
+     "end": 536.045,
      "text": "Tetapi andaikan pasaran menjangka pertumbuhan dua puluh lima peratus. Berbanding jangkaan itu, keputusan ini mengecewakan."
     },
     {
-     "start": 538.896,
-     "end": 543.318,
+     "start": 536.425,
+     "end": 540.847,
      "text": "Harga saham mungkin jatuh, walaupun syarikat masih menguntungkan dan masih berkembang."
     },
     {
-     "start": 543.698,
-     "end": 549.063,
+     "start": 541.227,
+     "end": 546.592,
      "text": "Ini berlaku kerana harga saham mencerminkan jangkaan masa hadapan, bukan hanya keputusan semasa."
     },
     {
-     "start": 549.443,
-     "end": 556.132,
+     "start": 546.972,
+     "end": 553.661,
      "text": "Berita baik yang telah dijangka pelabur mungkin sudah dicerminkan dalam harga. Kita sebut ia sudah \"priced in\"."
     },
     {
-     "start": 556.512,
-     "end": 563.352,
+     "start": 554.041,
+     "end": 560.881,
      "text": "Dan faktor luar, seperti kadar faedah meningkat atau ekonomi lemah, boleh menurunkan harga saham syarikat yang kukuh sekalipun."
     }
    ],
-   "end": 564.682
+   "end": 562.211
   },
   {
-   "start": 564.682,
+   "start": 562.211,
    "cues": [
     {
-     "start": 565.432,
-     "end": 572.173,
+     "start": 562.961,
+     "end": 569.702,
      "text": "Peserta pasaran saham sering digambarkan sebagai pelabur atau pedagang. Mari bandingkan kedua-dua pendekatan."
     },
     {
-     "start": 572.553,
-     "end": 581.52,
+     "start": 570.082,
+     "end": 579.05,
      "text": "Objektif pelabur biasanya mengembangkan kekayaan dalam jangka panjang dengan memiliki perniagaan yang baik. Pedagang bertujuan mendapat untung daripada pergerakan harga jangka pendek."
     },
     {
-     "start": 581.9,
-     "end": 591.248,
+     "start": 579.43,
+     "end": 588.777,
      "text": "Tempoh pegangan berbeza. Pelabur mungkin memegang bertahun-tahun. Pedagang mungkin memegang beberapa hari, minggu, atau kadangkala dalam satu hari sahaja."
     },
     {
-     "start": 591.628,
-     "end": 602.813,
+     "start": 589.157,
+     "end": 600.342,
      "text": "Strategi juga berbeza. Pelabur sering memberi tumpuan kepada kualiti perniagaan, penilaian dan dividen. Pedagang lebih fokus kepada trend harga, momentum dan masa."
     },
     {
-     "start": 603.193,
-     "end": 611.077,
+     "start": 600.722,
+     "end": 608.606,
      "text": "Berdagang lebih kerap juga bermakna membayar kos transaksi lebih kerap, dan biasanya memerlukan lebih banyak masa, disiplin dan kawalan risiko."
     },
     {
-     "start": 611.457,
-     "end": 619.029,
+     "start": 608.986,
+     "end": 616.558,
      "text": "Kedua-dua pendekatan tidak menjamin keuntungan. Setiap satu ada risikonya, dan ramai pemula kerugian kerana berdagang tanpa perancangan."
     }
    ],
-   "end": 620.359
+   "end": 617.888
   },
   {
-   "start": 620.359,
+   "start": 617.888,
    "cues": [
     {
-     "start": 621.109,
-     "end": 626.609,
+     "start": 618.638,
+     "end": 624.138,
      "text": "Dua pendekatan analisis biasa digunakan: fundamental analysis dan technical analysis."
     },
     {
-     "start": 626.989,
-     "end": 638.724,
+     "start": 624.518,
+     "end": 636.253,
      "text": "Fundamental analysis, atau analisis asas, mengkaji perniagaan itu sendiri: hasil, keuntungan, hutang, aliran tunai, pengurusan, industri dan penilaian. Ia bertanya: berapa nilai perniagaan ini?"
     },
     {
-     "start": 639.104,
-     "end": 650.452,
+     "start": 636.633,
+     "end": 647.981,
      "text": "Technical analysis, atau analisis teknikal, mengkaji data pasaran, terutamanya harga dan volum, menggunakan carta untuk mengenal pasti trend, corak dan paras. Ia bertanya: apa yang pasaran lakukan, dan bila?"
     },
     {
-     "start": 650.832,
-     "end": 659.978,
+     "start": 648.361,
+     "end": 657.507,
      "text": "Mitos biasa ialah pelabur hanya guna analisis asas dan pedagang hanya guna carta. Hakikatnya, kedua-duanya boleh menggunakan kedua-dua alat, bergantung kepada pendekatan."
     },
     {
-     "start": 660.358,
-     "end": 668.627,
+     "start": 657.887,
+     "end": 666.156,
      "text": "Pelabur mungkin guna analisis asas untuk memilih syarikat dan carta untuk merancang masa. Pedagang mungkin menyemak asas syarikat untuk mengelak syarikat lemah."
     },
     {
-     "start": 669.007,
-     "end": 672.361,
+     "start": 666.536,
+     "end": 669.89,
      "text": "Kita akan mempelajari kedua-dua pendekatan dengan lebih terperinci dalam modul seterusnya."
     }
    ],
-   "end": 673.691
+   "end": 671.22
   },
   {
-   "start": 673.691,
+   "start": 671.22,
    "cues": [
     {
-     "start": 674.441,
-     "end": 681.647,
+     "start": 671.97,
+     "end": 679.177,
      "text": "Setakat ini kita bincang konsep. Sekarang mari lihat persekitaran praktikal di mana pelabur memerhati dan berdagang saham."
     },
     {
-     "start": 682.027,
-     "end": 688.529,
+     "start": 679.557,
+     "end": 686.058,
      "text": "Hari ini, kebanyakan pelabur runcit mengakses pasaran melalui platform dagangan dalam talian yang disediakan oleh firma broker saham mereka."
     },
     {
-     "start": 688.909,
-     "end": 699.62,
+     "start": 686.438,
+     "end": 697.149,
      "text": "Sebagai contoh dunia sebenar, Phillip Capital Sdn Bhd, firma Malaysia yang dahulunya dikenali sebagai Phillip Futures Sdn Bhd, berkembang ke perniagaan broker saham pada 2022."
     },
     {
-     "start": 700.0,
-     "end": 711.103,
+     "start": 697.529,
+     "end": 708.632,
      "text": "Platform pelaburan dan dagangannya dinamakan POEMS MY. Menurut maklumat rasmi firma, pengguna boleh mengikuti harga pasaran, berita pasaran dan carta, serta membina watchlist."
     },
     {
-     "start": 711.483,
-     "end": 719.704,
+     "start": 709.012,
+     "end": 717.233,
      "text": "Paparan yang anda lihat ialah ilustrasi umum, bukan paparan platform sebenar. Tetapi kebanyakan platform mempunyai komponen asas yang serupa."
     },
     {
-     "start": 720.084,
-     "end": 724.837,
+     "start": 717.613,
+     "end": 722.366,
      "text": "Watchlist ialah senarai saham yang ingin anda pantau, supaya anda boleh mengikutinya tanpa membelinya."
     },
     {
-     "start": 725.217,
-     "end": 733.32,
+     "start": 722.746,
+     "end": 730.85,
      "text": "Panel harga menunjukkan harga pasaran: harga dagangan terakhir, perubahan hari itu, volum dagangan, dan harga bida dan tawaran terbaik."
     },
     {
-     "start": 733.7,
-     "end": 738.784,
+     "start": 731.23,
+     "end": 736.313,
      "text": "Dan carta menunjukkan bagaimana harga bergerak dari masa ke masa, yang akan anda pelajari dalam modul akan datang."
     },
     {
-     "start": 739.164,
-     "end": 746.735,
+     "start": 736.693,
+     "end": 744.264,
      "text": "Ciri, akses pasaran dan yuran berbeza antara platform dan jenis akaun, jadi sentiasa rujuk dokumentasi rasmi broker."
     }
    ],
-   "end": 748.065
+   "end": 745.594
   },
   {
-   "start": 748.065,
+   "start": 745.594,
    "cues": [
     {
-     "start": 748.815,
-     "end": 754.271,
+     "start": 746.344,
+     "end": 751.8,
      "text": "Inilah cara pemula boleh menggunakan platform sekadar untuk memerhati saham tersenarai, sebelum membuat sebarang keputusan."
     },
     {
-     "start": 754.651,
-     "end": 761.807,
+     "start": 752.18,
+     "end": 759.336,
      "text": "Cari syarikat menggunakan nama atau kod sahamnya. Di Bursa Malaysia, setiap sekuriti tersenarai mempunyai kodnya sendiri."
     },
     {
-     "start": 762.187,
-     "end": 767.997,
+     "start": 759.716,
+     "end": 765.526,
      "text": "Tambah ke watchlist, dan perhatikan harga, perubahan harian dan volumnya selama beberapa hari atau minggu."
     },
     {
-     "start": 768.377,
-     "end": 773.975,
+     "start": 765.906,
+     "end": 771.504,
      "text": "Buka carta untuk melihat pergerakan harga, dan baca pengumuman serta laporan kewangan terkini syarikat."
     },
     {
-     "start": 774.355,
-     "end": 786.153,
+     "start": 771.884,
+     "end": 783.682,
      "text": "Memerhati tidak sama dengan melabur. Platform memberi akses dan maklumat. Ia tidak menjamin sebarang pulangan. Keputusan, dan risikonya, tetap milik anda."
     }
    ],
-   "end": 787.483
+   "end": 785.012
   },
   {
-   "start": 787.483,
+   "start": 785.012,
    "cues": [
     {
-     "start": 788.233,
-     "end": 792.702,
+     "start": 785.762,
+     "end": 790.231,
      "text": "Semakan pengetahuan. Berhenti seketika dan cuba jawab sebelum jawapan dipaparkan."
     },
     {
-     "start": 793.082,
-     "end": 802.168,
+     "start": 790.611,
+     "end": 799.697,
      "text": "Soalan satu. Anda membeli dua ribu unit pada lima puluh sen dan menjual pada enam puluh sen. Berapakah capital gain dan peratus pulangan?"
     },
     {
-     "start": 802.548,
-     "end": 810.863,
+     "start": 800.077,
+     "end": 808.393,
      "text": "Sepuluh sen darab dua ribu ialah dua ratus ringgit. Dibahagi seribu ringgit yang dilaburkan, ia dua puluh peratus, sebelum kos."
     },
     {
-     "start": 811.243,
-     "end": 819.185,
+     "start": 808.773,
+     "end": 816.714,
      "text": "Soalan dua. Saham berharga empat ringgit dan membayar dividen dua puluh sen sesaham. Berapakah dividend yield?"
     },
     {
-     "start": 819.565,
-     "end": 827.377,
+     "start": 817.094,
+     "end": 824.906,
      "text": "Dua puluh sen dibahagi empat ringgit ialah lima peratus. Ingat, ia berdasarkan dividen lepas, yang tidak dijamin."
     },
     {
-     "start": 827.757,
-     "end": 834.309,
+     "start": 825.286,
+     "end": 831.838,
      "text": "Soalan tiga. Anda membeli saham pada ex-date. Adakah anda layak menerima dividen tersebut?"
     },
     {
-     "start": 834.689,
-     "end": 841.429,
+     "start": 832.218,
+     "end": 838.958,
      "text": "Tidak. Hanya pembelian sebelum ex-date yang layak. Dividen menjadi hak penjual."
     }
    ],
-   "end": 843.159
+   "end": 840.688
   },
   {
-   "start": 843.159,
+   "start": 840.688,
    "cues": [
     {
-     "start": 843.909,
-     "end": 844.818,
+     "start": 841.438,
+     "end": 842.347,
      "text": "Ringkasnya."
     },
     {
-     "start": 845.198,
-     "end": 851.861,
+     "start": 842.727,
+     "end": 849.391,
      "text": "Capital gain ialah harga jual tolak harga beli, darab bilangan saham. Ia juga boleh menjadi kerugian."
     },
     {
-     "start": 852.241,
-     "end": 856.986,
+     "start": 849.771,
+     "end": 854.515,
      "text": "Untung unrealised hanya di atas kertas. Ia menjadi realised hanya apabila dijual."
     },
     {
-     "start": 857.366,
-     "end": 866.355,
+     "start": 854.895,
+     "end": 863.884,
      "text": "Dividen ialah DPS darab saham. Yield ialah DPS dibahagi harga. Beli sebelum ex-date untuk layak."
     },
     {
-     "start": 866.735,
-     "end": 871.377,
+     "start": 864.264,
+     "end": 868.906,
      "text": "Total return menggabungkan capital gain dan dividen, selepas kos transaksi."
     },
     {
-     "start": 871.757,
-     "end": 877.883,
+     "start": 869.286,
+     "end": 875.412,
      "text": "Harga dipacu oleh jangkaan. Syarikat yang untung tidak semestinya harganya naik."
     },
     {
-     "start": 878.263,
-     "end": 884.377,
+     "start": 875.792,
+     "end": 881.906,
      "text": "Ada peluang memperoleh pulangan melalui capital gain dan dividen, tetapi tiada pulangan yang dijamin dalam pasaran saham."
     }
    ],
-   "end": 885.707
+   "end": 883.236
   },
   {
-   "start": 885.707,
+   "start": 883.236,
    "cues": [
     {
-     "start": 886.457,
-     "end": 893.74,
+     "start": 883.986,
+     "end": 891.269,
      "text": "Dalam Video Empat, kita beralih kepada topik penting untuk pelabur Muslim: hukum Shariah dan kriteria saringan yang digunakan di Malaysia."
     }
    ],
-   "end": 895.47
+   "end": 892.999
   },
   {
-   "start": 895.47,
+   "start": 892.999,
    "cues": [
     {
-     "start": 896.22,
-     "end": 909.251,
+     "start": 893.749,
+     "end": 906.78,
      "text": "Kandungan ini disediakan semata-mata untuk tujuan pendidikan dan maklumat. Ia bukan nasihat pelaburan, cadangan membeli atau menjual mana-mana instrumen kewangan, atau jaminan pulangan."
     },
     {
-     "start": 909.631,
-     "end": 915.346,
+     "start": 907.16,
+     "end": 912.875,
      "text": "Pelabur hendaklah membuat kajian sendiri dan memahami risiko sebelum membuat keputusan pelaburan."
     },
     {
-     "start": 915.726,
-     "end": 921.215,
+     "start": 913.255,
+     "end": 918.744,
      "text": "Capital Market Institute. Understanding Markets. Building Knowledge."
     }
    ],
-   "end": 924.945
+   "end": 922.474
   }
  ],
- "total": 924.945
+ "total": 922.474
 }

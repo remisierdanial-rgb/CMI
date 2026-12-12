@@ -24,7 +24,7 @@
       E.title({
         kicker: 'VIDEO 04 · MODUL 1 · PENGENALAN PASARAN SAHAM & EKUITI', title: 'Shariah Ruling & Screening Criteria', tfs: 58, sub: 'SC · SAC · Business Activity · Financial Ratio · Qualitative Assessment',
         cues: [
-          q('Welcome to Video Four, the final video of Module One: Shariah Ruling and Screening Criteria. I am Remisier Danial.', 'Selamat datang ke Video Empat, video terakhir Modul Satu: Shariah Ruling and Screening Criteria. Saya Remisier Danial.'),
+          q('Welcome to Video Four, the final video of Module One: Shariah Ruling and Screening Criteria.', 'Selamat datang ke Video Empat, video terakhir Modul Satu: Shariah Ruling and Screening Criteria.'),
           q('We will begin with the basic Islamic principles behind investing in shares, and who determines Shariah status in Malaysia.', 'Kita mulakan dengan prinsip Islam asas di sebalik pelaburan saham, dan siapa yang menentukan status Shariah di Malaysia.'),
           q('Then we will study the screening methodology: the business activity benchmark, the financial ratio benchmarks, and the qualitative assessment.', 'Kemudian kita kaji metodologi saringan: penanda aras aktiviti perniagaan, penanda aras nisbah kewangan, dan penilaian kualitatif.'),
           q('We will apply it to a fictional company, and finish with how to check official Shariah status yourself.', 'Kita akan aplikasikannya kepada syarikat fiksyen, dan akhiri dengan cara menyemak status Shariah rasmi sendiri.')],

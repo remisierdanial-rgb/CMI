@@ -23,7 +23,7 @@
       E.title({
         kicker: 'VIDEO 03 · MODUL 1 · PENGENALAN PASARAN SAHAM & EKUITI', title: 'How Profits Are Made', sub: 'Capital Gain · Dividend · Total Return · Investor vs Trader',
         cues: [
-          q('Welcome to Video Three of Module One: How Profits Are Made. I am Remisier Danial.', 'Selamat datang ke Video Tiga, Modul Satu: How Profits Are Made. Saya Remisier Danial.'),
+          q('Welcome to Video Three of Module One: How Profits Are Made.', 'Selamat datang ke Video Tiga, Modul Satu: How Profits Are Made.'),
           q('We will learn the two main sources of return from shares: capital gain and dividend income, with full calculations.', 'Kita akan belajar dua sumber utama pulangan saham: capital gain dan pendapatan dividen, dengan pengiraan lengkap.'),
           q('Then we combine them into total return, including transaction costs, and look at what makes share prices move.', 'Kemudian kita gabungkan menjadi jumlah pulangan, termasuk kos transaksi, dan lihat apa yang menggerakkan harga saham.'),
           q('Finally, we compare investors and traders, and see how a trading platform is used to observe listed shares.', 'Akhir sekali, kita bandingkan pelabur dan pedagang, dan lihat bagaimana platform dagangan digunakan untuk memerhati saham tersenarai.')],

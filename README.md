@@ -1,5 +1,5 @@
 # CMI · Equity Series — Modul 1: Introduction to Stock Market & Equity
-Empat video motion graphics (**narasi English, sari kata BM**), gaya dipadankan pada video rujukan **EQ06**. Pengajar: Remisier Danial · CMT MSTA CFTE.
+Empat video motion graphics (**narasi English, sari kata BM**), gaya dipadankan pada video rujukan **EQ06**.
 
 | Video | Tajuk | Durasi | MP4 | Skrip bertarikh masa |
 |---|---|---|---|---|

@@ -9,8 +9,6 @@
   const C0 = { navy: '#0b1f4a', elec: '#2f80ff', amber: '#e8b44c', bull: '#26a69a', bear: '#ef5350', green: '#34d399', text: '#f1f5fb', sub: '#9aa8be', dim: '#5f6e86', blue: '#5b8def', liq: '#22d3ee', poi: '#8b7cf6' };
   E.C = C0;
   E.META = { badge: 'M1', hl1: 'MODUL 1 · PENGENALAN PASARAN SAHAM & EKUITI', hl2: 'CAPITAL MARKET INSTITUTE · EQUITY SERIES', grid: true };
-  E.INSTRUCTOR = 'Remisier Danial';
-  E.CRED = 'CMT · MSTA · CFTE';
   E.SERIES = [
     ['01', 'Stocks in Everyday Life'],
     ['02', 'Why You Should Understand Stock'],
@@ -29,11 +27,8 @@
       S.el('<div class="rule" style="width:110px"></div>', { x: 118, y: (o.subY || 248) + 56 }, { at: S.at(0, .5), dy: 0, dx: -20 });
       S.el('<div class="ptitle">OBJEKTIF PEMBELAJARAN · LEARNING OBJECTIVES</div>', { x: 118, y: (o.subY || 248) + 96 }, { at: S.at(o.objK || 1) });
       S.bullets(o.obj.map(x => x.t), 118, (o.subY || 248) + 134, 1050, o.obj.map(x => K(S, x)), { check: true, size: 26 });
-      // instructor credit
-      const cr = S.el(`<div class="ptitle" style="font-size:15px">INSTRUCTOR · PENGAJAR</div><div style="font:700 30px Inter;margin-top:10px">${E.INSTRUCTOR}</div><div class="mono" style="font-size:18px;color:${C0.amber};letter-spacing:2px;margin-top:6px">${E.CRED}</div>`,
-        { x: 1300, y: 560, w: 520, h: 150, cls: 'panel', style: 'padding:24px 28px;border-left:3px solid ' + C0.elec }, { at: S.at(0, 1.2) });
       // decorative rising line
-      L.drawSchem(S, C, Object.assign({ x: 1300, y: 120, w: 520, h: 400, panel: false, k: 0, d: .6, dur: 2.6, color: C0.elec, pts: [[0, .1], [.16, .3], [.3, .22], [.46, .48], [.6, .4], [.78, .7], [.9, .62], [1, .9]] }, o.schem || {}));
+      L.drawSchem(S, C, Object.assign({ x: 1300, y: 160, w: 520, h: 540, panel: false, k: 0, d: .6, dur: 2.6, color: C0.elec, pts: [[0, .1], [.16, .3], [.3, .22], [.46, .48], [.6, .4], [.78, .7], [.9, .62], [1, .9]] }, o.schem || {}));
     }
   });
 
@@ -241,7 +236,7 @@
         <div class="mono" style="margin-top:12px;font-size:15px;color:#5f6e86">Semua contoh, harga &amp; syarikat fiksyen dalam video ini ialah ilustrasi, bukan data pasaran sebenar atau cadangan.</div></div>`,
         { x: 360, y: 30, w: 1200, h: o.shariah ? 470 : 430, cls: 'panel', style: `border-color:${C0.amber}66;display:flex;align-items:center;padding:24px 56px` }, { at: S.at(0, -.3) });
       const yb = o.shariah ? 540 : 505;
-      S.el(`<div style="text-align:center;width:1920px"><div style="font:800 38px Inter;letter-spacing:6px">CAPITAL MARKET INSTITUTE</div><div class="mono" style="font-size:19px;letter-spacing:6px;color:${C0.blue};margin-top:10px">UNDERSTANDING MARKETS. BUILDING KNOWLEDGE.</div><div style="font:500 22px Inter;color:#c7d0de;margin-top:20px">${E.INSTRUCTOR} · <span class="mono" style="color:${C0.amber}">${E.CRED}</span></div>${o.next ? `<div style="font:400 25px Inter;color:#9aa8be;margin-top:14px">${o.next}</div>` : ''}</div>`, { x: 0, y: yb }, { at: S.at(o.brandK || 0, o.brandD || .8) });
+      S.el(`<div style="text-align:center;width:1920px"><div style="font:800 38px Inter;letter-spacing:6px">CAPITAL MARKET INSTITUTE</div><div class="mono" style="font-size:19px;letter-spacing:6px;color:${C0.blue};margin-top:10px">UNDERSTANDING MARKETS. BUILDING KNOWLEDGE.</div>${o.next ? `<div style="font:400 25px Inter;color:#9aa8be;margin-top:22px">${o.next}</div>` : ''}</div>`, { x: 0, y: yb }, { at: S.at(o.brandK || 0, o.brandD || .8) });
     }
   });
 
