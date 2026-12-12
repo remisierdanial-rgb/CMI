@@ -1,0 +1,199 @@
+1
+00:00:00,750 --> 00:00:03,198
+Bolehkah syarikat yang untung kehabisan tunai?
+
+2
+00:00:03,278 --> 00:00:08,503
+Ya. Syarikat GHI melaporkan untung bersih RM40 juta.
+
+3
+00:00:08,583 --> 00:00:17,143
+Tetapi pelanggannya belum membayar, dan inventori bertimbun di gudang. Tunai daripada operasinya negatif RM10 juta.
+
+4
+00:00:17,223 --> 00:00:23,865
+Untung di atas kertas tidak sama dengan tunai di bank. Inilah sebabnya kita perlu membaca penyata aliran tunai.
+
+5
+00:00:25,645 --> 00:00:29,151
+Selamat datang ke Video 05: Aliran Tunai dan Hutang.
+
+6
+00:00:29,231 --> 00:00:35,382
+Kita akan memahami tiga bahagian penyata aliran tunai, dan maksud aliran tunai positif dan negatif.
+
+7
+00:00:35,462 --> 00:00:41,029
+Kita juga akan melihat mengapa untung bersih berbeza daripada tunai operasi, dan bagaimana mengukur hutang syarikat.
+
+8
+00:00:43,209 --> 00:00:48,245
+Aliran tunai ialah pergerakan wang tunai sebenar, masuk dan keluar daripada syarikat, dalam satu tempoh.
+
+9
+00:00:48,325 --> 00:01:00,790
+Penyata aliran tunai membahagikannya kepada tiga bahagian. Pertama, aktiviti operasi: tunai daripada perniagaan harian — kutipan daripada pelanggan, bayaran kepada pembekal dan pekerja, dan cukai.
+
+10
+00:01:00,870 --> 00:01:12,145
+Kedua, aktiviti pelaburan: membeli atau menjual aset jangka panjang, seperti mesin, kilang dan tanah. Pembelian aset ini juga dipanggil capex.
+
+11
+00:01:12,225 --> 00:01:19,028
+Ketiga, aktiviti pembiayaan: meminjam dan membayar balik pinjaman, menerbitkan saham, dan membayar dividen.
+
+12
+00:01:20,808 --> 00:01:24,364
+Lihat penyata aliran tunai ringkas ABC Berhad.
+
+13
+00:01:24,444 --> 00:01:32,179
+Tunai bersih daripada operasi ialah RM70 juta. Positif, dan lebih tinggi daripada untung bersih RM57 juta.
+
+14
+00:01:32,259 --> 00:01:42,801
+Tunai bersih untuk pelaburan ialah negatif RM30 juta, kerana syarikat membeli mesin baharu. Ini tidak semestinya buruk — syarikat sedang melabur untuk masa depan.
+
+15
+00:01:42,881 --> 00:01:52,421
+Tunai bersih untuk pembiayaan ialah negatif RM34 juta: RM24 juta dividen kepada pemegang saham, dan RM10 juta bayaran balik pinjaman.
+
+16
+00:01:52,501 --> 00:01:57,217
+Hasilnya, tunai syarikat bertambah RM6 juta dalam tahun tersebut.
+
+17
+00:01:58,997 --> 00:02:05,761
+Jadi, adakah aliran tunai negatif sentiasa buruk? Tidak. Ia bergantung pada bahagian mana.
+
+18
+00:02:05,841 --> 00:02:15,243
+Bagi operasi, positif secara konsisten adalah petanda sihat. Negatif berulang kali perlu disiasat — perniagaan mungkin tidak menjana tunai.
+
+19
+00:02:15,323 --> 00:02:24,323
+Bagi pelaburan, negatif biasanya bermaksud syarikat membeli aset untuk berkembang. Positif mungkin bermaksud syarikat menjual aset — semak sebabnya.
+
+20
+00:02:24,403 --> 00:02:34,232
+Bagi pembiayaan, negatif boleh bermaksud membayar hutang atau dividen. Positif bermaksud syarikat mendapat dana baharu — melalui pinjaman atau terbitan saham.
+
+21
+00:02:36,012 --> 00:02:43,254
+Sekarang, kembali kepada Syarikat GHI. Mengapa untung RM40 juta, tetapi tunai operasi negatif?
+
+22
+00:02:43,334 --> 00:02:52,874
+Pertama, susut nilai ialah perbelanjaan bukan tunai. Ia mengurangkan untung tetapi tiada wang keluar, jadi ia ditambah semula: tambah RM5 juta.
+
+23
+00:02:52,954 --> 00:03:01,235
+Kedua, penghutang meningkat RM45 juta. Jualan sudah direkod sebagai revenue, tetapi pelanggan belum membayar.
+
+24
+00:03:01,315 --> 00:03:07,374
+Ketiga, inventori meningkat RM10 juta — tunai digunakan untuk membeli stok yang belum dijual.
+
+25
+00:03:07,454 --> 00:03:14,261
+Hasilnya: 40 tambah 5, tolak 45, tolak 10, bersamaan negatif RM10 juta.
+
+26
+00:03:14,341 --> 00:03:23,828
+Sekali-sekala ini boleh berlaku semasa syarikat berkembang. Tetapi jika tunai operasi kekal jauh di bawah untung bersih tahun demi tahun, itu petanda amaran.
+
+27
+00:03:25,608 --> 00:03:31,850
+Sekarang, hutang. Dalam kunci kira-kira, liabiliti ialah semua yang syarikat berhutang kepada pihak lain.
+
+28
+00:03:31,930 --> 00:03:40,413
+Tetapi tidak semua liabiliti dikenakan faedah. Contohnya, pemiutang perdagangan ialah wang yang perlu dibayar kepada pembekal, biasanya tanpa faedah.
+
+29
+00:03:40,493 --> 00:03:49,937
+Hutang berfaedah, atau borrowings, termasuk pinjaman bank, bon dan sukuk. Inilah yang biasanya dimaksudkan apabila kita bercakap tentang hutang syarikat.
+
+30
+00:03:50,017 --> 00:04:02,059
+Bagi ABC Berhad: jumlah liabiliti RM220 juta, yang mana RM120 juta ialah pinjaman berfaedah, dan RM100 juta ialah pemiutang dan liabiliti lain.
+
+31
+00:04:03,839 --> 00:04:11,366
+Nisbah yang biasa digunakan untuk mengukur hutang ialah debt-to-equity, atau D/E: jumlah pinjaman berfaedah dibahagi ekuiti pemegang saham.
+
+32
+00:04:11,446 --> 00:04:24,459
+Bagi ABC Berhad: 120 dibahagi 483, bersamaan 0.25 kali. Ini bermakna bagi setiap RM1 ekuiti, syarikat meminjam kira-kira 25 sen.
+
+33
+00:04:24,539 --> 00:04:38,909
+Sesetengah penganalisis menggunakan gearing bersih — iaitu pinjaman tolak tunai, dibahagi ekuiti. Dengan tunai RM60 juta: 120 tolak 60, dibahagi 483, bersamaan 0.12 kali.
+
+34
+00:04:38,989 --> 00:04:48,118
+Definisi boleh berbeza antara sumber. Ada yang menggunakan jumlah liabiliti. Sentiasa semak definisi yang digunakan sebelum membandingkan.
+
+35
+00:04:49,898 --> 00:04:55,919
+Hutang tidak semestinya buruk. Ia boleh membiayai pertumbuhan dan meningkatkan pulangan pemegang saham.
+
+36
+00:04:55,999 --> 00:05:03,195
+Tetapi hutang berlebihan meningkatkan risiko kewangan. Faedah mesti dibayar, sama ada syarikat untung atau tidak.
+
+37
+00:05:03,275 --> 00:05:13,438
+Jika kadar faedah naik, kos pembiayaan meningkat. Pinjaman yang matang juga perlu dibayar atau dibiayai semula, dan ini lebih sukar ketika keadaan ekonomi lemah.
+
+38
+00:05:13,518 --> 00:05:26,437
+Satu cara mudah menilai keupayaan membayar faedah ialah nisbah perlindungan faedah: untung operasi dibahagi kos pembiayaan. ABC Berhad: 80 dibahagi 5, iaitu 16 kali.
+
+39
+00:05:26,517 --> 00:05:38,308
+Bandingkan dengan syarikat yang untung operasinya RM20 juta tetapi faedahnya RM15 juta: hanya 1.3 kali. Sedikit penurunan untung boleh menyukarkan bayaran faedah.
+
+40
+00:05:40,088 --> 00:05:41,839
+Beberapa kesilapan biasa.
+
+41
+00:05:41,919 --> 00:05:47,195
+Satu, menilai syarikat berdasarkan untung bersih sahaja, tanpa menyemak tunai operasi.
+
+42
+00:05:47,275 --> 00:05:54,840
+Dua, menganggap semua aliran tunai negatif itu buruk. Capex untuk berkembang biasanya menyebabkan aliran tunai pelaburan negatif.
+
+43
+00:05:54,920 --> 00:05:58,741
+Tiga, mencampur adukkan jumlah liabiliti dengan hutang berfaedah.
+
+44
+00:05:58,821 --> 00:06:08,385
+Empat, membandingkan D/E antara sektor yang sangat berbeza, seperti bank, utiliti dan teknologi. Struktur modal setiap industri berbeza.
+
+45
+00:06:10,165 --> 00:06:11,376
+Ringkasnya.
+
+46
+00:06:11,456 --> 00:06:20,877
+Penyata aliran tunai mempunyai tiga bahagian: operasi, pelaburan dan pembiayaan. Tanda positif atau negatif mesti dibaca mengikut konteks.
+
+47
+00:06:20,957 --> 00:06:29,388
+Untung bersih tidak sama dengan tunai operasi. Hutang berfaedah diukur menggunakan nisbah seperti D/E dan perlindungan faedah.
+
+48
+00:06:29,468 --> 00:06:33,997
+Dalam video seterusnya, kita gabungkan semuanya dengan ROE dan aliran tunai bebas.
+
+49
+00:06:36,377 --> 00:06:43,040
+Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak sumber rasmi untuk maklumat terkini.
+
+50
+00:06:47,020 --> 00:06:52,809
+Capital Market Institute. Understanding Markets. Building Knowledge.

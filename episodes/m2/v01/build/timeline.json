@@ -1,0 +1,430 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "cues": [
+    {
+     "start": 0.75,
+     "end": 6.165,
+     "text": "Bayangkan dua saham di Bursa Malaysia, kedua-duanya berharga RM2.00 sesaham."
+    },
+    {
+     "start": 6.545,
+     "end": 9.29,
+     "text": "Dari harga sahaja, kedua-duanya kelihatan sama."
+    },
+    {
+     "start": 9.67,
+     "end": 17.01,
+     "text": "Tetapi di sebalik harga itu, satu syarikat untung dan berkembang. Satu lagi rugi, dengan hutang yang semakin tinggi."
+    },
+    {
+     "start": 17.39,
+     "end": 21.601,
+     "text": "Bagaimana kita tahu yang mana satu? Jawapannya ialah company analysis."
+    }
+   ],
+   "end": 22.931
+  },
+  {
+   "start": 22.931,
+   "cues": [
+    {
+     "start": 23.681,
+     "end": 28.798,
+     "text": "Selamat datang ke Modul 2: Company Analysis, atau analisis fundamental."
+    },
+    {
+     "start": 29.178,
+     "end": 33.904,
+     "text": "Dalam video ini, pertama, kita fahami apa itu company analysis dan mengapa ia penting."
+    },
+    {
+     "start": 34.284,
+     "end": 38.051,
+     "text": "Kedua, perbezaan antara harga saham dan nilai perniagaan."
+    },
+    {
+     "start": 38.431,
+     "end": 45.093,
+     "text": "Ketiga, tiga penyata kewangan utama. Akhir sekali, bagaimana ia melengkapi analisis teknikal."
+    }
+   ],
+   "end": 46.823
+  },
+  {
+   "start": 46.823,
+   "cues": [
+    {
+     "start": 47.573,
+     "end": 51.451,
+     "text": "Company analysis ialah proses menilai sebuah syarikat sebagai sebuah perniagaan."
+    },
+    {
+     "start": 51.831,
+     "end": 58.792,
+     "text": "Kita bertanya: Bagaimana syarikat ini menjana pendapatan? Adakah ia untung? Adakah kewangannya kukuh?"
+    },
+    {
+     "start": 59.172,
+     "end": 63.207,
+     "text": "Kita juga bertanya: Siapa yang mengurusnya, dan bagaimana prospek industrinya?"
+    },
+    {
+     "start": 63.587,
+     "end": 68.267,
+     "text": "Ingat, apabila anda membeli saham, anda sebenarnya membeli sebahagian kecil pemilikan dalam perniagaan itu."
+    },
+    {
+     "start": 68.647,
+     "end": 72.945,
+     "text": "Sebab itu, memahami perniagaan datang dahulu, sebelum memikirkan harga."
+    }
+   ],
+   "end": 74.275
+  },
+  {
+   "start": 74.275,
+   "cues": [
+    {
+     "start": 75.025,
+     "end": 78.371,
+     "text": "Mengapa pelabur menganalisis syarikat sebelum membeli sahamnya?"
+    },
+    {
+     "start": 78.751,
+     "end": 86.085,
+     "text": "Pertama, untuk memahami apa yang dibeli. Tanpa kajian, keputusan hanya berdasarkan khabar angin atau pergerakan harga."
+    },
+    {
+     "start": 86.465,
+     "end": 93.084,
+     "text": "Kedua, untuk mengenal pasti risiko lebih awal — contohnya hutang tinggi, untung yang merosot atau aliran tunai yang lemah."
+    },
+    {
+     "start": 93.464,
+     "end": 98.279,
+     "text": "Ketiga, untuk menilai sama ada harga yang dibayar munasabah berbanding prestasi perniagaan."
+    },
+    {
+     "start": 98.659,
+     "end": 104.227,
+     "text": "Analisis tidak menjamin keuntungan. Tetapi ia membantu kita membuat keputusan yang lebih berasas."
+    }
+   ],
+   "end": 105.557
+  },
+  {
+   "start": 105.557,
+   "cues": [
+    {
+     "start": 106.307,
+     "end": 111.509,
+     "text": "Sekarang, satu konsep yang sangat penting: harga saham tidak sama dengan nilai perniagaan."
+    },
+    {
+     "start": 111.889,
+     "end": 116.075,
+     "text": "Harga ditentukan oleh pembeli dan penjual di pasaran, dan boleh berubah setiap saat."
+    },
+    {
+     "start": 116.455,
+     "end": 120.08,
+     "text": "Ia dipengaruhi berita, sentimen dan emosi pelabur."
+    },
+    {
+     "start": 120.46,
+     "end": 126.776,
+     "text": "Nilai pula bergantung pada keupayaan perniagaan menjana keuntungan dan aliran tunai dalam jangka panjang."
+    },
+    {
+     "start": 127.156,
+     "end": 132.357,
+     "text": "Nilai berubah lebih perlahan, dan ia hanya boleh dianggar — bukan satu angka yang tepat."
+    },
+    {
+     "start": 132.737,
+     "end": 138.09,
+     "text": "Seperti kata Warren Buffett, memetik Benjamin Graham: harga ialah apa yang anda bayar, nilai ialah apa yang anda dapat."
+    }
+   ],
+   "end": 139.42
+  },
+  {
+   "start": 139.42,
+   "cues": [
+    {
+     "start": 140.17,
+     "end": 148.042,
+     "text": "Lihat ilustrasi ini. Garisan biru ialah harga saham. Garisan putus-putus ialah anggaran nilai perniagaan."
+    },
+    {
+     "start": 148.422,
+     "end": 152.736,
+     "text": "Dalam jangka pendek, harga boleh bergerak jauh di atas atau di bawah anggaran nilai."
+    },
+    {
+     "start": 153.116,
+     "end": 160.309,
+     "text": "Company analysis membantu kita menilai sama ada harga semasa kelihatan mahal, munasabah atau murah — berbanding prestasi perniagaan."
+    },
+    {
+     "start": 160.689,
+     "end": 167.43,
+     "text": "Tetapi ingat, anggaran nilai juga boleh salah. Sebab itu kita perlu sentiasa menyemak semula andaian."
+    }
+   ],
+   "end": 168.76
+  },
+  {
+   "start": 168.76,
+   "cues": [
+    {
+     "start": 169.51,
+     "end": 173.25,
+     "text": "Company analysis mempunyai dua bahagian: kuantitatif dan kualitatif."
+    },
+    {
+     "start": 173.63,
+     "end": 180.391,
+     "text": "Analisis kuantitatif melihat angka — revenue, untung bersih, aliran tunai, hutang dan nisbah kewangan."
+    },
+    {
+     "start": 180.771,
+     "end": 183.864,
+     "text": "Angka ini datang daripada laporan kewangan yang diumumkan oleh syarikat."
+    },
+    {
+     "start": 184.244,
+     "end": 187.925,
+     "text": "Analisis kualitatif pula melihat perkara yang sukar diukur dengan angka."
+    },
+    {
+     "start": 188.305,
+     "end": 194.366,
+     "text": "Contohnya, model perniagaan, kelebihan daya saing, kualiti pengurusan dan prospek industri."
+    },
+    {
+     "start": 194.746,
+     "end": 199.394,
+     "text": "Kedua-duanya penting. Angka yang cantik tidak bermakna jika pengurusan tidak boleh dipercayai."
+    }
+   ],
+   "end": 200.724
+  },
+  {
+   "start": 200.724,
+   "cues": [
+    {
+     "start": 201.474,
+     "end": 204.867,
+     "text": "Data kuantitatif datang terutamanya daripada tiga penyata kewangan."
+    },
+    {
+     "start": 205.247,
+     "end": 211.419,
+     "text": "Pertama, penyata pendapatan, atau income statement. Ia menjawab soalan: adakah syarikat untung dalam satu tempoh?"
+    },
+    {
+     "start": 211.799,
+     "end": 218.049,
+     "text": "Kedua, kunci kira-kira, atau balance sheet. Ia menunjukkan apa yang syarikat miliki dan apa yang ia hutang, pada satu tarikh tertentu."
+    },
+    {
+     "start": 218.429,
+     "end": 224.734,
+     "text": "Ketiga, penyata aliran tunai, atau cash flow statement. Ia menunjukkan dari mana tunai masuk, dan ke mana tunai keluar."
+    },
+    {
+     "start": 225.114,
+     "end": 231.105,
+     "text": "Syarikat tersenarai di Bursa Malaysia menerbitkan laporan kewangan suku tahunan, serta laporan tahunan yang diaudit."
+    }
+   ],
+   "end": 232.435
+  },
+  {
+   "start": 232.435,
+   "cues": [
+    {
+     "start": 233.185,
+     "end": 240.358,
+     "text": "Mari lihat contoh ilustrasi: ABC Berhad, sebuah syarikat rekaan. Semua angka dalam juta ringgit."
+    },
+    {
+     "start": 240.738,
+     "end": 247.68,
+     "text": "Penyata pendapatan menunjukkan revenue RM500 juta, dan untung bersih RM57 juta bagi tahun kewangan tersebut."
+    },
+    {
+     "start": 248.06,
+     "end": 258.189,
+     "text": "Kunci kira-kira menunjukkan jumlah aset RM703 juta, liabiliti RM220 juta, dan ekuiti pemegang saham RM483 juta."
+    },
+    {
+     "start": 258.569,
+     "end": 266.714,
+     "text": "Perhatikan: aset sentiasa sama dengan liabiliti tambah ekuiti. 220 tambah 483 bersamaan 703."
+    },
+    {
+     "start": 267.094,
+     "end": 276.158,
+     "text": "Penyata aliran tunai menunjukkan tunai bersih daripada operasi RM70 juta — lebih tinggi daripada untung bersih. Secara umum, itu petanda positif."
+    },
+    {
+     "start": 276.538,
+     "end": 280.042,
+     "text": "Kita akan pelajari setiap penyata ini dengan lebih mendalam dalam video seterusnya."
+    }
+   ],
+   "end": 281.372
+  },
+  {
+   "start": 281.372,
+   "cues": [
+    {
+     "start": 282.122,
+     "end": 285.312,
+     "text": "Bagaimana pula company analysis berbanding analisis teknikal?"
+    },
+    {
+     "start": 285.692,
+     "end": 295.455,
+     "text": "Company analysis menilai perniagaan — revenue, untung, hutang dan prospek. Ia membantu menjawab: syarikat mana yang wajar dikaji dan dipertimbangkan?"
+    },
+    {
+     "start": 295.835,
+     "end": 303.312,
+     "text": "Analisis teknikal pula mengkaji harga dan volume pada carta. Ia sering digunakan untuk menilai masa — bila untuk masuk atau keluar."
+    },
+    {
+     "start": 303.692,
+     "end": 308.667,
+     "text": "Prestasi perniagaan dan pergerakan harga tidak selalu bergerak seiring, terutamanya dalam jangka pendek."
+    },
+    {
+     "start": 309.047,
+     "end": 315.031,
+     "text": "Sebab itu, kedua-duanya bukan musuh. Ia menjawab soalan berbeza, dan boleh saling melengkapi."
+    }
+   ],
+   "end": 316.361
+  },
+  {
+   "start": 316.361,
+   "cues": [
+    {
+     "start": 317.111,
+     "end": 321.43,
+     "text": "Contoh aliran kerja praktikal: mulakan dengan perniagaan, kemudian barulah carta."
+    },
+    {
+     "start": 321.81,
+     "end": 329.624,
+     "text": "Langkah satu, fahami model perniagaan. Langkah dua, semak penyata kewangan — untung, aliran tunai dan hutang."
+    },
+    {
+     "start": 330.004,
+     "end": 335.81,
+     "text": "Langkah tiga, nilai sama ada harga munasabah, menggunakan nisbah seperti P/E dan dividend yield."
+    },
+    {
+     "start": 336.19,
+     "end": 340.642,
+     "text": "Langkah empat, barulah lihat carta untuk memahami trend dan paras harga penting."
+    },
+    {
+     "start": 341.022,
+     "end": 346.391,
+     "text": "Langkah lima, tetapkan pelan risiko — berapa banyak modal, dan bila anda akan menilai semula keputusan."
+    }
+   ],
+   "end": 347.721
+  },
+  {
+   "start": 347.721,
+   "cues": [
+    {
+     "start": 348.471,
+     "end": 351.66,
+     "text": "Sekarang, beberapa kesilapan biasa pelabur baharu."
+    },
+    {
+     "start": 352.04,
+     "end": 362.673,
+     "text": "Satu, membeli kerana harga saham kelihatan rendah. Harga 20 sen tidak semestinya lebih murah daripada harga 20 ringgit — yang penting ialah harga berbanding keuntungan dan nilai."
+    },
+    {
+     "start": 363.053,
+     "end": 369.973,
+     "text": "Dua, bergantung pada satu angka sahaja. Gabungkan beberapa ukuran, dan bandingkan dengan syarikat dalam industri yang sama."
+    },
+    {
+     "start": 370.353,
+     "end": 374.611,
+     "text": "Tiga, mengabaikan faktor kualitatif seperti pengurusan dan risiko industri."
+    },
+    {
+     "start": 374.991,
+     "end": 382.414,
+     "text": "Empat, menganggap analisis menjamin keuntungan. Analisis mengurangkan ketidakpastian, tetapi tidak menghapuskan risiko."
+    }
+   ],
+   "end": 383.744
+  },
+  {
+   "start": 383.744,
+   "cues": [
+    {
+     "start": 384.494,
+     "end": 385.406,
+     "text": "Ringkasnya."
+    },
+    {
+     "start": 385.786,
+     "end": 392.695,
+     "text": "Company analysis menilai saham sebagai sebahagian pemilikan dalam perniagaan. Harga saham tidak sama dengan nilai perniagaan."
+    },
+    {
+     "start": 393.075,
+     "end": 398.246,
+     "text": "Gunakan kedua-dua analisis kuantitatif dan kualitatif, bermula dengan tiga penyata kewangan."
+    },
+    {
+     "start": 398.626,
+     "end": 403.635,
+     "text": "Company analysis dan analisis teknikal menjawab soalan berbeza, dan boleh digunakan bersama."
+    },
+    {
+     "start": 404.015,
+     "end": 409.363,
+     "text": "Dalam video seterusnya, kita kenali sektor di Bursa Malaysia dan pelbagai jenis model perniagaan."
+    }
+   ],
+   "end": 411.293
+  },
+  {
+   "start": 411.293,
+   "cues": [
+    {
+     "start": 412.043,
+     "end": 418.406,
+     "text": "Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak sumber rasmi untuk maklumat terkini."
+    }
+   ],
+   "end": 421.936
+  },
+  {
+   "start": 421.936,
+   "cues": [
+    {
+     "start": 422.686,
+     "end": 428.174,
+     "text": "Capital Market Institute. Understanding Markets. Building Knowledge."
+    }
+   ],
+   "end": 432.104
+  }
+ ],
+ "total": 432.104
+}

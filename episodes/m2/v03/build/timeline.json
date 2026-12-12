@@ -1,0 +1,312 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "cues": [
+    {
+     "start": 0.75,
+     "end": 4.31,
+     "text": "Sebuah syarikat menjual produk bernilai RM500 juta dalam setahun."
+    },
+    {
+     "start": 4.69,
+     "end": 9.482,
+     "text": "Kedengaran besar. Tetapi berapa banyak yang benar-benar tinggal sebagai untung untuk pemegang saham?"
+    },
+    {
+     "start": 9.862,
+     "end": 15.263,
+     "text": "Dalam contoh kita, jawapannya hanya RM57 juta. Ke mana perginya selebihnya?"
+    }
+   ],
+   "end": 16.593
+  },
+  {
+   "start": 16.593,
+   "cues": [
+    {
+     "start": 17.343,
+     "end": 20.902,
+     "text": "Selamat datang ke Video 03: Revenue hingga Untung Bersih."
+    },
+    {
+     "start": 21.282,
+     "end": 29.181,
+     "text": "Kita akan memahami istilah utama dalam penyata pendapatan: revenue, kos jualan, untung kasar, untung operasi dan untung bersih."
+    },
+    {
+     "start": 29.561,
+     "end": 35.32,
+     "text": "Kemudian, kita ikuti perjalanan setiap ringgit, daripada jualan hingga menjadi untung bersih, menggunakan contoh dalam ringgit."
+    }
+   ],
+   "end": 37.05
+  },
+  {
+   "start": 37.05,
+   "cues": [
+    {
+     "start": 37.8,
+     "end": 41.718,
+     "text": "Kita mulakan di baris paling atas: revenue, juga dipanggil hasil atau turnover."
+    },
+    {
+     "start": 42.098,
+     "end": 47.752,
+     "text": "Revenue ialah jumlah pendapatan daripada aktiviti perniagaan utama — biasanya jualan barangan atau perkhidmatan."
+    },
+    {
+     "start": 48.132,
+     "end": 57.287,
+     "text": "Contohnya, ABC Berhad menjual 10 juta unit produk pada harga purata RM50 seunit. Revenue ialah RM500 juta."
+    },
+    {
+     "start": 57.667,
+     "end": 62.891,
+     "text": "Penting: revenue belum ditolak sebarang kos. Ia bukan untung."
+    },
+    {
+     "start": 63.271,
+     "end": 71.637,
+     "text": "Revenue juga tidak semestinya tunai. Jika pelanggan membeli secara kredit, jualan sudah direkodkan walaupun wang belum diterima."
+    }
+   ],
+   "end": 72.967
+  },
+  {
+   "start": 72.967,
+   "cues": [
+    {
+     "start": 73.717,
+     "end": 75.471,
+     "text": "Seterusnya, kos jualan, atau cost of sales."
+    },
+    {
+     "start": 75.851,
+     "end": 83.409,
+     "text": "Ini ialah kos langsung untuk menghasilkan barang yang dijual — contohnya bahan mentah, upah pekerja kilang dan overhed pengeluaran."
+    },
+    {
+     "start": 83.789,
+     "end": 88.087,
+     "text": "Bagi ABC Berhad, kos jualan ialah RM350 juta."
+    },
+    {
+     "start": 88.467,
+     "end": 95.956,
+     "text": "Revenue tolak kos jualan memberikan untung kasar, atau gross profit: 500 tolak 350, bersamaan RM150 juta."
+    },
+    {
+     "start": 96.336,
+     "end": 102.706,
+     "text": "Untung kasar menunjukkan berapa banyak yang tinggal daripada jualan, selepas kos membuat produk — sebelum kos menjalankan syarikat."
+    }
+   ],
+   "end": 104.036
+  },
+  {
+   "start": 104.036,
+   "cues": [
+    {
+     "start": 104.786,
+     "end": 109.053,
+     "text": "Syarikat juga ada kos untuk menjalankan perniagaan, selain membuat produk."
+    },
+    {
+     "start": 109.433,
+     "end": 116.208,
+     "text": "Ini termasuk kos pengedaran dan pemasaran, serta kos pentadbiran seperti gaji pejabat, sewa dan utiliti."
+    },
+    {
+     "start": 116.588,
+     "end": 120.768,
+     "text": "Bagi ABC Berhad, perbelanjaan operasi berjumlah RM70 juta."
+    },
+    {
+     "start": 121.148,
+     "end": 128.437,
+     "text": "Untung kasar tolak perbelanjaan operasi memberikan untung operasi: 150 tolak 70, bersamaan RM80 juta."
+    },
+    {
+     "start": 128.817,
+     "end": 138.509,
+     "text": "Untung operasi menunjukkan keuntungan daripada operasi teras, sebelum kos pembiayaan dan cukai. Nama dan susunan baris boleh berbeza sedikit antara syarikat."
+    }
+   ],
+   "end": 139.839
+  },
+  {
+   "start": 139.839,
+   "cues": [
+    {
+     "start": 140.589,
+     "end": 148.422,
+     "text": "Seterusnya, kos pembiayaan — iaitu faedah ke atas pinjaman. Bagi ABC Berhad, RM5 juta."
+    },
+    {
+     "start": 148.802,
+     "end": 157.573,
+     "text": "Untung operasi tolak kos pembiayaan memberikan untung sebelum cukai, atau PBT: 80 tolak 5, bersamaan RM75 juta."
+    },
+    {
+     "start": 157.953,
+     "end": 169.005,
+     "text": "Kemudian cukai pendapatan. Kadar cukai korporat am di Malaysia ialah 24 peratus, tetapi kadar efektif sebenar boleh berbeza. Di sini, cukai ialah RM18 juta."
+    },
+    {
+     "start": 169.385,
+     "end": 177.224,
+     "text": "Akhirnya, untung bersih, atau net profit: 75 tolak 18, bersamaan RM57 juta. Inilah baris paling bawah — bottom line."
+    },
+    {
+     "start": 177.604,
+     "end": 187.302,
+     "text": "Jika syarikat mempunyai subsidiari yang tidak dimiliki sepenuhnya, perhatikan baris untung yang boleh diagihkan kepada pemilik syarikat. Itulah bahagian pemegang saham anda."
+    }
+   ],
+   "end": 188.632
+  },
+  {
+   "start": 188.632,
+   "cues": [
+    {
+     "start": 189.382,
+     "end": 191.394,
+     "text": "Mari lihat keseluruhan perjalanan dalam satu carta."
+    },
+    {
+     "start": 191.774,
+     "end": 200.4,
+     "text": "Bermula dengan revenue RM500 juta. Tolak kos jualan 350, tinggal untung kasar 150."
+    },
+    {
+     "start": 200.78,
+     "end": 210.882,
+     "text": "Tolak perbelanjaan operasi 70, tinggal untung operasi 80. Tolak kos pembiayaan 5, tinggal untung sebelum cukai 75."
+    },
+    {
+     "start": 211.262,
+     "end": 215.721,
+     "text": "Tolak cukai 18, dan kita dapat untung bersih RM57 juta."
+    },
+    {
+     "start": 216.101,
+     "end": 222.475,
+     "text": "Dengan kata lain, untuk setiap RM100 jualan, kira-kira RM11.40 menjadi untung bersih."
+    }
+   ],
+   "end": 223.805
+  },
+  {
+   "start": 223.805,
+   "cues": [
+    {
+     "start": 224.555,
+     "end": 230.012,
+     "text": "Dalam laporan sebenar, penyata pendapatan biasanya memaparkan tempoh semasa bersebelahan tempoh perbandingan."
+    },
+    {
+     "start": 230.392,
+     "end": 238.084,
+     "text": "Laporan suku tahunan di Bursa Malaysia biasanya membandingkan suku semasa dengan suku yang sama tahun sebelumnya, serta angka kumulatif tahun semasa."
+    },
+    {
+     "start": 238.464,
+     "end": 247.582,
+     "text": "Contoh ini menunjukkan ABC Berhad bagi tahun kewangan semasa berbanding tahun sebelumnya. Revenue meningkat daripada 450 kepada 500 juta."
+    },
+    {
+     "start": 247.962,
+     "end": 256.276,
+     "text": "Untung bersih pula meningkat daripada 48 kepada 57 juta. Dalam video seterusnya, kita akan mengira margin dan kadar pertumbuhan daripada angka ini."
+    },
+    {
+     "start": 256.656,
+     "end": 260.387,
+     "text": "Angka dalam kurungan bermaksud nilai negatif, atau jumlah yang ditolak."
+    }
+   ],
+   "end": 261.717
+  },
+  {
+   "start": 261.717,
+   "cues": [
+    {
+     "start": 262.467,
+     "end": 265.219,
+     "text": "Beberapa kesilapan biasa semasa membaca penyata pendapatan."
+    },
+    {
+     "start": 265.599,
+     "end": 271.314,
+     "text": "Satu, menyangka revenue yang besar bermakna untung yang besar. Selalu turun ke baris bawah."
+    },
+    {
+     "start": 271.694,
+     "end": 277.527,
+     "text": "Dua, menyangka revenue sama dengan tunai yang diterima. Jualan kredit belum tentu sudah dibayar."
+    },
+    {
+     "start": 277.907,
+     "end": 285.469,
+     "text": "Tiga, mencampur adukkan untung kasar, untung sebelum cukai dan untung bersih. Pastikan anda tahu baris mana yang dibincangkan."
+    },
+    {
+     "start": 285.849,
+     "end": 291.788,
+     "text": "Empat, terlepas pandang kepentingan tidak mengawal. Gunakan untung yang boleh diagihkan kepada pemilik syarikat."
+    }
+   ],
+   "end": 293.118
+  },
+  {
+   "start": 293.118,
+   "cues": [
+    {
+     "start": 293.868,
+     "end": 294.779,
+     "text": "Ringkasnya."
+    },
+    {
+     "start": 295.159,
+     "end": 303.844,
+     "text": "Revenue ialah jualan sebelum kos. Tolak kos jualan untuk dapat untung kasar, dan tolak perbelanjaan operasi untuk dapat untung operasi."
+    },
+    {
+     "start": 304.224,
+     "end": 309.443,
+     "text": "Tolak kos pembiayaan untuk dapat untung sebelum cukai, dan tolak cukai untuk dapat untung bersih."
+    },
+    {
+     "start": 309.823,
+     "end": 313.574,
+     "text": "Dalam video seterusnya, kita gunakan angka ini untuk mengukur margin dan pertumbuhan."
+    }
+   ],
+   "end": 315.504
+  },
+  {
+   "start": 315.504,
+   "cues": [
+    {
+     "start": 316.254,
+     "end": 322.616,
+     "text": "Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak sumber rasmi untuk maklumat terkini."
+    }
+   ],
+   "end": 326.146
+  },
+  {
+   "start": 326.146,
+   "cues": [
+    {
+     "start": 326.896,
+     "end": 332.385,
+     "text": "Capital Market Institute. Understanding Markets. Building Knowledge."
+    }
+   ],
+   "end": 336.315
+  }
+ ],
+ "total": 336.315
+}

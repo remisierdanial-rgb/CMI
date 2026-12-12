@@ -27,7 +27,7 @@ if (opt('stills')) {
   await browser.close(); process.exit(0);
 }
 const t0 = +(opt('from') || 0), t1 = Math.min(+(opt('to') || total), total), N = Math.ceil((t1 - t0) * fps);
-const outFile = opt('outfile') || path.join(B, `${ep.toUpperCase()}.mp4`);
+const outFile = opt('outfile') || path.join(B, `${path.basename(ep).toUpperCase()}.mp4`);
 const tmpFile = outFile.replace(/\.mp4$/, '.rendering.mp4');
 const wav = path.join(B, 'narration.wav');
 const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(fps), '-i', '-',

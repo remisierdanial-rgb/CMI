@@ -1,0 +1,219 @@
+1
+00:00:00,750 --> 00:00:04,031
+Andaikan harga minyak sawit mentah naik dengan ketara.
+
+2
+00:00:04,111 --> 00:00:08,414
+Bagi syarikat perladangan, ini biasanya bermakna harga jualan lebih tinggi.
+
+3
+00:00:08,494 --> 00:00:13,910
+Tetapi bagi pengeluar makanan yang menggunakan minyak sawit sebagai bahan mentah, kos pula meningkat.
+
+4
+00:00:13,990 --> 00:00:20,461
+Peristiwa yang sama, kesan berbeza. Sebab itu kita perlu memahami sektor dan model perniagaan.
+
+5
+00:00:22,241 --> 00:00:26,165
+Selamat datang ke Video 02: Sektor dan Model Perniagaan.
+
+6
+00:00:26,245 --> 00:00:30,450
+Kita mulakan dengan maksud sektor, dan sektor-sektor utama di Bursa Malaysia.
+
+7
+00:00:30,530 --> 00:00:35,319
+Kemudian, bagaimana industri berbeza menjana revenue, dan jenis-jenis model perniagaan.
+
+8
+00:00:35,399 --> 00:00:40,892
+Akhir sekali, kesan kitaran ekonomi, dan mengapa kita membandingkan syarikat dalam industri yang sama.
+
+9
+00:00:43,072 --> 00:00:46,824
+Sektor ialah kumpulan syarikat yang menjalankan perniagaan yang serupa.
+
+10
+00:00:46,904 --> 00:00:53,697
+Bursa Malaysia mengklasifikasikan syarikat tersenarai mengikut sektor dan subsektor, terutamanya berdasarkan sumber revenue utama mereka.
+
+11
+00:00:53,777 --> 00:01:01,504
+Klasifikasi ini dikemas kini dari semasa ke semasa. Syarikat juga boleh dipindahkan ke sektor lain apabila perniagaannya berubah.
+
+12
+00:01:01,584 --> 00:01:08,112
+Mengetahui sektor membantu kita memilih perbandingan yang adil, dan memahami risiko yang dikongsi oleh syarikat dalam industri yang sama.
+
+13
+00:01:09,892 --> 00:01:14,564
+Antara sektor utama di Bursa Malaysia, dan bagaimana setiap satu menjana pendapatan:
+
+14
+00:01:14,644 --> 00:01:21,221
+Financial Services, seperti bank dan syarikat insurans, menjana pendapatan daripada faedah pinjaman, yuran dan premium.
+
+15
+00:01:21,301 --> 00:01:31,817
+Plantation menjual buah tandan segar, minyak sawit mentah dan isirung sawit. Technology pula merangkumi semikonduktor, pembuatan elektronik dan perisian.
+
+16
+00:01:31,897 --> 00:01:41,717
+Health Care merangkumi hospital, sarung tangan dan farmaseutikal. Energy pula termasuk perkhidmatan minyak dan gas, serta subsektor tenaga boleh baharu.
+
+17
+00:01:41,797 --> 00:01:49,234
+Construction menjana pendapatan daripada kontrak projek. Property pula daripada jualan pembangunan hartanah dan sewaan.
+
+18
+00:01:49,314 --> 00:02:01,980
+Consumer Products & Services menjual makanan, minuman, barangan runcit dan automotif. Industrial Products & Services membekalkan bahan binaan, bahan kimia, logam dan pembungkusan.
+
+19
+00:02:02,060 --> 00:02:11,427
+Telecommunications & Media menjana pendapatan daripada langganan dan iklan. Transportation & Logistics pula daripada tambang, caj pelabuhan dan penghantaran.
+
+20
+00:02:11,507 --> 00:02:22,062
+Utilities membekalkan elektrik, air dan gas, biasanya dengan tarif yang dikawal selia. REIT pula menjana pendapatan sewa daripada hartanah seperti pusat beli-belah dan pejabat.
+
+21
+00:02:22,142 --> 00:02:27,748
+Senarai penuh dan terkini, termasuk subsektor, boleh disemak di laman web Bursa Malaysia.
+
+22
+00:02:30,528 --> 00:02:36,644
+Selain sektor, kita perlu faham model perniagaan — iaitu bagaimana syarikat menjana keuntungan.
+
+23
+00:02:36,724 --> 00:02:46,887
+Pembuatan: syarikat menukar bahan mentah menjadi produk. Untung bergantung pada kos bahan, kecekapan kilang dan penggunaan kapasiti.
+
+24
+00:02:46,967 --> 00:02:55,582
+Perdagangan dan pengedaran: membeli dan menjual semula. Margin biasanya nipis, jadi volume jualan dan pengurusan inventori sangat penting.
+
+25
+00:02:55,662 --> 00:03:03,839
+Runcit: menjual terus kepada pengguna. Pemacu utama ialah jualan setiap kedai, kos sewa dan kos pekerja.
+
+26
+00:03:03,919 --> 00:03:12,411
+Perkhidmatan: menjual kepakaran atau masa. Aset fizikal biasanya kecil; aset utama ialah manusia dan kontrak.
+
+27
+00:03:12,491 --> 00:03:23,427
+Berasaskan aset: aset besar menjana pendapatan berulang, seperti REIT, utiliti dan pelabuhan. Pelaburan awal tinggi, tetapi pendapatan cenderung lebih stabil.
+
+28
+00:03:23,507 --> 00:03:33,998
+Berasaskan komoditi: harga jualan ditentukan oleh pasaran global, seperti perladangan, serta minyak dan gas. Untung sangat bergantung pada harga komoditi.
+
+29
+00:03:35,778 --> 00:03:40,171
+Model perniagaan mempengaruhi berapa banyak untung yang tinggal daripada setiap ringgit jualan.
+
+30
+00:03:40,251 --> 00:03:45,342
+Dalam ilustrasi ini, tiga syarikat masing-masing menjana revenue RM100 juta.
+
+31
+00:03:45,422 --> 00:03:56,332
+Pengedar mungkin hanya mendapat untung kasar RM8 juta. Pengilang, RM25 juta. Syarikat perisian, RM60 juta.
+
+32
+00:03:56,412 --> 00:04:02,651
+Ini bukan bermakna perisian sentiasa lebih baik. Setiap model mempunyai risiko dan keperluan modal yang berbeza.
+
+33
+00:04:02,731 --> 00:04:07,067
+Sebab itu, margin perlu dibandingkan dengan syarikat yang mempunyai model perniagaan serupa.
+
+34
+00:04:08,847 --> 00:04:14,028
+Ekonomi bergerak dalam kitaran: pengembangan, puncak, kemelesetan dan pemulihan.
+
+35
+00:04:14,108 --> 00:04:24,179
+Sesetengah sektor bersifat kitaran — prestasinya cenderung naik dan turun mengikut ekonomi. Contohnya pembinaan, hartanah, automotif dan komoditi.
+
+36
+00:04:24,259 --> 00:04:32,526
+Sektor lain lebih defensif, kerana permintaan agak stabil dalam apa jua keadaan — seperti utiliti, makanan asas dan penjagaan kesihatan.
+
+37
+00:04:32,606 --> 00:04:43,076
+Kadar faedah juga memberi kesan berbeza. Contohnya, margin pinjaman bank dan permintaan hartanah boleh dipengaruhi oleh perubahan Kadar Dasar Semalaman, atau OPR.
+
+38
+00:04:43,156 --> 00:04:49,214
+Ini hanyalah kecenderungan umum. Setiap syarikat tetap perlu dinilai berdasarkan perniagaannya sendiri.
+
+39
+00:04:50,994 --> 00:04:53,828
+Mengapa kita perlu membandingkan syarikat dalam industri yang sama?
+
+40
+00:04:53,908 --> 00:05:07,593
+Kerana setiap industri mempunyai struktur kewangan berbeza. Contohnya bank: deposit pelanggan ialah liabiliti, jadi nisbah hutang biasa tidak sesuai. Penganalisis melihat kualiti pinjaman dan nisbah modal.
+
+41
+00:05:07,673 --> 00:05:16,044
+Bagi REIT, kita melihat agihan seunit, gearing dan kadar penghunian. Bagi pembinaan, buku pesanan atau order book menunjukkan kerja masa depan.
+
+42
+00:05:16,124 --> 00:05:23,746
+Bagi perladangan, hasil tandan setiap hektar dan kos pengeluaran. Bagi hartanah, jualan baharu dan jualan belum dibil.
+
+43
+00:05:23,826 --> 00:05:28,913
+Jadi, sebelum membandingkan nisbah, pastikan anda membandingkan syarikat yang serupa.
+
+44
+00:05:30,693 --> 00:05:32,445
+Beberapa kesilapan biasa.
+
+45
+00:05:32,525 --> 00:05:38,694
+Satu, membandingkan nisbah syarikat daripada sektor yang sangat berbeza, seperti bank dengan syarikat teknologi.
+
+46
+00:05:38,774 --> 00:05:47,236
+Dua, menganggap untung pada puncak kitaran akan berulang setiap tahun. Bagi syarikat kitaran, lihat prestasi merentasi satu kitaran penuh.
+
+47
+00:05:47,316 --> 00:05:53,863
+Tiga, melabel sesuatu sektor sebagai selamat atau berisiko secara mutlak. Setiap syarikat berbeza.
+
+48
+00:05:53,943 --> 00:06:00,331
+Empat, tidak tahu dari mana revenue sebenar datang. Semak maklumat segmen dalam laporan tahunan.
+
+49
+00:06:02,111 --> 00:06:03,322
+Ringkasnya.
+
+50
+00:06:03,402 --> 00:06:10,854
+Sektor mengumpulkan syarikat dengan perniagaan serupa. Bursa Malaysia mengelaskannya terutamanya berdasarkan sumber revenue utama.
+
+51
+00:06:10,934 --> 00:06:16,058
+Model perniagaan menentukan bagaimana revenue menjadi untung, dan risiko yang dihadapi.
+
+52
+00:06:16,138 --> 00:06:23,016
+Kitaran ekonomi dan kadar faedah memberi kesan berbeza kepada setiap sektor. Jadi, bandingkan syarikat yang serupa.
+
+53
+00:06:23,096 --> 00:06:27,970
+Dalam video seterusnya, kita lihat bagaimana revenue bertukar menjadi untung bersih dalam penyata pendapatan.
+
+54
+00:06:30,350 --> 00:06:37,013
+Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak sumber rasmi untuk maklumat terkini.
+
+55
+00:06:40,993 --> 00:06:46,781
+Capital Market Institute. Understanding Markets. Building Knowledge.

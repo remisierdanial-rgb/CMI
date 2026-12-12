@@ -295,7 +295,7 @@
         const root = document.createElement('div'); root.className = 'scene'; content.appendChild(root);
         const S = new Scene(root, tl.scenes[k], k); const sc = this.ep.scenes[k];
         sc.build(S, C, { fmt, ease }); this.S = S; this.cur = k;
-        document.getElementById('hr2').textContent = `SCENE ${k + 1} · ${sc.label}`;
+        document.getElementById('hr2').textContent = `${this.ep.sceneWord || 'SCENE'} ${k + 1} · ${sc.label}`;
       }
       const S = this.S, sc = tl.scenes[k];
       S.root.style.opacity = Math.min(ease((t - sc.start) / .35), k === tl.scenes.length - 1 ? 1 : ease((sc.end - t) / .35));
@@ -306,5 +306,5 @@
       document.getElementById('prog').style.width = (clamp(t / tl.total) * 100) + '%';
     }
   };
-  window.CMI = { P, C, fmt, ease, estimateTimeline };
+  window.CMI = { P, C, fmt, ease, easeIO, estimateTimeline };
 })();

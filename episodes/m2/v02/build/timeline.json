@@ -1,0 +1,352 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "cues": [
+    {
+     "start": 0.75,
+     "end": 3.731,
+     "text": "Andaikan harga minyak sawit mentah naik dengan ketara."
+    },
+    {
+     "start": 4.111,
+     "end": 8.114,
+     "text": "Bagi syarikat perladangan, ini biasanya bermakna harga jualan lebih tinggi."
+    },
+    {
+     "start": 8.494,
+     "end": 13.61,
+     "text": "Tetapi bagi pengeluar makanan yang menggunakan minyak sawit sebagai bahan mentah, kos pula meningkat."
+    },
+    {
+     "start": 13.99,
+     "end": 20.161,
+     "text": "Peristiwa yang sama, kesan berbeza. Sebab itu kita perlu memahami sektor dan model perniagaan."
+    }
+   ],
+   "end": 21.491
+  },
+  {
+   "start": 21.491,
+   "cues": [
+    {
+     "start": 22.241,
+     "end": 25.865,
+     "text": "Selamat datang ke Video 02: Sektor dan Model Perniagaan."
+    },
+    {
+     "start": 26.245,
+     "end": 30.15,
+     "text": "Kita mulakan dengan maksud sektor, dan sektor-sektor utama di Bursa Malaysia."
+    },
+    {
+     "start": 30.53,
+     "end": 35.019,
+     "text": "Kemudian, bagaimana industri berbeza menjana revenue, dan jenis-jenis model perniagaan."
+    },
+    {
+     "start": 35.399,
+     "end": 40.592,
+     "text": "Akhir sekali, kesan kitaran ekonomi, dan mengapa kita membandingkan syarikat dalam industri yang sama."
+    }
+   ],
+   "end": 42.322
+  },
+  {
+   "start": 42.322,
+   "cues": [
+    {
+     "start": 43.072,
+     "end": 46.524,
+     "text": "Sektor ialah kumpulan syarikat yang menjalankan perniagaan yang serupa."
+    },
+    {
+     "start": 46.904,
+     "end": 53.397,
+     "text": "Bursa Malaysia mengklasifikasikan syarikat tersenarai mengikut sektor dan subsektor, terutamanya berdasarkan sumber revenue utama mereka."
+    },
+    {
+     "start": 53.777,
+     "end": 61.204,
+     "text": "Klasifikasi ini dikemas kini dari semasa ke semasa. Syarikat juga boleh dipindahkan ke sektor lain apabila perniagaannya berubah."
+    },
+    {
+     "start": 61.584,
+     "end": 67.812,
+     "text": "Mengetahui sektor membantu kita memilih perbandingan yang adil, dan memahami risiko yang dikongsi oleh syarikat dalam industri yang sama."
+    }
+   ],
+   "end": 69.142
+  },
+  {
+   "start": 69.142,
+   "cues": [
+    {
+     "start": 69.892,
+     "end": 74.264,
+     "text": "Antara sektor utama di Bursa Malaysia, dan bagaimana setiap satu menjana pendapatan:"
+    },
+    {
+     "start": 74.644,
+     "end": 80.921,
+     "text": "Financial Services, seperti bank dan syarikat insurans, menjana pendapatan daripada faedah pinjaman, yuran dan premium."
+    },
+    {
+     "start": 81.301,
+     "end": 91.517,
+     "text": "Plantation menjual buah tandan segar, minyak sawit mentah dan isirung sawit. Technology pula merangkumi semikonduktor, pembuatan elektronik dan perisian."
+    },
+    {
+     "start": 91.897,
+     "end": 101.417,
+     "text": "Health Care merangkumi hospital, sarung tangan dan farmaseutikal. Energy pula termasuk perkhidmatan minyak dan gas, serta subsektor tenaga boleh baharu."
+    },
+    {
+     "start": 101.797,
+     "end": 108.934,
+     "text": "Construction menjana pendapatan daripada kontrak projek. Property pula daripada jualan pembangunan hartanah dan sewaan."
+    },
+    {
+     "start": 109.314,
+     "end": 121.68,
+     "text": "Consumer Products & Services menjual makanan, minuman, barangan runcit dan automotif. Industrial Products & Services membekalkan bahan binaan, bahan kimia, logam dan pembungkusan."
+    },
+    {
+     "start": 122.06,
+     "end": 131.127,
+     "text": "Telecommunications & Media menjana pendapatan daripada langganan dan iklan. Transportation & Logistics pula daripada tambang, caj pelabuhan dan penghantaran."
+    },
+    {
+     "start": 131.507,
+     "end": 141.762,
+     "text": "Utilities membekalkan elektrik, air dan gas, biasanya dengan tarif yang dikawal selia. REIT pula menjana pendapatan sewa daripada hartanah seperti pusat beli-belah dan pejabat."
+    },
+    {
+     "start": 142.142,
+     "end": 147.448,
+     "text": "Senarai penuh dan terkini, termasuk subsektor, boleh disemak di laman web Bursa Malaysia."
+    }
+   ],
+   "end": 149.778
+  },
+  {
+   "start": 149.778,
+   "cues": [
+    {
+     "start": 150.528,
+     "end": 156.344,
+     "text": "Selain sektor, kita perlu faham model perniagaan — iaitu bagaimana syarikat menjana keuntungan."
+    },
+    {
+     "start": 156.724,
+     "end": 166.587,
+     "text": "Pembuatan: syarikat menukar bahan mentah menjadi produk. Untung bergantung pada kos bahan, kecekapan kilang dan penggunaan kapasiti."
+    },
+    {
+     "start": 166.967,
+     "end": 175.282,
+     "text": "Perdagangan dan pengedaran: membeli dan menjual semula. Margin biasanya nipis, jadi volume jualan dan pengurusan inventori sangat penting."
+    },
+    {
+     "start": 175.662,
+     "end": 183.539,
+     "text": "Runcit: menjual terus kepada pengguna. Pemacu utama ialah jualan setiap kedai, kos sewa dan kos pekerja."
+    },
+    {
+     "start": 183.919,
+     "end": 192.111,
+     "text": "Perkhidmatan: menjual kepakaran atau masa. Aset fizikal biasanya kecil; aset utama ialah manusia dan kontrak."
+    },
+    {
+     "start": 192.491,
+     "end": 203.127,
+     "text": "Berasaskan aset: aset besar menjana pendapatan berulang, seperti REIT, utiliti dan pelabuhan. Pelaburan awal tinggi, tetapi pendapatan cenderung lebih stabil."
+    },
+    {
+     "start": 203.507,
+     "end": 213.698,
+     "text": "Berasaskan komoditi: harga jualan ditentukan oleh pasaran global, seperti perladangan, serta minyak dan gas. Untung sangat bergantung pada harga komoditi."
+    }
+   ],
+   "end": 215.028
+  },
+  {
+   "start": 215.028,
+   "cues": [
+    {
+     "start": 215.778,
+     "end": 219.871,
+     "text": "Model perniagaan mempengaruhi berapa banyak untung yang tinggal daripada setiap ringgit jualan."
+    },
+    {
+     "start": 220.251,
+     "end": 225.042,
+     "text": "Dalam ilustrasi ini, tiga syarikat masing-masing menjana revenue RM100 juta."
+    },
+    {
+     "start": 225.422,
+     "end": 236.032,
+     "text": "Pengedar mungkin hanya mendapat untung kasar RM8 juta. Pengilang, RM25 juta. Syarikat perisian, RM60 juta."
+    },
+    {
+     "start": 236.412,
+     "end": 242.351,
+     "text": "Ini bukan bermakna perisian sentiasa lebih baik. Setiap model mempunyai risiko dan keperluan modal yang berbeza."
+    },
+    {
+     "start": 242.731,
+     "end": 246.767,
+     "text": "Sebab itu, margin perlu dibandingkan dengan syarikat yang mempunyai model perniagaan serupa."
+    }
+   ],
+   "end": 248.097
+  },
+  {
+   "start": 248.097,
+   "cues": [
+    {
+     "start": 248.847,
+     "end": 253.728,
+     "text": "Ekonomi bergerak dalam kitaran: pengembangan, puncak, kemelesetan dan pemulihan."
+    },
+    {
+     "start": 254.108,
+     "end": 263.879,
+     "text": "Sesetengah sektor bersifat kitaran — prestasinya cenderung naik dan turun mengikut ekonomi. Contohnya pembinaan, hartanah, automotif dan komoditi."
+    },
+    {
+     "start": 264.259,
+     "end": 272.226,
+     "text": "Sektor lain lebih defensif, kerana permintaan agak stabil dalam apa jua keadaan — seperti utiliti, makanan asas dan penjagaan kesihatan."
+    },
+    {
+     "start": 272.606,
+     "end": 282.776,
+     "text": "Kadar faedah juga memberi kesan berbeza. Contohnya, margin pinjaman bank dan permintaan hartanah boleh dipengaruhi oleh perubahan Kadar Dasar Semalaman, atau OPR."
+    },
+    {
+     "start": 283.156,
+     "end": 288.914,
+     "text": "Ini hanyalah kecenderungan umum. Setiap syarikat tetap perlu dinilai berdasarkan perniagaannya sendiri."
+    }
+   ],
+   "end": 290.244
+  },
+  {
+   "start": 290.244,
+   "cues": [
+    {
+     "start": 290.994,
+     "end": 293.528,
+     "text": "Mengapa kita perlu membandingkan syarikat dalam industri yang sama?"
+    },
+    {
+     "start": 293.908,
+     "end": 307.293,
+     "text": "Kerana setiap industri mempunyai struktur kewangan berbeza. Contohnya bank: deposit pelanggan ialah liabiliti, jadi nisbah hutang biasa tidak sesuai. Penganalisis melihat kualiti pinjaman dan nisbah modal."
+    },
+    {
+     "start": 307.673,
+     "end": 315.744,
+     "text": "Bagi REIT, kita melihat agihan seunit, gearing dan kadar penghunian. Bagi pembinaan, buku pesanan atau order book menunjukkan kerja masa depan."
+    },
+    {
+     "start": 316.124,
+     "end": 323.446,
+     "text": "Bagi perladangan, hasil tandan setiap hektar dan kos pengeluaran. Bagi hartanah, jualan baharu dan jualan belum dibil."
+    },
+    {
+     "start": 323.826,
+     "end": 328.613,
+     "text": "Jadi, sebelum membandingkan nisbah, pastikan anda membandingkan syarikat yang serupa."
+    }
+   ],
+   "end": 329.943
+  },
+  {
+   "start": 329.943,
+   "cues": [
+    {
+     "start": 330.693,
+     "end": 332.145,
+     "text": "Beberapa kesilapan biasa."
+    },
+    {
+     "start": 332.525,
+     "end": 338.394,
+     "text": "Satu, membandingkan nisbah syarikat daripada sektor yang sangat berbeza, seperti bank dengan syarikat teknologi."
+    },
+    {
+     "start": 338.774,
+     "end": 346.936,
+     "text": "Dua, menganggap untung pada puncak kitaran akan berulang setiap tahun. Bagi syarikat kitaran, lihat prestasi merentasi satu kitaran penuh."
+    },
+    {
+     "start": 347.316,
+     "end": 353.563,
+     "text": "Tiga, melabel sesuatu sektor sebagai selamat atau berisiko secara mutlak. Setiap syarikat berbeza."
+    },
+    {
+     "start": 353.943,
+     "end": 360.031,
+     "text": "Empat, tidak tahu dari mana revenue sebenar datang. Semak maklumat segmen dalam laporan tahunan."
+    }
+   ],
+   "end": 361.361
+  },
+  {
+   "start": 361.361,
+   "cues": [
+    {
+     "start": 362.111,
+     "end": 363.022,
+     "text": "Ringkasnya."
+    },
+    {
+     "start": 363.402,
+     "end": 370.554,
+     "text": "Sektor mengumpulkan syarikat dengan perniagaan serupa. Bursa Malaysia mengelaskannya terutamanya berdasarkan sumber revenue utama."
+    },
+    {
+     "start": 370.934,
+     "end": 375.758,
+     "text": "Model perniagaan menentukan bagaimana revenue menjadi untung, dan risiko yang dihadapi."
+    },
+    {
+     "start": 376.138,
+     "end": 382.716,
+     "text": "Kitaran ekonomi dan kadar faedah memberi kesan berbeza kepada setiap sektor. Jadi, bandingkan syarikat yang serupa."
+    },
+    {
+     "start": 383.096,
+     "end": 387.67,
+     "text": "Dalam video seterusnya, kita lihat bagaimana revenue bertukar menjadi untung bersih dalam penyata pendapatan."
+    }
+   ],
+   "end": 389.6
+  },
+  {
+   "start": 389.6,
+   "cues": [
+    {
+     "start": 390.35,
+     "end": 396.713,
+     "text": "Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak sumber rasmi untuk maklumat terkini."
+    }
+   ],
+   "end": 400.243
+  },
+  {
+   "start": 400.243,
+   "cues": [
+    {
+     "start": 400.993,
+     "end": 406.481,
+     "text": "Capital Market Institute. Understanding Markets. Building Knowledge."
+    }
+   ],
+   "end": 410.411
+  }
+ ],
+ "total": 410.411
+}

@@ -1,0 +1,195 @@
+1
+00:00:00,750 --> 00:00:07,511
+Syarikat X mencatat revenue RM1 bilion setahun. Syarikat Y hanya RM200 juta.
+
+2
+00:00:07,591 --> 00:00:10,878
+Ramai akan menganggap Syarikat X lebih hebat.
+
+3
+00:00:10,958 --> 00:00:18,572
+Tetapi untung bersih X hanya RM10 juta, manakala Y mencatat RM30 juta. Siapa yang lebih menguntungkan?
+
+4
+00:00:20,352 --> 00:00:24,069
+Selamat datang ke Video 04: Margin dan Pertumbuhan Untung.
+
+5
+00:00:24,149 --> 00:00:30,771
+Kita akan mengira margin untung kasar dan margin untung bersih, serta pertumbuhan revenue dan untung bersih tahun ke tahun.
+
+6
+00:00:30,851 --> 00:00:37,357
+Kemudian, kita belajar mengenal pasti prestasi yang bertambah baik atau merosot, dan cara mengendalikan keuntungan luar biasa.
+
+7
+00:00:39,537 --> 00:00:44,359
+Margin menunjukkan berapa peratus daripada revenue yang tinggal sebagai untung, pada satu peringkat tertentu.
+
+8
+00:00:44,439 --> 00:00:51,966
+Pertama, margin untung kasar, atau gross profit margin. Formulanya: untung kasar dibahagi revenue, darab 100 peratus.
+
+9
+00:00:52,046 --> 00:00:57,542
+Bagi ABC Berhad: 150 dibahagi 500, bersamaan 30 peratus.
+
+10
+00:00:57,622 --> 00:01:03,464
+Maksudnya, daripada setiap RM1 jualan, 30 sen tinggal selepas kos menghasilkan produk.
+
+11
+00:01:03,544 --> 00:01:09,476
+Margin kasar yang stabil atau meningkat boleh menunjukkan kuasa penetapan harga, atau kawalan kos pengeluaran yang baik.
+
+12
+00:01:11,256 --> 00:01:17,002
+Kedua, margin untung bersih, atau net profit margin: untung bersih dibahagi revenue, darab 100 peratus.
+
+13
+00:01:17,082 --> 00:01:22,989
+Bagi ABC Berhad: 57 dibahagi 500, bersamaan 11.4 peratus.
+
+14
+00:01:23,069 --> 00:01:31,155
+Daripada setiap RM1 jualan, kira-kira 11 sen menjadi untung bersih untuk pemegang saham, selepas semua kos, faedah dan cukai.
+
+15
+00:01:31,235 --> 00:01:40,277
+Margin bersih yang baik berbeza mengikut industri. Pasar raya biasanya bermargin nipis, manakala syarikat perisian boleh bermargin jauh lebih tinggi.
+
+16
+00:01:42,057 --> 00:01:51,020
+Sekarang, pertumbuhan. Formulanya: nilai semasa tolak nilai sebelumnya, dibahagi nilai sebelumnya, darab 100 peratus.
+
+17
+00:01:51,100 --> 00:01:59,434
+Pertumbuhan revenue ABC Berhad: 500 tolak 450, dibahagi 450, bersamaan 11.1 peratus.
+
+18
+00:01:59,514 --> 00:02:06,577
+Pertumbuhan untung bersih: 57 tolak 48, dibahagi 48, bersamaan 18.8 peratus.
+
+19
+00:02:06,657 --> 00:02:11,701
+YoY bermaksud year-on-year: membandingkan tempoh yang sama tahun ini dengan tahun lepas.
+
+20
+00:02:11,781 --> 00:02:20,821
+Untuk keputusan suku tahunan, banding suku semasa dengan suku yang sama tahun lepas. Ini mengurangkan kesan musim, seperti jualan musim perayaan.
+
+21
+00:02:22,601 --> 00:02:24,681
+Mari bandingkan kedua-dua tahun secara visual.
+
+22
+00:02:24,761 --> 00:02:32,805
+Margin kasar meningkat daripada 28 kepada 30 peratus. Margin bersih meningkat daripada 10.7 kepada 11.4 peratus.
+
+23
+00:02:32,885 --> 00:02:41,432
+Apabila untung tumbuh lebih laju daripada revenue, margin meluas. Ini menunjukkan syarikat menjana lebih banyak untung bagi setiap ringgit jualan.
+
+24
+00:02:41,512 --> 00:02:48,391
+Namun, satu tahun sahaja tidak mencukupi. Lihat trend sekurang-kurangnya beberapa tahun atau beberapa suku.
+
+25
+00:02:50,171 --> 00:02:56,522
+Bagaimana mengenal pasti prestasi yang bertambah baik atau merosot? Lihat revenue dan margin bersama-sama.
+
+26
+00:02:56,602 --> 00:03:00,831
+Revenue naik dan margin naik: biasanya petanda prestasi bertambah baik.
+
+27
+00:03:00,911 --> 00:03:10,432
+Revenue naik tetapi margin turun: syarikat berkembang, tetapi kos meningkat lebih cepat, atau harga jualan ditekan. Selidik sebabnya.
+
+28
+00:03:10,512 --> 00:03:17,874
+Revenue turun tetapi margin naik: mungkin syarikat lebih selektif atau mengawal kos dengan baik — tetapi semak sama ada ia boleh berterusan.
+
+29
+00:03:17,954 --> 00:03:24,696
+Revenue turun dan margin turun: petanda amaran. Fahami punca sebelum membuat sebarang keputusan.
+
+30
+00:03:26,476 --> 00:03:30,079
+Kembali kepada soalan awal tadi: Syarikat X dan Syarikat Y.
+
+31
+00:03:30,159 --> 00:03:40,284
+Margin bersih Syarikat X: 10 dibahagi 1,000, iaitu hanya 1 peratus. Syarikat Y: 30 dibahagi 200, iaitu 15 peratus.
+
+32
+00:03:40,364 --> 00:03:45,646
+Syarikat Y menjana lebih banyak untung bersih, walaupun revenuenya hanya satu perlima daripada X.
+
+33
+00:03:45,726 --> 00:03:54,961
+Tetapi ingat, jika X dan Y berada dalam industri berbeza, margin mereka memang dijangka berbeza. Perbandingan paling bermakna ialah dalam industri yang sama.
+
+34
+00:03:56,741 --> 00:04:00,507
+Satu lagi perangkap penting: keuntungan luar biasa, atau one-off gains.
+
+35
+00:04:00,587 --> 00:04:11,773
+Contoh ilustrasi: Syarikat DEF mencatat untung bersih RM40 juta tahun lepas, dan RM75 juta tahun ini. Pertumbuhan 87.5 peratus!
+
+36
+00:04:11,853 --> 00:04:20,012
+Tetapi RM30 juta daripadanya ialah keuntungan sekali sahaja daripada penjualan sebidang tanah. Untuk mudah, kita abaikan kesan cukai.
+
+37
+00:04:20,092 --> 00:04:28,292
+Tanpa keuntungan itu, untung teras ialah RM45 juta. Pertumbuhan sebenar operasi hanya 12.5 peratus.
+
+38
+00:04:28,372 --> 00:04:37,975
+Kerugian sekali sahaja juga boleh berlaku, seperti rosot nilai aset atau kerugian pertukaran asing. Semak nota dan bahagian ulasan prestasi dalam laporan suku tahunan.
+
+39
+00:04:39,755 --> 00:04:42,536
+Beberapa kesilapan biasa tentang margin dan pertumbuhan.
+
+40
+00:04:42,616 --> 00:04:48,883
+Satu, menilai syarikat hanya berdasarkan saiz revenue. Semak margin dan untung bersih.
+
+41
+00:04:48,963 --> 00:04:56,184
+Dua, membandingkan suku semasa dengan suku sebelumnya untuk perniagaan bermusim. Gunakan perbandingan tahun ke tahun.
+
+42
+00:04:56,264 --> 00:05:00,806
+Tiga, teruja dengan lonjakan untung tanpa menyemak item sekali sahaja.
+
+43
+00:05:00,886 --> 00:05:06,676
+Empat, membuat kesimpulan daripada satu suku sahaja. Lihat trend beberapa tempoh.
+
+44
+00:05:08,456 --> 00:05:09,668
+Ringkasnya.
+
+45
+00:05:09,748 --> 00:05:14,605
+Margin kasar dan margin bersih mengukur berapa banyak untung yang tinggal daripada setiap ringgit jualan.
+
+46
+00:05:14,685 --> 00:05:21,496
+Pertumbuhan YoY membandingkan tempoh yang sama. Untung yang tumbuh lebih laju daripada revenue meluaskan margin.
+
+47
+00:05:21,576 --> 00:05:28,327
+Asingkan item sekali sahaja, dan lihat trend. Dalam video seterusnya, kita lihat aliran tunai dan hutang.
+
+48
+00:05:30,707 --> 00:05:37,369
+Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak sumber rasmi untuk maklumat terkini.
+
+49
+00:05:41,349 --> 00:05:47,138
+Capital Market Institute. Understanding Markets. Building Knowledge.

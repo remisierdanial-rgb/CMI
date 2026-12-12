@@ -1,0 +1,333 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "cues": [
+    {
+     "start": 0.75,
+     "end": 2.898,
+     "text": "Bolehkah syarikat yang untung kehabisan tunai?"
+    },
+    {
+     "start": 3.278,
+     "end": 8.203,
+     "text": "Ya. Syarikat GHI melaporkan untung bersih RM40 juta."
+    },
+    {
+     "start": 8.583,
+     "end": 16.843,
+     "text": "Tetapi pelanggannya belum membayar, dan inventori bertimbun di gudang. Tunai daripada operasinya negatif RM10 juta."
+    },
+    {
+     "start": 17.223,
+     "end": 23.565,
+     "text": "Untung di atas kertas tidak sama dengan tunai di bank. Inilah sebabnya kita perlu membaca penyata aliran tunai."
+    }
+   ],
+   "end": 24.895
+  },
+  {
+   "start": 24.895,
+   "cues": [
+    {
+     "start": 25.645,
+     "end": 28.851,
+     "text": "Selamat datang ke Video 05: Aliran Tunai dan Hutang."
+    },
+    {
+     "start": 29.231,
+     "end": 35.082,
+     "text": "Kita akan memahami tiga bahagian penyata aliran tunai, dan maksud aliran tunai positif dan negatif."
+    },
+    {
+     "start": 35.462,
+     "end": 40.729,
+     "text": "Kita juga akan melihat mengapa untung bersih berbeza daripada tunai operasi, dan bagaimana mengukur hutang syarikat."
+    }
+   ],
+   "end": 42.459
+  },
+  {
+   "start": 42.459,
+   "cues": [
+    {
+     "start": 43.209,
+     "end": 47.945,
+     "text": "Aliran tunai ialah pergerakan wang tunai sebenar, masuk dan keluar daripada syarikat, dalam satu tempoh."
+    },
+    {
+     "start": 48.325,
+     "end": 60.49,
+     "text": "Penyata aliran tunai membahagikannya kepada tiga bahagian. Pertama, aktiviti operasi: tunai daripada perniagaan harian — kutipan daripada pelanggan, bayaran kepada pembekal dan pekerja, dan cukai."
+    },
+    {
+     "start": 60.87,
+     "end": 71.845,
+     "text": "Kedua, aktiviti pelaburan: membeli atau menjual aset jangka panjang, seperti mesin, kilang dan tanah. Pembelian aset ini juga dipanggil capex."
+    },
+    {
+     "start": 72.225,
+     "end": 78.728,
+     "text": "Ketiga, aktiviti pembiayaan: meminjam dan membayar balik pinjaman, menerbitkan saham, dan membayar dividen."
+    }
+   ],
+   "end": 80.058
+  },
+  {
+   "start": 80.058,
+   "cues": [
+    {
+     "start": 80.808,
+     "end": 84.064,
+     "text": "Lihat penyata aliran tunai ringkas ABC Berhad."
+    },
+    {
+     "start": 84.444,
+     "end": 91.879,
+     "text": "Tunai bersih daripada operasi ialah RM70 juta. Positif, dan lebih tinggi daripada untung bersih RM57 juta."
+    },
+    {
+     "start": 92.259,
+     "end": 102.501,
+     "text": "Tunai bersih untuk pelaburan ialah negatif RM30 juta, kerana syarikat membeli mesin baharu. Ini tidak semestinya buruk — syarikat sedang melabur untuk masa depan."
+    },
+    {
+     "start": 102.881,
+     "end": 112.121,
+     "text": "Tunai bersih untuk pembiayaan ialah negatif RM34 juta: RM24 juta dividen kepada pemegang saham, dan RM10 juta bayaran balik pinjaman."
+    },
+    {
+     "start": 112.501,
+     "end": 116.917,
+     "text": "Hasilnya, tunai syarikat bertambah RM6 juta dalam tahun tersebut."
+    }
+   ],
+   "end": 118.247
+  },
+  {
+   "start": 118.247,
+   "cues": [
+    {
+     "start": 118.997,
+     "end": 125.461,
+     "text": "Jadi, adakah aliran tunai negatif sentiasa buruk? Tidak. Ia bergantung pada bahagian mana."
+    },
+    {
+     "start": 125.841,
+     "end": 134.943,
+     "text": "Bagi operasi, positif secara konsisten adalah petanda sihat. Negatif berulang kali perlu disiasat — perniagaan mungkin tidak menjana tunai."
+    },
+    {
+     "start": 135.323,
+     "end": 144.023,
+     "text": "Bagi pelaburan, negatif biasanya bermaksud syarikat membeli aset untuk berkembang. Positif mungkin bermaksud syarikat menjual aset — semak sebabnya."
+    },
+    {
+     "start": 144.403,
+     "end": 153.932,
+     "text": "Bagi pembiayaan, negatif boleh bermaksud membayar hutang atau dividen. Positif bermaksud syarikat mendapat dana baharu — melalui pinjaman atau terbitan saham."
+    }
+   ],
+   "end": 155.262
+  },
+  {
+   "start": 155.262,
+   "cues": [
+    {
+     "start": 156.012,
+     "end": 162.954,
+     "text": "Sekarang, kembali kepada Syarikat GHI. Mengapa untung RM40 juta, tetapi tunai operasi negatif?"
+    },
+    {
+     "start": 163.334,
+     "end": 172.574,
+     "text": "Pertama, susut nilai ialah perbelanjaan bukan tunai. Ia mengurangkan untung tetapi tiada wang keluar, jadi ia ditambah semula: tambah RM5 juta."
+    },
+    {
+     "start": 172.954,
+     "end": 180.935,
+     "text": "Kedua, penghutang meningkat RM45 juta. Jualan sudah direkod sebagai revenue, tetapi pelanggan belum membayar."
+    },
+    {
+     "start": 181.315,
+     "end": 187.074,
+     "text": "Ketiga, inventori meningkat RM10 juta — tunai digunakan untuk membeli stok yang belum dijual."
+    },
+    {
+     "start": 187.454,
+     "end": 193.961,
+     "text": "Hasilnya: 40 tambah 5, tolak 45, tolak 10, bersamaan negatif RM10 juta."
+    },
+    {
+     "start": 194.341,
+     "end": 203.528,
+     "text": "Sekali-sekala ini boleh berlaku semasa syarikat berkembang. Tetapi jika tunai operasi kekal jauh di bawah untung bersih tahun demi tahun, itu petanda amaran."
+    }
+   ],
+   "end": 204.858
+  },
+  {
+   "start": 204.858,
+   "cues": [
+    {
+     "start": 205.608,
+     "end": 211.55,
+     "text": "Sekarang, hutang. Dalam kunci kira-kira, liabiliti ialah semua yang syarikat berhutang kepada pihak lain."
+    },
+    {
+     "start": 211.93,
+     "end": 220.113,
+     "text": "Tetapi tidak semua liabiliti dikenakan faedah. Contohnya, pemiutang perdagangan ialah wang yang perlu dibayar kepada pembekal, biasanya tanpa faedah."
+    },
+    {
+     "start": 220.493,
+     "end": 229.637,
+     "text": "Hutang berfaedah, atau borrowings, termasuk pinjaman bank, bon dan sukuk. Inilah yang biasanya dimaksudkan apabila kita bercakap tentang hutang syarikat."
+    },
+    {
+     "start": 230.017,
+     "end": 241.759,
+     "text": "Bagi ABC Berhad: jumlah liabiliti RM220 juta, yang mana RM120 juta ialah pinjaman berfaedah, dan RM100 juta ialah pemiutang dan liabiliti lain."
+    }
+   ],
+   "end": 243.089
+  },
+  {
+   "start": 243.089,
+   "cues": [
+    {
+     "start": 243.839,
+     "end": 251.066,
+     "text": "Nisbah yang biasa digunakan untuk mengukur hutang ialah debt-to-equity, atau D/E: jumlah pinjaman berfaedah dibahagi ekuiti pemegang saham."
+    },
+    {
+     "start": 251.446,
+     "end": 264.159,
+     "text": "Bagi ABC Berhad: 120 dibahagi 483, bersamaan 0.25 kali. Ini bermakna bagi setiap RM1 ekuiti, syarikat meminjam kira-kira 25 sen."
+    },
+    {
+     "start": 264.539,
+     "end": 278.609,
+     "text": "Sesetengah penganalisis menggunakan gearing bersih — iaitu pinjaman tolak tunai, dibahagi ekuiti. Dengan tunai RM60 juta: 120 tolak 60, dibahagi 483, bersamaan 0.12 kali."
+    },
+    {
+     "start": 278.989,
+     "end": 287.818,
+     "text": "Definisi boleh berbeza antara sumber. Ada yang menggunakan jumlah liabiliti. Sentiasa semak definisi yang digunakan sebelum membandingkan."
+    }
+   ],
+   "end": 289.148
+  },
+  {
+   "start": 289.148,
+   "cues": [
+    {
+     "start": 289.898,
+     "end": 295.619,
+     "text": "Hutang tidak semestinya buruk. Ia boleh membiayai pertumbuhan dan meningkatkan pulangan pemegang saham."
+    },
+    {
+     "start": 295.999,
+     "end": 302.895,
+     "text": "Tetapi hutang berlebihan meningkatkan risiko kewangan. Faedah mesti dibayar, sama ada syarikat untung atau tidak."
+    },
+    {
+     "start": 303.275,
+     "end": 313.138,
+     "text": "Jika kadar faedah naik, kos pembiayaan meningkat. Pinjaman yang matang juga perlu dibayar atau dibiayai semula, dan ini lebih sukar ketika keadaan ekonomi lemah."
+    },
+    {
+     "start": 313.518,
+     "end": 326.137,
+     "text": "Satu cara mudah menilai keupayaan membayar faedah ialah nisbah perlindungan faedah: untung operasi dibahagi kos pembiayaan. ABC Berhad: 80 dibahagi 5, iaitu 16 kali."
+    },
+    {
+     "start": 326.517,
+     "end": 338.008,
+     "text": "Bandingkan dengan syarikat yang untung operasinya RM20 juta tetapi faedahnya RM15 juta: hanya 1.3 kali. Sedikit penurunan untung boleh menyukarkan bayaran faedah."
+    }
+   ],
+   "end": 339.338
+  },
+  {
+   "start": 339.338,
+   "cues": [
+    {
+     "start": 340.088,
+     "end": 341.539,
+     "text": "Beberapa kesilapan biasa."
+    },
+    {
+     "start": 341.919,
+     "end": 346.895,
+     "text": "Satu, menilai syarikat berdasarkan untung bersih sahaja, tanpa menyemak tunai operasi."
+    },
+    {
+     "start": 347.275,
+     "end": 354.54,
+     "text": "Dua, menganggap semua aliran tunai negatif itu buruk. Capex untuk berkembang biasanya menyebabkan aliran tunai pelaburan negatif."
+    },
+    {
+     "start": 354.92,
+     "end": 358.441,
+     "text": "Tiga, mencampur adukkan jumlah liabiliti dengan hutang berfaedah."
+    },
+    {
+     "start": 358.821,
+     "end": 368.085,
+     "text": "Empat, membandingkan D/E antara sektor yang sangat berbeza, seperti bank, utiliti dan teknologi. Struktur modal setiap industri berbeza."
+    }
+   ],
+   "end": 369.415
+  },
+  {
+   "start": 369.415,
+   "cues": [
+    {
+     "start": 370.165,
+     "end": 371.076,
+     "text": "Ringkasnya."
+    },
+    {
+     "start": 371.456,
+     "end": 380.577,
+     "text": "Penyata aliran tunai mempunyai tiga bahagian: operasi, pelaburan dan pembiayaan. Tanda positif atau negatif mesti dibaca mengikut konteks."
+    },
+    {
+     "start": 380.957,
+     "end": 389.088,
+     "text": "Untung bersih tidak sama dengan tunai operasi. Hutang berfaedah diukur menggunakan nisbah seperti D/E dan perlindungan faedah."
+    },
+    {
+     "start": 389.468,
+     "end": 393.697,
+     "text": "Dalam video seterusnya, kita gabungkan semuanya dengan ROE dan aliran tunai bebas."
+    }
+   ],
+   "end": 395.627
+  },
+  {
+   "start": 395.627,
+   "cues": [
+    {
+     "start": 396.377,
+     "end": 402.74,
+     "text": "Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak sumber rasmi untuk maklumat terkini."
+    }
+   ],
+   "end": 406.27
+  },
+  {
+   "start": 406.27,
+   "cues": [
+    {
+     "start": 407.02,
+     "end": 412.509,
+     "text": "Capital Market Institute. Understanding Markets. Building Knowledge."
+    }
+   ],
+   "end": 416.439
+  }
+ ],
+ "total": 416.439
+}

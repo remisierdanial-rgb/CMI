@@ -82,3 +82,18 @@ table.t tr.hl td{background:rgba(232,180,76,.10)}
 .calc .em{color:var(--amber)}
 .tag{display:inline-block;font:500 17px JBM;letter-spacing:1.4px;padding:6px 12px;border-radius:5px;border:1px solid}
 .statement{font:800 64px/1.2 Inter;letter-spacing:-.6px}
+
+/* Equity Series theme (Module 2) — matched to reference EQ06 */
+body.eq #stage{background:
+  linear-gradient(rgba(148,170,210,.028) 1px,transparent 1px) 0 0/64px 64px,
+  linear-gradient(90deg,rgba(148,170,210,.028) 1px,transparent 1px) 0 0/64px 64px,
+  radial-gradient(1200px 700px at 45% 40%,#0c1830 0%,#071021 55%,#040b17 100%)}
+body.eq .h1{letter-spacing:-1.4px}
+.ui{background:#0b1322;border:1px solid rgba(148,170,210,.16);border-radius:12px;overflow:hidden}
+.ui .bar{height:46px;background:#0f1a2e;border-bottom:1px solid rgba(148,170,210,.12);display:flex;align-items:center;gap:10px;padding:0 18px}
+.ui .bar i{width:12px;height:12px;border-radius:50%;background:#2a3852;display:inline-block}
+.ui .url{margin-left:14px;flex:1;height:28px;border-radius:6px;background:#08101d;font:400 16px JBM;color:#7d8ba3;display:flex;align-items:center;padding:0 14px}
+.ui .tabs{display:flex;gap:6px;padding:12px 18px;border-bottom:1px solid rgba(148,170,210,.08)}
+.ui .tab{font:500 18px Inter;color:#9aa8be;padding:8px 14px;border-radius:6px}
+.ui .tab.on{background:rgba(47,128,255,.16);color:#cfe0ff;box-shadow:inset 0 -2px 0 #2f80ff}
+.pill{display:inline-block;font:600 17px Inter;padding:6px 14px;border-radius:20px;border:1px solid}

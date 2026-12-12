@@ -2,7 +2,7 @@
 // usage: node tools/storyboard.js ep01
 const path = require('path'), fs = require('fs');
 const ep = process.argv[2], dir = path.join(__dirname, '..', 'episodes', ep);
-global.L = require('../episodes/_lib.js');
+{ const sl = path.join(path.dirname(dir), '_lib.js'); global.L = require(fs.existsSync(sl) ? sl : '../episodes/_lib.js'); }
 const spec = require(path.join(dir, 'spec.js'));
 const EN = {}; const enf = path.join(dir, 'en.txt');
 if (fs.existsSync(enf)) for (const line of fs.readFileSync(enf, 'utf8').split('\n')) { const m = line.match(/^(S\d\d\.\d+)\s*\|\s*(.+)$/); if (m) EN[m[1]] = m[2].trim(); }

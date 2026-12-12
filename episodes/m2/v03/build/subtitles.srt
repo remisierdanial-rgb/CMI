@@ -1,0 +1,187 @@
+1
+00:00:00,750 --> 00:00:04,610
+Sebuah syarikat menjual produk bernilai RM500 juta dalam setahun.
+
+2
+00:00:04,690 --> 00:00:09,782
+Kedengaran besar. Tetapi berapa banyak yang benar-benar tinggal sebagai untung untuk pemegang saham?
+
+3
+00:00:09,862 --> 00:00:15,563
+Dalam contoh kita, jawapannya hanya RM57 juta. Ke mana perginya selebihnya?
+
+4
+00:00:17,343 --> 00:00:21,202
+Selamat datang ke Video 03: Revenue hingga Untung Bersih.
+
+5
+00:00:21,282 --> 00:00:29,481
+Kita akan memahami istilah utama dalam penyata pendapatan: revenue, kos jualan, untung kasar, untung operasi dan untung bersih.
+
+6
+00:00:29,561 --> 00:00:35,620
+Kemudian, kita ikuti perjalanan setiap ringgit, daripada jualan hingga menjadi untung bersih, menggunakan contoh dalam ringgit.
+
+7
+00:00:37,800 --> 00:00:42,018
+Kita mulakan di baris paling atas: revenue, juga dipanggil hasil atau turnover.
+
+8
+00:00:42,098 --> 00:00:48,052
+Revenue ialah jumlah pendapatan daripada aktiviti perniagaan utama — biasanya jualan barangan atau perkhidmatan.
+
+9
+00:00:48,132 --> 00:00:57,587
+Contohnya, ABC Berhad menjual 10 juta unit produk pada harga purata RM50 seunit. Revenue ialah RM500 juta.
+
+10
+00:00:57,667 --> 00:01:03,191
+Penting: revenue belum ditolak sebarang kos. Ia bukan untung.
+
+11
+00:01:03,271 --> 00:01:11,937
+Revenue juga tidak semestinya tunai. Jika pelanggan membeli secara kredit, jualan sudah direkodkan walaupun wang belum diterima.
+
+12
+00:01:13,717 --> 00:01:15,771
+Seterusnya, kos jualan, atau cost of sales.
+
+13
+00:01:15,851 --> 00:01:23,709
+Ini ialah kos langsung untuk menghasilkan barang yang dijual — contohnya bahan mentah, upah pekerja kilang dan overhed pengeluaran.
+
+14
+00:01:23,789 --> 00:01:28,387
+Bagi ABC Berhad, kos jualan ialah RM350 juta.
+
+15
+00:01:28,467 --> 00:01:36,256
+Revenue tolak kos jualan memberikan untung kasar, atau gross profit: 500 tolak 350, bersamaan RM150 juta.
+
+16
+00:01:36,336 --> 00:01:43,006
+Untung kasar menunjukkan berapa banyak yang tinggal daripada jualan, selepas kos membuat produk — sebelum kos menjalankan syarikat.
+
+17
+00:01:44,786 --> 00:01:49,353
+Syarikat juga ada kos untuk menjalankan perniagaan, selain membuat produk.
+
+18
+00:01:49,433 --> 00:01:56,508
+Ini termasuk kos pengedaran dan pemasaran, serta kos pentadbiran seperti gaji pejabat, sewa dan utiliti.
+
+19
+00:01:56,588 --> 00:02:01,068
+Bagi ABC Berhad, perbelanjaan operasi berjumlah RM70 juta.
+
+20
+00:02:01,148 --> 00:02:08,737
+Untung kasar tolak perbelanjaan operasi memberikan untung operasi: 150 tolak 70, bersamaan RM80 juta.
+
+21
+00:02:08,817 --> 00:02:18,809
+Untung operasi menunjukkan keuntungan daripada operasi teras, sebelum kos pembiayaan dan cukai. Nama dan susunan baris boleh berbeza sedikit antara syarikat.
+
+22
+00:02:20,589 --> 00:02:28,722
+Seterusnya, kos pembiayaan — iaitu faedah ke atas pinjaman. Bagi ABC Berhad, RM5 juta.
+
+23
+00:02:28,802 --> 00:02:37,873
+Untung operasi tolak kos pembiayaan memberikan untung sebelum cukai, atau PBT: 80 tolak 5, bersamaan RM75 juta.
+
+24
+00:02:37,953 --> 00:02:49,305
+Kemudian cukai pendapatan. Kadar cukai korporat am di Malaysia ialah 24 peratus, tetapi kadar efektif sebenar boleh berbeza. Di sini, cukai ialah RM18 juta.
+
+25
+00:02:49,385 --> 00:02:57,524
+Akhirnya, untung bersih, atau net profit: 75 tolak 18, bersamaan RM57 juta. Inilah baris paling bawah — bottom line.
+
+26
+00:02:57,604 --> 00:03:07,602
+Jika syarikat mempunyai subsidiari yang tidak dimiliki sepenuhnya, perhatikan baris untung yang boleh diagihkan kepada pemilik syarikat. Itulah bahagian pemegang saham anda.
+
+27
+00:03:09,382 --> 00:03:11,694
+Mari lihat keseluruhan perjalanan dalam satu carta.
+
+28
+00:03:11,774 --> 00:03:20,700
+Bermula dengan revenue RM500 juta. Tolak kos jualan 350, tinggal untung kasar 150.
+
+29
+00:03:20,780 --> 00:03:31,182
+Tolak perbelanjaan operasi 70, tinggal untung operasi 80. Tolak kos pembiayaan 5, tinggal untung sebelum cukai 75.
+
+30
+00:03:31,262 --> 00:03:36,021
+Tolak cukai 18, dan kita dapat untung bersih RM57 juta.
+
+31
+00:03:36,101 --> 00:03:42,775
+Dengan kata lain, untuk setiap RM100 jualan, kira-kira RM11.40 menjadi untung bersih.
+
+32
+00:03:44,555 --> 00:03:50,312
+Dalam laporan sebenar, penyata pendapatan biasanya memaparkan tempoh semasa bersebelahan tempoh perbandingan.
+
+33
+00:03:50,392 --> 00:03:58,384
+Laporan suku tahunan di Bursa Malaysia biasanya membandingkan suku semasa dengan suku yang sama tahun sebelumnya, serta angka kumulatif tahun semasa.
+
+34
+00:03:58,464 --> 00:04:07,882
+Contoh ini menunjukkan ABC Berhad bagi tahun kewangan semasa berbanding tahun sebelumnya. Revenue meningkat daripada 450 kepada 500 juta.
+
+35
+00:04:07,962 --> 00:04:16,576
+Untung bersih pula meningkat daripada 48 kepada 57 juta. Dalam video seterusnya, kita akan mengira margin dan kadar pertumbuhan daripada angka ini.
+
+36
+00:04:16,656 --> 00:04:20,687
+Angka dalam kurungan bermaksud nilai negatif, atau jumlah yang ditolak.
+
+37
+00:04:22,467 --> 00:04:25,519
+Beberapa kesilapan biasa semasa membaca penyata pendapatan.
+
+38
+00:04:25,599 --> 00:04:31,614
+Satu, menyangka revenue yang besar bermakna untung yang besar. Selalu turun ke baris bawah.
+
+39
+00:04:31,694 --> 00:04:37,827
+Dua, menyangka revenue sama dengan tunai yang diterima. Jualan kredit belum tentu sudah dibayar.
+
+40
+00:04:37,907 --> 00:04:45,769
+Tiga, mencampur adukkan untung kasar, untung sebelum cukai dan untung bersih. Pastikan anda tahu baris mana yang dibincangkan.
+
+41
+00:04:45,849 --> 00:04:52,088
+Empat, terlepas pandang kepentingan tidak mengawal. Gunakan untung yang boleh diagihkan kepada pemilik syarikat.
+
+42
+00:04:53,868 --> 00:04:55,079
+Ringkasnya.
+
+43
+00:04:55,159 --> 00:05:04,144
+Revenue ialah jualan sebelum kos. Tolak kos jualan untuk dapat untung kasar, dan tolak perbelanjaan operasi untuk dapat untung operasi.
+
+44
+00:05:04,224 --> 00:05:09,743
+Tolak kos pembiayaan untuk dapat untung sebelum cukai, dan tolak cukai untuk dapat untung bersih.
+
+45
+00:05:09,823 --> 00:05:13,874
+Dalam video seterusnya, kita gunakan angka ini untuk mengukur margin dan pertumbuhan.
+
+46
+00:05:16,254 --> 00:05:22,916
+Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak sumber rasmi untuk maklumat terkini.
+
+47
+00:05:26,896 --> 00:05:32,685
+Capital Market Institute. Understanding Markets. Building Knowledge.
