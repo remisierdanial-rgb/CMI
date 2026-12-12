@@ -1,0 +1,317 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "cues": [
+    {
+     "start": 0.75,
+     "end": 4.754,
+     "text": "Dua syarikat mencatat ROE yang hampir sama, kira-kira 18 peratus."
+    },
+    {
+     "start": 5.134,
+     "end": 9.016,
+     "text": "Syarikat pertama hampir tiada hutang, dan untungnya meningkat setiap tahun."
+    },
+    {
+     "start": 9.396,
+     "end": 12.805,
+     "text": "Syarikat kedua mencapai ROE yang sama kerana hutang yang tinggi."
+    },
+    {
+     "start": 13.185,
+     "end": 18.173,
+     "text": "Angka yang sama, risiko yang sangat berbeza. Mari kita fahami ROE dengan betul."
+    }
+   ],
+   "end": 19.503
+  },
+  {
+   "start": 19.503,
+   "cues": [
+    {
+     "start": 20.253,
+     "end": 23.903,
+     "text": "Selamat datang ke Video 06: ROE dan Kesihatan Kewangan."
+    },
+    {
+     "start": 24.283,
+     "end": 28.582,
+     "text": "Kita akan memahami ROE, cara mengiranya, dan bagaimana hutang boleh mempengaruhinya."
+    },
+    {
+     "start": 28.962,
+     "end": 36.151,
+     "text": "Kemudian, kita perkenalkan aliran tunai bebas, dan menggabungkan aliran tunai, hutang dan ROE untuk menilai kesihatan kewangan syarikat."
+    }
+   ],
+   "end": 37.881
+  },
+  {
+   "start": 37.881,
+   "cues": [
+    {
+     "start": 38.631,
+     "end": 44.961,
+     "text": "ROE, atau return on equity, mengukur berapa banyak untung bersih yang dijana bagi setiap ringgit ekuiti pemegang saham."
+    },
+    {
+     "start": 45.341,
+     "end": 51.003,
+     "text": "Ekuiti pemegang saham ialah aset tolak liabiliti — iaitu modal yang dimiliki pemegang saham dalam syarikat."
+    },
+    {
+     "start": 51.383,
+     "end": 58.683,
+     "text": "Formulanya: untung bersih yang boleh diagihkan kepada pemilik syarikat, dibahagi ekuiti pemegang saham purata, darab 100 peratus."
+    },
+    {
+     "start": 59.063,
+     "end": 67.338,
+     "text": "Kita gunakan ekuiti purata — iaitu ekuiti awal tahun tambah ekuiti akhir tahun, dibahagi dua — kerana untung dijana sepanjang tahun, bukan pada satu tarikh."
+    }
+   ],
+   "end": 68.668
+  },
+  {
+   "start": 68.668,
+   "cues": [
+    {
+     "start": 69.418,
+     "end": 75.632,
+     "text": "Mari kira ROE ABC Berhad. Ekuiti awal tahun ialah RM450 juta."
+    },
+    {
+     "start": 76.012,
+     "end": 90.222,
+     "text": "Sepanjang tahun, syarikat menjana untung bersih RM57 juta dan membayar dividen RM24 juta. Ekuiti akhir tahun: 450 tambah 57 tolak 24, bersamaan RM483 juta."
+    },
+    {
+     "start": 90.602,
+     "end": 98.805,
+     "text": "Ekuiti purata: 450 tambah 483, dibahagi dua, bersamaan RM466.5 juta."
+    },
+    {
+     "start": 99.185,
+     "end": 110.727,
+     "text": "ROE: 57 dibahagi 466.5, bersamaan 12.2 peratus. Setiap RM1 ekuiti menjana kira-kira 12 sen untung bersih dalam tahun itu."
+    },
+    {
+     "start": 111.107,
+     "end": 120.442,
+     "text": "Sesetengah platform menggunakan ekuiti akhir sahaja, yang memberikan 11.8 peratus. Perbezaan kecil ini normal — pastikan anda membandingkan menggunakan kaedah yang sama."
+    }
+   ],
+   "end": 121.772
+  },
+  {
+   "start": 121.772,
+   "cues": [
+    {
+     "start": 122.522,
+     "end": 123.918,
+     "text": "Bagaimana mentafsir ROE?"
+    },
+    {
+     "start": 124.298,
+     "end": 129.226,
+     "text": "ROE yang tinggi dan konsisten boleh menunjukkan syarikat menggunakan modal pemegang saham dengan cekap."
+    },
+    {
+     "start": 129.606,
+     "end": 134.943,
+     "text": "ROE yang rendah boleh menunjukkan keuntungan yang lemah, atau modal yang tidak digunakan secara produktif."
+    },
+    {
+     "start": 135.323,
+     "end": 144.961,
+     "text": "Tetapi ROE tinggi tidak automatik bermaksud syarikat bagus. Ia mungkin disebabkan hutang tinggi, untung sekali sahaja, atau ekuiti yang mengecil akibat kerugian lalu."
+    },
+    {
+     "start": 145.341,
+     "end": 151.184,
+     "text": "Jika ekuiti negatif, ROE tidak bermakna langsung. Sentiasa lihat apa yang memacu ROE."
+    }
+   ],
+   "end": 152.514
+  },
+  {
+   "start": 152.514,
+   "cues": [
+    {
+     "start": 153.264,
+     "end": 158.574,
+     "text": "Sekarang, bagaimana hutang mempengaruhi ROE? Untuk mudah, kita abaikan cukai."
+    },
+    {
+     "start": 158.954,
+     "end": 165.154,
+     "text": "Syarikat A dan Syarikat B masing-masing mempunyai aset RM200 juta dan untung operasi RM20 juta."
+    },
+    {
+     "start": 165.534,
+     "end": 173.887,
+     "text": "Syarikat A dibiayai sepenuhnya oleh ekuiti RM200 juta. ROE: 20 dibahagi 200, iaitu 10 peratus."
+    },
+    {
+     "start": 174.267,
+     "end": 192.275,
+     "text": "Syarikat B menggunakan ekuiti RM80 juta dan pinjaman RM120 juta pada faedah 5 peratus — iaitu RM6 juta setahun. Untung bersih: 20 tolak 6, iaitu 14. ROE: 14 dibahagi 80, iaitu 17.5 peratus."
+    },
+    {
+     "start": 192.655,
+     "end": 205.522,
+     "text": "Tetapi jika untung operasi jatuh kepada RM8 juta: ROE Syarikat A turun kepada 4 peratus. Syarikat B: 8 tolak 6, iaitu 2, dibahagi 80 — hanya 2.5 peratus."
+    },
+    {
+     "start": 205.902,
+     "end": 212.74,
+     "text": "Hutang menguatkan pulangan — ke atas dan ke bawah. ROE yang tinggi kerana hutang datang bersama risiko yang lebih tinggi."
+    }
+   ],
+   "end": 214.07
+  },
+  {
+   "start": 214.07,
+   "cues": [
+    {
+     "start": 214.82,
+     "end": 217.65,
+     "text": "Seterusnya, aliran tunai bebas, atau free cash flow — FCF."
+    },
+    {
+     "start": 218.03,
+     "end": 223.583,
+     "text": "Definisi ringkas yang biasa digunakan: tunai operasi tolak perbelanjaan modal, atau capex."
+    },
+    {
+     "start": 223.963,
+     "end": 228.534,
+     "text": "Bagi ABC Berhad: 70 tolak 30, bersamaan RM40 juta."
+    },
+    {
+     "start": 228.914,
+     "end": 239.023,
+     "text": "FCF ialah tunai yang tinggal selepas syarikat melabur untuk mengekalkan dan mengembangkan perniagaan. Ia boleh digunakan untuk membayar dividen, mengurangkan hutang atau membiayai peluang baharu."
+    },
+    {
+     "start": 239.403,
+     "end": 249.166,
+     "text": "ABC Berhad membayar dividen RM24 juta — dibiayai sepenuhnya oleh FCF RM40 juta. Ini petanda dividen yang lebih mampan."
+    }
+   ],
+   "end": 250.496
+  },
+  {
+   "start": 250.496,
+   "cues": [
+    {
+     "start": 251.246,
+     "end": 255.273,
+     "text": "Sekarang, gabungkan semuanya untuk menilai kesihatan kewangan ABC Berhad."
+    },
+    {
+     "start": 255.653,
+     "end": 264.763,
+     "text": "Untung bersih meningkat 18.8 peratus, dan tunai operasi RM70 juta melebihi untung bersih. Kualiti untung kelihatan baik."
+    },
+    {
+     "start": 265.143,
+     "end": 277.531,
+     "text": "FCF RM40 juta melebihi dividen RM24 juta. Debt-to-equity 0.25 kali, dan faedah dilindungi 16 kali. Hutang kelihatan terkawal."
+    },
+    {
+     "start": 277.911,
+     "end": 288.86,
+     "text": "ROE 12.2 peratus, dicapai dengan hutang yang rendah. Sama ada ia baik atau sederhana, bergantung pada perbandingan dengan syarikat lain dalam industri yang sama, dan trend beberapa tahun."
+    },
+    {
+     "start": 289.24,
+     "end": 295.282,
+     "text": "Tiada satu nisbah pun yang cukup dengan sendirinya. Kekuatan analisis datang daripada gambaran keseluruhan."
+    }
+   ],
+   "end": 296.612
+  },
+  {
+   "start": 296.612,
+   "cues": [
+    {
+     "start": 297.362,
+     "end": 298.813,
+     "text": "Beberapa kesilapan biasa."
+    },
+    {
+     "start": 299.193,
+     "end": 306.956,
+     "text": "Satu, menganggap ROE tinggi automatik bermaksud syarikat bagus. Semak hutang, item sekali sahaja dan saiz ekuiti."
+    },
+    {
+     "start": 307.336,
+     "end": 315.505,
+     "text": "Dua, membandingkan ROE bank dengan ROE syarikat perisian. Struktur modal berbeza — banding dalam industri yang sama."
+    },
+    {
+     "start": 315.885,
+     "end": 324.628,
+     "text": "Tiga, menganggap FCF negatif dalam satu tahun sentiasa buruk. Ia mungkin disebabkan pelaburan besar untuk pertumbuhan — lihat beberapa tahun."
+    },
+    {
+     "start": 325.008,
+     "end": 328.939,
+     "text": "Empat, mencampur nisbah daripada platform berbeza yang menggunakan definisi berbeza."
+    }
+   ],
+   "end": 330.269
+  },
+  {
+   "start": 330.269,
+   "cues": [
+    {
+     "start": 331.019,
+     "end": 331.931,
+     "text": "Ringkasnya."
+    },
+    {
+     "start": 332.311,
+     "end": 340.7,
+     "text": "ROE mengukur untung bagi setiap ringgit ekuiti, sebaiknya menggunakan ekuiti purata. Hutang boleh menaikkan ROE, tetapi juga menaikkan risiko."
+    },
+    {
+     "start": 341.08,
+     "end": 346.864,
+     "text": "FCF ialah tunai operasi tolak capex — sumber sebenar dividen dan pembayaran hutang."
+    },
+    {
+     "start": 347.244,
+     "end": 356.446,
+     "text": "Gabungkan aliran tunai, hutang dan ROE, dan bandingkan dalam industri yang sama. Dalam video seterusnya, kita belajar tentang dividen dan dividend yield."
+    }
+   ],
+   "end": 358.376
+  },
+  {
+   "start": 358.376,
+   "cues": [
+    {
+     "start": 359.126,
+     "end": 365.489,
+     "text": "Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak sumber rasmi untuk maklumat terkini."
+    }
+   ],
+   "end": 369.019
+  },
+  {
+   "start": 369.019,
+   "cues": [
+    {
+     "start": 369.769,
+     "end": 375.257,
+     "text": "Capital Market Institute. Understanding Markets. Building Knowledge."
+    }
+   ],
+   "end": 379.187
+  }
+ ],
+ "total": 379.187
+}

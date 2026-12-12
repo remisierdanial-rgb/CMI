@@ -1,0 +1,191 @@
+1
+00:00:00,750 --> 00:00:05,054
+Dua syarikat mencatat ROE yang hampir sama, kira-kira 18 peratus.
+
+2
+00:00:05,134 --> 00:00:09,316
+Syarikat pertama hampir tiada hutang, dan untungnya meningkat setiap tahun.
+
+3
+00:00:09,396 --> 00:00:13,105
+Syarikat kedua mencapai ROE yang sama kerana hutang yang tinggi.
+
+4
+00:00:13,185 --> 00:00:18,473
+Angka yang sama, risiko yang sangat berbeza. Mari kita fahami ROE dengan betul.
+
+5
+00:00:20,253 --> 00:00:24,203
+Selamat datang ke Video 06: ROE dan Kesihatan Kewangan.
+
+6
+00:00:24,283 --> 00:00:28,882
+Kita akan memahami ROE, cara mengiranya, dan bagaimana hutang boleh mempengaruhinya.
+
+7
+00:00:28,962 --> 00:00:36,451
+Kemudian, kita perkenalkan aliran tunai bebas, dan menggabungkan aliran tunai, hutang dan ROE untuk menilai kesihatan kewangan syarikat.
+
+8
+00:00:38,631 --> 00:00:45,261
+ROE, atau return on equity, mengukur berapa banyak untung bersih yang dijana bagi setiap ringgit ekuiti pemegang saham.
+
+9
+00:00:45,341 --> 00:00:51,303
+Ekuiti pemegang saham ialah aset tolak liabiliti — iaitu modal yang dimiliki pemegang saham dalam syarikat.
+
+10
+00:00:51,383 --> 00:00:58,983
+Formulanya: untung bersih yang boleh diagihkan kepada pemilik syarikat, dibahagi ekuiti pemegang saham purata, darab 100 peratus.
+
+11
+00:00:59,063 --> 00:01:07,638
+Kita gunakan ekuiti purata — iaitu ekuiti awal tahun tambah ekuiti akhir tahun, dibahagi dua — kerana untung dijana sepanjang tahun, bukan pada satu tarikh.
+
+12
+00:01:09,418 --> 00:01:15,932
+Mari kira ROE ABC Berhad. Ekuiti awal tahun ialah RM450 juta.
+
+13
+00:01:16,012 --> 00:01:30,522
+Sepanjang tahun, syarikat menjana untung bersih RM57 juta dan membayar dividen RM24 juta. Ekuiti akhir tahun: 450 tambah 57 tolak 24, bersamaan RM483 juta.
+
+14
+00:01:30,602 --> 00:01:39,105
+Ekuiti purata: 450 tambah 483, dibahagi dua, bersamaan RM466.5 juta.
+
+15
+00:01:39,185 --> 00:01:51,027
+ROE: 57 dibahagi 466.5, bersamaan 12.2 peratus. Setiap RM1 ekuiti menjana kira-kira 12 sen untung bersih dalam tahun itu.
+
+16
+00:01:51,107 --> 00:02:00,742
+Sesetengah platform menggunakan ekuiti akhir sahaja, yang memberikan 11.8 peratus. Perbezaan kecil ini normal — pastikan anda membandingkan menggunakan kaedah yang sama.
+
+17
+00:02:02,522 --> 00:02:04,218
+Bagaimana mentafsir ROE?
+
+18
+00:02:04,298 --> 00:02:09,526
+ROE yang tinggi dan konsisten boleh menunjukkan syarikat menggunakan modal pemegang saham dengan cekap.
+
+19
+00:02:09,606 --> 00:02:15,243
+ROE yang rendah boleh menunjukkan keuntungan yang lemah, atau modal yang tidak digunakan secara produktif.
+
+20
+00:02:15,323 --> 00:02:25,261
+Tetapi ROE tinggi tidak automatik bermaksud syarikat bagus. Ia mungkin disebabkan hutang tinggi, untung sekali sahaja, atau ekuiti yang mengecil akibat kerugian lalu.
+
+21
+00:02:25,341 --> 00:02:31,484
+Jika ekuiti negatif, ROE tidak bermakna langsung. Sentiasa lihat apa yang memacu ROE.
+
+22
+00:02:33,264 --> 00:02:38,874
+Sekarang, bagaimana hutang mempengaruhi ROE? Untuk mudah, kita abaikan cukai.
+
+23
+00:02:38,954 --> 00:02:45,454
+Syarikat A dan Syarikat B masing-masing mempunyai aset RM200 juta dan untung operasi RM20 juta.
+
+24
+00:02:45,534 --> 00:02:54,187
+Syarikat A dibiayai sepenuhnya oleh ekuiti RM200 juta. ROE: 20 dibahagi 200, iaitu 10 peratus.
+
+25
+00:02:54,267 --> 00:03:12,575
+Syarikat B menggunakan ekuiti RM80 juta dan pinjaman RM120 juta pada faedah 5 peratus — iaitu RM6 juta setahun. Untung bersih: 20 tolak 6, iaitu 14. ROE: 14 dibahagi 80, iaitu 17.5 peratus.
+
+26
+00:03:12,655 --> 00:03:25,822
+Tetapi jika untung operasi jatuh kepada RM8 juta: ROE Syarikat A turun kepada 4 peratus. Syarikat B: 8 tolak 6, iaitu 2, dibahagi 80 — hanya 2.5 peratus.
+
+27
+00:03:25,902 --> 00:03:33,040
+Hutang menguatkan pulangan — ke atas dan ke bawah. ROE yang tinggi kerana hutang datang bersama risiko yang lebih tinggi.
+
+28
+00:03:34,820 --> 00:03:37,950
+Seterusnya, aliran tunai bebas, atau free cash flow — FCF.
+
+29
+00:03:38,030 --> 00:03:43,883
+Definisi ringkas yang biasa digunakan: tunai operasi tolak perbelanjaan modal, atau capex.
+
+30
+00:03:43,963 --> 00:03:48,834
+Bagi ABC Berhad: 70 tolak 30, bersamaan RM40 juta.
+
+31
+00:03:48,914 --> 00:03:59,323
+FCF ialah tunai yang tinggal selepas syarikat melabur untuk mengekalkan dan mengembangkan perniagaan. Ia boleh digunakan untuk membayar dividen, mengurangkan hutang atau membiayai peluang baharu.
+
+32
+00:03:59,403 --> 00:04:09,466
+ABC Berhad membayar dividen RM24 juta — dibiayai sepenuhnya oleh FCF RM40 juta. Ini petanda dividen yang lebih mampan.
+
+33
+00:04:11,246 --> 00:04:15,573
+Sekarang, gabungkan semuanya untuk menilai kesihatan kewangan ABC Berhad.
+
+34
+00:04:15,653 --> 00:04:25,063
+Untung bersih meningkat 18.8 peratus, dan tunai operasi RM70 juta melebihi untung bersih. Kualiti untung kelihatan baik.
+
+35
+00:04:25,143 --> 00:04:37,831
+FCF RM40 juta melebihi dividen RM24 juta. Debt-to-equity 0.25 kali, dan faedah dilindungi 16 kali. Hutang kelihatan terkawal.
+
+36
+00:04:37,911 --> 00:04:49,160
+ROE 12.2 peratus, dicapai dengan hutang yang rendah. Sama ada ia baik atau sederhana, bergantung pada perbandingan dengan syarikat lain dalam industri yang sama, dan trend beberapa tahun.
+
+37
+00:04:49,240 --> 00:04:55,582
+Tiada satu nisbah pun yang cukup dengan sendirinya. Kekuatan analisis datang daripada gambaran keseluruhan.
+
+38
+00:04:57,362 --> 00:04:59,113
+Beberapa kesilapan biasa.
+
+39
+00:04:59,193 --> 00:05:07,256
+Satu, menganggap ROE tinggi automatik bermaksud syarikat bagus. Semak hutang, item sekali sahaja dan saiz ekuiti.
+
+40
+00:05:07,336 --> 00:05:15,805
+Dua, membandingkan ROE bank dengan ROE syarikat perisian. Struktur modal berbeza — banding dalam industri yang sama.
+
+41
+00:05:15,885 --> 00:05:24,928
+Tiga, menganggap FCF negatif dalam satu tahun sentiasa buruk. Ia mungkin disebabkan pelaburan besar untuk pertumbuhan — lihat beberapa tahun.
+
+42
+00:05:25,008 --> 00:05:29,239
+Empat, mencampur nisbah daripada platform berbeza yang menggunakan definisi berbeza.
+
+43
+00:05:31,019 --> 00:05:32,231
+Ringkasnya.
+
+44
+00:05:32,311 --> 00:05:41,000
+ROE mengukur untung bagi setiap ringgit ekuiti, sebaiknya menggunakan ekuiti purata. Hutang boleh menaikkan ROE, tetapi juga menaikkan risiko.
+
+45
+00:05:41,080 --> 00:05:47,164
+FCF ialah tunai operasi tolak capex — sumber sebenar dividen dan pembayaran hutang.
+
+46
+00:05:47,244 --> 00:05:56,746
+Gabungkan aliran tunai, hutang dan ROE, dan bandingkan dalam industri yang sama. Dalam video seterusnya, kita belajar tentang dividen dan dividend yield.
+
+47
+00:05:59,126 --> 00:06:05,789
+Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak sumber rasmi untuk maklumat terkini.
+
+48
+00:06:09,769 --> 00:06:15,557
+Capital Market Institute. Understanding Markets. Building Knowledge.
