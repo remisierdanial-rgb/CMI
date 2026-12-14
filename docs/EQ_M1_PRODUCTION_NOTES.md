@@ -88,10 +88,10 @@ Semua ≤ 20 min (termasuk intro logo CMI 2.7 s). V2 lebih ~8 s daripada 12 min;
 
 | # | Masa | Seksyen | Visual | Teks / istilah |
 |---|---|---|---|---|
-| 1 | 00:00–00:19 | Hook | Carta harga dua pelabur fiksyen (Aina untung, Ben rugi) | — |
+| 1 | 00:00–00:19 | Hook | Carta candlestick dua pelabur fiksyen (Aina untung, Ben rugi) | — |
 | 2 | 00:19–00:46 | Pengenalan | Tajuk & objektif | — |
 | 3 | 00:46–01:10 | A | 2 kad sumber pulangan | Capital gain · dividend income |
-| 4 | 01:10–01:39 | B | Carta harga RM1.00 → RM1.50 | — |
+| 4 | 01:10–01:39 | B | Carta candlestick RM1.00 → RM1.50 | — |
 | 5 | 01:39–02:19 | B | Kiraan | RM500 · 50% (sebelum kos) |
 | 6 | 02:19–02:58 | B | Kiraan rugi | −RM200 · −20% · pulih perlu +25% |
 | 7 | 02:58–03:40 | B | Unrealised vs realised | Untung kertas ≠ wang di tangan |
