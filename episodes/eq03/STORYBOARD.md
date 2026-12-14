@@ -4,7 +4,7 @@
 
 **Durasi:** 15:22.5 · **Babak:** 22 · **Cue narasi:** 125 · **Suara:** English · en-US-ChristopherNeural (TTS) · **Sari kata:** Bahasa Melayu
 
-## Babak 1 · PEMBUKA  `00:00.0–00:19.1`
+## Babak 1 · OPENING  `00:00.0–00:19.1`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -12,7 +12,7 @@
 | 00:04.3 | One sells at a profit. The other sells at a loss. | Seorang menjual dengan untung. Seorang lagi menjual dengan rugi. |
 | 00:08.3 | Same company, very different results. To understand why, we need to understand exactly how profits, and losses, are made in the stock market. | Syarikat yang sama, keputusan yang sangat berbeza. Untuk memahaminya, kita perlu faham bagaimana untung, dan rugi, sebenarnya terhasil dalam pasaran saham. |
 
-## Babak 2 · PENGENALAN  `00:19.1–00:45.7`
+## Babak 2 · INTRODUCTION  `00:19.1–00:45.7`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -21,7 +21,7 @@
 | 00:30.7 | Then we combine them into total return, including transaction costs, and look at what makes share prices move. | Kemudian kita gabungkan menjadi jumlah pulangan, termasuk kos transaksi, dan lihat apa yang menggerakkan harga saham. |
 | 00:37.5 | Finally, we compare investors and traders, and see how a trading platform is used to observe listed shares. | Akhir sekali, kita bandingkan pelabur dan pedagang, dan lihat bagaimana platform dagangan digunakan untuk memerhati saham tersenarai. |
 
-## Babak 3 · DUA SUMBER PULANGAN  `00:45.7–01:09.6`
+## Babak 3 · TWO SOURCES OF RETURN  `00:45.7–01:09.6`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -41,7 +41,7 @@
 | 01:26.4 | The difference between your selling price and your buying price, multiplied by the number of shares, is your capital gain. | Perbezaan antara harga jual dan harga beli, didarab dengan bilangan saham, ialah capital gain anda. |
 | 01:33.1 | If the selling price is lower than the buying price, the result is a capital loss. | Jika harga jual lebih rendah daripada harga beli, hasilnya ialah capital loss, iaitu kerugian modal. |
 
-## Babak 5 · KIRA UNTUNG  `01:38.8–02:18.9`
+## Babak 5 · CALCULATE PROFIT  `01:38.8–02:18.9`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -52,7 +52,7 @@
 | 01:58.1 | To express it as a percentage return, divide the gain by the amount invested: five hundred divided by one thousand, which is fifty percent. | Untuk menyatakannya sebagai peratus pulangan, bahagikan untung dengan jumlah pelaburan: lima ratus dibahagi seribu, iaitu lima puluh peratus. |
 | 02:06.3 | Percentage returns let you compare results fairly, whether you invested one thousand ringgit or one hundred thousand. We have not included transaction costs yet. We will add them later. | Peratus pulangan membolehkan perbandingan yang adil, sama ada anda melabur seribu atau seratus ribu ringgit. Kos transaksi belum dimasukkan. Kita tambah kemudian. |
 
-## Babak 6 · CONTOH RUGI  `02:18.9–02:58.0`
+## Babak 6 · LOSS EXAMPLE  `02:18.9–02:58.0`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -73,7 +73,7 @@
 | 03:21.9 | Realised profit or loss happens only when you actually sell. The result is then locked in. | Realised profit or loss hanya berlaku apabila anda benar-benar menjual. Hasilnya kemudian dikunci. |
 | 03:28.1 | Many beginners treat paper profits as money already earned. Until you sell, the market can take it back, and a paper loss is still a real decline in the value of what you own. | Ramai pemula menganggap untung kertas sebagai wang yang sudah diperoleh. Selagi belum dijual, pasaran boleh mengambilnya kembali, dan rugi kertas tetap penurunan nilai sebenar pegangan anda. |
 
-## Babak 8 · DIVIDEN  `03:39.8–04:19.0`
+## Babak 8 · DIVIDENDS  `03:39.8–04:19.0`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -129,7 +129,7 @@
 | 07:05.8 | Suppose your total costs for buying and selling come to forty ringgit. This figure is only an illustration. | Andaikan jumlah kos membeli dan menjual ialah empat puluh ringgit. Angka ini hanyalah ilustrasi. |
 | 07:12.6 | Your net return is then two hundred and sixty ringgit, or thirteen percent. Costs matter, especially for small amounts and for frequent trading. | Pulangan bersih anda menjadi dua ratus enam puluh ringgit, atau tiga belas peratus. Kos penting, terutama untuk jumlah kecil dan dagangan yang kerap. |
 
-## Babak 13 · PENGGERAK HARGA  `07:22.5–08:34.6`
+## Babak 13 · PRICE DRIVERS  `07:22.5–08:34.6`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -143,7 +143,7 @@
 | 08:17.5 | Investor sentiment, meaning the general mood of optimism or fear, can push prices beyond what fundamentals justify, in either direction. | Sentimen pelabur, iaitu suasana umum optimis atau takut, boleh menolak harga melebihi apa yang dijustifikasikan oleh asas syarikat, ke mana-mana arah. |
 | 08:25.7 | And corporate announcements, such as quarterly results, contracts, mergers, or dividend changes, can move prices quickly. | Dan pengumuman korporat, seperti keputusan suku tahunan, kontrak, penggabungan, atau perubahan dividen, boleh menggerakkan harga dengan pantas. |
 
-## Babak 14 · UNTUNG ≠ HARGA NAIK  `08:34.6–09:22.2`
+## Babak 14 · PROFIT ≠ RISING PRICE  `08:34.6–09:22.2`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -177,7 +177,7 @@
 | 10:57.9 | An investor may use fundamentals to choose a company and charts to plan the timing. A trader may check fundamentals to avoid weak companies. | Pelabur mungkin guna analisis asas untuk memilih syarikat dan carta untuk merancang masa. Pedagang mungkin menyemak asas syarikat untuk mengelak syarikat lemah. |
 | 11:06.5 | We will study both approaches in more detail in later modules. | Kita akan mempelajari kedua-dua pendekatan dengan lebih terperinci dalam modul seterusnya. |
 
-## Babak 17 · PLATFORM DAGANGAN  `11:11.2–12:25.6`
+## Babak 17 · TRADING PLATFORMS  `11:11.2–12:25.6`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -191,7 +191,7 @@
 | 12:11.2 | And the chart shows how the price has moved over time, which you will learn to read in later modules. | Dan carta menunjukkan bagaimana harga bergerak dari masa ke masa, yang akan anda pelajari dalam modul akan datang. |
 | 12:16.7 | Features, market access and fees differ between platforms and account types, so always refer to the broker's official documentation. | Ciri, akses pasaran dan yuran berbeza antara platform dan jenis akaun, jadi sentiasa rujuk dokumentasi rasmi broker. |
 
-## Babak 18 · MEMERHATI SAHAM  `12:25.6–13:05.0`
+## Babak 18 · OBSERVING A STOCK  `12:25.6–13:05.0`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -225,13 +225,13 @@
 | 14:29.3 | Prices are driven by expectations. A profitable company does not always see its price rise. | Harga dipacu oleh jangkaan. Syarikat yang untung tidak semestinya harganya naik. |
 | 14:35.8 | There are opportunities to earn through capital gains and dividends, but there is no guaranteed return in the stock market. | Ada peluang memperoleh pulangan melalui capital gain dan dividen, tetapi tiada pulangan yang dijamin dalam pasaran saham. |
 
-## Babak 21 · SIRI MODUL 1  `14:43.2–14:53.0`
+## Babak 21 · MODULE 1 SERIES  `14:43.2–14:53.0`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
 | 14:44.0 | In Video Four, we turn to an important topic for Muslim investors: Shariah rulings and the screening criteria used in Malaysia. | Dalam Video Empat, kita beralih kepada topik penting untuk pelabur Muslim: hukum Shariah dan kriteria saringan yang digunakan di Malaysia. |
 
-## Babak 22 · PENAFIAN  `14:53.0–15:22.5`
+## Babak 22 · DISCLAIMER  `14:53.0–15:22.5`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|

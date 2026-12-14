@@ -4,7 +4,7 @@
 
 **Durasi:** 14:34.1 · **Babak:** 21 · **Cue narasi:** 112 · **Suara:** English · en-US-ChristopherNeural (TTS) · **Sari kata:** Bahasa Melayu
 
-## Babak 1 · PEMBUKA  `00:00.0–00:25.2`
+## Babak 1 · OPENING  `00:00.0–00:25.2`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -12,7 +12,7 @@
 | 00:07.0 | One is classified as Shariah-compliant. The other is not. | Satu diklasifikasikan sebagai patuh Shariah. Yang satu lagi tidak. |
 | 00:11.6 | A good reputation is not the deciding factor. What decides it is what the business does, how it is financed, and the assessment of the relevant Shariah authority. Let us see how this works in Malaysia. | Reputasi yang baik bukan faktor penentu. Yang menentukan ialah apa yang dilakukan perniagaan, bagaimana ia dibiayai, dan penilaian pihak berkuasa Shariah yang berkaitan. Mari lihat bagaimana ia berfungsi di Malaysia. |
 
-## Babak 2 · PENGENALAN  `00:25.2–00:54.4`
+## Babak 2 · INTRODUCTION  `00:25.2–00:54.4`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -21,7 +21,7 @@
 | 00:38.9 | Then we will study the screening methodology: the business activity benchmark, the financial ratio benchmarks, and the qualitative assessment. | Kemudian kita kaji metodologi saringan: penanda aras aktiviti perniagaan, penanda aras nisbah kewangan, dan penilaian kualitatif. |
 | 00:47.1 | We will apply it to a fictional company, and finish with how to check official Shariah status yourself. | Kita akan aplikasikannya kepada syarikat fiksyen, dan akhiri dengan cara menyemak status Shariah rasmi sendiri. |
 
-## Babak 3 · PRINSIP ASAS  `00:54.4–01:40.1`
+## Babak 3 · CORE PRINCIPLES  `00:54.4–01:40.1`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -33,7 +33,7 @@
 | 01:22.2 | Remember from Video One: a share represents ownership in a business. When you own shares, you own part of that business and its activities. | Ingat daripada Video Satu: saham mewakili pemilikan dalam perniagaan. Apabila anda memiliki saham, anda memiliki sebahagian perniagaan itu dan aktivitinya. |
 | 01:30.9 | So the principle is clear: for a share to be Shariah-compliant, the underlying business and its activities must comply with Shariah requirements. | Jadi prinsipnya jelas: untuk sesuatu saham patuh Shariah, perniagaan asas dan aktivitinya mesti mematuhi keperluan Shariah. |
 
-## Babak 4 · BUKAN AUTOMATIK  `01:40.1–02:10.7`
+## Babak 4 · NOT AUTOMATIC  `01:40.1–02:10.7`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -54,7 +54,7 @@
 | 02:44.2 | This list is updated periodically, twice a year, generally in May and November, using the companies' latest audited financial statements. | Senarai ini dikemas kini secara berkala, dua kali setahun, lazimnya pada bulan Mei dan November, menggunakan penyata kewangan beraudit terkini syarikat. |
 | 02:52.4 | Between updates, the SAC may also reclassify a security when new information makes this necessary. | Di antara kemas kini, SAC juga boleh mengklasifikasikan semula sesuatu sekuriti apabila maklumat baharu memerlukannya. |
 
-## Babak 6 · METODOLOGI SARINGAN  `02:59.6–03:38.2`
+## Babak 6 · SCREENING METHODOLOGY  `02:59.6–03:38.2`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -64,7 +64,7 @@
 | 03:22.8 | Third, the qualitative assessment, in which the SAC considers factors such as public perception and the company's image. | Ketiga, penilaian kualitatif, di mana SAC menimbang faktor seperti persepsi awam dan imej syarikat. |
 | 03:29.9 | A company must satisfy all three before it can be classified as Shariah-compliant. Let us examine each one. | Syarikat mesti memenuhi ketiga-tiganya sebelum boleh diklasifikasikan patuh Shariah. Mari kita teliti setiap satu. |
 
-## Babak 7 · AKTIVITI TIDAK PATUH  `03:38.2–04:30.6`
+## Babak 7 · NON-COMPLIANT ACTIVITIES  `03:38.2–04:30.6`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -76,7 +76,7 @@
 | 04:12.4 | Activities that were previously assessed under a separate twenty percent benchmark, such as conventional stockbroking and rental received from non-compliant activities, now fall under the single benchmark. | Aktiviti yang sebelum ini dinilai di bawah penanda aras dua puluh peratus yang berasingan, seperti broker saham konvensional dan sewa daripada aktiviti tidak patuh, kini di bawah penanda aras tunggal. |
 | 04:23.3 | And finally, any other activity that the SAC determines to be non-compliant according to Shariah principles. | Dan akhir sekali, sebarang aktiviti lain yang ditentukan oleh SAC sebagai tidak patuh mengikut prinsip Shariah. |
 
-## Babak 8 · PENANDA ARAS 5%  `04:30.6–05:36.8`
+## Babak 8 · 5% BENCHMARK  `04:30.6–05:36.8`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -88,7 +88,7 @@
 | 05:18.2 | The single five percent benchmark applies to listed companies with financial years ending on or after the thirty-first of December 2025. | Penanda aras tunggal lima peratus terpakai kepada syarikat tersenarai dengan tahun kewangan berakhir pada atau selepas tiga puluh satu Disember 2025. |
 | 05:26.3 | So the old twenty percent benchmark should not be presented as the current general rule. Always check the latest SAC resolutions for implementation details. | Jadi penanda aras dua puluh peratus yang lama tidak patut dibentangkan sebagai peraturan umum semasa. Sentiasa semak resolusi SAC terkini untuk butiran pelaksanaan. |
 
-## Babak 9 · FORMULA 5%  `05:36.8–06:04.9`
+## Babak 9 · 5% FORMULA  `05:36.8–06:04.9`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -98,7 +98,7 @@
 | 05:49.7 | The idea is that a very small contribution from non-compliant sources is tolerated as minimal. | Ideanya, sumbangan yang sangat kecil daripada sumber tidak patuh diterima sebagai minimum. |
 | 05:55.2 | This reflects the reality that in modern business, some exposure, such as interest on a conventional bank account, can be difficult to avoid completely. | Ini mencerminkan realiti bahawa dalam perniagaan moden, sesetengah pendedahan, seperti faedah akaun bank konvensional, sukar dielakkan sepenuhnya. |
 
-## Babak 10 · NISBAH KEWANGAN  `06:04.9–06:43.8`
+## Babak 10 · FINANCIAL RATIOS  `06:04.9–06:43.8`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -109,7 +109,7 @@
 | 06:30.7 | Islamic financing and sukuk are excluded from this debt calculation. | Pembiayaan Islam dan sukuk dikecualikan daripada pengiraan hutang ini. |
 | 06:35.0 | Notice that both ratios use total assets as the denominator, and both measure exposure to conventional, interest-based finance. | Perhatikan kedua-dua nisbah menggunakan jumlah aset sebagai penyebut, dan kedua-duanya mengukur pendedahan kepada kewangan konvensional berasaskan faedah. |
 
-## Babak 11 · TUJUAN NISBAH  `06:43.8–07:17.2`
+## Babak 11 · PURPOSE OF THE RATIOS  `06:43.8–07:17.2`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -118,7 +118,7 @@
 | 06:60.0 | A business may sell perfectly permissible products, but if it is heavily financed through interest, its overall Shariah standing is affected. | Perniagaan mungkin menjual produk yang dibenarkan sepenuhnya, tetapi jika ia banyak dibiayai melalui faedah, kedudukan Shariah keseluruhannya terjejas. |
 | 07:08.0 | The benchmarks also encourage companies to use Islamic financial products, such as Islamic deposits, Islamic financing and sukuk. | Penanda aras ini juga menggalakkan syarikat menggunakan produk kewangan Islam, seperti simpanan Islam, pembiayaan Islam dan sukuk. |
 
-## Babak 12 · PENILAIAN KUALITATIF  `07:17.2–08:02.9`
+## Babak 12 · QUALITATIVE ASSESSMENT  `07:17.2–08:02.9`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -128,7 +128,7 @@
 | 07:46.5 | Where a small non-compliant element exists, the SAC may consider whether it is difficult to avoid, a concept known as umum balwa. | Jika wujud unsur tidak patuh yang kecil, SAC boleh menimbang sama ada ia sukar dielakkan, konsep yang dikenali sebagai umum balwa. |
 | 07:54.4 | This is a scholarly judgement made by the SAC. It is not something an individual investor can calculate from a spreadsheet. | Ini ialah penilaian ilmiah yang dibuat oleh SAC. Ia bukan sesuatu yang boleh dikira oleh pelabur individu menggunakan hamparan. |
 
-## Babak 13 · CONTOH · AKTIVITI  `08:02.9–09:04.0`
+## Babak 13 · EXAMPLE · ACTIVITY  `08:02.9–09:04.0`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -140,7 +140,7 @@
 | 08:46.1 | Total non-compliant income is eighteen million ringgit. Divided by total income of five hundred million, that is three point six percent. | Jumlah pendapatan tidak patuh ialah lapan belas juta ringgit. Dibahagi jumlah pendapatan lima ratus juta, hasilnya tiga perpuluhan enam peratus. |
 | 08:55.0 | Three point six percent is below the five percent benchmark. So on business activity, the company is within the benchmark. | Tiga perpuluhan enam peratus berada di bawah penanda aras lima peratus. Jadi dari segi aktiviti perniagaan, syarikat berada dalam penanda aras. |
 
-## Babak 14 · CONTOH · NISBAH  `09:04.0–09:41.9`
+## Babak 14 · EXAMPLE · RATIOS  `09:04.0–09:41.9`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -150,7 +150,7 @@
 | 09:26.2 | It has a conventional bank loan of two hundred million, and sukuk of one hundred and fifty million. Only the interest-bearing loan is counted. | Ia mempunyai pinjaman bank konvensional dua ratus juta, dan sukuk seratus lima puluh juta. Hanya pinjaman berasaskan faedah diambil kira. |
 | 09:34.6 | Two hundred divided by eight hundred gives a debt ratio of twenty-five percent, also below thirty-three percent. | Dua ratus dibahagi lapan ratus memberi nisbah hutang dua puluh lima peratus, juga di bawah tiga puluh tiga peratus. |
 
-## Babak 15 · CONTOH · KESIMPULAN  `09:41.9–10:32.7`
+## Babak 15 · EXAMPLE · CONCLUSION  `09:41.9–10:32.7`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -161,7 +161,7 @@
 | 10:12.9 | Not on its own. The SAC must still complete its qualitative assessment, considering public perception, image and the nature of its activities. | Tidak dengan sendirinya. SAC masih perlu melengkapkan penilaian kualitatif, menimbang persepsi awam, imej dan sifat aktivitinya. |
 | 10:22.2 | So we do not declare a status here. In real life, only the SAC's official list determines whether a listed security is classified as Shariah-compliant. | Jadi kita tidak mengisytiharkan status di sini. Dalam realiti, hanya senarai rasmi SAC yang menentukan sama ada sekuriti tersenarai diklasifikasikan patuh Shariah. |
 
-## Babak 16 · CARA SEMAK  `10:32.7–11:18.7`
+## Babak 16 · HOW TO CHECK  `10:32.7–11:18.7`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -172,7 +172,7 @@
 | 11:03.0 | Third, the company's own announcements and financial reports, which help you understand its business activities and financing. | Ketiga, pengumuman dan laporan kewangan syarikat sendiri, yang membantu anda memahami aktiviti perniagaan dan pembiayaannya. |
 | 11:09.8 | Third-party apps and websites may show Shariah labels, but they can be outdated. The SC's official list is the reference. | Aplikasi dan laman pihak ketiga mungkin memaparkan label Shariah, tetapi ia boleh ketinggalan. Senarai rasmi SC ialah rujukan. |
 
-## Babak 17 · TANGGUNGJAWAB PELABUR  `11:18.7–12:05.8`
+## Babak 17 · INVESTOR RESPONSIBILITY  `11:18.7–12:05.8`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -206,13 +206,13 @@
 | 13:26.2 | The qualitative assessment considers public perception, image and the nature of activities. | Penilaian kualitatif menimbang persepsi awam, imej dan sifat aktiviti. |
 | 13:31.5 | Shariah-compliant investing is not simply about choosing companies with good reputations. It requires understanding business activities, financial screening, and the Shariah authority's assessment. | Pelaburan patuh Shariah bukan sekadar memilih syarikat bereputasi baik. Ia memerlukan pemahaman aktiviti perniagaan, saringan kewangan, dan penilaian pihak berkuasa Shariah. |
 
-## Babak 20 · SIRI MODUL 1  `13:44.4–13:56.4`
+## Babak 20 · MODULE 1 SERIES  `13:44.4–13:56.4`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
 | 13:45.1 | This completes Module One. You now understand what shares are, why they matter, how returns are made, and how Shariah status is determined in Malaysia. | Ini melengkapkan Modul Satu. Anda kini memahami apa itu saham, mengapa ia penting, bagaimana pulangan diperoleh, dan bagaimana status Shariah ditentukan di Malaysia. |
 
-## Babak 21 · PENAFIAN  `13:56.4–14:34.1`
+## Babak 21 · DISCLAIMER  `13:56.4–14:34.1`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
