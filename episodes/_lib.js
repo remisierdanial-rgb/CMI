@@ -48,12 +48,15 @@
     label: o.label, cues: o.cues, hold: o.hold || 0, build(S, C) {
       head(S, o);
       const cols = o.cols || 3, gap = 24, w = (1800 - gap * (cols - 1)) / cols, h = o.h || 230, y0 = o.y0 || 170;
+      const cardEls = [];
       o.cards.forEach((c, i) => {
         const col = i % cols, row = Math.floor(i / cols), color = c.c || (o.bad ? C.bear : C.amber);
-        const top = `<div style="display:flex;justify-content:space-between"><span class="num" style="color:${color}">${c.n || String(i + 1).padStart(2, '0')}</span>${o.bad ? '<span style="color:#ef5350;font:700 26px Inter">✕</span>' : o.good ? '<span style="color:#34d399;font:700 26px Inter">✓</span>' : ''}</div>`;
+        const ico = c.ic && L.icon ? `<span style="flex:none;width:46px;height:46px;border-radius:12px;background:${color}1f;display:flex;align-items:center;justify-content:center">${L.icon(c.ic, color, 26)}</span>` : '';
+        const top = `<div style="display:flex;justify-content:space-between;align-items:center"><span class="num" style="color:${color}">${c.n || String(i + 1).padStart(2, '0')}</span>${ico}${o.bad ? '<span style="color:#ef5350;font:700 26px Inter">✕</span>' : o.good ? '<span style="color:#34d399;font:700 26px Inter">✓</span>' : ''}</div>`;
         const d = S.el(`${top}<div class="ct" style="font-size:${o.tfs || 26}px">${c.t}</div>${c.b ? `<div class="cb" style="font-size:${o.bfs || 21}px">${c.b}</div>` : ''}`, { x: 60 + col * (w + gap), y: y0 + row * (h + gap), w, h, cls: 'card', style: 'padding:22px' }, { at: K(S, c, 0) });
-        d.style.borderTop = `3px solid ${color}`;
+        d.style.borderTop = `3px solid ${color}`; cardEls.push(d);
       });
+      if (o.cards.length > 1) S.focus(cardEls, o.cards.map(c => K(S, c, 0)), 'card');
       const rows = Math.ceil(o.cards.length / cols);
       note(S, o, y0 + rows * (h + gap) + 6);
     }
@@ -92,12 +95,12 @@
   /* calculation panel (+ optional side panel) */
   L.calc = o => ({
     label: o.label, cues: o.cues, hold: o.hold || 0, build(S, C) {
-      if (o.statement) { S.el(`<div class="kicker">${o.kicker}</div>`, { x: 60, y: 40 }, { at: S.at(0, -.3) }); S.el(`<div class="statement" style="font-size:${o.statement.includes('<br>') ? 54 : 64}px">${o.statement}</div>`, { x: 60, y: 80, w: 1800 }, { at: S.at(0) }); }
+      if (o.statement) { S.el(`<div class="kicker">${o.kicker}</div>`, { x: 60, y: 40 }, { at: S.at(0, -.3) }); const st = S.el(`<div class="statement" style="font-size:${o.statement.includes('<br>') ? 54 : 64}px">${o.statement}</div>`, { x: 60, y: 80, w: 1800 }, { at: S.at(0) }); S.kinetic(st, S.at(0)); }
       else head(S, o);
       const two = o.statement && o.statement.includes('<br>'), y = o.statement ? (two ? 270 : 210) : 170, w = o.side ? 1100 : 1800;
       const p = S.el('', { x: 60, y, w, h: o.h || 470, cls: 'panel' }, { at: S.at(0, .2) });
       if (o.ptitle) S.el(`<div class="ptitle">${o.ptitle}</div>`, { x: 30, y: 22, parent: p });
-      o.lines.forEach((l, i) => S.el(`<div class="calc" style="font-size:${o.fs || 28}px;white-space:pre">${l.t}</div>`, { x: 34, y: (o.ptitle ? 70 : 34) + i * (o.lh || 58), parent: p }, { at: K(S, l), dy: 0, dx: -10 }));
+      o.lines.forEach((l, i) => { const ln = S.el(`<div class="calc" style="font-size:${o.fs || 28}px;white-space:pre">${l.t}</div>`, { x: 34, y: (o.ptitle ? 70 : 34) + i * (o.lh || 58), parent: p }, { at: K(S, l), dy: 0, dx: -10 }); S.countUp(ln, K(S, l) + .15); });
       if (o.side) sidePanel(S, o.side, 1190, y, 670, o.h || 470);
       note(S, o, y + (o.h || 470) + 24);
     }
@@ -106,7 +109,7 @@
   L.statement = o => ({
     label: o.label, cues: o.cues, hold: o.hold || 0, build(S, C) {
       S.el(`<div class="kicker">${o.kicker}</div>`, { x: 60, y: 150 }, { at: S.at(0, -.3) });
-      S.el(`<div class="statement" style="font-size:${o.fs || 64}px">${o.text}</div>`, { x: 60, y: 200, w: 1700 }, { at: S.at(0) });
+      const st = S.el(`<div class="statement" style="font-size:${o.fs || 64}px">${o.text}</div>`, { x: 60, y: 200, w: 1700 }, { at: S.at(0) }); S.kinetic(st, S.at(0));
       (o.subs || []).forEach((s, i) => S.el(`<div class="body" style="font-size:30px;color:#9aa8be">${s.t}</div>`, { x: 60, y: 430 + i * 60, w: 1750 }, { at: K(S, s) }));
     }
   });

@@ -8,6 +8,15 @@
   const ease = x => { x = clamp(x); return 1 - Math.pow(1 - x, 3); };
   const easeIO = x => { x = clamp(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
   const fmt = p => Math.round(p).toLocaleString('en-US');
+  /* count-up: replace first number in a string by its value × p (keeps decimals, commas, prefix/suffix) */
+  const countStr = (str, p) => {
+    if (p >= 1) return str;
+    return String(str).replace(/\d[\d,]*(\.\d+)?/, m => {
+      const dec = (m.split('.')[1] || '').length, v = parseFloat(m.replace(/,/g, '')) * Math.max(0, p);
+      const f = v.toFixed(dec); if (!m.includes(',')) return f;
+      const [i, d] = f.split('.'); return Number(i).toLocaleString('en-US') + (d !== undefined ? '.' + d : '');
+    });
+  };
   const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   const C = {
     text: '#f1f5fb', sub: '#9aa8be', dim: '#5f6e86', faint: '#33415a', amber: '#e8b44c', bull: '#26a69a',
@@ -58,6 +67,41 @@
       });
       return d;
     }
+    /* FX (equity series): highlight the item currently being narrated */
+    focus(els, ats, kind = 'row') {   // scene-wide: only the most recently revealed item(s) glow
+      if (!this.fx) return;
+      const T = els.map((_, i) => ats[i] !== undefined ? ats[i] : ats[ats.length - 1] + .4 * i);
+      if (!this.fit) {
+        this.fit = [];
+        this.anim(t => {
+          const times = [...new Set(this.fit.map(f => f.at))].sort((x, y) => x - y);
+          this.fit.forEach(f => {
+            const nx = times.find(x => x > f.at);
+            const p = ease((t - f.at - .15) / .4) * (nx === undefined ? 1 : 1 - ease((t - nx) / .4));
+            const d = f.el;
+            if (f.kind === 'card') d.style.boxShadow = p > 0 ? `0 0 0 ${1.5 * p}px rgba(47,128,255,.75),0 10px 34px rgba(47,128,255,${.18 * p})` : '';
+            else { d.style.background = p > 0 ? `linear-gradient(90deg,rgba(47,128,255,${.17 * p}),rgba(47,128,255,${.05 * p}) 65%,rgba(47,128,255,0))` : ''; d.style.borderRadius = '6px'; }
+          });
+        });
+      }
+      els.forEach((el, i) => this.fit.push({ el, at: T[i], kind }));
+    }
+    /* FX: numbers inside .em spans count up when they appear */
+    countUp(root, at, dur = 1) {
+      if (!this.fx) return;
+      root.querySelectorAll('.em').forEach(sp => {
+        if (!/\d/.test(sp.textContent)) return; const orig = sp.textContent;
+        this.anim(t => { const v = countStr(orig, ease((t - at) / dur)); if (sp.textContent !== v) sp.textContent = v; });
+      });
+    }
+    /* FX: reveal words one by one (keeps inline tags) */
+    kinetic(d, at, step = .07) {
+      if (!this.fx) return false;
+      let n = 0; const html = d.innerHTML.replace(/(<[^>]+>)|([^<\s]+)/g, (m, tag, w) => tag ? tag : `<span class="kw" data-n="${n++}" style="display:inline-block;opacity:0">${w}</span>`);
+      d.innerHTML = html; const ws = [...d.querySelectorAll('.kw')];
+      this.anim(t => ws.forEach((w, i) => { const p = ease((t - at - i * step) / .45); w.style.opacity = p; w.style.transform = `translateY(${(1 - p) * 18}px)`; }));
+      return true;
+    }
     /* highlight an element (amber outline pulse) between times */
     hl(d, at, until, color = 'rgba(232,180,76,.55)') {
       this.anim(t => { const p = ease((t - at) / .35) * (until ? 1 - ease((t - until) / .35) : 1); d.style.boxShadow = p > 0 ? `0 0 0 ${2 * p}px ${color}` : 'none'; });
@@ -78,6 +122,7 @@
         if (opts.size) d.style.fontSize = opts.size + 'px';
         box.appendChild(d); this.show(d, { at: ats[i] !== undefined ? ats[i] : ats[ats.length - 1] + .4 * i, dy: 0, dx: -14 });
       });
+      if (opts.focus !== false && items.length) this.focus([...box.children], ats);
       return box;
     }
     table(x, y, w, cols, rows, ats, opts = {}) {
@@ -86,6 +131,7 @@
       const d = this.el(html, { x, y, w, cls: opts.panel === false ? '' : 'panel', style: opts.panel === false ? '' : 'padding:14px 22px' }, { at: opts.at !== undefined ? opts.at : (ats[0] - .4) });
       if (opts.fs) d.querySelectorAll('td').forEach(td => td.style.fontSize = opts.fs + 'px');
       d.querySelectorAll('tbody tr').forEach((tr, i) => this.show(tr, { at: ats[i] !== undefined ? ats[i] : ats[ats.length - 1] + .5 * (i - ats.length + 1), dy: 0, dx: -10 }));
+      if (rows.length > 1) this.focus([...d.querySelectorAll('tbody tr')], ats);
       return d;
     }
     svg(x, y, w, h) {
@@ -311,12 +357,13 @@
       if (k !== this.cur) {
         const content = document.getElementById('content'); content.innerHTML = '';
         const root = document.createElement('div'); root.className = 'scene'; content.appendChild(root);
-        const S = new Scene(root, tl.scenes[k], k); const sc = this.ep.scenes[k];
+        const S = new Scene(root, tl.scenes[k], k); S.fx = !!this.ep.fx; const sc = this.ep.scenes[k];
         sc.build(S, C, { fmt, ease }); this.S = S; this.cur = k;
         document.getElementById('hr2').textContent = `SCENE ${k + 1} · ${sc.label}`;
       }
       const S = this.S, sc = tl.scenes[k];
       S.root.style.opacity = Math.min(ease((t - sc.start) / .35), k === tl.scenes.length - 1 ? 1 : ease((sc.end - t) / .35));
+      if (S.fx) { const u = clamp((t - sc.start) / (sc.end - sc.start)); S.root.style.transformOrigin = '50% 45%'; S.root.style.transform = `scale(${1 + .014 * easeIO(u)})`; }
       for (const f of S.anims) f(t);
       const cue = sc.cues.find(c => t >= c.start - .05 && t < c.end + .3);
       const subs = document.querySelector('#subs span'); let txt = cue ? cue.text : '';
@@ -325,5 +372,5 @@
       document.getElementById('prog').style.width = (clamp(t / tl.total) * 100) + '%';
     }
   };
-  window.CMI = { P, C, fmt, ease, estimateTimeline };
+  window.CMI = { P, C, fmt, ease, estimateTimeline, countStr };
 })();
