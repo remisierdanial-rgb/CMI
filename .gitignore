@@ -4,3 +4,6 @@ episodes/*/build/stills/
 node_modules/
 __pycache__/
 episodes/*/build/*.rendering.mp4
+episodes/*/build/*.raw.mp4
+episodes/*/build/subtitles.raw.srt
+episodes/*/build/*.tmp.mp4

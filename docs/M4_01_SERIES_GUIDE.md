@@ -15,6 +15,8 @@ Setiap video mempunyai sumber kebenaran `episodes/m4_XX/spec.js`. Ia memegang na
 | Sari kata BM | `episodes/m4_XX/build/subtitles.srt` |
 | Masa setiap cue | `episodes/m4_XX/build/timeline.json` |
 
+**Intro (semua video):** logo CMI di atas latar putih (diambil terus daripada 3.2 s pertama video rujukan EQ06), kemudian *cross-fade* 0.5 s ke babak pembukaan. Ditambah oleh `tools/add_intro.sh`.
+
 **Arahan gerakan (semua video):**
 - Tajuk masuk dari bawah (fade + naik 10 px).
 - Panel masuk berperingkat mengikut cue narasi.

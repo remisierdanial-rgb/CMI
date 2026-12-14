@@ -16,7 +16,8 @@ Siri 9 video (jumlah ≈ 89 minit) motion graphics pendidikan ekuiti (**narasi &
 - Panduan siri (objektif, kandungan, arahan gerakan, penjenamaan PCSB): `docs/M4_01_SERIES_GUIDE.md`
 - Audit kualiti dan item yang perlu disahkan sebelum diterbitkan: `docs/M4_02_QUALITY_AUDIT.md`
 - Skrip narasi dan storyboard bercap masa: `episodes/m4_XX/STORYBOARD.md`
-- Bina semula satu video: `python3 -I tools/build_audio.py episodes/m4_45c && node tools/render.mjs m4_45c && node tools/storyboard.js m4_45c`
+- Bina semula satu video: `python3 -I tools/build_audio.py episodes/m4_45c && node tools/render.mjs m4_45c && tools/add_intro.sh m4_45c && node tools/storyboard.js m4_45c`
+- Setiap video bermula dengan intro logo CMI (`engine/intro/cmi_intro.mp4`, 3.2 s pertama video rujukan EQ06), di-*cross-fade* 0.5 s ke babak pembukaan. Cap masa SRT dan storyboard sudah termasuk anjakan 2.7 s.
 - Pustaka ekuiti: `episodes/_eq.js` (data fiksyen deterministik, SMA, RSI Wilder, babak screener/rekod/carta berbilang, semakan `E.chk`)
 
 ---

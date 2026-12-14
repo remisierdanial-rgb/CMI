@@ -15,7 +15,7 @@
   E.chk = (c, msg) => { if (!c) throw new Error('data check failed: ' + msg); };
 
   /* header identity (matches reference: badge + module line + institute line) */
-  E.ep = o => Object.assign({ badge: 'M4', hl1: 'MODUL 4 · PRO STYLE & STRATEGY', hl2: 'CAPITAL MARKET INSTITUTE · EQUITY SERIES' }, o);
+  E.ep = o => Object.assign({ intro: 2.7, badge: 'M4', hl1: 'MODUL 4 · PRO STYLE & STRATEGY', hl2: 'CAPITAL MARKET INSTITUTE · EQUITY SERIES' }, o);
 
   /* ----------------------------------------------------------- data generation */
   function rng(seed) { let s = seed >>> 0 || 1; return () => (s = (s * 1664525 + 1013904223) >>> 0) / 4294967296; }
