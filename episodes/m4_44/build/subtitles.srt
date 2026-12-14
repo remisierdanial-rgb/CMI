@@ -1,303 +1,303 @@
 1
-00:00:00,750 --> 00:00:07,300
+00:00:03,450 --> 00:00:10,000
 Selamat datang ke Video 4.4. Kita sudah ada calon daripada screener dan analisis hujung minggu.
 
 2
-00:00:07,380 --> 00:00:13,162
+00:00:10,080 --> 00:00:15,862
 Sekarang kita susun calon itu ke dalam watchlist profesional, dengan kategori dan maklumat yang jelas.
 
 3
-00:00:13,242 --> 00:00:18,442
+00:00:15,942 --> 00:00:21,142
 Kita juga belajar menggunakan price alert, supaya pasaran memberitahu anda apabila harga sampai ke paras penting.
 
 4
-00:00:18,522 --> 00:00:22,187
+00:00:21,222 --> 00:00:24,887
 Akhir sekali, kita bincangkan cara menyelenggara watchlist setiap minggu.
 
 5
-00:00:24,467 --> 00:00:28,655
+00:00:27,167 --> 00:00:31,355
 Watchlist ialah senarai pendek saham yang telah anda pilih untuk dipantau secara aktif.
 
 6
-00:00:28,735 --> 00:00:38,817
+00:00:31,435 --> 00:00:41,517
 Bezanya dengan screener: screener ialah penapis automatik yang hasilnya berubah setiap kali data berubah. Watchlist dipilih oleh anda selepas analisis.
 
 7
-00:00:38,897 --> 00:00:46,891
+00:00:41,597 --> 00:00:49,591
 Screener menjawab: siapa yang layak dilihat? Watchlist menjawab: siapa yang saya pantau, dan pada paras mana saya bertindak?
 
 8
-00:00:46,971 --> 00:00:52,805
+00:00:49,671 --> 00:00:55,505
 Kerana itu, setiap saham dalam watchlist profesional disertai paras dan status, bukan sekadar nama.
 
 9
-00:00:54,585 --> 00:00:57,228
+00:00:57,285 --> 00:00:59,928
 Kenapa trader profesional menyimpan senarai pendek?
 
 10
-00:00:57,308 --> 00:01:02,955
+00:01:00,008 --> 00:01:05,655
 Pertama, fokus. Anda boleh memantau lima saham dengan teliti, tetapi bukan lima puluh.
 
 11
-00:01:03,035 --> 00:01:10,786
+00:01:05,735 --> 00:01:13,486
 Kedua, kesediaan. Paras masuk, stop-loss dan sasaran sudah ditentukan, jadi anda boleh bertindak tanpa panik.
 
 12
-00:01:10,866 --> 00:01:17,027
+00:01:13,566 --> 00:01:19,727
 Ketiga, disiplin. Jika saham tiada dalam watchlist, anda tidak berdagang saham itu secara spontan.
 
 13
-00:01:18,807 --> 00:01:22,603
+00:01:21,507 --> 00:01:25,303
 Kita bina empat watchlist yang berbeza, setiap satu dengan kriteria yang jelas.
 
 14
-00:01:22,683 --> 00:01:29,007
+00:01:25,383 --> 00:01:31,707
 Breakout watchlist: saham yang berkonsolidasi di bawah rintangan yang jelas, dengan trend naik dan volume yang sihat.
 
 15
-00:01:29,087 --> 00:01:33,914
+00:01:31,787 --> 00:01:36,614
 Pullback watchlist: saham dalam uptrend yang sedang menarik balik ke zon sokongan.
 
 16
-00:01:33,994 --> 00:01:40,937
+00:01:36,694 --> 00:01:43,637
 Momentum watchlist: saham yang sedang bergerak kuat dengan struktur yang sihat, tetapi memerlukan titik masuk dengan risiko yang munasabah.
 
 17
-00:01:41,017 --> 00:01:49,789
+00:01:43,717 --> 00:01:52,489
 Avoid atau Monitor: saham yang menarik tetapi belum bersedia, contohnya terlalu jauh daripada sokongan, ada berita yang belum jelas, atau struktur yang rosak.
 
 18
-00:01:51,569 --> 00:01:55,376
+00:01:54,269 --> 00:01:58,076
 Sebelum saham masuk ke watchlist, nilai enam perkara.
 
 19
-00:01:55,456 --> 00:02:01,655
+00:01:58,156 --> 00:02:04,355
 Trend: adakah trend utama menyokong setup? Kecairan: bolehkah anda masuk dan keluar dengan mudah?
 
 20
-00:02:01,735 --> 00:02:10,021
+00:02:04,435 --> 00:02:12,721
 Momentum: adakah saham menunjukkan kekuatan? Lokasi harga: adakah harga dekat dengan paras yang bermakna, seperti sokongan atau rintangan?
 
 21
-00:02:10,101 --> 00:02:19,069
+00:02:12,801 --> 00:02:21,769
 Risiko: di mana stop-loss yang logik, dan berapa jauh? Potensi ganjaran: adakah ruang ke sasaran cukup berbanding risiko?
 
 22
-00:02:20,849 --> 00:02:27,506
+00:02:23,549 --> 00:02:30,206
 Satu konsep penting: syarikat yang baik, saham yang kuat, dan peluang masuk yang baik ialah tiga perkara berbeza.
 
 23
-00:02:27,586 --> 00:02:34,437
+00:02:30,286 --> 00:02:37,137
 Syarikat yang baik ialah perniagaan yang kukuh. Tetapi sahamnya boleh bergerak mendatar atau jatuh untuk tempoh yang lama.
 
 24
-00:02:34,517 --> 00:02:40,627
+00:02:37,217 --> 00:02:43,327
 Saham yang kuat ialah saham yang harganya menunjukkan permintaan dan momentum. Ia mungkin bukan syarikat terbaik.
 
 25
-00:02:40,707 --> 00:02:50,145
+00:02:43,407 --> 00:02:52,845
 Peluang masuk yang baik ialah lokasi di mana risiko jelas dan kecil berbanding potensi ganjaran. Saham kuat yang sudah terlanjur jauh bukan peluang masuk yang baik.
 
 26
-00:02:50,225 --> 00:02:54,530
+00:02:52,925 --> 00:02:57,230
 Watchlist trader memerlukan saham yang kuat, dan menunggu peluang masuk yang baik.
 
 27
-00:02:56,310 --> 00:03:03,014
+00:02:59,010 --> 00:03:05,714
 Ini contoh satu rekod watchlist untuk saham fiksyen ABC. Semua nombor ialah contoh pendidikan.
 
 28
-00:03:03,094 --> 00:03:10,442
+00:03:05,794 --> 00:03:13,142
 Harga semasa RM1.50. Sokongan RM1.42. Rintangan RM1.60.
 
 29
-00:03:10,522 --> 00:03:20,088
+00:03:13,222 --> 00:03:22,788
 Potensi entry RM1.52, stop-loss RM1.46, sasaran pertama RM1.65, dan sasaran kedua RM1.72.
 
 30
-00:03:20,168 --> 00:03:25,001
+00:03:22,868 --> 00:03:27,701
 Setup: breakout. Status: menunggu pengesahan.
 
 31
-00:03:27,281 --> 00:03:31,592
+00:03:29,981 --> 00:03:34,292
 Kenapa setiap maklumat ini penting? Mari lihat di carta.
 
 32
-00:03:31,672 --> 00:03:42,425
+00:03:34,372 --> 00:03:45,125
 Entry dan stop-loss menentukan risiko: RM1.52 tolak RM1.46 sama dengan RM0.06 sesaham. Tanpa stop-loss, risiko tidak boleh diukur.
 
 33
-00:03:42,505 --> 00:03:54,740
+00:03:45,205 --> 00:03:57,440
 Sasaran menentukan potensi ganjaran. Ke sasaran pertama, RM0.13, iaitu 1 berbanding 2.17. Ke sasaran kedua, RM0.20, iaitu 1 berbanding 3.33.
 
 34
-00:03:54,820 --> 00:04:06,378
+00:03:57,520 --> 00:04:09,078
 Perhatikan rintangan RM1.60 terletak di antara entry dan sasaran pertama. Harga mesti menembusi rintangan untuk sampai ke sasaran. Sebab itu statusnya menunggu pengesahan.
 
 35
-00:04:06,458 --> 00:04:11,558
+00:04:09,158 --> 00:04:14,258
 Lajur status memberitahu anda apa yang perlu dibuat esok: tunggu, bertindak, atau keluarkan daripada senarai.
 
 36
-00:04:13,738 --> 00:04:21,953
+00:04:16,438 --> 00:04:24,653
 Sekarang aliran kerja praktikal di TradingView. Nama menu boleh berubah, jadi rujuk Help Center TradingView untuk antara muka terkini.
 
 37
-00:04:22,033 --> 00:04:30,781
+00:04:24,733 --> 00:04:33,481
 Satu: buka TradingView. Dua: buka panel watchlist di bahagian kanan carta. Tiga: cipta senarai baru.
 
 38
-00:04:30,861 --> 00:04:43,924
+00:04:33,561 --> 00:04:46,624
 Empat: namakan setiap senarai mengikut kategori, contohnya Breakout, Pullback, Momentum dan Monitor. Lima: cari ticker saham. Enam: tambah saham yang dipilih ke senarai yang betul.
 
 39
-00:04:44,004 --> 00:04:50,877
+00:04:46,704 --> 00:04:53,577
 Tujuh: susun kaunter dalam senarai. Lapan: buka carta setiap saham dengan klik pada namanya.
 
 40
-00:04:50,957 --> 00:04:58,252
+00:04:53,657 --> 00:05:00,952
 Sembilan: tandakan sokongan dan rintangan menggunakan alat lukisan. Sepuluh: tetapkan price alert pada paras penting.
 
 41
-00:04:58,332 --> 00:05:04,858
+00:05:01,032 --> 00:05:07,558
 TradingView juga membolehkan anda mengimbas watchlist dalam screener, jadi anda boleh melihat data screener bagi saham dalam senarai anda sahaja.
 
 42
-00:05:06,638 --> 00:05:11,113
+00:05:09,338 --> 00:05:13,813
 Price alert ialah pemberitahuan automatik apabila harga memenuhi syarat yang anda tetapkan.
 
 43
-00:05:11,193 --> 00:05:18,616
+00:05:13,893 --> 00:05:21,316
 Anda menetapkan alert pada paras harga atau pada garisan yang dilukis. Apabila syarat dipenuhi, platform menghantar notifikasi.
 
 44
-00:05:18,696 --> 00:05:27,075
+00:05:21,396 --> 00:05:29,775
 Contohnya, alert apabila harga melintasi ke atas rintangan RM1.60. Ini memberitahu anda untuk menyemak sama ada breakout berlaku.
 
 45
-00:05:27,155 --> 00:05:34,632
+00:05:29,855 --> 00:05:37,332
 Dan alert apabila harga melintasi ke bawah sokongan RM1.42. Ini memberitahu anda bahawa idea dagangan mungkin telah batal.
 
 46
-00:05:34,712 --> 00:05:43,501
+00:05:37,412 --> 00:05:46,201
 Anda juga memilih kekerapan, contohnya sekali sahaja, atau setiap kali syarat dipenuhi. Pilihan tepat bergantung pada platform.
 
 47
-00:05:43,581 --> 00:05:51,351
+00:05:46,281 --> 00:05:54,051
 Penting: alert bukan isyarat dagangan automatik dan bukan pesanan. Ia hanya memanggil anda untuk menyemak carta dan pelan.
 
 48
-00:05:53,531 --> 00:05:56,873
+00:05:56,231 --> 00:05:59,573
 Apabila alert berbunyi, jangan terus membeli atau menjual.
 
 49
-00:05:56,953 --> 00:06:05,104
+00:05:59,653 --> 00:06:07,804
 Buka carta. Semak sama ada syarat entry dalam pelan anda benar-benar dipenuhi, contohnya penutupan di atas rintangan dengan volume yang meningkat.
 
 50
-00:06:05,184 --> 00:06:13,090
+00:06:07,884 --> 00:06:15,790
 Harga boleh melintasi satu paras secara intraday dan kembali semula. Alert hanya memberitahu harga telah sampai, bukan bahawa setup telah sah.
 
 51
-00:06:14,870 --> 00:06:19,787
+00:06:17,570 --> 00:06:22,487
 Watchlist mesti diselenggara setiap minggu. Berikut peraturan asas.
 
 52
-00:06:19,867 --> 00:06:28,645
+00:06:22,567 --> 00:06:31,345
 Kekalkan saham jika setup masih sah dan harga masih dalam pelan. Keluarkan saham jika struktur rosak atau tiada lagi setup yang jelas.
 
 53
-00:06:28,725 --> 00:06:35,870
+00:06:31,425 --> 00:06:38,570
 Tukar kategori apabila keadaan berubah, contohnya breakout yang berjaya kemudian menarik balik menjadi calon pullback.
 
 54
-00:06:35,950 --> 00:06:45,509
+00:06:38,650 --> 00:06:48,209
 Jika breakout gagal, nilai semula: alihkan ke Monitor, dan tunggu asas baru terbentuk. Jika sokongan pecah, idea pullback batal.
 
 55
-00:06:45,589 --> 00:06:52,542
+00:06:48,289 --> 00:06:55,242
 Jika sasaran tercapai, pantau sama ada saham membina setup baru, tetapi jangan masuk semula hanya kerana ia pernah memberi keuntungan.
 
 56
-00:06:54,322 --> 00:06:59,010
+00:06:57,022 --> 00:07:01,710
 Contoh fiksyen penyelenggaraan: saham ABC dalam watchlist breakout.
 
 57
-00:06:59,090 --> 00:07:05,857
+00:07:01,790 --> 00:07:08,557
 Harga ditutup di atas RM1.60. Syarat breakout dipenuhi, dan pelan diaktifkan.
 
 58
-00:07:05,937 --> 00:07:11,663
+00:07:08,637 --> 00:07:14,363
 Tetapi dalam dua hari, harga jatuh semula ke dalam julat. Breakout gagal.
 
 59
-00:07:11,743 --> 00:07:23,442
+00:07:14,443 --> 00:07:26,142
 Harga kemudian jatuh di bawah stop-loss RM1.46. Tindakan: stop-loss dihormati, rekod dibuat, dan ABC dialihkan ke kategori Monitor sehingga asas baru terbentuk.
 
 60
-00:07:25,622 --> 00:07:26,834
+00:07:28,322 --> 00:07:29,534
 Ringkasnya.
 
 61
-00:07:26,914 --> 00:07:31,472
+00:07:29,614 --> 00:07:34,172
 Screener ialah penapis automatik, watchlist ialah senarai pendek pilihan anda.
 
 62
-00:07:31,552 --> 00:07:36,142
+00:07:34,252 --> 00:07:38,842
 Empat senarai: breakout, pullback, momentum, dan avoid atau monitor.
 
 63
-00:07:36,222 --> 00:07:40,599
+00:07:38,922 --> 00:07:43,299
 Syarikat baik, saham kuat dan entry yang baik ialah tiga perkara berbeza.
 
 64
-00:07:40,679 --> 00:07:45,914
+00:07:43,379 --> 00:07:48,614
 Setiap rekod perlu paras, nisbah risk-to-reward, setup dan status.
 
 65
-00:07:45,994 --> 00:07:49,041
+00:07:48,694 --> 00:07:51,741
 Alert memanggil anda untuk menyemak, ia tidak berdagang untuk anda.
 
 66
-00:07:50,821 --> 00:07:55,116
+00:07:53,521 --> 00:07:57,816
 Semakan pengetahuan. Cuba jawab sebelum jawapan dipaparkan.
 
 67
-00:07:55,196 --> 00:08:04,650
+00:07:57,896 --> 00:08:07,350
 Soalan satu. Entry RM2.10, stop RM2.00, sasaran RM2.35. Berapakah nisbah risk-to-reward?
 
 68
-00:08:04,730 --> 00:08:11,516
+00:08:07,430 --> 00:08:14,216
 Risiko 0.10, ganjaran 0.25, jadi nisbahnya 1 berbanding 2.5.
 
 69
-00:08:11,596 --> 00:08:17,532
+00:08:14,296 --> 00:08:20,232
 Soalan dua. Alert crossing up anda berbunyi. Perlukah anda beli segera?
 
 70
-00:08:17,612 --> 00:08:23,922
+00:08:20,312 --> 00:08:26,622
 Tidak. Buka carta dan semak syarat entry dalam pelan, contohnya penutupan yang disahkan.
 
 71
-00:08:24,002 --> 00:08:30,696
+00:08:26,702 --> 00:08:33,396
 Soalan tiga. Breakout ditutup semula di dalam julat. Kategori apa sekarang?
 
 72
-00:08:30,776 --> 00:08:35,844
+00:08:33,476 --> 00:08:38,544
 Nilai semula. Biasanya dialihkan ke Monitor sehingga asas baru terbentuk.
 
 73
-00:08:38,024 --> 00:08:46,667
+00:08:40,724 --> 00:08:49,367
 Seterusnya, dalam Video 4.5A, kita sediakan diri untuk pembukaan pasaran: semakan global, berita korporat, dan pemerhatian awal pasaran.
 
 74
-00:08:49,447 --> 00:08:52,350
+00:08:52,147 --> 00:08:55,050
 Rujukan untuk video ini dipaparkan di skrin.
 
 75
-00:08:56,130 --> 00:09:04,322
+00:08:58,830 --> 00:09:07,022
 Video ini untuk tujuan pendidikan sahaja. Ia bukan nasihat pelaburan atau cadangan untuk membeli atau menjual mana-mana sekuriti.
 
 76
-00:09:07,102 --> 00:09:12,891
+00:09:09,802 --> 00:09:15,591
 Capital Market Institute. Understanding Markets. Building Knowledge.

@@ -1,339 +1,339 @@
 1
-00:00:00,750 --> 00:00:07,226
+00:00:03,450 --> 00:00:09,926
 Selamat datang ke Video 4.2. Kita bina rutin persediaan hujung minggu yang boleh diulang setiap minggu.
 
 2
-00:00:07,306 --> 00:00:12,006
+00:00:10,006 --> 00:00:14,706
 Prinsipnya mudah: sediakan pada hujung minggu, laksanakan pada hari dagangan.
 
 3
-00:00:12,086 --> 00:00:19,783
+00:00:14,786 --> 00:00:22,483
 Kita lalui analisis top-down, semakan hasil screener, analisis carta pelbagai timeframe, dan kategori calon.
 
 4
-00:00:19,863 --> 00:00:24,589
+00:00:22,563 --> 00:00:27,289
 Akhirnya, kita sediakan pelan dagangan mingguan yang lengkap untuk setiap saham pilihan.
 
 5
-00:00:26,869 --> 00:00:31,313
+00:00:29,569 --> 00:00:34,013
 Ketika pasaran dibuka, harga bergerak pantas dan emosi mudah mengambil alih.
 
 6
-00:00:31,393 --> 00:00:38,269
+00:00:34,093 --> 00:00:40,969
 Pada hujung minggu, pasaran tutup. Tiada harga yang bergerak, jadi anda boleh berfikir dengan tenang dan objektif.
 
 7
-00:00:38,349 --> 00:00:46,750
+00:00:41,049 --> 00:00:49,450
 Keputusan penting dibuat sebelum pasaran dibuka. Pada hari dagangan, tugas anda ialah melaksanakan pelan, bukan mencipta pelan baru.
 
 8
-00:00:48,530 --> 00:00:52,308
+00:00:51,230 --> 00:00:55,008
 Kenapa semakan hujung minggu penting? Lima sebab.
 
 9
-00:00:52,388 --> 00:01:02,246
+00:00:55,088 --> 00:01:04,946
 Satu, persediaan pasaran: anda tahu keadaan pasaran sebelum loceng pembukaan. Dua, mengelakkan keputusan emosi kerana pelan sudah ditulis.
 
 10
-00:01:02,326 --> 00:01:11,876
+00:01:05,026 --> 00:01:14,576
 Tiga, mengurangkan imbasan carta yang tidak perlu semasa waktu dagangan. Empat, peluang dikenal pasti lebih awal, termasuk paras masuk dan keluar.
 
 11
-00:01:11,956 --> 00:01:17,308
+00:01:14,656 --> 00:01:20,008
 Lima, ia membina rutin dagangan mingguan yang berstruktur, yang boleh dinilai dan diperbaiki.
 
 12
-00:01:19,088 --> 00:01:24,015
+00:01:21,788 --> 00:01:26,715
 Rutin bermula dengan analisis top-down: daripada gambaran besar kepada butiran.
 
 13
-00:01:24,095 --> 00:01:27,539
+00:01:26,795 --> 00:01:30,239
 Pasaran dahulu: adakah keadaan keseluruhan menyokong posisi beli?
 
 14
-00:01:27,619 --> 00:01:31,225
+00:01:30,319 --> 00:01:33,925
 Kemudian sektor: kumpulan industri mana yang lebih kuat daripada pasaran?
 
 15
-00:01:31,305 --> 00:01:35,781
+00:01:34,005 --> 00:01:38,481
 Akhirnya saham: saham mana yang lebih kuat daripada sektornya dan pasaran?
 
 16
-00:01:35,861 --> 00:01:43,207
+00:01:38,561 --> 00:01:45,907
 Kebanyakan saham cenderung bergerak bersama pasaran dan sektornya. Berdagang mengikut arah keseluruhan biasanya lebih mudah daripada melawannya.
 
 17
-00:01:44,987 --> 00:01:57,825
+00:01:47,687 --> 00:02:00,525
 Langkah pertama: pasaran. Di Bursa Malaysia, penanda aras utama ialah indeks FBM KLCI. Carta ini ilustrasi sahaja, bukan data FBM KLCI sebenar.
 
 18
-00:01:57,905 --> 00:02:05,550
+00:02:00,605 --> 00:02:08,250
 Tentukan trend keseluruhan. Dalam ilustrasi ini, indeks membentuk higher high dan higher low pada carta mingguan.
 
 19
-00:02:05,630 --> 00:02:14,586
+00:02:08,330 --> 00:02:17,286
 Tandakan sokongan dan rintangan utama. Di sini, sokongan sekitar 1545 mata dan rintangan sekitar 1615 mata.
 
 20
-00:02:14,666 --> 00:02:19,740
+00:02:17,366 --> 00:02:22,440
 Kemudian semak market breadth, iaitu berapa banyak saham yang naik berbanding yang turun.
 
 21
-00:02:19,820 --> 00:02:30,594
+00:02:22,520 --> 00:02:33,294
 Akhir sekali, sentimen global: pasaran utama dunia, kadar faedah, mata wang dan harga komoditi. Kita perincikan ini dalam Video 4.5A.
 
 22
-00:02:32,774 --> 00:02:39,524
+00:02:35,474 --> 00:02:42,224
 Market breadth mengukur penyertaan: adakah kenaikan indeks disokong oleh kebanyakan saham, atau hanya beberapa saham besar?
 
 23
-00:02:39,604 --> 00:02:45,903
+00:02:42,304 --> 00:02:48,603
 Contoh fiksyen: dalam seminggu, 620 saham naik dan 380 saham turun.
 
 24
-00:02:45,983 --> 00:02:56,725
+00:02:48,683 --> 00:02:59,425
 Nisbah advance decline ialah 620 dibahagi 380, iaitu 1.63. Lebih banyak saham naik daripada turun, jadi penyertaan luas.
 
 25
-00:02:56,805 --> 00:03:05,954
+00:02:59,505 --> 00:03:08,654
 Jika indeks naik tetapi lebih banyak saham turun, kenaikan itu sempit dan bergantung pada beberapa saham berwajaran besar. Ini tanda untuk lebih berhati-hati.
 
 26
-00:03:07,734 --> 00:03:15,602
+00:03:10,434 --> 00:03:18,302
 Langkah kedua: sektor. Bursa Malaysia menerbitkan indeks bagi setiap sektor, jadi prestasi sektor boleh dibandingkan.
 
 27
-00:03:15,682 --> 00:03:23,674
+00:03:18,382 --> 00:03:26,374
 Bandingkan prestasi setiap sektor dengan pasaran bagi tempoh yang sama, contohnya satu bulan. Angka dalam jadual ini adalah fiksyen.
 
 28
-00:03:23,754 --> 00:03:31,959
+00:03:26,454 --> 00:03:34,659
 Relative strength sektor ialah prestasi sektor tolak prestasi pasaran. Positif bermaksud sektor itu mengatasi pasaran.
 
 29
-00:03:32,039 --> 00:03:38,465
+00:03:34,739 --> 00:03:41,165
 Dalam contoh ini, teknologi dan pembinaan memimpin, manakala perladangan dan telekomunikasi ketinggalan.
 
 30
-00:03:38,545 --> 00:03:45,729
+00:03:41,245 --> 00:03:48,429
 Calon terbaik biasanya datang daripada sektor yang memimpin. Kepimpinan sektor boleh bertukar, jadi semak semula setiap minggu.
 
 31
-00:03:47,509 --> 00:03:53,435
+00:03:50,209 --> 00:03:56,135
 Langkah ketiga: saham. Kita cari saham yang lebih kuat daripada sektornya dan pasaran.
 
 32
-00:03:53,515 --> 00:04:04,278
+00:03:56,215 --> 00:04:06,978
 Contoh fiksyen: dalam sebulan, pasaran naik 1.5 peratus, sektor teknologi naik 6.4 peratus, dan saham ABC naik 12 peratus.
 
 33
-00:04:04,358 --> 00:04:12,422
+00:04:07,058 --> 00:04:15,122
 ABC mengatasi pasaran sebanyak 10.5 mata peratusan, dan mengatasi sektornya sebanyak 5.6 mata peratusan.
 
 34
-00:04:12,502 --> 00:04:19,807
+00:04:15,202 --> 00:04:22,507
 Inilah idea relative strength yang ditekankan oleh William O'Neil dan Mark Minervini: pemimpin pasaran biasanya menunjukkan kekuatan lebih awal.
 
 35
-00:04:19,887 --> 00:04:26,554
+00:04:22,587 --> 00:04:29,254
 Tetapi kekuatan relatif ialah pemerhatian sejarah. Ia tidak menjamin saham itu terus mengatasi pasaran.
 
 36
-00:04:28,334 --> 00:04:32,768
+00:04:31,034 --> 00:04:35,468
 Seterusnya, semak hasil screener yang telah disimpan dalam Video 4.1B.
 
 37
-00:04:32,848 --> 00:04:42,548
+00:04:35,548 --> 00:04:45,248
 Buka setiap screen yang disimpan dan lihat senarai hasilnya. Buang calon yang tidak sesuai, contohnya saham yang ada pengumuman korporat besar yang belum anda faham.
 
 38
-00:04:42,628 --> 00:04:49,394
+00:04:45,328 --> 00:04:52,094
 Bandingkan kecairan dan aktiviti dagangan. Utamakan saham dengan volume yang konsisten, bukan satu lonjakan sahaja.
 
 39
-00:04:49,474 --> 00:04:55,061
+00:04:52,174 --> 00:04:57,761
 Kenal pasti saham dengan struktur harga yang kuat dan kemas, kemudian senarai pendekkan calon terbaik.
 
 40
-00:04:55,141 --> 00:05:04,445
+00:04:57,841 --> 00:05:07,145
 Jangan pilih saham hanya berdasarkan peratus kenaikan. Kenaikan terbesar selalunya paling jauh daripada sokongan, jadi stop-loss menjadi lebih luas dan risiko lebih besar.
 
 41
-00:05:06,225 --> 00:05:09,939
+00:05:08,925 --> 00:05:12,639
 Untuk setiap calon, lakukan analisis pelbagai timeframe.
 
 42
-00:05:10,019 --> 00:05:19,647
+00:05:12,719 --> 00:05:22,347
 Carta mingguan memberi konteks: trend utama, struktur jangka panjang, dan sokongan serta rintangan utama. Di sini, ABC dalam uptrend.
 
 43
-00:05:19,727 --> 00:05:30,105
+00:05:22,427 --> 00:05:32,805
 Carta harian menunjukkan struktur setup: konsolidasi, breakout atau pullback. Di sini, harga berkonsolidasi di bawah rintangan sekitar RM1.60.
 
 44
-00:05:30,185 --> 00:05:35,687
+00:05:32,885 --> 00:05:38,387
 Carta 4 jam atau 1 jam membantu memperhalusi masa masuk dan melihat pengesahan jangka pendek.
 
 45
-00:05:35,767 --> 00:05:44,399
+00:05:38,467 --> 00:05:47,099
 Peraturannya: timeframe tinggi memberi konteks, timeframe rendah membantu pelaksanaan. Jangan biarkan carta kecil membatalkan gambaran besar.
 
 46
-00:05:46,579 --> 00:05:51,136
+00:05:49,279 --> 00:05:53,836
 Selepas analisis carta, masukkan setiap calon ke dalam satu daripada empat kategori.
 
 47
-00:05:51,216 --> 00:05:59,588
+00:05:53,916 --> 00:06:02,288
 Breakout candidate: harga berkonsolidasi di bawah rintangan yang jelas. Pullback candidate: uptrend yang sedang menarik balik ke sokongan.
 
 48
-00:05:59,668 --> 00:06:04,283
+00:06:02,368 --> 00:06:06,983
 Momentum candidate: saham yang sedang bergerak kuat dengan struktur yang masih sihat.
 
 49
-00:06:04,363 --> 00:06:11,155
+00:06:07,063 --> 00:06:13,855
 Avoid atau Monitor: saham yang menarik tetapi belum ada setup yang jelas, atau risikonya terlalu besar sekarang.
 
 50
-00:06:11,235 --> 00:06:16,958
+00:06:13,935 --> 00:06:19,658
 Tidak setiap saham layak didagangkan segera. Menunggu juga satu keputusan profesional.
 
 51
-00:06:18,738 --> 00:06:24,631
+00:06:21,438 --> 00:06:27,331
 Sekarang kita tulis pelan dagangan mingguan untuk satu saham fiksyen, ABC, dalam kategori breakout.
 
 52
-00:06:24,711 --> 00:06:32,469
+00:06:27,411 --> 00:06:35,169
 Harga semasa RM1.56. Sokongan di RM1.48, dan rintangan di RM1.60.
 
 53
-00:06:32,549 --> 00:06:39,992
+00:06:35,249 --> 00:06:42,692
 Potensi entry di RM1.62, hanya jika harga menembusi dan diterima di atas rintangan RM1.60.
 
 54
-00:06:40,072 --> 00:06:48,719
+00:06:42,772 --> 00:06:51,419
 Stop-loss di RM1.54, kembali di dalam julat, di bawah low kecil terkini. Risiko sesaham ialah RM0.08.
 
 55
-00:06:48,799 --> 00:06:57,168
+00:06:51,499 --> 00:06:59,868
 Sasaran pertama RM1.78, iaitu 2 kali risiko. Sasaran kedua RM1.86, iaitu 3 kali risiko.
 
 56
-00:06:59,348 --> 00:07:03,769
+00:07:02,048 --> 00:07:06,469
 Inilah rekod pelan yang lengkap. Setiap medan mempunyai tujuan.
 
 57
-00:07:03,849 --> 00:07:12,493
+00:07:06,549 --> 00:07:15,193
 Invalidation level ialah syarat yang membatalkan idea dagangan: contohnya, harga ditutup di bawah RM1.48 sebelum breakout berlaku.
 
 58
-00:07:12,573 --> 00:07:22,902
+00:07:15,273 --> 00:07:25,602
 Nisbah risk-to-reward: risiko RM0.08, ganjaran ke sasaran pertama RM0.16. Ini 1 berbanding 2. Ke sasaran kedua, 1 berbanding 3.
 
 59
-00:07:22,982 --> 00:07:32,957
+00:07:25,682 --> 00:07:35,657
 Pelan ditulis sebelum minggu bermula. Jika syarat entry tidak dipenuhi, tiada dagangan. Itu juga pelan yang berjaya dilaksanakan.
 
 60
-00:07:35,237 --> 00:07:42,647
+00:07:37,937 --> 00:07:45,347
 Berikut contoh aliran kerja hujung minggu selama dua jam. Masa ini ialah panduan; sesuaikan dengan bilangan calon anda.
 
 61
-00:07:42,727 --> 00:07:47,469
+00:07:45,427 --> 00:07:50,169
 Lima belas minit untuk gambaran pasaran, dan lima belas minit untuk analisis sektor.
 
 62
-00:07:47,549 --> 00:07:54,246
+00:07:50,249 --> 00:07:56,946
 Dua puluh minit untuk menyemak hasil screener, dan empat puluh minit untuk analisis carta individu, bahagian yang paling penting.
 
 63
-00:07:54,326 --> 00:08:02,815
+00:07:57,026 --> 00:08:05,515
 Lima belas minit untuk menyediakan watchlist, dan lima belas minit terakhir untuk menulis pelan dagangan. Jumlahnya 120 minit.
 
 64
-00:08:04,595 --> 00:08:07,221
+00:08:07,295 --> 00:08:09,921
 Beberapa panduan supaya rutin ini berkesan.
 
 65
-00:08:07,301 --> 00:08:13,446
+00:08:10,001 --> 00:08:16,146
 Tulis semuanya. Pelan yang hanya ada dalam kepala mudah berubah apabila harga bergerak.
 
 66
-00:08:13,526 --> 00:08:20,286
+00:08:16,226 --> 00:08:22,986
 Hadkan bilangan saham. Lima hingga sepuluh calon yang dianalisis dengan baik lebih berguna daripada lima puluh yang dilihat sepintas lalu.
 
 67
-00:08:20,366 --> 00:08:30,251
+00:08:23,066 --> 00:08:32,951
 Jika pasaran lemah dan breadth negatif, kurangkan bilangan dagangan atau saiz posisi. Pelan juga boleh berkata: minggu ini kita lebih defensif.
 
 68
-00:08:30,331 --> 00:08:36,900
+00:08:33,031 --> 00:08:39,600
 Elakkan tip rawak. Jika satu saham tidak melalui proses anda, ia tidak masuk ke pelan anda.
 
 69
-00:08:38,680 --> 00:08:39,892
+00:08:41,380 --> 00:08:42,592
 Ringkasnya.
 
 70
-00:08:39,972 --> 00:08:43,024
+00:08:42,672 --> 00:08:45,724
 Sediakan pada hujung minggu, laksanakan pada hari dagangan.
 
 71
-00:08:43,104 --> 00:08:47,082
+00:08:45,804 --> 00:08:49,782
 Analisis top-down: pasaran, sektor, kemudian saham.
 
 72
-00:08:47,162 --> 00:08:50,348
+00:08:49,862 --> 00:08:53,048
 Relative strength ialah prestasi berbanding penanda aras.
 
 73
-00:08:50,428 --> 00:08:55,386
+00:08:53,128 --> 00:08:58,086
 Mingguan untuk konteks, harian untuk setup, 4 jam dan 1 jam untuk masa masuk.
 
 74
-00:08:55,466 --> 00:08:58,427
+00:08:58,166 --> 00:09:01,127
 Setiap calon diberi kategori dan pelan bertulis.
 
 75
-00:09:00,207 --> 00:09:04,502
+00:09:02,907 --> 00:09:07,202
 Semakan pengetahuan. Cuba jawab sebelum jawapan dipaparkan.
 
 76
-00:09:04,582 --> 00:09:13,410
+00:09:07,282 --> 00:09:16,110
 Soalan satu. 300 saham naik, 600 saham turun. Berapakah nisbah advance decline, dan apa maksudnya?
 
 77
-00:09:13,490 --> 00:09:22,122
+00:09:16,190 --> 00:09:24,822
 Jawapan: 300 dibahagi 600 sama dengan 0.50. Lebih banyak saham turun, jadi penyertaan lemah.
 
 78
-00:09:22,202 --> 00:09:31,256
+00:09:24,902 --> 00:09:33,956
 Soalan dua. Pasaran naik 2 peratus, sektor 3 peratus, saham 1 peratus. Adakah ini calon kuat?
 
 79
-00:09:31,336 --> 00:09:35,599
+00:09:34,036 --> 00:09:38,299
 Tidak. Saham ini ketinggalan berbanding sektor dan pasaran.
 
 80
-00:09:35,679 --> 00:09:43,905
+00:09:38,379 --> 00:09:46,605
 Soalan tiga. Entry RM2.00, stop RM1.90. Berapakah sasaran untuk nisbah 1 berbanding 2?
 
 81
-00:09:43,985 --> 00:09:49,227
+00:09:46,685 --> 00:09:51,927
 Risiko RM0.10, jadi ganjaran RM0.20, dan sasaran ialah RM2.20.
 
 82
-00:09:51,407 --> 00:09:57,618
+00:09:54,107 --> 00:10:00,318
 Seterusnya, dalam Video 4.3A, kita perincikan candle mingguan dan paras tertinggi 52 minggu.
 
 83
-00:10:00,398 --> 00:10:07,761
+00:10:03,098 --> 00:10:10,461
 Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak sumber rasmi Bursa Malaysia untuk maklumat terkini.
 
 84
-00:10:11,541 --> 00:10:19,733
+00:10:14,241 --> 00:10:22,433
 Video ini untuk tujuan pendidikan sahaja. Ia bukan nasihat pelaburan atau cadangan untuk membeli atau menjual mana-mana sekuriti.
 
 85
-00:10:22,513 --> 00:10:28,301
+00:10:25,213 --> 00:10:31,001
 Capital Market Institute. Understanding Markets. Building Knowledge.
