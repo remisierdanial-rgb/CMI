@@ -2,7 +2,7 @@
 ## Nota Produksi, Semakan Fakta & Kawalan Kualiti
 
 **Dihasilkan:** Disember 2026
-**Format:** narasi suara **English** (TTS neural `en-US-ChristopherNeural`), **sari kata Bahasa Melayu** dibakar ke dalam video, 1920×1080 · 30 fps · H.264/AAC.
+**Format:** narasi suara **English** (TTS neural `en-US-ChristopherNeural`), **semua tulisan pada skrin dalam English**, **sari kata Bahasa Melayu** dibakar ke dalam video, 1920×1080 · 30 fps · H.264/AAC.
 **Gaya visual:** dipadankan dengan video rujukan **EQ06** (Modul 2 · Asas Membaca Carta): latar navy dengan grid halus, lencana kuning `M1`, pengepala dua baris kiri (modul / *Capital Market Institute · Equity Series*), kanan (`VIDEO 0X — TAJUK` / `SCENE n · LABEL`), kicker JetBrains Mono berjarak, tajuk Inter, panel bersempadan, kotak sari kata bawah, bar kemajuan kuning, penutup penafian + jenama *Capital Market Institute · Understanding Markets. Building Knowledge.*
 
 > **Perbezaan daripada Master Prompt §4:** Master Prompt meminta narasi BM. Arahan susulan (video rujukan EQ06) menetapkan **narasi English dengan sari kata BM yang kelihatan**. Siri ini mengikut arahan susulan. Istilah kewangan English dikekalkan dan diterangkan dalam BM pada sari kata.
@@ -19,6 +19,16 @@ Semua ≤ 20 min (termasuk intro logo CMI 2.7 s). V2 lebih ~8 s daripada 12 min;
 **Skrip lengkap bertarikh masa** (narasi English + sari kata BM, setiap cue) dijana daripada sumber kebenaran `spec.js`:
 `episodes/eq01/STORYBOARD.md` · `eq02/STORYBOARD.md` · `eq03/STORYBOARD.md` · `eq04/STORYBOARD.md`. Sari kata `.srt` berada dalam `build/subtitles.srt` setiap episod.
 
+
+**Carta & elemen penglibatan (semua video):**
+- **Tiada carta garis.** Semua carta harga ialah **candlestick** (babak tajuk; Video 3: hook, beli/jual, ex-date). Lilin dijana secara deterministik supaya harga tutup melalui setiap titik penting yang disebut dalam narasi (`E.candlesFrom` dalam `episodes/_eq.js`).
+- **Sorotan fokus:** item yang sedang dinarasikan (senarai, baris jadual, kad) diberi sorotan biru lembut; item sebelumnya kembali normal.
+- **Count-up:** keputusan pengiraan (teks `.em`) dan label carta bar dikira naik apabila muncul.
+- **Teks kinetik:** kenyataan utama muncul perkataan demi perkataan.
+- **Ikon garis** pada kad (sektor, aktiviti, faktor harga).
+- **Gerakan kamera halus:** zoom 1.4% yang sangat perlahan sepanjang setiap babak.
+- Semua kesan ini hanya aktif untuk siri ini (`fx: true` dalam `E.META`); siri lain tidak terjejas.
+
 **Pembuka CMI (semua video):** setiap video bermula dengan intro logo *Capital Market Institute — Understanding Markets. Building Knowledge.* atas latar putih selama 3.2 s (diambil daripada video rujukan EQ06, `engine/assets/cmi_intro.mp4`), kemudian *fade* 0.5 s ke babak pertama — sama seperti EQ06. Ditambah oleh `tools/add_intro.sh epNN`. Kerana intro ini, **semua masa dalam jadual babak & STORYBOARD.md berganjak +2.7 s** dalam MP4 akhir; sari kata yang sepadan dengan MP4 akhir ialah `build/EQ0X.srt` (`build/subtitles.srt` = masa tanpa intro).
 
 **Peralihan (semua video):** setiap babak masuk dengan *fade* 0.35 s; elemen muncul berperingkat mengikut cue narasi (naik 14 px + fade 0.55 s); carta dilukis secara progresif; babak keluar dengan *fade* 0.35 s. Tiada kesan berlebihan, selaras dengan EQ06.
@@ -31,7 +41,7 @@ Semua ≤ 20 min (termasuk intro logo CMI 2.7 s). V2 lebih ~8 s daripada 12 min;
 | # | Masa | Seksyen | Visual / motion graphics | Teks & istilah utama di skrin |
 |---|---|---|---|---|
 | 1 | 00:00–00:24 | Hook | 3 kad jenama (Apple, McDonald's, MR D.I.Y.) dengan kod bursa | Pelanggan → pemegang saham |
-| 2 | 00:24–00:56 | Pengenalan | Tajuk, objektif bertanda, garis meningkat | — |
+| 2 | 00:24–00:56 | Pengenalan | Tajuk, objektif bertanda, carta candlestick menaik | — |
 | 3 | 00:56–01:49 | A | "Satu hari biasa": 6 kad bermasa (AAPL, 1155, 5347, 6012, 5296) | Syarikat tersenarai dalam hidup harian |
 | 4 | 01:49–02:20 | A | Dua panel: pelanggan vs pemegang saham | Pemilikan · untung & risiko |
 | 5 | 02:20–03:00 | B | Pernyataan besar "Saham = satu unit pemilikan" | Stock / Share |
@@ -171,7 +181,7 @@ Rangkaian sesi produksi tidak dapat mengakses `sc.com.my` secara terus; fakta SC
 ## Kawalan kualiti (Master Prompt §9)
 - [x] Tepat empat video, tajuk subtopik asal digunakan tepat.
 - [x] Setiap video ≤ 20 min (13:32 · 12:09 · 15:25 · 14:37).
-- [x] Mesra pemula; setiap istilah diterangkan dalam BM pada sari kata.
+- [x] Mesra pemula; tulisan skrin dalam English, setiap istilah diterangkan dalam BM pada sari kata.
 - [x] Semua pengiraan disahkan: `python3 -I tools/validate_eq_math.py` → 39 calculations OK.
 - [x] Contoh syarikat: jenama dibezakan daripada syarikat; subsidiari vs induk (PETRONAS); pemegang lesen persendirian (McDonald's Malaysia).
 - [x] Metodologi Shariah terkini (5% tunggal, total income, 33%); 20% dibentangkan sebagai *metodologi terdahulu* sahaja.
