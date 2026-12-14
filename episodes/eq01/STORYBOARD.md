@@ -4,7 +4,7 @@
 
 **Durasi:** 13:28.9 · **Babak:** 20 · **Cue narasi:** 115 · **Suara:** English · en-US-ChristopherNeural (TTS) · **Sari kata:** Bahasa Melayu
 
-## Babak 1 · PEMBUKA  `00:00.0–00:23.7`
+## Babak 1 · OPENING  `00:00.0–00:23.7`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -13,7 +13,7 @@
 | 00:10.7 | But here is a question that changes how you see money: what if you could also own a small part of that business? | Tetapi inilah soalan yang mengubah cara anda melihat wang: bagaimana jika anda juga boleh memiliki sebahagian kecil perniagaan itu? |
 | 00:16.3 | That is exactly what a stock is. And by the end of this video, you will understand how it works. | Itulah sebenarnya saham. Dan di akhir video ini, anda akan faham bagaimana ia berfungsi. |
 
-## Babak 2 · PENGENALAN  `00:23.7–00:56.1`
+## Babak 2 · INTRODUCTION  `00:23.7–00:56.1`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -23,7 +23,7 @@
 | 00:42.3 | Third, we will look at public and private companies, Bursa Malaysia, and the primary and secondary markets. | Ketiga, kita lihat syarikat awam dan persendirian, Bursa Malaysia, serta pasaran primer dan sekunder. |
 | 00:48.9 | And finally, we will learn how to measure the size of a listed company using market capitalisation. | Akhir sekali, kita belajar mengukur saiz syarikat tersenarai menggunakan market capitalisation, iaitu permodalan pasaran. |
 
-## Babak 3 · SAHAM DALAM KEHIDUPAN  `00:56.1–01:49.4`
+## Babak 3 · STOCKS IN DAILY LIFE  `00:56.1–01:49.4`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -36,7 +36,7 @@
 | 01:36.9 | In one day, you may have paid money to several listed companies without even thinking about it. | Dalam satu hari, anda mungkin telah membayar kepada beberapa syarikat tersenarai tanpa menyedarinya. |
 | 01:42.0 | Every one of these companies is owned by thousands of shareholders. Ordinary people can be among them. | Setiap syarikat ini dimiliki oleh ribuan pemegang saham. Orang biasa juga boleh menjadi salah seorang daripadanya. |
 
-## Babak 4 · PELANGGAN VS PEMILIK  `01:49.4–02:20.2`
+## Babak 4 · CUSTOMER VS OWNER  `01:49.4–02:20.2`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -47,7 +47,7 @@
 | 02:07.6 | You may share in its success through dividends or a rising share price, but you also share in the risk if the business does poorly. | Anda mungkin berkongsi kejayaannya melalui dividen atau kenaikan harga saham, tetapi anda juga menanggung risiko jika perniagaan merosot. |
 | 02:14.6 | The company is the same. What changes is your relationship with it. | Syarikatnya sama. Yang berubah ialah hubungan anda dengannya. |
 
-## Babak 5 · APA ITU SAHAM  `02:20.2–03:00.2`
+## Babak 5 · WHAT IS A STOCK  `02:20.2–03:00.2`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -69,7 +69,7 @@
 | 03:24.5 | Issued shares are the total number of shares a company has issued to its shareholders. | Issued shares ialah jumlah keseluruhan saham yang telah diterbitkan oleh syarikat kepada para pemegang sahamnya. |
 | 03:29.1 | Your percentage of ownership depends on how many shares you hold, compared with the total issued shares. | Peratus pemilikan anda bergantung kepada bilangan saham yang anda pegang berbanding jumlah issued shares. |
 
-## Babak 7 · PERATUS PEMILIKAN  `03:35.8–04:05.8`
+## Babak 7 · OWNERSHIP PERCENTAGE  `03:35.8–04:05.8`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -79,7 +79,7 @@
 | 03:52.9 | If another investor holds two hundred thousand shares, they own twenty percent. | Jika pelabur lain memegang dua ratus ribu unit, mereka memiliki dua puluh peratus. |
 | 03:57.5 | The more shares you hold relative to the total, the larger your ownership. It is always relative, never absolute. | Semakin banyak saham yang anda pegang berbanding jumlah keseluruhan, semakin besar pemilikan anda. Ia sentiasa relatif. |
 
-## Babak 8 · CONTOH PERNIAGAAN  `04:05.8–04:56.7`
+## Babak 8 · BUSINESS EXAMPLE  `04:05.8–04:56.7`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -92,7 +92,7 @@
 | 04:41.8 | If the business grows and becomes more valuable, your ten percent becomes more valuable too. | Jika perniagaan berkembang dan nilainya meningkat, nilai sepuluh peratus anda juga meningkat. |
 | 04:47.0 | But if the shop struggles or closes, you could lose part or all of your ten thousand ringgit. Ownership means sharing both upside and risk. | Tetapi jika kedai itu bermasalah atau tutup, anda boleh kehilangan sebahagian atau keseluruhan sepuluh ribu ringgit. Pemilikan bermakna berkongsi potensi untung dan risiko. |
 
-## Babak 9 · DARI KEDAI KE SYARIKAT TERSENARAI  `04:56.7–05:40.1`
+## Babak 9 · FROM SHOP TO LISTED COMPANY  `04:56.7–05:40.1`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -103,7 +103,7 @@
 | 05:23.7 | That is a very small slice. But it is still real ownership, with the same type of rights as every other ordinary shareholder. | Itu bahagian yang sangat kecil. Tetapi ia tetap pemilikan sebenar, dengan jenis hak yang sama seperti pemegang saham biasa yang lain. |
 | 05:31.7 | These rights typically include receiving dividends when declared, and voting at general meetings, in proportion to the shares you hold. | Hak ini lazimnya termasuk menerima dividen apabila diisytiharkan, dan mengundi di mesyuarat agung, mengikut kadar saham yang dipegang. |
 
-## Babak 10 · AWAM VS PERSENDIRIAN  `05:40.1–06:27.8`
+## Babak 10 · PUBLIC VS PRIVATE  `05:40.1–06:27.8`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -114,7 +114,7 @@
 | 06:13.1 | Listed companies must follow listing requirements, including publishing financial reports and making timely announcements to the market. | Syarikat tersenarai mesti mematuhi keperluan penyenaraian, termasuk menerbitkan laporan kewangan dan membuat pengumuman tepat pada masanya. |
 | 06:20.3 | This disclosure is important for investors, because it lets the public examine the company before deciding to invest. | Pendedahan ini penting kerana ia membolehkan orang awam menilai syarikat sebelum membuat keputusan melabur. |
 
-## Babak 11 · JENAMA VS SYARIKAT  `06:27.8–07:39.0`
+## Babak 11 · BRAND VS COMPANY  `06:27.8–07:39.0`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -127,7 +127,7 @@
 | 07:16.5 | PETRONAS is a good example of a parent and its subsidiaries. The parent, Petroliam Nasional Berhad, is not listed, but some of its subsidiaries, such as PETRONAS Dagangan Berhad, are listed on Bursa Malaysia. | PETRONAS ialah contoh syarikat induk dan subsidiari. Syarikat induk, Petroliam Nasional Berhad, tidak tersenarai, tetapi beberapa subsidiarinya, seperti PETRONAS Dagangan Berhad, tersenarai di Bursa Malaysia. |
 | 07:30.3 | The lesson: always check which company owns the business, and whether that company is actually listed, before assuming you can buy its shares. | Pengajarannya: sentiasa semak syarikat mana yang memiliki perniagaan, dan sama ada ia benar-benar tersenarai, sebelum menganggap anda boleh membeli sahamnya. |
 
-## Babak 12 · BURSA SAHAM  `07:39.0–08:30.5`
+## Babak 12 · STOCK EXCHANGE  `07:39.0–08:30.5`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -138,7 +138,7 @@
 | 08:12.2 | The capital market as a whole is regulated by the Securities Commission Malaysia, which protects investors and supervises market institutions. | Pasaran modal secara keseluruhan dikawal selia oleh Suruhanjaya Sekuriti Malaysia, yang melindungi pelabur dan menyelia institusi pasaran. |
 | 08:20.2 | Think of the exchange as a regulated marketplace. It does not decide prices. Prices come from buyers and sellers agreeing on a trade. | Anggaplah bursa sebagai pasaran yang dikawal selia. Ia tidak menetapkan harga. Harga terhasil apabila pembeli dan penjual bersetuju untuk berdagang. |
 
-## Babak 13 · KENAPA SYARIKAT DISENARAIKAN  `08:30.5–09:07.9`
+## Babak 13 · WHY COMPANIES LIST  `08:30.5–09:07.9`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -148,7 +148,7 @@
 | 08:52.7 | Listing also gives existing owners a way to sell part of their holdings, and it can raise the company's public profile. | Penyenaraian juga memberi pemilik sedia ada cara menjual sebahagian pegangan, dan boleh meningkatkan profil syarikat. |
 | 08:59.2 | In return, the company accepts more rules: regular financial reporting, timely disclosure, and stronger corporate governance. | Sebagai balasan, syarikat menerima lebih banyak peraturan: laporan kewangan berkala, pendedahan tepat pada masanya, dan tadbir urus korporat yang lebih kukuh. |
 
-## Babak 14 · PASARAN PRIMER & SEKUNDER  `09:07.9–09:58.2`
+## Babak 14 · PRIMARY & SECONDARY MARKETS  `09:07.9–09:58.2`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -160,7 +160,7 @@
 | 09:44.0 | When you buy shares on the secondary market, your money goes to the seller, not to the company. | Apabila anda membeli saham di pasaran sekunder, wang anda pergi kepada penjual, bukan kepada syarikat. |
 | 09:49.0 | So most everyday trading on Bursa Malaysia is secondary market activity. The company does not receive new money from these trades. | Jadi kebanyakan dagangan harian di Bursa Malaysia ialah aktiviti pasaran sekunder. Syarikat tidak menerima wang baharu daripada dagangan ini. |
 
-## Babak 15 · CARA JUAL BELI  `09:58.2–10:41.1`
+## Babak 15 · HOW TO TRADE  `09:58.2–10:41.1`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -183,7 +183,7 @@
 | 11:12.5 | If the share price rises to three ringgit, the market cap becomes one point two billion ringgit, even though the business itself may not have changed that day. | Jika harga saham naik ke tiga ringgit, market cap menjadi satu perpuluhan dua bilion ringgit, walaupun perniagaannya mungkin tidak berubah pada hari itu. |
 | 11:21.1 | Remember, market cap is not the company's revenue, and it is not its profit. It is the value the market places on its shares at a given moment. | Ingat, market cap bukan hasil syarikat, dan bukan keuntungannya. Ia ialah nilai yang diletakkan pasaran ke atas sahamnya pada satu-satu masa. |
 
-## Babak 17 · HARGA ≠ SAIZ  `11:30.8–12:08.6`
+## Babak 17 · PRICE ≠ SIZE  `11:30.8–12:08.6`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
@@ -205,13 +205,13 @@
 | 12:34.6 | Market cap equals share price times issued shares. It is not revenue, and it is not profit. | Market cap bersamaan harga saham darab issued shares. Ia bukan revenue, dan bukan profit. |
 | 12:41.3 | A stock is not simply a number on a trading screen. It represents ownership in a business. | Saham bukan sekadar nombor di skrin dagangan. Ia mewakili pemilikan dalam sebuah perniagaan. |
 
-## Babak 19 · SIRI MODUL 1  `12:48.2–12:59.4`
+## Babak 19 · MODULE 1 SERIES  `12:48.2–12:59.4`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
 | 12:48.9 | In Video Two, we will ask a deeper question: why should you understand stocks at all? We will look at wealth, inflation and financial literacy. | Dalam Video Dua, kita tanya soalan yang lebih mendalam: mengapa anda perlu memahami saham? Kita akan lihat kekayaan, inflasi dan literasi kewangan. |
 
-## Babak 20 · PENAFIAN  `12:59.4–13:28.9`
+## Babak 20 · DISCLAIMER  `12:59.4–13:28.9`
 
 | Masa | Narration (English, spoken) | Sari kata (BM, on-screen) |
 |---|---|---|
