@@ -1,299 +1,299 @@
 1
-00:00:00,750 --> 00:00:06,568
+00:00:03,450 --> 00:00:09,268
 Selamat datang ke Video 4.5B. Sekarang kita tukar watchlist menjadi pelaksanaan.
 
 2
-00:00:06,648 --> 00:00:12,915
+00:00:09,348 --> 00:00:15,615
 Kita lalui tiga strategi: breakout, pullback, dan opening range breakout, atau ORB.
 
 3
-00:00:12,995 --> 00:00:21,622
+00:00:15,695 --> 00:00:24,322
 Untuk setiap strategi, kita tetapkan syarat, pengesahan, entry, stop-loss, sasaran, invalidation dan kesilapan biasa.
 
 4
-00:00:21,702 --> 00:00:29,095
+00:00:24,402 --> 00:00:31,795
 Semua contoh adalah fiksyen, dan setiap strategi boleh gagal. Matlamat kita ialah proses yang konsisten, bukan kepastian.
 
 5
-00:00:31,375 --> 00:00:35,536
+00:00:34,075 --> 00:00:38,236
 Strategi pertama: breakout. Tujuh langkah.
 
 6
-00:00:35,616 --> 00:00:44,560
+00:00:38,316 --> 00:00:47,260
 Satu, kenal pasti rintangan yang jelas daripada analisis hujung minggu. Dua, tunggu harga menembusi rintangan itu. Jangan masuk lebih awal.
 
 7
-00:00:44,640 --> 00:00:55,634
+00:00:47,340 --> 00:00:58,334
 Tiga, perhatikan volume: breakout yang sihat biasanya disertai volume yang meningkat. Empat, sahkan penerimaan harga, iaitu harga ditutup dan bertahan di atas paras itu.
 
 8
-00:00:55,714 --> 00:01:06,300
+00:00:58,414 --> 00:01:09,000
 Lima, kenal pasti entry mengikut pelan. Enam, tetapkan stop-loss di bawah paras breakout. Tujuh, tentukan sasaran sebelum masuk.
 
 9
-00:01:08,080 --> 00:01:13,404
+00:01:10,780 --> 00:01:16,104
 Contoh fiksyen: rintangan pada RM1.60 telah menghadkan harga beberapa kali.
 
 10
-00:01:13,484 --> 00:01:22,952
+00:01:16,184 --> 00:01:25,652
 Candle breakout ditutup pada RM1.64, jelas di atas rintangan, dengan volume yang tinggi. Entry mengikut pelan pada penutupan ini.
 
 11
-00:01:23,032 --> 00:01:32,776
+00:01:25,732 --> 00:01:35,476
 Stop-loss di RM1.57, sedikit di bawah paras breakout. Risiko RM0.07 sesaham, dan sasaran 2R pada RM1.78.
 
 12
-00:01:32,856 --> 00:01:41,026
+00:01:35,556 --> 00:01:43,726
 Hari-hari berikutnya, harga bertahan di atas paras dan bergerak ke sasaran. Ini satu hasil yang mungkin, bukan jaminan.
 
 13
-00:01:43,206 --> 00:01:47,951
+00:01:45,906 --> 00:01:50,651
 Empat senario breakout yang perlu anda kenal. Semuanya fiksyen.
 
 14
-00:01:48,031 --> 00:02:00,884
+00:01:50,731 --> 00:02:03,584
 Breakout berjaya: harga ditutup di atas rintangan dan terus bertahan. Breakout palsu: harga menembusi, kemudian ditutup semula di bawah paras dan jatuh. Stop-loss melindungi anda.
 
 15
-00:02:00,964 --> 00:02:14,786
+00:02:03,664 --> 00:02:17,486
 Breakout retest: selepas breakout, harga kembali menguji paras lama, yang kini bertindak sebagai sokongan, dan kemudian naik semula. Sesetengah trader menunggu retest untuk entry dengan stop yang lebih rapat, tetapi retest tidak selalu berlaku.
 
 16
-00:02:14,866 --> 00:02:24,632
+00:02:17,566 --> 00:02:27,332
 Mengejar harga: trader terlepas breakout, kemudian membeli selepas beberapa candle besar, betul-betul sebelum harga menarik balik. Lihat kesannya pada risiko.
 
 17
-00:02:26,812 --> 00:02:31,218
+00:02:29,512 --> 00:02:33,918
 Mari kira kesan mengejar harga. Contoh fiksyen.
 
 18
-00:02:31,298 --> 00:02:43,292
+00:02:33,998 --> 00:02:45,992
 Entry yang dirancang RM1.64, stop RM1.57, risiko RM0.07. Sasaran RM1.78, ganjaran RM0.14, iaitu 2R.
 
 19
-00:02:43,372 --> 00:02:52,534
+00:02:46,072 --> 00:02:55,234
 Trader yang mengejar membeli pada RM1.76 dengan stop yang sama. Risiko menjadi RM0.19, iaitu 2.71 kali ganda.
 
 20
-00:02:52,614 --> 00:03:00,336
+00:02:55,314 --> 00:03:03,036
 Dan baki ganjaran ke sasaran hanya RM0.02. Risiko RM0.19 untuk ganjaran RM0.02 bukan dagangan yang baik, walaupun saham yang sama.
 
 21
-00:03:00,416 --> 00:03:08,073
+00:03:03,116 --> 00:03:10,773
 Peraturan: jika anda terlepas entry, biarkan. Tunggu setup seterusnya, seperti retest atau konsolidasi baru.
 
 22
-00:03:09,853 --> 00:03:14,438
+00:03:12,553 --> 00:03:17,138
 Strategi kedua: pullback. Juga tujuh langkah.
 
 23
-00:03:14,518 --> 00:03:23,266
+00:03:17,218 --> 00:03:25,966
 Satu, kenal pasti trend utama yang bullish. Dua, kenal pasti retracement. Tiga, cari zon sokongan.
 
 24
-00:03:23,346 --> 00:03:29,689
+00:03:26,046 --> 00:03:32,389
 Empat, perhatikan tekanan jualan: adakah ia semakin lemah? Lima, tunggu pengesahan bullish.
 
 25
-00:03:29,769 --> 00:03:39,897
+00:03:32,469 --> 00:03:42,597
 Enam, laksanakan berdasarkan entry yang dirancang, bukan secara spontan. Tujuh, urus invalidation: jika zon sokongan pecah, keluar mengikut pelan.
 
 26
-00:03:41,677 --> 00:03:47,554
+00:03:44,377 --> 00:03:50,254
 Sekarang contoh pullback yang lengkap. Saham fiksyen MNO berada dalam uptrend yang jelas.
 
 27
-00:03:47,634 --> 00:03:57,768
+00:03:50,334 --> 00:04:00,468
 Harga menarik balik ke zon sokongan RM1.02 hingga RM1.05, iaitu kawasan breakout sebelumnya. Volume mengecil, dan candle menunjukkan penolakan di zon.
 
 28
-00:03:57,848 --> 00:04:06,395
+00:04:00,548 --> 00:04:09,095
 Pengesahan: candle bullish ditutup pada RM1.10, di atas high kecil RM1.09. Ini entry yang dirancang.
 
 29
-00:04:06,475 --> 00:04:12,290
+00:04:09,175 --> 00:04:14,990
 Stop-loss di RM1.01, di bawah zon. Risiko RM0.09 sesaham.
 
 30
-00:04:12,370 --> 00:04:23,705
+00:04:15,070 --> 00:04:26,405
 Sasaran pertama ialah high sebelumnya, RM1.20, kira-kira 1.11R. Sasaran kedua RM1.28, iaitu 2R. Bahagian kanan carta masih tersembunyi.
 
 31
-00:04:25,885 --> 00:04:27,667
+00:04:28,585 --> 00:04:30,367
 Sekarang kita dedahkan apa yang berlaku.
 
 32
-00:04:27,747 --> 00:04:34,459
+00:04:30,447 --> 00:04:37,159
 Harga bergerak naik dan mencapai sasaran pertama RM1.20. Sesetengah trader mengambil sebahagian keuntungan di sini.
 
 33
-00:04:34,539 --> 00:04:41,725
+00:04:37,239 --> 00:04:44,425
 Kemudian harga mencapai sasaran kedua RM1.28, iaitu 2R. Stop-loss tidak pernah disentuh.
 
 34
-00:04:41,805 --> 00:04:51,985
+00:04:44,505 --> 00:04:54,685
 Ingat: setup yang sama boleh gagal. Jika harga ditutup di bawah zon sokongan, pelan memberitahu kita untuk keluar pada stop-loss, dengan kerugian satu R yang dirancang.
 
 35
-00:04:54,165 --> 00:05:00,704
+00:04:56,865 --> 00:05:03,404
 Strategi ketiga: Opening Range Breakout, atau ORB. Ini strategi intraday.
 
 36
-00:05:00,784 --> 00:05:06,829
+00:05:03,484 --> 00:05:09,529
 Opening range ialah julat harga, iaitu high dan low, dalam tempoh tertentu selepas pasaran dibuka.
 
 37
-00:05:06,909 --> 00:05:17,775
+00:05:09,609 --> 00:05:20,475
 Kenapa ia penting? Tempoh awal sering menunjukkan aktiviti yang tinggi, apabila pesanan semalaman dan reaksi terhadap berita dilaksanakan. Julat ini menjadi rujukan untuk hari itu.
 
 38
-00:05:17,855 --> 00:05:29,381
+00:05:20,555 --> 00:05:32,081
 Dalam contoh ini, kita menggunakan 15 minit pertama. Ini parameter strategi yang dipilih, bukan peraturan pasaran. Trader lain menggunakan 5, 30 atau 60 minit.
 
 39
-00:05:29,461 --> 00:05:38,095
+00:05:32,161 --> 00:05:40,795
 Breakout di atas high julat dengan volume menunjukkan pembeli menguasai. Breakout di bawah low julat menunjukkan penjual menguasai.
 
 40
-00:05:39,875 --> 00:05:47,900
+00:05:42,575 --> 00:05:50,600
 Contoh fiksyen pada carta 5 minit. Setiap candle ialah 5 minit, jadi tiga candle pertama ialah 15 minit pertama.
 
 41
-00:05:47,980 --> 00:05:57,694
+00:05:50,680 --> 00:06:00,394
 Opening range high ialah high tertinggi tiga candle itu, RM1.55. Opening range low ialah low terendahnya, RM1.50.
 
 42
-00:05:57,774 --> 00:06:04,066
+00:06:00,474 --> 00:06:06,766
 Selepas 9:15, kita tunggu. Harga bergerak di dalam julat, dan volume mengecil.
 
 43
-00:06:04,146 --> 00:06:13,779
+00:06:06,846 --> 00:06:16,479
 Kemudian candle 5 minit ditutup pada RM1.56, di atas ORH, dengan volume yang melonjak. Ini breakout yang disahkan, dan entry kita.
 
 44
-00:06:13,859 --> 00:06:29,052
+00:06:16,559 --> 00:06:31,752
 Stop-loss di RM1.52, di bawah titik tengah julat. Risiko RM0.04 sesaham, dan sasaran 2R pada RM1.64. Sesetengah trader meletakkan stop di bawah ORL, dengan risiko yang lebih besar.
 
 45
-00:06:29,132 --> 00:06:38,404
+00:06:31,832 --> 00:06:41,104
 Dalam contoh ini, harga bergerak ke sasaran. Tetapi ORB juga sering menghasilkan false breakout. Mari lihat cara mengurusnya.
 
 46
-00:06:40,584 --> 00:06:43,446
+00:06:43,284 --> 00:06:46,146
 Contoh fiksyen false breakout dengan julat yang sama.
 
 47
-00:06:43,526 --> 00:06:50,400
+00:06:46,226 --> 00:06:53,100
 Candle 5 minit ditutup di atas ORH pada RM1.56. Syarat entry dipenuhi.
 
 48
-00:06:50,480 --> 00:07:05,121
+00:06:53,180 --> 00:07:07,821
 Tetapi candle seterusnya ditutup semula di dalam julat pada RM1.54. Peraturan kita: penutupan semula di dalam julat bermaksud breakout gagal, jadi kita keluar. Kerugian RM0.02, iaitu 0.50R.
 
 49
-00:07:05,201 --> 00:07:14,952
+00:07:07,901 --> 00:07:17,652
 Harga kemudian jatuh di bawah stop asal. Keluar awal mengehadkan kerugian. Stop-loss tetap kekal sebagai perlindungan terakhir.
 
 50
-00:07:15,032 --> 00:07:22,431
+00:07:17,732 --> 00:07:25,131
 Hadkan juga bilangan percubaan sehari, contohnya satu atau dua, supaya satu hari yang bising tidak menjadi beberapa kerugian berturut-turut.
 
 51
-00:07:24,611 --> 00:07:29,374
+00:07:27,311 --> 00:07:32,074
 Ringkasan peraturan ORB dan beberapa perkara khusus untuk pasaran Malaysia.
 
 52
-00:07:29,454 --> 00:07:41,038
+00:07:32,154 --> 00:07:43,738
 Entry hanya selepas penutupan candle di luar julat, dengan volume. Stop di bawah titik tengah atau ORL. Sasaran berdasarkan R, contohnya 2R.
 
 53
-00:07:41,118 --> 00:07:51,077
+00:07:43,818 --> 00:07:53,777
 Invalidation: penutupan semula di dalam julat. Elakkan ORB pada saham yang kurang cair, kerana spread dan slippage boleh memakan sebahagian besar risiko yang kecil.
 
 54
-00:07:51,157 --> 00:08:01,047
+00:07:53,857 --> 00:08:03,747
 Pada hari dengan berita besar atau gap besar, julat mungkin sangat luas. Dan ingat rehat tengah hari Bursa: posisi intraday perlu dirancang merentasi rehat itu.
 
 55
-00:08:02,827 --> 00:08:07,823
+00:08:05,527 --> 00:08:10,523
 Bagaimana memilih strategi? Ia bergantung pada keadaan saham dan masa anda.
 
 56
-00:08:07,903 --> 00:08:14,798
+00:08:10,603 --> 00:08:17,498
 Breakout sesuai untuk saham di bawah rintangan yang jelas. Pullback sesuai untuk saham dalam uptrend yang menarik balik ke sokongan.
 
 57
-00:08:14,878 --> 00:08:19,551
+00:08:17,578 --> 00:08:22,251
 ORB sesuai untuk trader yang boleh memantau pasaran pada waktu pembukaan, pada saham yang cair.
 
 58
-00:08:19,631 --> 00:08:25,383
+00:08:22,331 --> 00:08:28,083
 Setiap strategi ada risiko utamanya sendiri. Kuasai satu dahulu sebelum menggabungkan semuanya.
 
 59
-00:08:27,163 --> 00:08:28,375
+00:08:29,863 --> 00:08:31,075
 Ringkasnya.
 
 60
-00:08:28,455 --> 00:08:32,141
+00:08:31,155 --> 00:08:34,841
 Breakout: tunggu penerimaan harga, dan jangan kejar.
 
 61
-00:08:32,221 --> 00:08:34,929
+00:08:34,921 --> 00:08:37,629
 Mengejar harga menggandakan risiko dan mengecilkan ganjaran.
 
 62
-00:08:35,009 --> 00:08:39,284
+00:08:37,709 --> 00:08:41,984
 Pullback: trend, zon, jualan yang melemah, dan pengesahan.
 
 63
-00:08:39,364 --> 00:08:42,999
+00:08:42,064 --> 00:08:45,699
 ORB: 15 minit ialah parameter, bukan peraturan.
 
 64
-00:08:43,079 --> 00:08:46,921
+00:08:45,779 --> 00:08:49,621
 Setiap strategi boleh gagal, dan stop-loss menentukan kerugian.
 
 65
-00:08:48,701 --> 00:08:52,996
+00:08:51,401 --> 00:08:55,696
 Semakan pengetahuan. Cuba jawab sebelum jawapan dipaparkan.
 
 66
-00:08:53,076 --> 00:09:04,779
+00:08:55,776 --> 00:09:07,479
 Soalan satu. ORH RM2.40, ORL RM2.30, entry RM2.42, stop RM2.34. Berapakah sasaran 2R?
 
 67
-00:09:04,859 --> 00:09:11,789
+00:09:07,559 --> 00:09:14,489
 Risiko 0.08, jadi 2R ialah 0.16, dan sasaran ialah RM2.58.
 
 68
-00:09:11,869 --> 00:09:18,923
+00:09:14,569 --> 00:09:21,623
 Soalan dua. Anda terlepas breakout dan harga sudah naik 8 peratus. Apa yang perlu dibuat?
 
 69
-00:09:19,003 --> 00:09:26,321
+00:09:21,703 --> 00:09:29,021
 Lepaskan. Tunggu retest atau asas baru. Mengejar harga memburukkan nisbah risk-to-reward.
 
 70
-00:09:26,401 --> 00:09:31,007
+00:09:29,101 --> 00:09:33,707
 Soalan tiga. Adakah julat pembukaan 15 minit satu peraturan pasaran?
 
 71
-00:09:31,087 --> 00:09:34,612
+00:09:33,787 --> 00:09:37,312
 Tidak. Ia parameter strategi yang dipilih.
 
 72
-00:09:36,792 --> 00:09:46,593
+00:09:39,492 --> 00:09:49,293
 Seterusnya, dalam Video 4.5C, video terakhir modul ini, kita lengkapkan sistem dengan pengurusan risiko, pelaksanaan pesanan, dan semakan selepas pasaran.
 
 73
-00:09:49,373 --> 00:09:52,277
+00:09:52,073 --> 00:09:54,977
 Rujukan untuk video ini dipaparkan di skrin.
 
 74
-00:09:56,057 --> 00:10:04,249
+00:09:58,757 --> 00:10:06,949
 Video ini untuk tujuan pendidikan sahaja. Ia bukan nasihat pelaburan atau cadangan untuk membeli atau menjual mana-mana sekuriti.
 
 75
-00:10:07,029 --> 00:10:12,817
+00:10:09,729 --> 00:10:15,517
 Capital Market Institute. Understanding Markets. Building Knowledge.

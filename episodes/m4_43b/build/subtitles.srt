@@ -1,307 +1,307 @@
 1
-00:00:00,750 --> 00:00:12,233
+00:00:03,450 --> 00:00:14,933
 Selamat datang ke Video 4.3B. Dalam Video 4.3A, kita fokus pada saham di paras tertinggi. Sekarang kita lihat sisi yang lain: saham yang berehat di sokongan.
 
 2
-00:00:12,313 --> 00:00:18,512
+00:00:15,013 --> 00:00:21,212
 Kita belajar apa itu sokongan, kenapa harga bertindak balas di situ, dan kenapa sokongan ialah zon, bukan garisan tepat.
 
 3
-00:00:18,592 --> 00:00:22,345
+00:00:21,292 --> 00:00:25,045
 Kemudian kita bezakan pullback yang sihat daripada permulaan pembalikan trend.
 
 4
-00:00:22,425 --> 00:00:27,780
+00:00:25,125 --> 00:00:30,480
 Akhirnya, kita bina tiga setup profesional dan satu analisis pelbagai timeframe yang lengkap.
 
 5
-00:00:30,060 --> 00:00:36,245
+00:00:32,760 --> 00:00:38,945
 Sokongan ialah kawasan harga di mana penurunan sebelum ini terhenti, kerana permintaan cukup kuat untuk menyerap bekalan.
 
 6
-00:00:36,325 --> 00:00:42,587
+00:00:39,025 --> 00:00:45,287
 Dalam bahasa mudah: pada paras itu, pembeli lebih bersedia membeli daripada penjual bersedia menjual pada harga lebih rendah.
 
 7
-00:00:42,667 --> 00:00:50,913
+00:00:45,367 --> 00:00:53,613
 Kenapa harga boleh bertindak balas di sokongan? Pembeli yang terlepas peluang sebelum ini mungkin menunggu di situ, dan pemegang saham sedia ada mungkin menambah.
 
 8
-00:00:50,993 --> 00:00:56,452
+00:00:53,693 --> 00:00:59,152
 Satu bentuk yang biasa ialah role reversal: rintangan lama yang telah ditembusi kemudian bertindak sebagai sokongan.
 
 9
-00:00:56,532 --> 00:01:02,327
+00:00:59,232 --> 00:01:05,027
 Tetapi sokongan bukan dinding. Jika bekalan lebih kuat daripada permintaan, sokongan akan pecah.
 
 10
-00:01:04,107 --> 00:01:07,809
+00:01:06,807 --> 00:01:10,509
 Satu kesilapan biasa ialah melukis sokongan sebagai satu garisan harga yang tepat.
 
 11
-00:01:07,889 --> 00:01:15,813
+00:01:10,589 --> 00:01:18,513
 Dalam contoh fiksyen ini, rintangan lama sekitar RM1.55 hingga RM1.57 telah ditembusi, dan kini menjadi kawasan sokongan.
 
 12
-00:01:15,893 --> 00:01:22,745
+00:01:18,593 --> 00:01:25,445
 Jika anda melukis satu garisan tepat, wick candle selalu menembusinya sedikit, dan anda mungkin tersalah anggap sokongan telah pecah.
 
 13
-00:01:22,825 --> 00:01:33,416
+00:01:25,525 --> 00:01:36,116
 Lebih realistik untuk menggunakan zon, contohnya RM1.55 hingga RM1.60. Pesanan beli dan jual tersebar pada beberapa harga, bukan pada satu sen sahaja.
 
 14
-00:01:33,496 --> 00:01:45,917
+00:01:36,196 --> 00:01:48,617
 Zon ini juga hampir dengan retracement 50 peratus bagi kenaikan dari RM1.20 ke RM2.00, iaitu RM1.60. Pertembungan beberapa sebab menjadikan zon lebih bermakna, tetapi bukan jaminan.
 
 15
-00:01:48,097 --> 00:01:51,857
+00:01:50,797 --> 00:01:54,557
 Apabila harga berehat di sokongan, terdapat dua kemungkinan utama.
 
 16
-00:01:51,937 --> 00:02:00,210
+00:01:54,637 --> 00:02:02,910
 Kemungkinan pertama: permintaan kembali, harga melantun dari zon, dan uptrend bersambung. Ini continuation.
 
 17
-00:02:00,290 --> 00:02:10,563
+00:02:02,990 --> 00:02:13,263
 Kemungkinan kedua: bekalan terus menguasai. Harga ditutup di bawah zon dengan volume yang meningkat, dan sokongan pecah. Ini breakdown.
 
 18
-00:02:10,643 --> 00:02:18,946
+00:02:13,343 --> 00:02:21,646
 Kita tidak tahu hasilnya terlebih dahulu. Sebab itu kita tunggu pengesahan sebelum masuk, dan sentiasa ada pelan jika sokongan gagal.
 
 19
-00:02:21,126 --> 00:02:26,199
+00:02:23,826 --> 00:02:28,899
 Bagaimana kita mengenal pasti pullback yang sihat? Berikut tujuh tanda yang kita cari.
 
 20
-00:02:26,279 --> 00:02:32,725
+00:02:28,979 --> 00:02:35,425
 Satu, trend utama masih bullish. Dua, harga menarik balik ke arah zon sokongan.
 
 21
-00:02:32,805 --> 00:02:40,182
+00:02:35,505 --> 00:02:42,882
 Tiga, tekanan jualan berkurang, sering kelihatan pada volume yang semakin kecil. Empat, body candle semakin kecil.
 
 22
-00:02:40,262 --> 00:02:45,081
+00:02:42,962 --> 00:02:47,781
 Lima, harga menunjukkan penolakan di zon, contohnya wick bawah yang panjang.
 
 23
-00:02:45,161 --> 00:02:54,348
+00:02:47,861 --> 00:02:57,048
 Enam, ada pengesahan pembalikan bullish. Tujuh, harga menembusi rintangan kecil terdekat, iaitu high kecil semasa pullback.
 
 24
-00:02:56,128 --> 00:03:02,538
+00:02:58,828 --> 00:03:05,238
 Mari kita baca satu pullback fiksyen. Trend utama naik dari RM1.20 ke RM2.00.
 
 25
-00:03:02,618 --> 00:03:06,358
+00:03:05,318 --> 00:03:09,058
 Kemudian harga menarik balik selama beberapa hari ke arah zon sokongan.
 
 26
-00:03:06,438 --> 00:03:14,871
+00:03:09,138 --> 00:03:17,571
 Perhatikan volume semakin kecil semasa pullback, dan body candle juga semakin kecil apabila harga menghampiri zon. Penjual semakin kurang agresif.
 
 27
-00:03:14,951 --> 00:03:25,543
+00:03:17,651 --> 00:03:28,243
 Candle ini menguji zon hingga RM1.56, tetapi ditutup semula di RM1.62, dengan wick bawah yang panjang. Ini penolakan harga rendah.
 
 28
-00:03:25,623 --> 00:03:37,113
+00:03:28,323 --> 00:03:39,813
 Dua hari kemudian, candle bullish ditutup pada RM1.71, di atas high kecil RM1.70, dengan volume yang meningkat. Inilah pengesahan yang kita tunggu.
 
 29
-00:03:37,193 --> 00:03:43,815
+00:03:39,893 --> 00:03:46,515
 Ingat, volume yang berkurang sahaja tidak mengesahkan pembalikan. Pengesahan datang daripada tindakan harga.
 
 30
-00:03:45,995 --> 00:03:49,359
+00:03:48,695 --> 00:03:52,059
 Bagaimana membezakan pullback yang sihat daripada permulaan pembalikan trend?
 
 31
-00:03:49,439 --> 00:03:54,708
+00:03:52,139 --> 00:03:57,408
 Dalam pullback yang sihat, struktur higher low dikekalkan, dan harga bertahan di zon sokongan.
 
 32
-00:03:54,788 --> 00:04:02,390
+00:03:57,488 --> 00:04:05,090
 Dalam pembalikan, harga ditutup di bawah higher low terakhir dan zon sokongan, sering dengan candle bearish yang besar dan volume yang meningkat.
 
 33
-00:04:02,470 --> 00:04:09,797
+00:04:05,170 --> 00:04:12,497
 Pantulan selepas itu biasanya lemah dan membentuk lower high. Pada ketika ini, idea pullback telah dibatalkan.
 
 34
-00:04:11,577 --> 00:04:18,352
+00:04:14,277 --> 00:04:21,052
 Setup pertama: breakout di paras tertinggi 52 minggu. Ini contoh fiksyen pada carta harian.
 
 35
-00:04:18,432 --> 00:04:25,077
+00:04:21,132 --> 00:04:27,777
 Keadaan pasaran: saham dalam uptrend dan membina asas di bawah paras tertinggi RM1.85 selama beberapa minggu.
 
 36
-00:04:25,157 --> 00:04:38,922
+00:04:27,857 --> 00:04:41,622
 Logik entry: kita masuk hanya selepas harga ditutup di atas RM1.85. Di sini candle breakout ditutup di RM1.92, berhampiran high hari itu, dengan volume yang tinggi. Itu pengesahannya.
 
 37
-00:04:39,002 --> 00:04:45,785
+00:04:41,702 --> 00:04:48,485
 Stop-loss di RM1.83, di bawah paras breakout. Risiko sesaham RM0.09.
 
 38
-00:04:45,865 --> 00:04:56,221
+00:04:48,565 --> 00:04:58,921
 Sasaran: measured move, iaitu ketinggian asas RM0.24 ditambah pada paras breakout, memberi RM2.09. Ini kira-kira 1.89 kali risiko.
 
 39
-00:04:56,301 --> 00:05:06,995
+00:04:59,001 --> 00:05:09,695
 Invalidation: harga ditutup semula di dalam asas. Kesilapan biasa: membeli sebelum penutupan mengesahkan breakout, atau mengejar harga jauh di atas paras breakout.
 
 40
-00:05:09,175 --> 00:05:13,145
+00:05:11,875 --> 00:05:15,845
 Setup kedua: pullback at support, menggunakan contoh yang sama.
 
 41
-00:05:13,225 --> 00:05:19,095
+00:05:15,925 --> 00:05:21,795
 Keadaan: uptrend yang jelas, dan harga menarik balik ke zon sokongan dengan tekanan jualan yang semakin lemah.
 
 42
-00:05:19,175 --> 00:05:28,491
+00:05:21,875 --> 00:05:31,191
 Logik entry: kita tidak membeli semasa harga masih jatuh. Kita masuk selepas pengesahan, iaitu penutupan di RM1.71 di atas high kecil.
 
 43
-00:05:28,571 --> 00:05:36,637
+00:05:31,271 --> 00:05:39,337
 Stop-loss di RM1.54, di bawah zon sokongan dan low penolakan. Risiko sesaham RM0.17.
 
 44
-00:05:36,717 --> 00:05:49,429
+00:05:39,417 --> 00:05:52,129
 Sasaran ialah high sebelumnya di RM2.00. Ganjaran RM0.29, kira-kira 1.71 kali risiko. Jika nisbah ini di bawah minimum peribadi anda, setup boleh dilepaskan.
 
 45
-00:05:49,509 --> 00:05:59,714
+00:05:52,209 --> 00:06:02,414
 Invalidation: penutupan di bawah zon. Kesilapan biasa: membeli candle yang sedang jatuh tanpa pengesahan, dan meletakkan stop terlalu rapat di dalam zon.
 
 46
-00:06:01,894 --> 00:06:05,166
+00:06:04,594 --> 00:06:07,866
 Setup ketiga: konsolidasi sebelum breakout.
 
 47
-00:06:05,246 --> 00:06:18,112
+00:06:07,946 --> 00:06:20,812
 Keadaan: selepas kenaikan yang kuat, harga bergerak mendatar dalam julat yang sempit, antara RM1.40 dan RM1.47, dan volume semakin kering. Pasaran sedang berehat, bukan menjual dengan kuat.
 
 48
-00:06:18,192 --> 00:06:25,379
+00:06:20,892 --> 00:06:28,079
 Logik entry: masuk apabila harga ditutup di atas julat, di sini RM1.50, dengan volume yang meningkat sebagai pengesahan.
 
 49
-00:06:25,459 --> 00:06:33,634
+00:06:28,159 --> 00:06:36,334
 Stop-loss di RM1.39, di bawah julat. Julat yang sempit menjadikan risiko lebih kecil: RM0.11 sesaham.
 
 50
-00:06:33,714 --> 00:06:42,846
+00:06:36,414 --> 00:06:45,546
 Sasaran pertama pada 2 kali risiko, iaitu RM1.72. Sesetengah trader menggunakan measured move berdasarkan kenaikan sebelum konsolidasi.
 
 51
-00:06:42,926 --> 00:06:52,752
+00:06:45,626 --> 00:06:55,452
 Invalidation: penutupan semula di dalam julat atau di bawahnya. Kesilapan biasa: masuk di tengah julat, dan menganggap setiap julat akan pecah ke atas.
 
 52
-00:06:54,932 --> 00:06:58,091
+00:06:57,632 --> 00:07:00,791
 Ringkasan kesilapan biasa bagi ketiga-tiga setup.
 
 53
-00:06:58,171 --> 00:07:03,561
+00:07:00,871 --> 00:07:06,261
 Untuk breakout: masuk sebelum penutupan, mengejar harga, dan mengabaikan volume yang lemah.
 
 54
-00:07:03,641 --> 00:07:09,225
+00:07:06,341 --> 00:07:11,925
 Untuk pullback: menangkap pisau jatuh tanpa pengesahan, dan menganggap sokongan tidak akan pecah.
 
 55
-00:07:09,305 --> 00:07:19,333
+00:07:12,005 --> 00:07:22,033
 Untuk konsolidasi: masuk di tengah julat, dan tiada pelan apabila julat pecah ke bawah. Dalam ketiga-tiga setup, kesilapan terbesar ialah tiada stop-loss.
 
 56
-00:07:21,113 --> 00:07:26,654
+00:07:23,813 --> 00:07:29,354
 Akhir sekali, analisis pelbagai timeframe yang lengkap untuk satu saham fiksyen, GHI.
 
 57
-00:07:26,734 --> 00:07:35,311
+00:07:29,434 --> 00:07:38,011
 Mingguan: trend utama naik dengan higher high dan higher low. Pullback semasa masih di atas higher low mingguan terakhir.
 
 58
-00:07:35,391 --> 00:07:44,518
+00:07:38,091 --> 00:07:47,218
 Harian: inilah setupnya. Harga berehat di zon sokongan RM1.55 hingga RM1.60, dengan tanda pullback yang sihat.
 
 59
-00:07:44,598 --> 00:07:53,429
+00:07:47,298 --> 00:07:56,129
 1 jam: untuk memperhalusi masa masuk. Harga membentuk higher low kecil dan menembusi high kecil sebelum penutupan harian mengesahkan.
 
 60
-00:07:53,509 --> 00:08:05,234
+00:07:56,209 --> 00:08:07,934
 Ketiga-tiga timeframe selari: konteks mingguan bullish, setup harian jelas, dan masa masuk diperhalusi. Ini tidak menjamin hasil, tetapi meningkatkan kualiti keputusan.
 
 61
-00:08:07,414 --> 00:08:08,625
+00:08:10,114 --> 00:08:11,325
 Ringkasnya.
 
 62
-00:08:08,705 --> 00:08:12,120
+00:08:11,405 --> 00:08:14,820
 Sokongan ialah permintaan yang menyerap bekalan, dan ia boleh pecah.
 
 63
-00:08:12,200 --> 00:08:14,748
+00:08:14,900 --> 00:08:17,448
 Lukis zon, bukan garisan tepat.
 
 64
-00:08:14,828 --> 00:08:22,100
+00:08:17,528 --> 00:08:24,800
 Pullback sihat: higher low bertahan, body dan volume mengecil, ada penolakan, dan high kecil ditembusi.
 
 65
-00:08:22,180 --> 00:08:28,056
+00:08:24,880 --> 00:08:30,756
 Setiap setup perlukan keadaan, entry, pengesahan, stop, sasaran dan invalidation.
 
 66
-00:08:28,136 --> 00:08:32,313
+00:08:30,836 --> 00:08:35,013
 Mingguan untuk konteks, harian untuk setup, 1 jam untuk masa masuk.
 
 67
-00:08:34,093 --> 00:08:38,388
+00:08:36,793 --> 00:08:41,088
 Semakan pengetahuan. Cuba jawab sebelum jawapan dipaparkan.
 
 68
-00:08:38,468 --> 00:08:46,766
+00:08:41,168 --> 00:08:49,466
 Soalan satu. Harga ber-wick satu sen di bawah garisan sokongan, kemudian ditutup di dalam zon. Adakah sokongan pecah?
 
 69
-00:08:46,846 --> 00:08:52,914
+00:08:49,546 --> 00:08:55,614
 Tidak berdasarkan penutupan. Anggap sokongan sebagai zon, dan nilai berdasarkan harga penutup.
 
 70
-00:08:52,994 --> 00:08:58,979
+00:08:55,694 --> 00:09:01,679
 Soalan dua. Volume menurun semasa pullback. Cukupkah untuk membeli?
 
 71
-00:08:59,059 --> 00:09:05,407
+00:09:01,759 --> 00:09:08,107
 Tidak. Volume yang menurun ialah konteks. Pengesahan mesti datang daripada tindakan harga.
 
 72
-00:09:05,487 --> 00:09:16,802
+00:09:08,187 --> 00:09:19,502
 Soalan tiga. Julat RM1.40 hingga RM1.46, entry RM1.49, stop RM1.39. Berapakah sasaran 2R?
 
 73
-00:09:16,882 --> 00:09:22,547
+00:09:19,582 --> 00:09:25,247
 Risiko RM0.10, jadi 2R ialah RM0.20, dan sasaran ialah RM1.69.
 
 74
-00:09:24,727 --> 00:09:30,471
+00:09:27,427 --> 00:09:33,171
 Seterusnya, dalam Video 4.4, kita susun calon-calon ini ke dalam watchlist profesional.
 
 75
-00:09:33,251 --> 00:09:36,155
+00:09:35,951 --> 00:09:38,855
 Rujukan untuk video ini dipaparkan di skrin.
 
 76
-00:09:39,935 --> 00:09:48,127
+00:09:42,635 --> 00:09:50,827
 Video ini untuk tujuan pendidikan sahaja. Ia bukan nasihat pelaburan atau cadangan untuk membeli atau menjual mana-mana sekuriti.
 
 77
-00:09:50,907 --> 00:09:56,695
+00:09:53,607 --> 00:09:59,395
 Capital Market Institute. Understanding Markets. Building Knowledge.

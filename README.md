@@ -3,15 +3,15 @@ Siri 9 video (jumlah ≈ 89 minit) motion graphics pendidikan ekuiti (**narasi &
 
 | Video | Tajuk | Durasi | Fail |
 |---|---|---|---|
-| 4.1A | Stock Screener Fundamentals & Filters | 11:39 | `episodes/m4_41a/build/M4_41A.mp4` |
-| 4.1B | Building Three Professional Screeners | 10:00 | `episodes/m4_41b/build/M4_41B.mp4` |
-| 4.2 | The Professional Weekend Routine | 10:31 | `episodes/m4_42/build/M4_42.mp4` |
-| 4.3A | Weekly Candles & the 52-Week High | 8:35 | `episodes/m4_43a/build/M4_43A.mp4` |
-| 4.3B | Resting at Support & Pullback Analysis | 9:59 | `episodes/m4_43b/build/M4_43B.mp4` |
-| 4.4 | Building a Professional Stock Watchlist | 9:16 | `episodes/m4_44/build/M4_44.mp4` |
-| 4.5A | Pre-Market Preparation & Market-Open Observation | 8:10 | `episodes/m4_45a/build/M4_45A.mp4` |
-| 4.5B | Breakout, Pullback & ORB Execution | 10:16 | `episodes/m4_45b/build/M4_45B.mp4` |
-| 4.5C | Risk Management, Execution & Post-Market Review | 11:27 | `episodes/m4_45c/build/M4_45C.mp4` |
+| 4.1A | Stock Screener Fundamentals & Filters | 11:42 | `episodes/m4_41a/build/M4_41A.mp4` |
+| 4.1B | Building Three Professional Screeners | 10:03 | `episodes/m4_41b/build/M4_41B.mp4` |
+| 4.2 | The Professional Weekend Routine | 10:34 | `episodes/m4_42/build/M4_42.mp4` |
+| 4.3A | Weekly Candles & the 52-Week High | 8:39 | `episodes/m4_43a/build/M4_43A.mp4` |
+| 4.3B | Resting at Support & Pullback Analysis | 10:03 | `episodes/m4_43b/build/M4_43B.mp4` |
+| 4.4 | Building a Professional Stock Watchlist | 9:19 | `episodes/m4_44/build/M4_44.mp4` |
+| 4.5A | Pre-Market Preparation & Market-Open Observation | 8:13 | `episodes/m4_45a/build/M4_45A.mp4` |
+| 4.5B | Breakout, Pullback & ORB Execution | 10:19 | `episodes/m4_45b/build/M4_45B.mp4` |
+| 4.5C | Risk Management, Execution & Post-Market Review | 11:31 | `episodes/m4_45c/build/M4_45C.mp4` |
 
 - Panduan siri (objektif, kandungan, arahan gerakan, penjenamaan PCSB): `docs/M4_01_SERIES_GUIDE.md`
 - Audit kualiti dan item yang perlu disahkan sebelum diterbitkan: `docs/M4_02_QUALITY_AUDIT.md`
