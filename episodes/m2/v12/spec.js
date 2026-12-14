@@ -92,14 +92,14 @@
       L.scene({
         label: 'CLOSED PERIOD', cues: [
           ['Satu lagi peraturan penting: closed period.', 'Another important rule: the closed period.'],
-          ['Di bawah Keperluan Penyenaraian Bursa Malaysia, pengarah dan pegawai utama tidak boleh berurus niaga dalam saham syarikat semasa closed period, kecuali dalam keadaan tertentu yang dibenarkan.', 'Under the Bursa Malaysia Listing Requirements, directors and principal officers must not deal in the company\'s shares during the closed period, except in certain permitted circumstances.'],
+          ['Di bawah Keperluan Penyenaraian Bursa Malaysia, pengarah dan pegawai utama yang ingin berurus niaga dalam saham syarikat semasa closed period mesti mematuhi prosedur yang ketat — termasuk memberi notis sebelum berurus niaga, dan urus niaga itu mesti diumumkan.', 'Under the Bursa Malaysia Listing Requirements, directors and principal officers who wish to deal in the company\'s shares during the closed period must follow strict procedures — including giving notice before dealing, and the dealing must be announced.'],
           ['Closed period ialah tempoh 30 hari kalendar sebelum tarikh sasaran pengumuman keputusan suku tahunan, sehingga pengumuman dibuat.', 'The closed period is the 30 calendar days before the targeted date of the quarterly results announcement, until the announcement is made.'],
-          ['Tujuannya: mengelakkan urus niaga apabila insider mungkin mengetahui keputusan yang belum diumumkan.', 'Its purpose: to avoid dealings when insiders may know results that have not yet been announced.']],
+          ['Tujuannya: ketelusan, dan mengurangkan risiko urus niaga berdasarkan keputusan yang belum diumumkan.', 'Its purpose: transparency, and reducing the risk of dealing on results that have not yet been announced.']],
         build(S, C, H) {
           H.head(S, 'CLOSED PERIOD', 'Tempoh larangan sebelum keputusan diumumkan', S.at(0, -.3));
           const x0 = 120, w = 1680, y = 360;
           S.el('', { x: x0, y, w, h: 4, style: 'background:#2a3a55' }, { at: S.at(1, -.2), dy: 0 });
-          S.el('<div style="font:700 26px Inter;color:#ef5350;text-align:center">CLOSED PERIOD · 30 HARI KALENDAR</div><div class="small" style="text-align:center;margin-top:8px">Pengarah & pegawai utama tidak boleh berurus niaga (kecuali dibenarkan)</div>', { x: x0 + 700, y: y - 140, w: 900, h: 120 }, { at: S.at(2) });
+          S.el('<div style="font:700 26px Inter;color:#ef5350;text-align:center">CLOSED PERIOD · 30 HARI KALENDAR</div><div class="small" style="text-align:center;margin-top:8px">Urus niaga pengarah & pegawai utama: notis dahulu + diumumkan (para 14.08)</div>', { x: x0 + 700, y: y - 140, w: 900, h: 120 }, { at: S.at(2) });
           S.el('', { x: x0 + 700, y: y - 10, w: 900, h: 24, style: 'background:rgba(239,83,80,.35);border:1px solid #ef5350;border-radius:4px' }, { at: S.at(2), dy: 0 });
           [[x0 + 700, 'Mula closed period', '#9aa8be', 2], [x0 + 1600, 'Tarikh sasaran pengumuman keputusan', '#26a69a', 2]].forEach(([x, t, cc, k]) => {
             S.el('', { x: x - 2, y: y - 20, w: 4, h: 44, style: `background:${cc}` }, { at: S.at(k, .4), dy: 0 });

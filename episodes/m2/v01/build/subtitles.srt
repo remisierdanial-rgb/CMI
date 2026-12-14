@@ -1,267 +1,271 @@
 1
-00:00:00,750 --> 00:00:06,465
+00:00:04,350 --> 00:00:10,065
 Bayangkan dua saham di Bursa Malaysia, kedua-duanya berharga RM2.00 sesaham.
 
 2
-00:00:06,545 --> 00:00:09,590
+00:00:10,145 --> 00:00:13,190
 Dari harga sahaja, kedua-duanya kelihatan sama.
 
 3
-00:00:09,670 --> 00:00:17,310
+00:00:13,270 --> 00:00:20,910
 Tetapi di sebalik harga itu, satu syarikat untung dan berkembang. Satu lagi rugi, dengan hutang yang semakin tinggi.
 
 4
-00:00:17,390 --> 00:00:21,901
+00:00:20,990 --> 00:00:25,501
 Bagaimana kita tahu yang mana satu? Jawapannya ialah company analysis.
 
 5
-00:00:23,681 --> 00:00:29,098
+00:00:27,281 --> 00:00:32,698
 Selamat datang ke Modul 2: Company Analysis, atau analisis fundamental.
 
 6
-00:00:29,178 --> 00:00:34,204
+00:00:32,778 --> 00:00:37,805
 Dalam video ini, pertama, kita fahami apa itu company analysis dan mengapa ia penting.
 
 7
-00:00:34,284 --> 00:00:38,351
+00:00:37,885 --> 00:00:41,951
 Kedua, perbezaan antara harga saham dan nilai perniagaan.
 
 8
-00:00:38,431 --> 00:00:45,393
+00:00:42,031 --> 00:00:48,993
 Ketiga, tiga penyata kewangan utama. Akhir sekali, bagaimana ia melengkapi analisis teknikal.
 
 9
-00:00:47,573 --> 00:00:51,751
+00:00:51,173 --> 00:00:55,351
 Company analysis ialah proses menilai sebuah syarikat sebagai sebuah perniagaan.
 
 10
-00:00:51,831 --> 00:00:59,092
+00:00:55,431 --> 00:01:02,692
 Kita bertanya: Bagaimana syarikat ini menjana pendapatan? Adakah ia untung? Adakah kewangannya kukuh?
 
 11
-00:00:59,172 --> 00:01:03,507
+00:01:02,772 --> 00:01:07,107
 Kita juga bertanya: Siapa yang mengurusnya, dan bagaimana prospek industrinya?
 
 12
-00:01:03,587 --> 00:01:08,567
+00:01:07,187 --> 00:01:12,167
 Ingat, apabila anda membeli saham, anda sebenarnya membeli sebahagian kecil pemilikan dalam perniagaan itu.
 
 13
-00:01:08,647 --> 00:01:13,245
+00:01:12,247 --> 00:01:16,845
 Sebab itu, memahami perniagaan datang dahulu, sebelum memikirkan harga.
 
 14
-00:01:15,025 --> 00:01:18,671
+00:01:18,625 --> 00:01:22,271
 Mengapa pelabur menganalisis syarikat sebelum membeli sahamnya?
 
 15
-00:01:18,751 --> 00:01:26,385
+00:01:22,351 --> 00:01:29,985
 Pertama, untuk memahami apa yang dibeli. Tanpa kajian, keputusan hanya berdasarkan khabar angin atau pergerakan harga.
 
 16
-00:01:26,465 --> 00:01:33,384
+00:01:30,065 --> 00:01:36,984
 Kedua, untuk mengenal pasti risiko lebih awal — contohnya hutang tinggi, untung yang merosot atau aliran tunai yang lemah.
 
 17
-00:01:33,464 --> 00:01:38,579
+00:01:37,064 --> 00:01:42,179
 Ketiga, untuk menilai sama ada harga yang dibayar munasabah berbanding prestasi perniagaan.
 
 18
-00:01:38,659 --> 00:01:44,527
+00:01:42,259 --> 00:01:48,127
 Analisis tidak menjamin keuntungan. Tetapi ia membantu kita membuat keputusan yang lebih berasas.
 
 19
-00:01:46,307 --> 00:01:51,809
+00:01:49,907 --> 00:01:55,409
 Sekarang, satu konsep yang sangat penting: harga saham tidak sama dengan nilai perniagaan.
 
 20
-00:01:51,889 --> 00:01:56,375
+00:01:55,489 --> 00:01:59,975
 Harga ditentukan oleh pembeli dan penjual di pasaran, dan boleh berubah setiap saat.
 
 21
-00:01:56,455 --> 00:02:00,380
+00:02:00,055 --> 00:02:03,980
 Ia dipengaruhi berita, sentimen dan emosi pelabur.
 
 22
-00:02:00,460 --> 00:02:07,076
+00:02:04,060 --> 00:02:10,676
 Nilai pula bergantung pada keupayaan perniagaan menjana keuntungan dan aliran tunai dalam jangka panjang.
 
 23
-00:02:07,156 --> 00:02:12,657
+00:02:10,756 --> 00:02:16,257
 Nilai berubah lebih perlahan, dan ia hanya boleh dianggar — bukan satu angka yang tepat.
 
 24
-00:02:12,737 --> 00:02:18,390
+00:02:16,337 --> 00:02:21,990
 Seperti kata Warren Buffett, memetik Benjamin Graham: harga ialah apa yang anda bayar, nilai ialah apa yang anda dapat.
 
 25
-00:02:20,170 --> 00:02:28,342
-Lihat ilustrasi ini. Garisan biru ialah harga saham. Garisan putus-putus ialah anggaran nilai perniagaan.
+00:02:23,770 --> 00:02:32,089
+Lihat ilustrasi ini. Candlestick menunjukkan harga saham. Garisan putus-putus ialah anggaran nilai perniagaan.
 
 26
-00:02:28,422 --> 00:02:33,036
-Dalam jangka pendek, harga boleh bergerak jauh di atas atau di bawah anggaran nilai.
+00:02:32,169 --> 00:02:42,330
+Setiap candle mewakili satu hari dagangan: harga buka, tertinggi, terendah dan tutup. Hijau bermaksud harga tutup lebih tinggi daripada harga buka; merah bermaksud lebih rendah.
 
 27
-00:02:33,116 --> 00:02:40,609
-Company analysis membantu kita menilai sama ada harga semasa kelihatan mahal, munasabah atau murah — berbanding prestasi perniagaan.
+00:02:42,410 --> 00:02:47,024
+Dalam jangka pendek, harga boleh bergerak jauh di atas atau di bawah anggaran nilai.
 
 28
-00:02:40,689 --> 00:02:47,730
-Tetapi ingat, anggaran nilai juga boleh salah. Sebab itu kita perlu sentiasa menyemak semula andaian.
+00:02:47,104 --> 00:02:54,597
+Company analysis membantu kita menilai sama ada harga semasa kelihatan mahal, munasabah atau murah — berbanding prestasi perniagaan.
 
 29
-00:02:49,510 --> 00:02:53,550
-Company analysis mempunyai dua bahagian: kuantitatif dan kualitatif.
+00:02:54,677 --> 00:03:01,718
+Tetapi ingat, anggaran nilai juga boleh salah. Sebab itu kita perlu sentiasa menyemak semula andaian.
 
 30
-00:02:53,630 --> 00:03:00,691
-Analisis kuantitatif melihat angka — revenue, untung bersih, aliran tunai, hutang dan nisbah kewangan.
+00:03:03,498 --> 00:03:07,538
+Company analysis mempunyai dua bahagian: kuantitatif dan kualitatif.
 
 31
-00:03:00,771 --> 00:03:04,164
-Angka ini datang daripada laporan kewangan yang diumumkan oleh syarikat.
+00:03:07,618 --> 00:03:14,679
+Analisis kuantitatif melihat angka — revenue, untung bersih, aliran tunai, hutang dan nisbah kewangan.
 
 32
-00:03:04,244 --> 00:03:08,225
-Analisis kualitatif pula melihat perkara yang sukar diukur dengan angka.
+00:03:14,759 --> 00:03:18,152
+Angka ini datang daripada laporan kewangan yang diumumkan oleh syarikat.
 
 33
-00:03:08,305 --> 00:03:14,666
-Contohnya, model perniagaan, kelebihan daya saing, kualiti pengurusan dan prospek industri.
+00:03:18,232 --> 00:03:22,213
+Analisis kualitatif pula melihat perkara yang sukar diukur dengan angka.
 
 34
-00:03:14,746 --> 00:03:19,694
-Kedua-duanya penting. Angka yang cantik tidak bermakna jika pengurusan tidak boleh dipercayai.
+00:03:22,293 --> 00:03:28,654
+Contohnya, model perniagaan, kelebihan daya saing, kualiti pengurusan dan prospek industri.
 
 35
-00:03:21,474 --> 00:03:25,167
-Data kuantitatif datang terutamanya daripada tiga penyata kewangan.
+00:03:28,734 --> 00:03:33,682
+Kedua-duanya penting. Angka yang cantik tidak bermakna jika pengurusan tidak boleh dipercayai.
 
 36
-00:03:25,247 --> 00:03:31,719
-Pertama, penyata pendapatan, atau income statement. Ia menjawab soalan: adakah syarikat untung dalam satu tempoh?
+00:03:35,462 --> 00:03:39,155
+Data kuantitatif datang terutamanya daripada tiga penyata kewangan.
 
 37
-00:03:31,799 --> 00:03:38,349
-Kedua, kunci kira-kira, atau balance sheet. Ia menunjukkan apa yang syarikat miliki dan apa yang ia hutang, pada satu tarikh tertentu.
+00:03:39,235 --> 00:03:45,707
+Pertama, penyata pendapatan, atau income statement. Ia menjawab soalan: adakah syarikat untung dalam satu tempoh?
 
 38
-00:03:38,429 --> 00:03:45,034
-Ketiga, penyata aliran tunai, atau cash flow statement. Ia menunjukkan dari mana tunai masuk, dan ke mana tunai keluar.
+00:03:45,787 --> 00:03:52,337
+Kedua, kunci kira-kira, atau balance sheet. Ia menunjukkan apa yang syarikat miliki dan apa yang ia hutang, pada satu tarikh tertentu.
 
 39
-00:03:45,114 --> 00:03:51,405
-Syarikat tersenarai di Bursa Malaysia menerbitkan laporan kewangan suku tahunan, serta laporan tahunan yang diaudit.
+00:03:52,417 --> 00:03:59,022
+Ketiga, penyata aliran tunai, atau cash flow statement. Ia menunjukkan dari mana tunai masuk, dan ke mana tunai keluar.
 
 40
-00:03:53,185 --> 00:04:00,658
-Mari lihat contoh ilustrasi: ABC Berhad, sebuah syarikat rekaan. Semua angka dalam juta ringgit.
+00:03:59,102 --> 00:04:05,393
+Syarikat tersenarai di Bursa Malaysia menerbitkan laporan kewangan suku tahunan, serta laporan tahunan yang diaudit.
 
 41
-00:04:00,738 --> 00:04:07,980
-Penyata pendapatan menunjukkan revenue RM500 juta, dan untung bersih RM57 juta bagi tahun kewangan tersebut.
+00:04:07,173 --> 00:04:14,646
+Mari lihat contoh ilustrasi: ABC Berhad, sebuah syarikat rekaan. Semua angka dalam juta ringgit.
 
 42
-00:04:08,060 --> 00:04:18,489
-Kunci kira-kira menunjukkan jumlah aset RM703 juta, liabiliti RM220 juta, dan ekuiti pemegang saham RM483 juta.
+00:04:14,726 --> 00:04:21,968
+Penyata pendapatan menunjukkan revenue RM500 juta, dan untung bersih RM57 juta bagi tahun kewangan tersebut.
 
 43
-00:04:18,569 --> 00:04:27,014
-Perhatikan: aset sentiasa sama dengan liabiliti tambah ekuiti. 220 tambah 483 bersamaan 703.
+00:04:22,048 --> 00:04:32,477
+Kunci kira-kira menunjukkan jumlah aset RM703 juta, liabiliti RM220 juta, dan ekuiti pemegang saham RM483 juta.
 
 44
-00:04:27,094 --> 00:04:36,458
-Penyata aliran tunai menunjukkan tunai bersih daripada operasi RM70 juta — lebih tinggi daripada untung bersih. Secara umum, itu petanda positif.
+00:04:32,557 --> 00:04:41,002
+Perhatikan: aset sentiasa sama dengan liabiliti tambah ekuiti. 220 tambah 483 bersamaan 703.
 
 45
-00:04:36,538 --> 00:04:40,342
-Kita akan pelajari setiap penyata ini dengan lebih mendalam dalam video seterusnya.
+00:04:41,082 --> 00:04:50,446
+Penyata aliran tunai menunjukkan tunai bersih daripada operasi RM70 juta — lebih tinggi daripada untung bersih. Secara umum, itu petanda positif.
 
 46
-00:04:42,122 --> 00:04:45,612
-Bagaimana pula company analysis berbanding analisis teknikal?
+00:04:50,526 --> 00:04:54,330
+Kita akan pelajari setiap penyata ini dengan lebih mendalam dalam video seterusnya.
 
 47
-00:04:45,692 --> 00:04:55,755
-Company analysis menilai perniagaan — revenue, untung, hutang dan prospek. Ia membantu menjawab: syarikat mana yang wajar dikaji dan dipertimbangkan?
+00:04:56,110 --> 00:04:59,600
+Bagaimana pula company analysis berbanding analisis teknikal?
 
 48
-00:04:55,835 --> 00:05:03,612
-Analisis teknikal pula mengkaji harga dan volume pada carta. Ia sering digunakan untuk menilai masa — bila untuk masuk atau keluar.
+00:04:59,680 --> 00:05:09,743
+Company analysis menilai perniagaan — revenue, untung, hutang dan prospek. Ia membantu menjawab: syarikat mana yang wajar dikaji dan dipertimbangkan?
 
 49
-00:05:03,692 --> 00:05:08,967
-Prestasi perniagaan dan pergerakan harga tidak selalu bergerak seiring, terutamanya dalam jangka pendek.
+00:05:09,823 --> 00:05:17,600
+Analisis teknikal pula mengkaji harga dan volume pada carta. Ia sering digunakan untuk menilai masa — bila untuk masuk atau keluar.
 
 50
-00:05:09,047 --> 00:05:15,331
-Sebab itu, kedua-duanya bukan musuh. Ia menjawab soalan berbeza, dan boleh saling melengkapi.
+00:05:17,680 --> 00:05:22,955
+Prestasi perniagaan dan pergerakan harga tidak selalu bergerak seiring, terutamanya dalam jangka pendek.
 
 51
-00:05:17,111 --> 00:05:21,730
-Contoh aliran kerja praktikal: mulakan dengan perniagaan, kemudian barulah carta.
+00:05:23,035 --> 00:05:29,319
+Sebab itu, kedua-duanya bukan musuh. Ia menjawab soalan berbeza, dan boleh saling melengkapi.
 
 52
-00:05:21,810 --> 00:05:29,924
-Langkah satu, fahami model perniagaan. Langkah dua, semak penyata kewangan — untung, aliran tunai dan hutang.
+00:05:31,099 --> 00:05:35,718
+Contoh aliran kerja praktikal: mulakan dengan perniagaan, kemudian barulah carta.
 
 53
-00:05:30,004 --> 00:05:36,110
-Langkah tiga, nilai sama ada harga munasabah, menggunakan nisbah seperti P/E dan dividend yield.
+00:05:35,798 --> 00:05:43,912
+Langkah satu, fahami model perniagaan. Langkah dua, semak penyata kewangan — untung, aliran tunai dan hutang.
 
 54
-00:05:36,190 --> 00:05:40,942
-Langkah empat, barulah lihat carta untuk memahami trend dan paras harga penting.
+00:05:43,992 --> 00:05:50,098
+Langkah tiga, nilai sama ada harga munasabah, menggunakan nisbah seperti P/E dan dividend yield.
 
 55
-00:05:41,022 --> 00:05:46,691
-Langkah lima, tetapkan pelan risiko — berapa banyak modal, dan bila anda akan menilai semula keputusan.
+00:05:50,178 --> 00:05:54,930
+Langkah empat, barulah lihat carta untuk memahami trend dan paras harga penting.
 
 56
-00:05:48,471 --> 00:05:51,960
-Sekarang, beberapa kesilapan biasa pelabur baharu.
+00:05:55,010 --> 00:06:00,679
+Langkah lima, tetapkan pelan risiko — berapa banyak modal, dan bila anda akan menilai semula keputusan.
 
 57
-00:05:52,040 --> 00:06:02,973
-Satu, membeli kerana harga saham kelihatan rendah. Harga 20 sen tidak semestinya lebih murah daripada harga 20 ringgit — yang penting ialah harga berbanding keuntungan dan nilai.
+00:06:02,459 --> 00:06:05,948
+Sekarang, beberapa kesilapan biasa pelabur baharu.
 
 58
-00:06:03,053 --> 00:06:10,273
-Dua, bergantung pada satu angka sahaja. Gabungkan beberapa ukuran, dan bandingkan dengan syarikat dalam industri yang sama.
+00:06:06,028 --> 00:06:16,961
+Satu, membeli kerana harga saham kelihatan rendah. Harga 20 sen tidak semestinya lebih murah daripada harga 20 ringgit — yang penting ialah harga berbanding keuntungan dan nilai.
 
 59
-00:06:10,353 --> 00:06:14,911
-Tiga, mengabaikan faktor kualitatif seperti pengurusan dan risiko industri.
+00:06:17,041 --> 00:06:24,261
+Dua, bergantung pada satu angka sahaja. Gabungkan beberapa ukuran, dan bandingkan dengan syarikat dalam industri yang sama.
 
 60
-00:06:14,991 --> 00:06:22,714
-Empat, menganggap analisis menjamin keuntungan. Analisis mengurangkan ketidakpastian, tetapi tidak menghapuskan risiko.
+00:06:24,341 --> 00:06:28,899
+Tiga, mengabaikan faktor kualitatif seperti pengurusan dan risiko industri.
 
 61
-00:06:24,494 --> 00:06:25,706
-Ringkasnya.
+00:06:28,979 --> 00:06:36,702
+Empat, menganggap analisis menjamin keuntungan. Analisis mengurangkan ketidakpastian, tetapi tidak menghapuskan risiko.
 
 62
-00:06:25,786 --> 00:06:32,995
-Company analysis menilai saham sebagai sebahagian pemilikan dalam perniagaan. Harga saham tidak sama dengan nilai perniagaan.
+00:06:38,482 --> 00:06:39,694
+Ringkasnya.
 
 63
-00:06:33,075 --> 00:06:38,546
-Gunakan kedua-dua analisis kuantitatif dan kualitatif, bermula dengan tiga penyata kewangan.
+00:06:39,774 --> 00:06:46,983
+Company analysis menilai saham sebagai sebahagian pemilikan dalam perniagaan. Harga saham tidak sama dengan nilai perniagaan.
 
 64
-00:06:38,626 --> 00:06:43,935
-Company analysis dan analisis teknikal menjawab soalan berbeza, dan boleh digunakan bersama.
+00:06:47,063 --> 00:06:52,534
+Gunakan kedua-dua analisis kuantitatif dan kualitatif, bermula dengan tiga penyata kewangan.
 
 65
-00:06:44,015 --> 00:06:49,663
-Dalam video seterusnya, kita kenali sektor di Bursa Malaysia dan pelbagai jenis model perniagaan.
+00:06:52,614 --> 00:06:57,923
+Company analysis dan analisis teknikal menjawab soalan berbeza, dan boleh digunakan bersama.
 
 66
-00:06:52,043 --> 00:06:58,706
-Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak sumber rasmi untuk maklumat terkini.
+00:06:58,003 --> 00:07:03,651
+Dalam video seterusnya, kita kenali sektor di Bursa Malaysia dan pelbagai jenis model perniagaan.
 
 67
-00:07:02,686 --> 00:07:08,474
+00:07:06,031 --> 00:07:12,694
+Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak sumber rasmi untuk maklumat terkini.
+
+68
+00:07:16,674 --> 00:07:22,462
 Capital Market Institute. Understanding Markets. Building Knowledge.

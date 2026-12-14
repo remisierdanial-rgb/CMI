@@ -56,6 +56,8 @@ if A.lang == 'en':
 pcm = array.array('h'); t = 0.0; tl = []
 def silence(sec):
     global t; n = int(round(sec * SR)); pcm.extend([0] * n); t += n / SR
+INTRO = json.loads(subprocess.check_output(['node', os.path.join(ROOT, 'tools/cues.js'), os.path.join(EP, 'spec.js'), '--intro']))
+if INTRO: silence(INTRO)
 for sc in scenes:
     st = {'start': round(t, 3), 'cues': []}; silence(SCENE_IN)
     for c in sc['cues']:
@@ -64,7 +66,7 @@ for sc in scenes:
         st['cues'].append({'start': round(s0, 3), 'end': round(t, 3), 'text': c['t']}); silence(GAP)
     silence(SCENE_OUT + sc['hold']); st['end'] = round(t, 3); tl.append(st)
     print(f"{sc['label']:<45} {st['end'] - st['start']:6.1f}s")
-TL = {'scenes': tl, 'total': round(t, 3)}
+TL = {'scenes': tl, 'total': round(t, 3), 'intro': INTRO}
 with wave.open(os.path.join(B, 'narration.wav'), 'wb') as w:
     w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.tobytes())
 json.dump(TL, open(os.path.join(B, 'timeline.json'), 'w'), ensure_ascii=False, indent=1)

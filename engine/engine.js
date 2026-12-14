@@ -289,7 +289,7 @@
       document.getElementById('hr1').textContent = `${ep.video} — ${ep.title.toUpperCase()}`;
     },
     render(t) {
-      const tl = this.tl; let k = tl.scenes.findIndex(s => t >= s.start && t < s.end); if (k < 0) k = t < 0 ? 0 : tl.scenes.length - 1;
+      const tl = this.tl; let k = tl.scenes.findIndex(s => t >= s.start && t < s.end); if (k < 0) k = t < tl.scenes[0].start ? 0 : tl.scenes.length - 1;
       if (k !== this.cur) {
         const content = document.getElementById('content'); content.innerHTML = '';
         const root = document.createElement('div'); root.className = 'scene'; content.appendChild(root);
@@ -304,6 +304,11 @@
       const subs = document.querySelector('#subs span'); const txt = cue ? cue.text : '';
       if (subs.textContent !== txt) subs.textContent = txt;
       document.getElementById('prog').style.width = (clamp(t / tl.total) * 100) + '%';
+      const it = document.getElementById('intro'), I = this.ep.intro;
+      if (it) {
+        if (I && tl.intro) { const fs = tl.intro - (I.fade || 0); if (!it.firstChild.src) it.firstChild.src = I.logo; it.style.display = t < tl.intro ? 'flex' : 'none'; it.style.opacity = 1 - ease((t - fs) / (I.fade || .6)); }
+        else it.style.display = 'none';
+      }
     }
   };
   window.CMI = { P, C, fmt, ease, easeIO, estimateTimeline };

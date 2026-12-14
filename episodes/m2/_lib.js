@@ -82,7 +82,7 @@
       const tabs = box.querySelectorAll('.tab');
       S.anim(t => { let cur = -1; o.on.forEach(z => { if (t >= K(S, z)) cur = z.i; }); tabs.forEach((el, i) => el.classList.toggle('on', i === cur)); });
     }
-    S.el(`<span style="font:500 14px JBM;letter-spacing:1.4px;color:#5f6e86">${o.note || 'ILUSTRASI ANTARA MUKA · BUKAN TANGKAPAN SKRIN SEBENAR'}</span>`, { x: o.x, y: o.y + o.h + 10 }, { at: o.at + .3, dy: 0 });
+    S.el(`<span style="font:500 14px JBM;letter-spacing:1.4px;color:#5f6e86">${o.note || 'INTERFACE ILLUSTRATION · NOT AN ACTUAL SCREENSHOT'}</span>`, { x: o.x, y: o.y + o.h + 10 }, { at: o.at + .3, dy: 0 });
     const body = S.el('', { x: 0, y: o.tabs ? 108 : 46, w: o.w, h: o.h - (o.tabs ? 108 : 46), parent: box });
     return body;
   };
@@ -103,14 +103,38 @@
   };
   /* multi-series plot in a panel: series {pts:[[x,y]..] normalised, c, dash, sw, k, d, dur, label}; tags {x,y,t,c,k,d} */
   H.plot = (S, o) => {
-    const p = H.panel(S, o.x, o.y, o.w, o.h, o.title, o.at, { titleR: o.titleR });
+    const p = H.panel(S, o.x, o.y, o.w, o.h, o.title, o.at, { titleR: o.titleR, style: o.bare ? 'background:none;border:none;box-shadow:none' : '' });
     const pad = o.pad || 50, top = o.title ? 70 : 30, iw = o.w - 2 * pad, ih = o.h - top - 40;
     const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('width', o.w); s.setAttribute('height', o.h); s.style.position = 'absolute'; s.style.left = 0; s.style.top = 0; s.style.overflow = 'visible'; p.appendChild(s);
     const P = pt => [pad + pt[0] * iw, top + (1 - pt[1]) * ih];
+    /* candlestick series: sr.candles = number of candles following the normalised path sr.pts (illustrative, seeded) */
+    const ohlc = sr => {
+      if (sr._c) return sr._c;
+      let z = sr.seed || 7; const rnd = () => { z = (z * 1103515245 + 12345) % 2147483648; return z / 2147483648; };
+      const at = x => { const p = sr.pts; for (let i = 1; i < p.length; i++) if (x <= p[i][0]) { const f = (x - p[i - 1][0]) / (p[i][0] - p[i - 1][0] || 1); return p[i - 1][1] + (p[i][1] - p[i - 1][1]) * f; } return p[p.length - 1][1]; };
+      const n = sr.candles, vol = sr.vol || .03, out = []; let prev = at(0);
+      for (let i = 0; i < n; i++) {
+        const cl = at((i + 1) / n) + (rnd() - .5) * vol * 2, op = prev + (rnd() - .5) * vol * .6;
+        const hi = Math.max(op, cl) + rnd() * vol * 1.2, lo = Math.min(op, cl) - rnd() * vol * 1.2; out.push([op, hi, lo, cl]); prev = cl;
+      }
+      return (sr._c = out);
+    };
+    const candles = (sr, t) => {
+      const cs = ohlc(sr), n = cs.length, q = CMI.ease((t - K(S, sr)) / (sr.dur || 2.2)); if (q <= 0) return '';
+      const cw = iw / n, bw = Math.max(3, cw * .62), shown = q * n; let g = '';
+      cs.forEach(([op, hi, lo, cl], i) => {
+        const p = Math.min(1, Math.max(0, shown - i)); if (p <= 0) return;
+        const x = pad + (i + .5) * cw, Y = v => top + (1 - v) * ih, up = cl >= op, c = up ? (sr.up || '#26a69a') : (sr.down || '#ef5350');
+        g += `<g opacity="${p}"><line x1="${x}" x2="${x}" y1="${Y(hi)}" y2="${Y(lo)}" stroke="${c}" stroke-width="1.6"/><rect x="${x - bw / 2}" y="${Math.min(Y(op), Y(cl))}" width="${bw}" height="${Math.max(2, Math.abs(Y(cl) - Y(op)))}" fill="${c}" rx="1"/></g>`;
+      });
+      if (sr.label && q > .95) { const l = cs[n - 1]; g += `<text x="${pad + iw}" y="${top + (1 - l[1]) * ih + (sr.ly || -16)}" text-anchor="end" font-family="JBM" font-weight="500" font-size="17" fill="${sr.lc || '#9aa8be'}">${sr.label}</text>`; }
+      return g;
+    };
     S.anim(t => {
       let g = '';
       (o.bands || []).forEach(b => { const q = CMI.ease((t - K(S, b)) / .5); if (q <= 0) return; const [x1, y1] = P([b.x1, b.y2]), [x2, y2] = P([b.x2, b.y1]); g += `<rect x="${x1}" y="${y1}" width="${(x2 - x1) * q}" height="${y2 - y1}" fill="${b.c}" fill-opacity=".12" stroke="${b.c}" stroke-opacity=".6" stroke-dasharray="6 5"/>`; });
       (o.series || []).forEach(sr => {
+        if (sr.candles) { g += candles(sr, t); return; }
         const q = CMI.easeIO ? CMI.easeIO((t - K(S, sr)) / (sr.dur || 2.2)) : CMI.ease((t - K(S, sr)) / (sr.dur || 2.2)); if (q <= 0) return;
         const pts = sr.pts.map(P); let L2 = 0; const seg = []; for (let i = 1; i < pts.length; i++) { const l = Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]); seg.push(l); L2 += l; }
         let rem = q * L2, d = `M${pts[0][0]},${pts[0][1]}`, last = pts[0];
@@ -148,13 +172,13 @@
   L.scene = o => ({ label: o.label, hold: o.hold || 0, cues: N(o.cues), build(S, C) { o.build(S, C, H, o); } });
 
   L.title = o => L.scene({
-    label: 'PENGENALAN', hold: .4, cues: o.cues, build(S, C) {
+    label: 'INTRODUCTION', hold: .4, cues: o.cues, build(S, C) {
       S.el(`<div class="kicker" style="font-size:20px;letter-spacing:5px">${o.kicker}</div>`, { x: 104, y: 120 }, { at: S.at(0, -.2) });
       S.el(`<div class="h1" style="font-size:${o.tfs || 74}px">${o.title}</div>`, { x: 100, y: 158, w: 1300 }, { at: S.at(0) });
       const sy = o.subY || (o.title.includes('<br>') ? 340 : 290);
       S.el(`<div class="lead">${o.sub}</div>`, { x: 104, y: sy, w: 1400 }, { at: S.at(0, .3) });
       S.el('<div class="rule" style="width:320px"></div>', { x: 104, y: sy + 62 }, { at: S.at(0, .5), dy: 0, dx: -20 });
-      S.el('<div class="ptitle" style="letter-spacing:4px">OBJEKTIF PEMBELAJARAN</div>', { x: 104, y: sy + 106 }, { at: S.at(o.objK || 1, -.2) });
+      S.el('<div class="ptitle" style="letter-spacing:4px">LEARNING OBJECTIVES</div>', { x: 104, y: sy + 106 }, { at: S.at(o.objK || 1, -.2) });
       S.bullets(o.obj.map(x => x.t), 104, sy + 146, 1050, o.obj.map(x => K(S, x)), { check: true, size: 27 });
       if (o.art) o.art(S, C, H);
     }
@@ -218,8 +242,8 @@
 
   /* common mistakes: items {t (mistake), f (fix), k, d} */
   L.mistakes = o => L.scene({
-    label: o.label || 'KESILAPAN BIASA', hold: o.hold, cues: o.cues, build(S, C) {
-      H.head(S, o.kicker || 'KESILAPAN BIASA · COMMON MISTAKES', o.title, S.at(0, -.3));
+    label: o.label || 'COMMON MISTAKES', hold: o.hold, cues: o.cues, build(S, C) {
+      H.head(S, o.kicker || 'COMMON MISTAKES', o.title, S.at(0, -.3));
       const n = o.items.length, cols = o.cols || (n > 3 ? 2 : 1), per = Math.ceil(n / cols), gap = 22, w = (1800 - gap * (cols - 1)) / cols, h = o.h || Math.min(150, (620 - (per - 1) * 18) / per);
       o.items.forEach((it, i) => {
         const cc = Math.floor(i / per), r = i % per;
@@ -230,8 +254,8 @@
   });
 
   L.summary = o => L.scene({
-    label: 'RUMUSAN', hold: .6, cues: o.cues, build(S, C) {
-      H.head(S, 'PERKARA UTAMA · KEY POINTS', o.title, S.at(0, -.3));
+    label: 'SUMMARY', hold: .6, cues: o.cues, build(S, C) {
+      H.head(S, 'KEY TAKEAWAYS', o.title, S.at(0, -.3));
       const half = Math.ceil(o.points.length / 2);
       S.bullets(o.points.slice(0, half).map(p => p.t), 90, 190, 840, o.points.slice(0, half).map(p => K(S, p)), { check: true, size: o.size || 28 });
       S.bullets(o.points.slice(half).map(p => p.t), 970, 190, 860, o.points.slice(half).map(p => K(S, p)), { check: true, size: o.size || 28 });
@@ -240,8 +264,8 @@
   });
 
   L.refs = o => L.scene({
-    label: 'RUJUKAN', hold: 2.2, cues: o.cues || [['Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak sumber rasmi untuk maklumat terkini.', 'The references for this video are shown on screen. Always check official sources for the latest information.']], build(S, C) {
-      H.head(S, 'RUJUKAN · REFERENCES', 'Sumber rujukan video ini', S.at(0, -.3));
+    label: 'REFERENCES', hold: 2.2, cues: o.cues || [['Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak sumber rasmi untuk maklumat terkini.', 'The references for this video are shown on screen. Always check official sources for the latest information.']], build(S, C) {
+      H.head(S, 'REFERENCES', 'Sources for this video', S.at(0, -.3));
       const rh = o.items.length > 6 ? 62 : 70;
       o.items.forEach((r, i) => S.el(`<div style="display:flex;justify-content:space-between;align-items:center;width:100%;gap:20px"><span style="display:flex;gap:20px;align-items:baseline"><span class="mono" style="color:#e8b44c;font-size:17px">${String(i + 1).padStart(2, '0')}</span><span style="font:600 ${o.fs || 20}px Inter">${r[0]}</span></span><span style="font:400 15px JBM;color:#5f6e86;flex:none">${r[1]}</span></div>`,
         { x: 60, y: 160 + i * (rh + 10), w: 1800, h: rh, cls: 'panel', style: 'display:flex;align-items:center;padding:0 24px' }, { at: S.at(0, .3 + i * .3) }));
@@ -249,35 +273,34 @@
   });
 
   L.disclaimer = o => L.scene({
-    label: 'PENAFIAN', hold: 2.6, cues: o.cues || [['Capital Market Institute. Understanding Markets. Building Knowledge.', 'Capital Market Institute. Understanding Markets. Building Knowledge.']], build(S, C) {
+    label: 'DISCLAIMER', hold: 2.6, cues: o.cues || [['Capital Market Institute. Understanding Markets. Building Knowledge.', 'Capital Market Institute. Understanding Markets. Building Knowledge.']], build(S, C) {
       S.el(`<div style="text-align:center;width:100%"><svg width="56" height="50" viewBox="0 0 56 50"><path d="M28 3 L53 47 L3 47 Z" fill="none" stroke="#e8b44c" stroke-width="3.5" stroke-linejoin="round"/><line x1="28" y1="19" x2="28" y2="33" stroke="#e8b44c" stroke-width="3.5" stroke-linecap="round"/><circle cx="28" cy="40" r="2.4" fill="#e8b44c"/></svg>
-        <div class="kicker" style="margin-top:20px;letter-spacing:4px">PENAFIAN · DISCLAIMER</div>
+        <div class="kicker" style="margin-top:20px;letter-spacing:4px">DISCLAIMER</div>
         <div style="font:700 34px Inter;color:#f1f5fb;margin-top:22px">Educational Content Only.</div>
         <div style="font:400 24px/1.45 Inter;color:#d6deea;margin-top:14px">This content is intended for general educational purposes and does not constitute investment advice or a recommendation to buy or sell any securities.</div>
-        <div style="font:400 21px/1.5 Inter;color:#9aa8be;margin-top:14px">Kandungan pendidikan sahaja — bukan nasihat pelaburan atau cadangan untuk membeli atau menjual mana-mana sekuriti.</div>
-        <div style="font:400 16px JBM;color:#7d8ba3;margin-top:18px">${o.note || 'Semua syarikat & angka dalam video ini ialah contoh ilustrasi, kecuali dinyatakan sebaliknya.'}</div></div>`,
+        <div style="font:400 16px JBM;color:#7d8ba3;margin-top:18px">${o.note || 'All companies and figures in this video are illustrative examples unless otherwise stated.'}</div></div>`,
         { x: 440, y: 70, w: 1040, h: 450, cls: 'panel', style: 'border-color:rgba(232,180,76,.45);display:flex;align-items:center;padding:30px 70px' }, { at: S.at(0, -.6) });
       S.el(`<div style="text-align:center;width:1920px"><div style="font:800 34px Inter;letter-spacing:5px;color:#f1f5fb">CAPITAL MARKET INSTITUTE</div><div style="font:500 18px JBM;letter-spacing:5px;color:#5b8def;margin-top:12px">UNDERSTANDING MARKETS. BUILDING KNOWLEDGE.</div>${o.next ? `<div style="font:400 26px Inter;color:#9aa8be;margin-top:40px">${o.next}</div>` : ''}</div>`, { x: 0, y: 600 }, { at: S.at(0, .2) });
     }
   });
 
-  L.EP = o => Object.assign({ theme: 'eq', badge: 'M2', hl1: 'MODUL 2 · COMPANY ANALYSIS (FUNDAMENTALS)', hl2: 'CAPITAL MARKET INSTITUTE · EQUITY SERIES' }, o);
+  L.EP = o => Object.assign({ theme: 'eq', badge: 'M2', intro: { logo: 'assets/cmi_logo.png', dur: 3.0, fade: .6 }, hl1: 'MODULE 2 · COMPANY ANALYSIS (FUNDAMENTALS)', hl2: 'CAPITAL MARKET INSTITUTE · EQUITY SERIES' }, o);
 
   /* ----------------------------------------------------- standard references */
   L.REF = {
-    bursaMR: ['Bursa Malaysia — Main Market Listing Requirements (Chapters 9 & 14)', 'bursamalaysia.com'],
-    bursaAnn: ['Bursa Malaysia — Company Announcements', 'bursamalaysia.com/market_information/announcements'],
+    bursaMR: ['Bursa Malaysia — Main Market Listing Requirements (Chapters 9 & 14)', 'bursamalaysia.com/regulation/listing_requirements/main_market'],
+    bursaAnn: ['Bursa Malaysia — Company Announcements', 'bursamalaysia.com/market_information/announcements/company_announcement'],
     bursaSector: ['Bursa Malaysia — Sector classification of listed issuers', 'bursamalaysia.com'],
     bursaLearn: ['Bursa Malaysia — Bursa Academy / investor education', 'bursamalaysia.com'],
     ca2016: ['Companies Act 2016 (Act 777) — ss. 8, 136–139, 219', 'agc.gov.my · ssm.com.my'],
-    cmsa: ['Capital Markets and Services Act 2007 (Act 671) — Part V, Div. 2 (ss. 183, 188)', 'sc.com.my'],
+    cmsa: ['Capital Markets and Services Act 2007 (Act 671) — Part V Div. 2, insider trading (s. 188)', 'sc.com.my'],
     sc: ['Securities Commission Malaysia — InvestSmart® investor education', 'sc.com.my · investsmartsc.my'],
     bnm: ['Bank Negara Malaysia — Monetary Policy Statements (OPR)', 'bnm.gov.my'],
-    mfrs: ['MASB — MFRS 101 (presentation), MFRS 107 (cash flows), MFRS 133 (EPS)', 'masb.org.my'],
+    mfrs: ['MASB — MFRS 101 (presentation; replaced by MFRS 18 from 1 Jan 2027), MFRS 107 (cash flows), MFRS 133 (EPS)', 'masb.org.my'],
     tv: ['TradingView Help Center — financial data, Stock Screener, data coverage', 'tradingview.com/support'],
     i3: ['i3investor — KLSE stock pages', 'klse.i3investor.com'],
     poems: ['Phillip Capital Sdn Bhd — POEMS MY', 'phillip.com.my'],
-    graham: ['Benjamin Graham — The Intelligent Investor (rev. ed., HarperBusiness, 2003)', 'Price vs value'],
+    graham: ['Benjamin Graham — The Intelligent Investor (rev. ed., HarperBusiness, 2003)', 'ISBN 978-0-06-055566-5'],
     cfa: ['CFA Institute — Equity valuation & financial reporting readings', 'cfainstitute.org']
   };
 
