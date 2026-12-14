@@ -16,9 +16,9 @@
           q('But here is a question that changes how you see money: what if you could also own a small part of that business?', 'Tetapi inilah soalan yang mengubah cara anda melihat wang: bagaimana jika anda juga boleh memiliki sebahagian kecil perniagaan itu?'),
           q('That is exactly what a stock is. And by the end of this video, you will understand how it works.', 'Itulah sebenarnya saham. Dan di akhir video ini, anda akan faham bagaimana ia berfungsi.')],
         cards: [
-          { n: 'NASDAQ · AAPL', t: 'Apple Inc.', b: 'The phones and computers we use every day.', c: C.elec, k: 0 },
-          { n: 'NYSE · MCD', t: "McDonald's Corporation", b: 'A global fast-food brand.', c: C.elec, k: 0, d: .6 },
-          { n: 'BURSA · 5296', t: 'MR D.I.Y. Group (M) Berhad', b: 'A chain of hardware and household-goods stores.', c: C.amber, k: 0, d: 1.2 }],
+          { n: 'NASDAQ · AAPL', ic: 'phone', t: 'Apple Inc.', b: 'The phones and computers we use every day.', c: C.elec, k: 0 },
+          { n: 'NYSE · MCD', ic: 'coffee', t: "McDonald's Corporation", b: 'A global fast-food brand.', c: C.elec, k: 0, d: .6 },
+          { n: 'BURSA · 5296', ic: 'cart', t: 'MR D.I.Y. Group (M) Berhad', b: 'A chain of hardware and household-goods stores.', c: C.amber, k: 0, d: 1.2 }],
         note: { t: 'Customers pay the business → Shareholders own part of the business.', k: 2, fs: 30 }
       }),
       /* 2 · TITLE */
@@ -45,12 +45,12 @@
           q('In one day, you may have paid money to several listed companies without even thinking about it.', 'Dalam satu hari, anda mungkin telah membayar kepada beberapa syarikat tersenarai tanpa menyedarinya.'),
           q('Every one of these companies is owned by thousands of shareholders. Ordinary people can be among them.', 'Setiap syarikat ini dimiliki oleh ribuan pemegang saham. Orang biasa juga boleh menjadi salah seorang daripadanya.')],
         cards: [
-          { n: '07:00 · NASDAQ: AAPL', t: 'Apple Inc.', b: 'iPhone · smartphones', c: C.elec, k: 1 },
-          { n: '09:00 · BURSA: 1155', t: 'Malayan Banking Berhad', b: 'Maybank · banking', c: C.amber, k: 2 },
-          { n: '12:00 · BURSA: 5347', t: 'Tenaga Nasional Berhad', b: 'Electricity supply', c: C.amber, k: 3 },
-          { n: '15:00 · BURSA: 6012', t: 'Maxis Berhad', b: 'Telecommunications', c: C.amber, k: 4 },
-          { n: '18:00 · BURSA: 5296', t: 'MR D.I.Y. Group (M) Berhad', b: 'Household goods & hardware', c: C.amber, k: 5 },
-          { n: '→', t: 'Consumer ↔ owner', b: 'The same companies can be owned by the public through shares.', c: C.green, k: 7 }]
+          { n: '07:00 · NASDAQ: AAPL', ic: 'phone', t: 'Apple Inc.', b: 'iPhone · smartphones', c: C.elec, k: 1 },
+          { n: '09:00 · BURSA: 1155', ic: 'bank', t: 'Malayan Banking Berhad', b: 'Maybank · banking', c: C.amber, k: 2 },
+          { n: '12:00 · BURSA: 5347', ic: 'bolt', t: 'Tenaga Nasional Berhad', b: 'Electricity supply', c: C.amber, k: 3 },
+          { n: '15:00 · BURSA: 6012', ic: 'signal', t: 'Maxis Berhad', b: 'Telecommunications', c: C.amber, k: 4 },
+          { n: '18:00 · BURSA: 5296', ic: 'cart', t: 'MR D.I.Y. Group (M) Berhad', b: 'Household goods & hardware', c: C.amber, k: 5 },
+          { n: '→', ic: 'swap', t: 'Consumer ↔ owner', b: 'The same companies can be owned by the public through shares.', c: C.green, k: 7 }]
       }),
       /* 4 · customer vs shareholder */
       E.compare({
@@ -215,10 +215,10 @@
           q('Listing also gives existing owners a way to sell part of their holdings, and it can raise the company\'s public profile.', 'Penyenaraian juga memberi pemilik sedia ada cara menjual sebahagian pegangan, dan boleh meningkatkan profil syarikat.'),
           q('In return, the company accepts more rules: regular financial reporting, timely disclosure, and stronger corporate governance.', 'Sebagai balasan, syarikat menerima lebih banyak peraturan: laporan kewangan berkala, pendedahan tepat pada masanya, dan tadbir urus korporat yang lebih kukuh.')],
         cards: [
-          { n: '01', t: 'Raise capital', b: 'Funds for expansion, factories, new branches.', c: C.elec, k: 1 },
-          { n: '02', t: 'Not a loan', b: 'No interest to repay — shareholders become co-owners.', c: C.elec, k: 2 },
-          { n: '03', t: 'Liquidity & profile', b: 'Existing owners can sell their holdings; the company\'s profile rises.', c: C.green, k: 3 },
-          { n: '04', t: 'Responsibility', b: 'Stricter financial reporting, disclosure & governance.', c: C.amber, k: 4 }]
+          { n: '01', ic: 'coins', t: 'Raise capital', b: 'Funds for expansion, factories, new branches.', c: C.elec, k: 1 },
+          { n: '02', ic: 'handshake', t: 'Not a loan', b: 'No interest to repay — shareholders become co-owners.', c: C.elec, k: 2 },
+          { n: '03', ic: 'swap', t: 'Liquidity & profile', b: 'Existing owners can sell their holdings; the company\'s profile rises.', c: C.green, k: 3 },
+          { n: '04', ic: 'doc', t: 'Responsibility', b: 'Stricter financial reporting, disclosure & governance.', c: C.amber, k: 4 }]
       }),
       /* 14 · primary vs secondary */
       L.flow({
