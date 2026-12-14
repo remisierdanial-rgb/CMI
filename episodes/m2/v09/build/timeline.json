@@ -1,349 +1,350 @@
 {
  "scenes": [
   {
-   "start": 0.0,
+   "start": 3.6,
    "cues": [
     {
-     "start": 0.75,
-     "end": 4.207,
+     "start": 4.35,
+     "end": 7.807,
      "text": "Laporan tahunan sebuah syarikat boleh mencecah lebih 200 muka surat."
     },
     {
-     "start": 4.587,
-     "end": 8.513,
+     "start": 8.187,
+     "end": 12.113,
      "text": "Bagi pelabur baharu, mencari angka utama di dalamnya boleh mengambil masa yang lama."
     },
     {
-     "start": 8.893,
-     "end": 18.363,
+     "start": 12.493,
+     "end": 21.963,
      "text": "Platform percuma boleh memaparkan ringkasan revenue, untung, aliran tunai dan nisbah dalam beberapa klik. Tetapi kita perlu tahu cara membacanya — dan hadnya."
     }
    ],
-   "end": 19.693
+   "end": 23.293
   },
   {
-   "start": 19.693,
+   "start": 23.293,
    "cues": [
     {
-     "start": 20.443,
-     "end": 24.242,
+     "start": 24.043,
+     "end": 27.842,
      "text": "Selamat datang ke Video 09: TradingView untuk Kajian Syarikat."
     },
     {
-     "start": 24.622,
-     "end": 31.594,
+     "start": 28.222,
+     "end": 35.194,
      "text": "Kita akan belajar mencari syarikat Bursa Malaysia, dan membaca penyata pendapatan, kunci kira-kira dan aliran tunai di platform ini."
     },
     {
-     "start": 31.974,
-     "end": 36.468,
+     "start": 35.574,
+     "end": 40.067,
      "text": "Kemudian, kita gunakan Stock Screener untuk membandingkan syarikat menggunakan penunjuk kewangan."
     }
    ],
-   "end": 38.198
+   "end": 41.797
   },
   {
-   "start": 38.198,
+   "start": 41.797,
    "cues": [
     {
-     "start": 38.948,
-     "end": 45.956,
+     "start": 42.547,
+     "end": 49.556,
      "text": "TradingView ialah platform carta dan data pasaran yang boleh diakses melalui pelayar web dan aplikasi mudah alih, di tradingview.com."
     },
     {
-     "start": 46.336,
-     "end": 53.722,
+     "start": 49.936,
+     "end": 57.322,
      "text": "Ia mempunyai pelan asas percuma, dan pelan berbayar dengan ciri tambahan. Sesetengah ciri dan data memerlukan langganan."
     },
     {
-     "start": 54.102,
-     "end": 66.003,
+     "start": 57.702,
+     "end": 69.603,
      "text": "Saham Bursa Malaysia disenaraikan di bawah kod bursa MYX. Menurut halaman liputan data TradingView, data harga Bursa bagi pengguna percuma adalah tertangguh — semak halaman tersebut untuk butiran terkini."
     },
     {
-     "start": 66.383,
-     "end": 74.365,
+     "start": 69.983,
+     "end": 77.965,
      "text": "Data kewangan syarikat dibekalkan oleh penyedia data pihak ketiga. TradingView sendiri menyatakan bahawa ia mungkin berbeza daripada laporan korporat."
     },
     {
-     "start": 74.745,
-     "end": 83.527,
+     "start": 78.345,
+     "end": 87.127,
      "text": "Semua paparan antara muka dalam video ini ialah ilustrasi ringkas. Rupa, nama menu dan ciri sebenar boleh berubah dari semasa ke semasa."
     }
    ],
-   "end": 84.857
+   "end": 88.457
   },
   {
-   "start": 84.857,
+   "start": 88.457,
    "cues": [
     {
-     "start": 85.607,
-     "end": 90.107,
+     "start": 89.207,
+     "end": 93.707,
      "text": "Langkah pertama: cari syarikat. Gunakan kotak carian di bahagian atas."
     },
     {
-     "start": 90.487,
-     "end": 95.434,
+     "start": 94.087,
+     "end": 99.034,
      "text": "Taip nama syarikat atau nama ringkas sahamnya. Senarai keputusan akan dipaparkan."
     },
     {
-     "start": 95.814,
-     "end": 104.058,
+     "start": 99.414,
+     "end": 107.658,
      "text": "Pilih keputusan yang menunjukkan bursa MYX — iaitu Bursa Malaysia. Nama yang sama mungkin wujud di bursa lain."
     },
     {
-     "start": 104.438,
-     "end": 110.15,
+     "start": 108.038,
+     "end": 113.75,
      "text": "Dalam ilustrasi ini, kita menggunakan ABC Berhad, syarikat rekaan yang sama dalam video-video sebelum ini."
     }
    ],
-   "end": 111.48
+   "end": 115.08
   },
   {
-   "start": 111.48,
+   "start": 115.08,
    "cues": [
     {
-     "start": 112.23,
-     "end": 115.278,
+     "start": 115.83,
+     "end": 118.878,
      "text": "Langkah kedua: buka bahagian kewangan, atau Financials, bagi syarikat tersebut."
     },
     {
-     "start": 115.658,
-     "end": 126.056,
+     "start": 119.258,
+     "end": 129.656,
      "text": "Anda akan melihat beberapa tab, seperti ringkasan, penyata pendapatan, kunci kira-kira, aliran tunai dan statistik. Biasanya anda boleh memilih paparan tahunan atau suku tahunan."
     },
     {
-     "start": 126.436,
-     "end": 132.745,
+     "start": 130.036,
+     "end": 136.345,
      "text": "Dalam penyata pendapatan, cari baris jumlah revenue, untung kasar, pendapatan operasi dan pendapatan bersih — atau net income."
     },
     {
-     "start": 133.125,
-     "end": 136.494,
+     "start": 136.725,
+     "end": 140.094,
      "text": "EPS asas dan cair juga biasanya dipaparkan di sini."
     },
     {
-     "start": 136.874,
-     "end": 141.613,
+     "start": 140.474,
+     "end": 145.213,
      "text": "Perhatikan bahawa platform mungkin menggunakan nama baris dalam bahasa Inggeris yang berbeza sedikit daripada laporan syarikat."
     }
    ],
-   "end": 142.943
+   "end": 146.543
   },
   {
-   "start": 142.943,
+   "start": 146.543,
    "cues": [
     {
-     "start": 143.693,
-     "end": 149.786,
+     "start": 147.293,
+     "end": 153.386,
      "text": "Tab kunci kira-kira menunjukkan jumlah aset, jumlah liabiliti dan ekuiti — serta biasanya jumlah hutang."
     },
     {
-     "start": 150.166,
-     "end": 157.818,
+     "start": 153.766,
+     "end": 161.418,
      "text": "Perhatikan bagaimana platform mentakrifkan hutang. Ia mungkin termasuk liabiliti pajakan, jadi angkanya mungkin berbeza daripada pinjaman bank sahaja."
     },
     {
-     "start": 158.198,
-     "end": 165.105,
+     "start": 161.798,
+     "end": 168.705,
      "text": "Tab aliran tunai menunjukkan tunai daripada operasi, pelaburan dan pembiayaan, dan selalunya aliran tunai bebas."
     },
     {
-     "start": 165.485,
-     "end": 171.643,
+     "start": 169.085,
+     "end": 175.243,
      "text": "Gunakan apa yang kita pelajari: bandingkan tunai operasi dengan untung bersih, dan aliran tunai bebas dengan dividen."
     }
    ],
-   "end": 172.973
+   "end": 176.573
   },
   {
-   "start": 172.973,
+   "start": 176.573,
    "cues": [
     {
-     "start": 173.723,
-     "end": 179.351,
+     "start": 177.323,
+     "end": 182.951,
      "text": "Tab statistik memaparkan nisbah seperti P/E, ROE, margin dan dividend yield."
     },
     {
-     "start": 179.731,
-     "end": 188.553,
+     "start": 183.331,
+     "end": 192.153,
      "text": "Ini menjimatkan masa. Tetapi ingat, platform mungkin menggunakan data 12 bulan lepas, ekuiti akhir dan bukan purata, atau definisi lain."
     },
     {
-     "start": 188.933,
-     "end": 199.614,
+     "start": 192.533,
+     "end": 203.214,
      "text": "Contohnya, ROE ABC Berhad yang kita kira menggunakan ekuiti purata ialah 12.2 peratus. Platform yang menggunakan ekuiti akhir mungkin menunjukkan 11.8 peratus."
     },
     {
-     "start": 199.994,
-     "end": 206.932,
+     "start": 203.594,
+     "end": 210.532,
      "text": "Untuk keputusan penting, sentiasa semak semula angka utama dengan laporan kewangan rasmi syarikat di laman Bursa Malaysia."
     }
    ],
-   "end": 208.262
+   "end": 211.862
   },
   {
-   "start": 208.262,
+   "start": 211.862,
    "cues": [
     {
-     "start": 209.012,
-     "end": 214.112,
+     "start": 212.612,
+     "end": 217.712,
      "text": "Seterusnya, Stock Screener — alat untuk menapis banyak saham sekali gus berdasarkan kriteria."
     },
     {
-     "start": 214.492,
-     "end": 224.194,
+     "start": 218.092,
+     "end": 227.794,
      "text": "Mula-mula, pilih pasaran Malaysia. Kemudian tambah penapis, contohnya sektor, P/E, ROE, dividend yield dan permodalan pasaran."
     },
     {
-     "start": 224.574,
-     "end": 230.68,
+     "start": 228.174,
+     "end": 234.28,
      "text": "Dalam contoh ini: sektor yang sama, ROE melebihi 10 peratus, dan P/E di bawah 20 kali."
     },
     {
-     "start": 231.06,
-     "end": 239.391,
+     "start": 234.66,
+     "end": 242.991,
      "text": "Penapis hanya menghasilkan senarai pendek. Ia bukan senarai saham untuk dibeli. Setiap syarikat masih perlu dikaji satu demi satu."
     },
     {
-     "start": 239.771,
-     "end": 243.645,
+     "start": 243.371,
+     "end": 247.245,
      "text": "Bilangan penapis dan ciri yang tersedia mungkin bergantung pada pelan langganan anda."
     }
    ],
-   "end": 244.975
+   "end": 248.575
   },
   {
-   "start": 244.975,
+   "start": 248.575,
    "cues": [
     {
-     "start": 245.725,
-     "end": 250.539,
+     "start": 249.325,
+     "end": 254.139,
      "text": "Sekarang, bandingkan senarai pendek itu. Semua angka di sini ialah ilustrasi."
     },
     {
-     "start": 250.919,
-     "end": 259.64,
+     "start": 254.519,
+     "end": 263.24,
      "text": "DEF mempunyai P/E paling rendah dan yield paling tinggi. Soalannya: mengapa? Adakah untungnya sedang merosot, atau hutangnya tinggi?"
     },
     {
-     "start": 260.02,
-     "end": 267.496,
+     "start": 263.62,
+     "end": 271.096,
      "text": "JKL mempunyai ROE paling tinggi tetapi P/E juga paling tinggi. Adakah ROE itu dipacu pertumbuhan, atau oleh hutang?"
     },
     {
-     "start": 267.876,
-     "end": 275.524,
+     "start": 271.476,
+     "end": 279.124,
      "text": "Setiap angka membuka soalan. Jawapannya ada dalam laporan kewangan dan pengumuman syarikat — yang kita akan terokai dalam video seterusnya."
     }
    ],
-   "end": 276.854
+   "end": 280.454
   },
   {
-   "start": 276.854,
+   "start": 280.454,
    "cues": [
     {
-     "start": 277.604,
-     "end": 279.646,
+     "start": 281.204,
+     "end": 283.246,
      "text": "Mari susun aliran kerja yang praktikal."
     },
     {
-     "start": 280.026,
-     "end": 290.66,
+     "start": 283.626,
+     "end": 294.26,
      "text": "Gunakan screener untuk senarai pendek. Kaji penyata kewangan setiap syarikat. Kemudian sahkan angka utama dengan laporan rasmi di laman Bursa Malaysia."
     },
     {
-     "start": 291.04,
-     "end": 303.832,
+     "start": 294.64,
+     "end": 307.432,
      "text": "Selepas kita melakukan kajian fundamental dan mengenal pasti syarikat yang ingin dipantau, kita boleh menggunakan platform equity seperti POEMS MY daripada Phillip Capital Sdn Bhd, untuk melengkapkan workflow pemantauan dan akses pasaran saham."
     },
     {
-     "start": 304.212,
-     "end": 315.161,
+     "start": 307.812,
+     "end": 318.761,
      "text": "Platform dagangan membantu pemantauan dan pelaksanaan — ia bukan pengganti kepada kajian anda sendiri. Semak ciri, yuran dan terma terkini di laman rasmi Phillip Capital."
     }
    ],
-   "end": 316.491
+   "end": 320.091
   },
   {
-   "start": 316.491,
+   "start": 320.091,
    "cues": [
     {
-     "start": 317.241,
-     "end": 319.97,
+     "start": 320.841,
+     "end": 323.57,
      "text": "Beberapa kesilapan biasa semasa menggunakan platform data."
     },
     {
-     "start": 320.35,
-     "end": 326.934,
+     "start": 323.95,
+     "end": 330.534,
      "text": "Satu, menganggap data platform sentiasa tepat. Sahkan angka penting dengan laporan rasmi."
     },
     {
-     "start": 327.314,
-     "end": 331.87,
+     "start": 330.914,
+     "end": 335.47,
      "text": "Dua, mencampur angka TTM, tahunan dan suku tahunan dalam satu perbandingan."
     },
     {
-     "start": 332.25,
-     "end": 335.972,
+     "start": 335.85,
+     "end": 339.572,
      "text": "Tiga, membeli terus daripada hasil screener tanpa kajian lanjut."
     },
     {
-     "start": 336.352,
-     "end": 343.413,
+     "start": 339.952,
+     "end": 347.013,
      "text": "Empat, menganggap harga yang dipaparkan sentiasa masa nyata. Pada pelan percuma, data harga Bursa mungkin tertangguh."
     }
    ],
-   "end": 344.743
+   "end": 348.343
   },
   {
-   "start": 344.743,
+   "start": 348.343,
    "cues": [
     {
-     "start": 345.493,
-     "end": 346.405,
+     "start": 349.093,
+     "end": 350.005,
      "text": "Ringkasnya."
     },
     {
-     "start": 346.785,
-     "end": 356.14,
+     "start": 350.385,
+     "end": 359.74,
      "text": "Cari syarikat dan pastikan bursa ialah MYX. Bahagian Financials memaparkan penyata pendapatan, kunci kira-kira, aliran tunai dan statistik."
     },
     {
-     "start": 356.52,
-     "end": 364.2,
+     "start": 360.12,
+     "end": 367.8,
      "text": "Stock Screener membantu menghasilkan senarai pendek. Semak definisi nisbah, dan sahkan angka utama dengan laporan rasmi."
     },
     {
-     "start": 364.58,
-     "end": 371.352,
+     "start": 368.18,
+     "end": 374.952,
      "text": "Dalam video seterusnya, kita gunakan i3investor untuk keputusan suku tahunan, pengumuman, dividen dan urus niaga pengarah."
     }
    ],
-   "end": 373.282
+   "end": 376.882
   },
   {
-   "start": 373.282,
+   "start": 376.882,
    "cues": [
     {
-     "start": 374.032,
-     "end": 380.394,
+     "start": 377.632,
+     "end": 383.994,
      "text": "Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak sumber rasmi untuk maklumat terkini."
     }
    ],
-   "end": 383.924
+   "end": 387.524
   },
   {
-   "start": 383.924,
+   "start": 387.524,
    "cues": [
     {
-     "start": 384.674,
-     "end": 390.163,
+     "start": 388.274,
+     "end": 393.763,
      "text": "Capital Market Institute. Understanding Markets. Building Knowledge."
     }
    ],
-   "end": 394.093
+   "end": 397.693
   }
  ],
- "total": 394.093
+ "total": 397.693,
+ "intro": 3.6
 }

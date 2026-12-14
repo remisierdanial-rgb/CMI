@@ -1,334 +1,335 @@
 {
  "scenes": [
   {
-   "start": 0.0,
+   "start": 3.6,
    "cues": [
     {
-     "start": 0.75,
-     "end": 6.864,
+     "start": 4.35,
+     "end": 10.464,
      "text": "Anda membaca di forum: “Saham ini pasti naik 50 peratus. Ada sumber dalaman!”"
     },
     {
-     "start": 7.244,
-     "end": 13.16,
+     "start": 10.844,
+     "end": 16.76,
      "text": "Pada masa yang sama, syarikat itu membuat pengumuman rasmi di Bursa Malaysia yang menunjukkan untungnya merosot."
     },
     {
-     "start": 13.54,
-     "end": 19.953,
+     "start": 17.14,
+     "end": 23.553,
      "text": "Mana satu yang patut anda percayai? Dalam video ini, kita belajar membezakan perbincangan pelabur daripada maklumat rasmi."
     }
    ],
-   "end": 21.283
+   "end": 24.883
   },
   {
-   "start": 21.283,
+   "start": 24.883,
    "cues": [
     {
-     "start": 22.033,
-     "end": 26.13,
+     "start": 25.633,
+     "end": 29.73,
      "text": "Selamat datang ke Video 10: i3investor untuk Kajian Saham Malaysia."
     },
     {
-     "start": 26.51,
-     "end": 32.207,
+     "start": 30.11,
+     "end": 35.807,
      "text": "Kita akan belajar mencari profil syarikat, membaca keputusan suku tahunan, dan memahami pengumuman syarikat."
     },
     {
-     "start": 32.587,
-     "end": 40.6,
+     "start": 36.187,
+     "end": 44.2,
      "text": "Kita juga akan menyemak maklumat dividen dan urus niaga pengarah, membezakan perbincangan pelabur daripada pengumuman rasmi, dan menyemak silang dengan Bursa Malaysia."
     }
    ],
-   "end": 42.33
+   "end": 45.93
   },
   {
-   "start": 42.33,
+   "start": 45.93,
    "cues": [
     {
-     "start": 43.08,
-     "end": 50.428,
+     "start": 46.68,
+     "end": 54.028,
      "text": "i3investor ialah portal maklumat pelaburan yang popular dalam kalangan pelabur Malaysia, di klse.i3investor.com."
     },
     {
-     "start": 50.808,
-     "end": 60.733,
+     "start": 54.408,
+     "end": 64.333,
      "text": "Halaman setiap saham mengumpulkan maklumat seperti harga, keputusan suku tahunan, pengumuman, entitlement atau dividen, dan urus niaga pengarah serta pemegang saham utama."
     },
     {
-     "start": 61.113,
-     "end": 64.768,
+     "start": 64.713,
+     "end": 68.368,
      "text": "Ia juga mempunyai forum dan blog, di mana pengguna berkongsi pendapat."
     },
     {
-     "start": 65.148,
-     "end": 76.606,
+     "start": 68.748,
+     "end": 80.206,
      "text": "Banyak maklumat asas boleh dibaca secara percuma. Sesetengah ciri mungkin memerlukan akaun. Paparan dalam video ini ialah ilustrasi ringkas — nama menu sebenar mungkin berbeza."
     }
    ],
-   "end": 77.936
+   "end": 81.536
   },
   {
-   "start": 77.936,
+   "start": 81.536,
    "cues": [
     {
-     "start": 78.686,
-     "end": 86.078,
+     "start": 82.286,
+     "end": 89.678,
      "text": "Langkah pertama: cari syarikat menggunakan nama atau kod saham. Setiap saham di Bursa Malaysia mempunyai kod saham yang unik."
     },
     {
-     "start": 86.458,
-     "end": 94.53,
+     "start": 90.058,
+     "end": 98.13,
      "text": "Halaman profil biasanya menunjukkan pasaran — Pasaran Utama atau Pasaran ACE — sektor, harga terkini dan ringkasan maklumat syarikat."
     },
     {
-     "start": 94.91,
-     "end": 100.688,
+     "start": 98.51,
+     "end": 104.288,
      "text": "Pastikan anda memilih saham biasa syarikat itu, dan bukan waran atau sekuriti lain yang mempunyai nama hampir sama."
     }
    ],
-   "end": 102.018
+   "end": 105.618
   },
   {
-   "start": 102.018,
+   "start": 105.618,
    "cues": [
     {
-     "start": 102.768,
-     "end": 110.109,
+     "start": 106.368,
+     "end": 113.709,
      "text": "Langkah kedua: keputusan suku tahunan. Jadual ini biasanya menyenaraikan revenue, untung dan EPS bagi setiap suku."
     },
     {
-     "start": 110.489,
-     "end": 120.588,
+     "start": 114.089,
+     "end": 124.188,
      "text": "Bagi ABC Berhad, jumlah empat suku memberikan revenue RM500 juta, dan untung bersih RM57 juta — sama dengan angka tahunan yang kita kaji sebelum ini."
     },
     {
-     "start": 120.968,
-     "end": 136.924,
+     "start": 124.568,
+     "end": 140.524,
      "text": "Bandingkan suku keempat dengan suku yang sama tahun lepas. Revenue naik daripada 120 kepada 137 juta, iaitu 14.2 peratus. Untung bersih naik daripada 13 kepada 16.5 juta, iaitu 26.9 peratus."
     },
     {
-     "start": 137.304,
-     "end": 146.604,
+     "start": 140.904,
+     "end": 150.204,
      "text": "Jumlah EPS empat suku terkini, kira-kira 14.25 sen, ialah EPS 12 bulan lepas — asas kepada trailing P/E."
     }
    ],
-   "end": 147.934
+   "end": 151.534
   },
   {
-   "start": 147.934,
+   "start": 151.534,
    "cues": [
     {
-     "start": 148.684,
-     "end": 156.242,
+     "start": 152.284,
+     "end": 159.842,
      "text": "Langkah ketiga: pengumuman syarikat. Syarikat tersenarai wajib membuat pengumuman kepada Bursa Malaysia mengikut Keperluan Penyenaraian."
     },
     {
-     "start": 156.622,
-     "end": 165.952,
+     "start": 160.222,
+     "end": 169.552,
      "text": "Jenis pengumuman biasa termasuk keputusan kewangan, entitlement seperti dividen, perubahan kepentingan pengarah, dan perubahan kepentingan pemegang saham utama."
     },
     {
-     "start": 166.332,
-     "end": 171.157,
+     "start": 169.932,
+     "end": 174.757,
      "text": "Ada juga pengumuman tentang kontrak baharu, cadangan korporat dan perubahan lembaga pengarah."
     },
     {
-     "start": 171.537,
-     "end": 179.6,
+     "start": 175.137,
+     "end": 183.2,
      "text": "i3investor memaparkan semula pengumuman ini. Untuk butiran penuh, buka dokumen asal yang difailkan di laman Bursa Malaysia."
     }
    ],
-   "end": 180.93
+   "end": 184.53
   },
   {
-   "start": 180.93,
+   "start": 184.53,
    "cues": [
     {
-     "start": 181.68,
-     "end": 185.745,
+     "start": 185.28,
+     "end": 189.345,
      "text": "Langkah keempat: maklumat dividen, biasanya di bahagian entitlement."
     },
     {
-     "start": 186.125,
-     "end": 192.193,
+     "start": 189.725,
+     "end": 195.793,
      "text": "Anda boleh melihat jenis dividen, jumlah sesaham, tarikh ex, tarikh kelayakan dan tarikh bayaran."
     },
     {
-     "start": 192.573,
-     "end": 199.11,
+     "start": 196.173,
+     "end": 202.71,
      "text": "Gunakan sejarah dividen untuk menilai konsistensi. Adakah dividen stabil, meningkat, atau tidak menentu?"
     },
     {
-     "start": 199.49,
-     "end": 205.462,
+     "start": 203.09,
+     "end": 209.062,
      "text": "Ingat apa yang kita pelajari: jumlahkan dividen bagi tempoh 12 bulan yang betul, dan asingkan dividen khas."
     }
    ],
-   "end": 206.792
+   "end": 210.392
   },
   {
-   "start": 206.792,
+   "start": 210.392,
    "cues": [
     {
-     "start": 207.542,
-     "end": 211.392,
+     "start": 211.142,
+     "end": 214.992,
      "text": "Langkah kelima: urus niaga pengarah dan pemegang saham utama."
     },
     {
-     "start": 211.772,
-     "end": 218.16,
+     "start": 215.372,
+     "end": 221.76,
      "text": "Bahagian ini menyenaraikan siapa yang membeli atau menjual, jumlah saham, tarikh, dan sama ada kepentingan itu langsung atau tidak langsung."
     },
     {
-     "start": 218.54,
-     "end": 223.256,
+     "start": 222.14,
+     "end": 226.856,
      "text": "Maklumat ini berasal daripada pengumuman rasmi yang diwajibkan oleh undang-undang dan Keperluan Penyenaraian."
     },
     {
-     "start": 223.636,
-     "end": 228.845,
+     "start": 227.236,
+     "end": 232.445,
      "text": "Cara mentafsir urus niaga ini dengan betul — dan hadnya — akan dibincangkan dalam Video 12."
     }
    ],
-   "end": 230.175
+   "end": 233.775
   },
   {
-   "start": 230.175,
+   "start": 233.775,
    "cues": [
     {
-     "start": 230.925,
-     "end": 235.593,
+     "start": 234.525,
+     "end": 239.193,
      "text": "Sekarang, bahagian yang sangat penting: forum dan blog berbanding pengumuman rasmi."
     },
     {
-     "start": 235.973,
-     "end": 245.665,
+     "start": 239.573,
+     "end": 249.265,
      "text": "Perbincangan pelabur ialah pendapat peribadi. Ia boleh berguna untuk idea, tetapi boleh juga berat sebelah, tidak tepat, atau bertujuan mempengaruhi harga."
     },
     {
-     "start": 246.045,
-     "end": 249.863,
+     "start": 249.645,
+     "end": 253.463,
      "text": "Penulis mungkin sudah memegang saham itu, dan tiada siapa yang mengesahkan dakwaan mereka."
     },
     {
-     "start": 250.243,
-     "end": 257.072,
+     "start": 253.843,
+     "end": 260.672,
      "text": "Pengumuman rasmi pula difailkan oleh syarikat kepada Bursa Malaysia, dan tertakluk kepada Keperluan Penyenaraian dan undang-undang sekuriti."
     },
     {
-     "start": 257.452,
-     "end": 262.238,
+     "start": 261.052,
+     "end": 265.838,
      "text": "Jadi, gunakan forum untuk mencari soalan — dan pengumuman rasmi untuk mencari jawapan."
     }
    ],
-   "end": 263.568
+   "end": 267.168
   },
   {
-   "start": 263.568,
+   "start": 267.168,
    "cues": [
     {
-     "start": 264.318,
-     "end": 266.677,
+     "start": 267.918,
+     "end": 270.277,
      "text": "Akhir sekali, semak silang maklumat penting."
     },
     {
-     "start": 267.057,
-     "end": 275.533,
+     "start": 270.657,
+     "end": 279.133,
      "text": "Gunakan i3investor untuk akses pantas. Kemudian buka pengumuman asal di laman Bursa Malaysia untuk mengesahkan angka dan butiran."
     },
     {
-     "start": 275.913,
-     "end": 281.052,
+     "start": 279.513,
+     "end": 284.652,
      "text": "Untuk maklumat lebih mendalam, rujuk laporan tahunan dan laman perhubungan pelabur syarikat."
     },
     {
-     "start": 281.432,
-     "end": 291.237,
+     "start": 285.032,
+     "end": 294.837,
      "text": "Seperti dalam video sebelum ini, selepas kajian selesai, syarikat yang ingin dipantau boleh dimasukkan ke dalam senarai pantauan di platform equity anda — contohnya POEMS MY daripada Phillip Capital."
     }
    ],
-   "end": 292.567
+   "end": 296.167
   },
   {
-   "start": 292.567,
+   "start": 296.167,
    "cues": [
     {
-     "start": 293.317,
-     "end": 294.768,
+     "start": 296.917,
+     "end": 298.368,
      "text": "Beberapa kesilapan biasa."
     },
     {
-     "start": 295.148,
-     "end": 298.004,
+     "start": 298.748,
+     "end": 301.604,
      "text": "Satu, membuat keputusan berdasarkan khabar angin di forum."
     },
     {
-     "start": 298.384,
-     "end": 302.378,
+     "start": 301.984,
+     "end": 305.978,
      "text": "Dua, membaca tajuk pengumuman sahaja tanpa membuka dokumen penuh."
     },
     {
-     "start": 302.758,
-     "end": 307.172,
+     "start": 306.358,
+     "end": 310.772,
      "text": "Tiga, tersilap memilih waran atau sekuriti lain dengan nama yang hampir sama."
     },
     {
-     "start": 307.552,
-     "end": 313.08,
+     "start": 311.152,
+     "end": 316.68,
      "text": "Empat, membandingkan suku semasa dengan suku sebelumnya sahaja, tanpa melihat suku yang sama tahun lepas."
     }
    ],
-   "end": 314.41
+   "end": 318.01
   },
   {
-   "start": 314.41,
+   "start": 318.01,
    "cues": [
     {
-     "start": 315.16,
-     "end": 316.072,
+     "start": 318.76,
+     "end": 319.672,
      "text": "Ringkasnya."
     },
     {
-     "start": 316.452,
-     "end": 323.999,
+     "start": 320.052,
+     "end": 327.599,
      "text": "i3investor mengumpulkan profil, keputusan suku tahunan, pengumuman, dividen dan urus niaga insider bagi saham Bursa Malaysia."
     },
     {
-     "start": 324.379,
-     "end": 331.618,
+     "start": 327.979,
+     "end": 335.218,
      "text": "Forum ialah pendapat; pengumuman rasmi ialah sumber utama. Sentiasa sahkan dengan laman Bursa Malaysia."
     },
     {
-     "start": 331.998,
-     "end": 337.769,
+     "start": 335.598,
+     "end": 341.369,
      "text": "Dalam video seterusnya, kita belajar membaca sentimen pasaran — dan mengapa harga boleh jatuh walaupun keputusan baik."
     }
    ],
-   "end": 339.699
+   "end": 343.299
   },
   {
-   "start": 339.699,
+   "start": 343.299,
    "cues": [
     {
-     "start": 340.449,
-     "end": 346.812,
+     "start": 344.049,
+     "end": 350.412,
      "text": "Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak sumber rasmi untuk maklumat terkini."
     }
    ],
-   "end": 350.342
+   "end": 353.942
   },
   {
-   "start": 350.342,
+   "start": 353.942,
    "cues": [
     {
-     "start": 351.092,
-     "end": 356.58,
+     "start": 354.692,
+     "end": 360.18,
      "text": "Capital Market Institute. Understanding Markets. Building Knowledge."
     }
    ],
-   "end": 360.51
+   "end": 364.11
   }
  ],
- "total": 360.51
+ "total": 364.11,
+ "intro": 3.6
 }

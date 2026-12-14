@@ -1,207 +1,207 @@
 1
-00:00:00,750 --> 00:00:04,507
+00:00:04,350 --> 00:00:08,107
 Laporan tahunan sebuah syarikat boleh mencecah lebih 200 muka surat.
 
 2
-00:00:04,587 --> 00:00:08,813
+00:00:08,187 --> 00:00:12,413
 Bagi pelabur baharu, mencari angka utama di dalamnya boleh mengambil masa yang lama.
 
 3
-00:00:08,893 --> 00:00:18,663
+00:00:12,493 --> 00:00:22,263
 Platform percuma boleh memaparkan ringkasan revenue, untung, aliran tunai dan nisbah dalam beberapa klik. Tetapi kita perlu tahu cara membacanya — dan hadnya.
 
 4
-00:00:20,443 --> 00:00:24,542
+00:00:24,043 --> 00:00:28,142
 Selamat datang ke Video 09: TradingView untuk Kajian Syarikat.
 
 5
-00:00:24,622 --> 00:00:31,894
+00:00:28,222 --> 00:00:35,494
 Kita akan belajar mencari syarikat Bursa Malaysia, dan membaca penyata pendapatan, kunci kira-kira dan aliran tunai di platform ini.
 
 6
-00:00:31,974 --> 00:00:36,768
+00:00:35,574 --> 00:00:40,367
 Kemudian, kita gunakan Stock Screener untuk membandingkan syarikat menggunakan penunjuk kewangan.
 
 7
-00:00:38,948 --> 00:00:46,256
+00:00:42,547 --> 00:00:49,856
 TradingView ialah platform carta dan data pasaran yang boleh diakses melalui pelayar web dan aplikasi mudah alih, di tradingview.com.
 
 8
-00:00:46,336 --> 00:00:54,022
+00:00:49,936 --> 00:00:57,622
 Ia mempunyai pelan asas percuma, dan pelan berbayar dengan ciri tambahan. Sesetengah ciri dan data memerlukan langganan.
 
 9
-00:00:54,102 --> 00:01:06,303
+00:00:57,702 --> 00:01:09,903
 Saham Bursa Malaysia disenaraikan di bawah kod bursa MYX. Menurut halaman liputan data TradingView, data harga Bursa bagi pengguna percuma adalah tertangguh — semak halaman tersebut untuk butiran terkini.
 
 10
-00:01:06,383 --> 00:01:14,665
+00:01:09,983 --> 00:01:18,265
 Data kewangan syarikat dibekalkan oleh penyedia data pihak ketiga. TradingView sendiri menyatakan bahawa ia mungkin berbeza daripada laporan korporat.
 
 11
-00:01:14,745 --> 00:01:23,827
+00:01:18,345 --> 00:01:27,427
 Semua paparan antara muka dalam video ini ialah ilustrasi ringkas. Rupa, nama menu dan ciri sebenar boleh berubah dari semasa ke semasa.
 
 12
-00:01:25,607 --> 00:01:30,407
+00:01:29,207 --> 00:01:34,007
 Langkah pertama: cari syarikat. Gunakan kotak carian di bahagian atas.
 
 13
-00:01:30,487 --> 00:01:35,734
+00:01:34,087 --> 00:01:39,334
 Taip nama syarikat atau nama ringkas sahamnya. Senarai keputusan akan dipaparkan.
 
 14
-00:01:35,814 --> 00:01:44,358
+00:01:39,414 --> 00:01:47,958
 Pilih keputusan yang menunjukkan bursa MYX — iaitu Bursa Malaysia. Nama yang sama mungkin wujud di bursa lain.
 
 15
-00:01:44,438 --> 00:01:50,450
+00:01:48,038 --> 00:01:54,050
 Dalam ilustrasi ini, kita menggunakan ABC Berhad, syarikat rekaan yang sama dalam video-video sebelum ini.
 
 16
-00:01:52,230 --> 00:01:55,578
+00:01:55,830 --> 00:01:59,178
 Langkah kedua: buka bahagian kewangan, atau Financials, bagi syarikat tersebut.
 
 17
-00:01:55,658 --> 00:02:06,356
+00:01:59,258 --> 00:02:09,956
 Anda akan melihat beberapa tab, seperti ringkasan, penyata pendapatan, kunci kira-kira, aliran tunai dan statistik. Biasanya anda boleh memilih paparan tahunan atau suku tahunan.
 
 18
-00:02:06,436 --> 00:02:13,045
+00:02:10,036 --> 00:02:16,645
 Dalam penyata pendapatan, cari baris jumlah revenue, untung kasar, pendapatan operasi dan pendapatan bersih — atau net income.
 
 19
-00:02:13,125 --> 00:02:16,794
+00:02:16,725 --> 00:02:20,394
 EPS asas dan cair juga biasanya dipaparkan di sini.
 
 20
-00:02:16,874 --> 00:02:21,913
+00:02:20,474 --> 00:02:25,513
 Perhatikan bahawa platform mungkin menggunakan nama baris dalam bahasa Inggeris yang berbeza sedikit daripada laporan syarikat.
 
 21
-00:02:23,693 --> 00:02:30,086
+00:02:27,293 --> 00:02:33,686
 Tab kunci kira-kira menunjukkan jumlah aset, jumlah liabiliti dan ekuiti — serta biasanya jumlah hutang.
 
 22
-00:02:30,166 --> 00:02:38,118
+00:02:33,766 --> 00:02:41,718
 Perhatikan bagaimana platform mentakrifkan hutang. Ia mungkin termasuk liabiliti pajakan, jadi angkanya mungkin berbeza daripada pinjaman bank sahaja.
 
 23
-00:02:38,198 --> 00:02:45,405
+00:02:41,798 --> 00:02:49,005
 Tab aliran tunai menunjukkan tunai daripada operasi, pelaburan dan pembiayaan, dan selalunya aliran tunai bebas.
 
 24
-00:02:45,485 --> 00:02:51,943
+00:02:49,085 --> 00:02:55,543
 Gunakan apa yang kita pelajari: bandingkan tunai operasi dengan untung bersih, dan aliran tunai bebas dengan dividen.
 
 25
-00:02:53,723 --> 00:02:59,651
+00:02:57,323 --> 00:03:03,251
 Tab statistik memaparkan nisbah seperti P/E, ROE, margin dan dividend yield.
 
 26
-00:02:59,731 --> 00:03:08,853
+00:03:03,331 --> 00:03:12,453
 Ini menjimatkan masa. Tetapi ingat, platform mungkin menggunakan data 12 bulan lepas, ekuiti akhir dan bukan purata, atau definisi lain.
 
 27
-00:03:08,933 --> 00:03:19,914
+00:03:12,533 --> 00:03:23,514
 Contohnya, ROE ABC Berhad yang kita kira menggunakan ekuiti purata ialah 12.2 peratus. Platform yang menggunakan ekuiti akhir mungkin menunjukkan 11.8 peratus.
 
 28
-00:03:19,994 --> 00:03:27,232
+00:03:23,594 --> 00:03:30,832
 Untuk keputusan penting, sentiasa semak semula angka utama dengan laporan kewangan rasmi syarikat di laman Bursa Malaysia.
 
 29
-00:03:29,012 --> 00:03:34,412
+00:03:32,612 --> 00:03:38,012
 Seterusnya, Stock Screener — alat untuk menapis banyak saham sekali gus berdasarkan kriteria.
 
 30
-00:03:34,492 --> 00:03:44,494
+00:03:38,092 --> 00:03:48,094
 Mula-mula, pilih pasaran Malaysia. Kemudian tambah penapis, contohnya sektor, P/E, ROE, dividend yield dan permodalan pasaran.
 
 31
-00:03:44,574 --> 00:03:50,980
+00:03:48,174 --> 00:03:54,580
 Dalam contoh ini: sektor yang sama, ROE melebihi 10 peratus, dan P/E di bawah 20 kali.
 
 32
-00:03:51,060 --> 00:03:59,691
+00:03:54,660 --> 00:04:03,291
 Penapis hanya menghasilkan senarai pendek. Ia bukan senarai saham untuk dibeli. Setiap syarikat masih perlu dikaji satu demi satu.
 
 33
-00:03:59,771 --> 00:04:03,945
+00:04:03,371 --> 00:04:07,545
 Bilangan penapis dan ciri yang tersedia mungkin bergantung pada pelan langganan anda.
 
 34
-00:04:05,725 --> 00:04:10,839
+00:04:09,325 --> 00:04:14,439
 Sekarang, bandingkan senarai pendek itu. Semua angka di sini ialah ilustrasi.
 
 35
-00:04:10,919 --> 00:04:19,940
+00:04:14,519 --> 00:04:23,540
 DEF mempunyai P/E paling rendah dan yield paling tinggi. Soalannya: mengapa? Adakah untungnya sedang merosot, atau hutangnya tinggi?
 
 36
-00:04:20,020 --> 00:04:27,796
+00:04:23,620 --> 00:04:31,396
 JKL mempunyai ROE paling tinggi tetapi P/E juga paling tinggi. Adakah ROE itu dipacu pertumbuhan, atau oleh hutang?
 
 37
-00:04:27,876 --> 00:04:35,824
+00:04:31,476 --> 00:04:39,424
 Setiap angka membuka soalan. Jawapannya ada dalam laporan kewangan dan pengumuman syarikat — yang kita akan terokai dalam video seterusnya.
 
 38
-00:04:37,604 --> 00:04:39,946
+00:04:41,204 --> 00:04:43,546
 Mari susun aliran kerja yang praktikal.
 
 39
-00:04:40,026 --> 00:04:50,960
+00:04:43,626 --> 00:04:54,560
 Gunakan screener untuk senarai pendek. Kaji penyata kewangan setiap syarikat. Kemudian sahkan angka utama dengan laporan rasmi di laman Bursa Malaysia.
 
 40
-00:04:51,040 --> 00:05:04,132
+00:04:54,640 --> 00:05:07,732
 Selepas kita melakukan kajian fundamental dan mengenal pasti syarikat yang ingin dipantau, kita boleh menggunakan platform equity seperti POEMS MY daripada Phillip Capital Sdn Bhd, untuk melengkapkan workflow pemantauan dan akses pasaran saham.
 
 41
-00:05:04,212 --> 00:05:15,461
+00:05:07,812 --> 00:05:19,061
 Platform dagangan membantu pemantauan dan pelaksanaan — ia bukan pengganti kepada kajian anda sendiri. Semak ciri, yuran dan terma terkini di laman rasmi Phillip Capital.
 
 42
-00:05:17,241 --> 00:05:20,270
+00:05:20,841 --> 00:05:23,870
 Beberapa kesilapan biasa semasa menggunakan platform data.
 
 43
-00:05:20,350 --> 00:05:27,234
+00:05:23,950 --> 00:05:30,834
 Satu, menganggap data platform sentiasa tepat. Sahkan angka penting dengan laporan rasmi.
 
 44
-00:05:27,314 --> 00:05:32,170
+00:05:30,914 --> 00:05:35,770
 Dua, mencampur angka TTM, tahunan dan suku tahunan dalam satu perbandingan.
 
 45
-00:05:32,250 --> 00:05:36,272
+00:05:35,850 --> 00:05:39,872
 Tiga, membeli terus daripada hasil screener tanpa kajian lanjut.
 
 46
-00:05:36,352 --> 00:05:43,713
+00:05:39,952 --> 00:05:47,313
 Empat, menganggap harga yang dipaparkan sentiasa masa nyata. Pada pelan percuma, data harga Bursa mungkin tertangguh.
 
 47
-00:05:45,493 --> 00:05:46,705
+00:05:49,093 --> 00:05:50,305
 Ringkasnya.
 
 48
-00:05:46,785 --> 00:05:56,440
+00:05:50,385 --> 00:06:00,040
 Cari syarikat dan pastikan bursa ialah MYX. Bahagian Financials memaparkan penyata pendapatan, kunci kira-kira, aliran tunai dan statistik.
 
 49
-00:05:56,520 --> 00:06:04,500
+00:06:00,120 --> 00:06:08,100
 Stock Screener membantu menghasilkan senarai pendek. Semak definisi nisbah, dan sahkan angka utama dengan laporan rasmi.
 
 50
-00:06:04,580 --> 00:06:11,652
+00:06:08,180 --> 00:06:15,252
 Dalam video seterusnya, kita gunakan i3investor untuk keputusan suku tahunan, pengumuman, dividen dan urus niaga pengarah.
 
 51
-00:06:14,032 --> 00:06:20,694
+00:06:17,632 --> 00:06:24,294
 Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak sumber rasmi untuk maklumat terkini.
 
 52
-00:06:24,674 --> 00:06:30,463
+00:06:28,274 --> 00:06:34,063
 Capital Market Institute. Understanding Markets. Building Knowledge.
