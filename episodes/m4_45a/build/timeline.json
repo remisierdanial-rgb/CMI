@@ -1,0 +1,437 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "cues": [
+    {
+     "start": 0.75,
+     "end": 6.76,
+     "text": "Selamat datang ke Video 4.5A. Ini bahagian pertama daripada tiga video tentang market-open plan."
+    },
+    {
+     "start": 7.14,
+     "end": 15.601,
+     "text": "Analisis hujung minggu dan watchlist kini perlu ditukar menjadi tindakan. Tetapi sebelum pasaran dibuka, kita semak apa yang berubah sejak pelan ditulis."
+    },
+    {
+     "start": 15.981,
+     "end": 21.935,
+     "text": "Kita lalui semakan pasaran global, berita korporat, dan cara mencari pengumuman rasmi di Bursa Malaysia."
+    },
+    {
+     "start": 22.315,
+     "end": 30.365,
+     "text": "Kemudian kita pelajari cara memerhati pembukaan pasaran: harga pembukaan, gap, volume awal, bid dan ask, breadth dan tingkah laku sektor."
+    }
+   ],
+   "end": 32.195
+  },
+  {
+   "start": 32.195,
+   "cues": [
+    {
+     "start": 32.945,
+     "end": 35.417,
+     "text": "Persediaan sebelum pasaran dibuka mengikut empat langkah."
+    },
+    {
+     "start": 35.797,
+     "end": 43.753,
+     "text": "Satu, semak pasaran global dan faktor makro. Dua, semak berita dan pengumuman korporat bagi saham dalam watchlist."
+    },
+    {
+     "start": 44.133,
+     "end": 53.788,
+     "text": "Tiga, sahkan semula paras dalam watchlist: adakah ia masih relevan? Empat, laraskan pelan jika perlu, contohnya mengurangkan saiz atau membatalkan setup."
+    },
+    {
+     "start": 54.168,
+     "end": 58.881,
+     "text": "Matlamatnya bukan mencari idea baru, tetapi memastikan pelan sedia ada masih sah."
+    }
+   ],
+   "end": 60.211
+  },
+  {
+   "start": 60.211,
+   "cues": [
+    {
+     "start": 60.961,
+     "end": 64.808,
+     "text": "Enam faktor global yang biasa disemak sebelum pasaran Malaysia dibuka."
+    },
+    {
+     "start": 65.188,
+     "end": 74.025,
+     "text": "Prestasi pasaran Amerika Syarikat pada malam sebelumnya, kerana ia sering mempengaruhi sentimen awal di Asia. Kemudian sentimen pasaran Asia yang dibuka lebih awal."
+    },
+    {
+     "start": 74.405,
+     "end": 85.119,
+     "text": "Jangkaan kadar faedah, yang boleh mempengaruhi penilaian saham dan sektor seperti perbankan. Dan pergerakan mata wang, termasuk ringgit, yang boleh mempengaruhi aliran dana asing."
+    },
+    {
+     "start": 85.499,
+     "end": 97.148,
+     "text": "Harga komoditi seperti minyak mentah dan minyak sawit, yang berkait dengan sektor tenaga dan perladangan. Akhir sekali, perkembangan ekonomi global yang penting, contohnya data ekonomi utama."
+    },
+    {
+     "start": 97.528,
+     "end": 104.447,
+     "text": "Faktor-faktor ini memberi konteks. Ia tidak menentukan arah setiap saham, dan hubungannya boleh berubah."
+    }
+   ],
+   "end": 105.777
+  },
+  {
+   "start": 105.777,
+   "cues": [
+    {
+     "start": 106.527,
+     "end": 112.064,
+     "text": "Seterusnya, berita korporat. Berikut enam jenis pengumuman yang boleh menggerakkan harga saham."
+    },
+    {
+     "start": 112.444,
+     "end": 120.578,
+     "text": "Keputusan suku tahunan, yang menunjukkan prestasi kewangan terkini. Pengumuman dividen. Dan penggabungan atau pengambilalihan."
+    },
+    {
+     "start": 120.958,
+     "end": 128.252,
+     "text": "Terbitan hak, atau rights issue, dan private placement. Kedua-duanya menambah bilangan saham, jadi pemegang saham sedia ada boleh mengalami pencairan."
+    },
+    {
+     "start": 128.632,
+     "end": 134.595,
+     "text": "Dan pengumuman material lain, contohnya kontrak besar, litigasi, atau perubahan pengurusan."
+    },
+    {
+     "start": 134.975,
+     "end": 140.546,
+     "text": "Peraturan kita: jangan bergantung pada khabar angin atau media sosial. Baca pengumuman rasmi."
+    }
+   ],
+   "end": 141.876
+  },
+  {
+   "start": 141.876,
+   "cues": [
+    {
+     "start": 142.626,
+     "end": 148.423,
+     "text": "Untuk saham Bursa Malaysia, sumber rasmi ialah laman web Bursa Malaysia di bursamalaysia.com."
+    },
+    {
+     "start": 148.803,
+     "end": 153.185,
+     "text": "Buka laman web itu dan pergi ke bahagian maklumat pasaran, kemudian pengumuman syarikat."
+    },
+    {
+     "start": 153.565,
+     "end": 157.681,
+     "text": "Tapis mengikut nama syarikat atau kod saham, tarikh, dan kategori pengumuman."
+    },
+    {
+     "start": 158.061,
+     "end": 164.486,
+     "text": "Buka pengumuman dan baca dokumen penuh, bukan tajuknya sahaja. Semak tarikh dan masa pengumuman dibuat."
+    },
+    {
+     "start": 164.866,
+     "end": 171.175,
+     "text": "Susunan menu laman web boleh berubah. Dalam video ini, kita tidak memaparkan sebarang berita syarikat sebenar."
+    }
+   ],
+   "end": 172.505
+  },
+  {
+   "start": 172.505,
+   "cues": [
+    {
+     "start": 173.255,
+     "end": 176.713,
+     "text": "Jika saham dalam watchlist anda ada pengumuman baru, apa yang perlu dibuat?"
+    },
+    {
+     "start": 177.093,
+     "end": 183.998,
+     "text": "Pertama, fahami isinya. Jika anda tidak faham kesannya, lebih selamat untuk tidak berdagang saham itu hari ini."
+    },
+    {
+     "start": 184.378,
+     "end": 191.502,
+     "text": "Kedua, jangkakan volatiliti. Berita material boleh menyebabkan gap besar dan pergerakan yang tidak mengikut paras teknikal."
+    },
+    {
+     "start": 191.882,
+     "end": 199.347,
+     "text": "Ketiga, nilai semula pelan: paras entry, stop-loss dan saiz posisi mungkin perlu dilaraskan, atau setup dibatalkan."
+    }
+   ],
+   "end": 200.677
+  },
+  {
+   "start": 200.677,
+   "cues": [
+    {
+     "start": 201.427,
+     "end": 209.842,
+     "text": "Sebelum memerhati pembukaan, fahami struktur sesi dagangan Bursa Malaysia. Sentiasa sahkan waktu terkini di laman web rasmi Bursa."
+    },
+    {
+     "start": 210.222,
+     "end": 219.028,
+     "text": "Sesi pra-pembukaan berlaku sebelum dagangan berterusan bermula. Pesanan boleh dimasukkan, dan harga pembukaan ditentukan apabila sesi dibuka."
+    },
+    {
+     "start": 219.408,
+     "end": 224.134,
+     "text": "Kemudian sesi pagi dengan dagangan berterusan, rehat tengah hari, dan sesi petang."
+    },
+    {
+     "start": 224.514,
+     "end": 229.866,
+     "text": "Hari dagangan berakhir dengan sesi pra-penutupan dan trading at last, di mana harga penutup ditentukan."
+    }
+   ],
+   "end": 231.196
+  },
+  {
+   "start": 231.196,
+   "cues": [
+    {
+     "start": 231.946,
+     "end": 237.429,
+     "text": "Gap berlaku apabila harga pembukaan jauh berbeza daripada harga penutup sebelumnya, meninggalkan ruang kosong di carta."
+    },
+    {
+     "start": 237.809,
+     "end": 244.615,
+     "text": "Gap up yang bertahan: harga dibuka lebih tinggi dan terus dibeli. Permintaan kuat menyokong harga baru."
+    },
+    {
+     "start": 244.995,
+     "end": 253.752,
+     "text": "Gap up yang gagal: harga dibuka lebih tinggi, tetapi penjual mengambil untung, dan harga jatuh semula menutup gap. Pembeli awal terperangkap."
+    },
+    {
+     "start": 254.132,
+     "end": 263.336,
+     "text": "Gap down: harga dibuka lebih rendah, sering kerana berita negatif. Ia boleh melepasi stop-loss anda, jadi kerugian sebenar mungkin lebih besar daripada dirancang."
+    }
+   ],
+   "end": 265.066
+  },
+  {
+   "start": 265.066,
+   "cues": [
+    {
+     "start": 265.816,
+     "end": 273.439,
+     "text": "Kenapa gap up tidak semestinya peluang beli? Lihat kesannya pada risiko. Contoh fiksyen."
+    },
+    {
+     "start": 273.819,
+     "end": 284.686,
+     "text": "Harga penutup semalam RM1.50. Pelan anda: entry RM1.52, stop-loss RM1.46. Risiko dirancang RM0.06 sesaham."
+    },
+    {
+     "start": 285.066,
+     "end": 290.209,
+     "text": "Hari ini harga dibuka pada RM1.60, gap up sebanyak 6.67 peratus."
+    },
+    {
+     "start": 290.589,
+     "end": 297.908,
+     "text": "Jika anda membeli pada pembukaan dengan stop yang sama, risiko menjadi RM0.14 sesaham, iaitu 2.33 kali ganda risiko yang dirancang."
+    },
+    {
+     "start": 298.288,
+     "end": 305.418,
+     "text": "Pilihan profesional: tunggu harga stabil dan bina struktur baru, kurangkan saiz posisi, atau lepaskan peluang ini."
+    }
+   ],
+   "end": 306.748
+  },
+  {
+   "start": 306.748,
+   "cues": [
+    {
+     "start": 307.498,
+     "end": 313.472,
+     "text": "Pada pembukaan, perhatikan juga bid, ask dan order book. Ini contoh fiksyen."
+    },
+    {
+     "start": 313.852,
+     "end": 321.211,
+     "text": "Bid ialah harga tertinggi yang pembeli sanggup bayar sekarang. Ask ialah harga terendah yang penjual sanggup terima."
+    },
+    {
+     "start": 321.591,
+     "end": 334.143,
+     "text": "Spread ialah perbezaan antara ask dan bid. Di sini, 1.51 tolak 1.50, iaitu satu sen, satu tick dalam julat harga ini. Spread yang kecil menandakan kecairan yang baik."
+    },
+    {
+     "start": 334.523,
+     "end": 343.32,
+     "text": "Order book menunjukkan barisan pesanan pada setiap harga. Tetapi pesanan boleh dibatalkan pada bila-bila masa, jadi jangan anggap barisan besar sebagai sokongan yang pasti."
+    }
+   ],
+   "end": 345.15
+  },
+  {
+   "start": 345.15,
+   "cues": [
+    {
+     "start": 345.9,
+     "end": 349.598,
+     "text": "Ringkasnya, enam perkara untuk diperhatikan pada minit-minit pertama pasaran dibuka."
+    },
+    {
+     "start": 349.978,
+     "end": 355.907,
+     "text": "Harga pembukaan berbanding penutup semalam. Volume awal: adakah aktiviti lebih tinggi daripada biasa?"
+    },
+    {
+     "start": 356.287,
+     "end": 365.074,
+     "text": "Bid dan ask: adakah spread kecil, dan siapa yang lebih agresif? Reaksi harga: adakah harga bertahan atau ditolak dari paras penting?"
+    },
+    {
+     "start": 365.454,
+     "end": 372.857,
+     "text": "Market breadth: adakah kebanyakan saham naik atau turun? Tingkah laku sektor: adakah sektor saham anda memimpin atau ketinggalan hari ini?"
+    },
+    {
+     "start": 373.237,
+     "end": 382.335,
+     "text": "Minit-minit awal sering lebih bising dan tidak menentu. Ramai trader memerhati dahulu sebelum bertindak, seperti yang akan kita lihat dengan strategi ORB dalam video seterusnya."
+    }
+   ],
+   "end": 383.665
+  },
+  {
+   "start": 383.665,
+   "cues": [
+    {
+     "start": 384.415,
+     "end": 385.326,
+     "text": "Ringkasnya."
+    },
+    {
+     "start": 385.706,
+     "end": 389.332,
+     "text": "Persediaan pra-pasaran mengesahkan pelan, bukan menggantikannya."
+    },
+    {
+     "start": 389.712,
+     "end": 392.61,
+     "text": "Faktor global memberi konteks, bukan ramalan."
+    },
+    {
+     "start": 392.99,
+     "end": 396.626,
+     "text": "Gunakan pengumuman rasmi Bursa sahaja, dan baca dokumen penuh."
+    },
+    {
+     "start": 397.006,
+     "end": 400.59,
+     "text": "Gap up boleh menggandakan risiko, dan ia bukan isyarat beli automatik."
+    },
+    {
+     "start": 400.97,
+     "end": 404.463,
+     "text": "Spread ialah ask tolak bid, dan barisan pesanan boleh hilang."
+    }
+   ],
+   "end": 405.793
+  },
+  {
+   "start": 405.793,
+   "cues": [
+    {
+     "start": 406.543,
+     "end": 410.538,
+     "text": "Semakan pengetahuan. Cuba jawab sebelum jawapan dipaparkan."
+    },
+    {
+     "start": 410.918,
+     "end": 418.024,
+     "text": "Soalan satu. Harga penutup RM2.00, harga pembukaan RM2.10. Berapakah peratus gap?"
+    },
+    {
+     "start": 418.404,
+     "end": 426.297,
+     "text": "2.10 tolak 2.00, dibahagi 2.00, darab 100, sama dengan 5 peratus."
+    },
+    {
+     "start": 426.677,
+     "end": 434.747,
+     "text": "Soalan dua. Bid terbaik RM0.835, ask terbaik RM0.840. Berapakah spread?"
+    },
+    {
+     "start": 435.127,
+     "end": 437.911,
+     "text": "Setengah sen, iaitu satu tick dalam julat harga itu."
+    },
+    {
+     "start": 438.291,
+     "end": 445.518,
+     "text": "Soalan tiga. Saham dalam watchlist ada pengumuman rights issue yang anda tidak faham. Perlukah anda berdagang?"
+    },
+    {
+     "start": 445.898,
+     "end": 450.684,
+     "text": "Tidak. Fahami kesannya dahulu, atau lepaskan saham itu untuk hari ini."
+    }
+   ],
+   "end": 452.414
+  },
+  {
+   "start": 452.414,
+   "cues": [
+    {
+     "start": 453.164,
+     "end": 460.837,
+     "text": "Seterusnya, dalam Video 4.5B, kita laksanakan tiga strategi: breakout, pullback dan opening range breakout."
+    }
+   ],
+   "end": 463.167
+  },
+  {
+   "start": 463.167,
+   "cues": [
+    {
+     "start": 463.917,
+     "end": 466.521,
+     "text": "Rujukan untuk video ini dipaparkan di skrin."
+    }
+   ],
+   "end": 469.851
+  },
+  {
+   "start": 469.851,
+   "cues": [
+    {
+     "start": 470.601,
+     "end": 478.493,
+     "text": "Video ini untuk tujuan pendidikan sahaja. Ia bukan nasihat pelaburan atau cadangan untuk membeli atau menjual mana-mana sekuriti."
+    }
+   ],
+   "end": 480.823
+  },
+  {
+   "start": 480.823,
+   "cues": [
+    {
+     "start": 481.573,
+     "end": 487.062,
+     "text": "Capital Market Institute. Understanding Markets. Building Knowledge."
+    }
+   ],
+   "end": 490.592
+  }
+ ],
+ "total": 490.592
+}

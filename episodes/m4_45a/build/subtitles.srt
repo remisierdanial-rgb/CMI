@@ -1,0 +1,263 @@
+1
+00:00:00,750 --> 00:00:07,060
+Selamat datang ke Video 4.5A. Ini bahagian pertama daripada tiga video tentang market-open plan.
+
+2
+00:00:07,140 --> 00:00:15,901
+Analisis hujung minggu dan watchlist kini perlu ditukar menjadi tindakan. Tetapi sebelum pasaran dibuka, kita semak apa yang berubah sejak pelan ditulis.
+
+3
+00:00:15,981 --> 00:00:22,235
+Kita lalui semakan pasaran global, berita korporat, dan cara mencari pengumuman rasmi di Bursa Malaysia.
+
+4
+00:00:22,315 --> 00:00:30,665
+Kemudian kita pelajari cara memerhati pembukaan pasaran: harga pembukaan, gap, volume awal, bid dan ask, breadth dan tingkah laku sektor.
+
+5
+00:00:32,945 --> 00:00:35,717
+Persediaan sebelum pasaran dibuka mengikut empat langkah.
+
+6
+00:00:35,797 --> 00:00:44,053
+Satu, semak pasaran global dan faktor makro. Dua, semak berita dan pengumuman korporat bagi saham dalam watchlist.
+
+7
+00:00:44,133 --> 00:00:54,088
+Tiga, sahkan semula paras dalam watchlist: adakah ia masih relevan? Empat, laraskan pelan jika perlu, contohnya mengurangkan saiz atau membatalkan setup.
+
+8
+00:00:54,168 --> 00:00:59,181
+Matlamatnya bukan mencari idea baru, tetapi memastikan pelan sedia ada masih sah.
+
+9
+00:01:00,961 --> 00:01:05,108
+Enam faktor global yang biasa disemak sebelum pasaran Malaysia dibuka.
+
+10
+00:01:05,188 --> 00:01:14,325
+Prestasi pasaran Amerika Syarikat pada malam sebelumnya, kerana ia sering mempengaruhi sentimen awal di Asia. Kemudian sentimen pasaran Asia yang dibuka lebih awal.
+
+11
+00:01:14,405 --> 00:01:25,419
+Jangkaan kadar faedah, yang boleh mempengaruhi penilaian saham dan sektor seperti perbankan. Dan pergerakan mata wang, termasuk ringgit, yang boleh mempengaruhi aliran dana asing.
+
+12
+00:01:25,499 --> 00:01:37,448
+Harga komoditi seperti minyak mentah dan minyak sawit, yang berkait dengan sektor tenaga dan perladangan. Akhir sekali, perkembangan ekonomi global yang penting, contohnya data ekonomi utama.
+
+13
+00:01:37,528 --> 00:01:44,747
+Faktor-faktor ini memberi konteks. Ia tidak menentukan arah setiap saham, dan hubungannya boleh berubah.
+
+14
+00:01:46,527 --> 00:01:52,364
+Seterusnya, berita korporat. Berikut enam jenis pengumuman yang boleh menggerakkan harga saham.
+
+15
+00:01:52,444 --> 00:02:00,878
+Keputusan suku tahunan, yang menunjukkan prestasi kewangan terkini. Pengumuman dividen. Dan penggabungan atau pengambilalihan.
+
+16
+00:02:00,958 --> 00:02:08,552
+Terbitan hak, atau rights issue, dan private placement. Kedua-duanya menambah bilangan saham, jadi pemegang saham sedia ada boleh mengalami pencairan.
+
+17
+00:02:08,632 --> 00:02:14,895
+Dan pengumuman material lain, contohnya kontrak besar, litigasi, atau perubahan pengurusan.
+
+18
+00:02:14,975 --> 00:02:20,846
+Peraturan kita: jangan bergantung pada khabar angin atau media sosial. Baca pengumuman rasmi.
+
+19
+00:02:22,626 --> 00:02:28,723
+Untuk saham Bursa Malaysia, sumber rasmi ialah laman web Bursa Malaysia di bursamalaysia.com.
+
+20
+00:02:28,803 --> 00:02:33,485
+Buka laman web itu dan pergi ke bahagian maklumat pasaran, kemudian pengumuman syarikat.
+
+21
+00:02:33,565 --> 00:02:37,981
+Tapis mengikut nama syarikat atau kod saham, tarikh, dan kategori pengumuman.
+
+22
+00:02:38,061 --> 00:02:44,786
+Buka pengumuman dan baca dokumen penuh, bukan tajuknya sahaja. Semak tarikh dan masa pengumuman dibuat.
+
+23
+00:02:44,866 --> 00:02:51,475
+Susunan menu laman web boleh berubah. Dalam video ini, kita tidak memaparkan sebarang berita syarikat sebenar.
+
+24
+00:02:53,255 --> 00:02:57,013
+Jika saham dalam watchlist anda ada pengumuman baru, apa yang perlu dibuat?
+
+25
+00:02:57,093 --> 00:03:04,298
+Pertama, fahami isinya. Jika anda tidak faham kesannya, lebih selamat untuk tidak berdagang saham itu hari ini.
+
+26
+00:03:04,378 --> 00:03:11,802
+Kedua, jangkakan volatiliti. Berita material boleh menyebabkan gap besar dan pergerakan yang tidak mengikut paras teknikal.
+
+27
+00:03:11,882 --> 00:03:19,647
+Ketiga, nilai semula pelan: paras entry, stop-loss dan saiz posisi mungkin perlu dilaraskan, atau setup dibatalkan.
+
+28
+00:03:21,427 --> 00:03:30,142
+Sebelum memerhati pembukaan, fahami struktur sesi dagangan Bursa Malaysia. Sentiasa sahkan waktu terkini di laman web rasmi Bursa.
+
+29
+00:03:30,222 --> 00:03:39,328
+Sesi pra-pembukaan berlaku sebelum dagangan berterusan bermula. Pesanan boleh dimasukkan, dan harga pembukaan ditentukan apabila sesi dibuka.
+
+30
+00:03:39,408 --> 00:03:44,434
+Kemudian sesi pagi dengan dagangan berterusan, rehat tengah hari, dan sesi petang.
+
+31
+00:03:44,514 --> 00:03:50,166
+Hari dagangan berakhir dengan sesi pra-penutupan dan trading at last, di mana harga penutup ditentukan.
+
+32
+00:03:51,946 --> 00:03:57,729
+Gap berlaku apabila harga pembukaan jauh berbeza daripada harga penutup sebelumnya, meninggalkan ruang kosong di carta.
+
+33
+00:03:57,809 --> 00:04:04,915
+Gap up yang bertahan: harga dibuka lebih tinggi dan terus dibeli. Permintaan kuat menyokong harga baru.
+
+34
+00:04:04,995 --> 00:04:14,052
+Gap up yang gagal: harga dibuka lebih tinggi, tetapi penjual mengambil untung, dan harga jatuh semula menutup gap. Pembeli awal terperangkap.
+
+35
+00:04:14,132 --> 00:04:23,636
+Gap down: harga dibuka lebih rendah, sering kerana berita negatif. Ia boleh melepasi stop-loss anda, jadi kerugian sebenar mungkin lebih besar daripada dirancang.
+
+36
+00:04:25,816 --> 00:04:33,739
+Kenapa gap up tidak semestinya peluang beli? Lihat kesannya pada risiko. Contoh fiksyen.
+
+37
+00:04:33,819 --> 00:04:44,986
+Harga penutup semalam RM1.50. Pelan anda: entry RM1.52, stop-loss RM1.46. Risiko dirancang RM0.06 sesaham.
+
+38
+00:04:45,066 --> 00:04:50,509
+Hari ini harga dibuka pada RM1.60, gap up sebanyak 6.67 peratus.
+
+39
+00:04:50,589 --> 00:04:58,208
+Jika anda membeli pada pembukaan dengan stop yang sama, risiko menjadi RM0.14 sesaham, iaitu 2.33 kali ganda risiko yang dirancang.
+
+40
+00:04:58,288 --> 00:05:05,718
+Pilihan profesional: tunggu harga stabil dan bina struktur baru, kurangkan saiz posisi, atau lepaskan peluang ini.
+
+41
+00:05:07,498 --> 00:05:13,772
+Pada pembukaan, perhatikan juga bid, ask dan order book. Ini contoh fiksyen.
+
+42
+00:05:13,852 --> 00:05:21,511
+Bid ialah harga tertinggi yang pembeli sanggup bayar sekarang. Ask ialah harga terendah yang penjual sanggup terima.
+
+43
+00:05:21,591 --> 00:05:34,443
+Spread ialah perbezaan antara ask dan bid. Di sini, 1.51 tolak 1.50, iaitu satu sen, satu tick dalam julat harga ini. Spread yang kecil menandakan kecairan yang baik.
+
+44
+00:05:34,523 --> 00:05:43,620
+Order book menunjukkan barisan pesanan pada setiap harga. Tetapi pesanan boleh dibatalkan pada bila-bila masa, jadi jangan anggap barisan besar sebagai sokongan yang pasti.
+
+45
+00:05:45,900 --> 00:05:49,898
+Ringkasnya, enam perkara untuk diperhatikan pada minit-minit pertama pasaran dibuka.
+
+46
+00:05:49,978 --> 00:05:56,207
+Harga pembukaan berbanding penutup semalam. Volume awal: adakah aktiviti lebih tinggi daripada biasa?
+
+47
+00:05:56,287 --> 00:06:05,374
+Bid dan ask: adakah spread kecil, dan siapa yang lebih agresif? Reaksi harga: adakah harga bertahan atau ditolak dari paras penting?
+
+48
+00:06:05,454 --> 00:06:13,157
+Market breadth: adakah kebanyakan saham naik atau turun? Tingkah laku sektor: adakah sektor saham anda memimpin atau ketinggalan hari ini?
+
+49
+00:06:13,237 --> 00:06:22,635
+Minit-minit awal sering lebih bising dan tidak menentu. Ramai trader memerhati dahulu sebelum bertindak, seperti yang akan kita lihat dengan strategi ORB dalam video seterusnya.
+
+50
+00:06:24,415 --> 00:06:25,626
+Ringkasnya.
+
+51
+00:06:25,706 --> 00:06:29,632
+Persediaan pra-pasaran mengesahkan pelan, bukan menggantikannya.
+
+52
+00:06:29,712 --> 00:06:32,910
+Faktor global memberi konteks, bukan ramalan.
+
+53
+00:06:32,990 --> 00:06:36,926
+Gunakan pengumuman rasmi Bursa sahaja, dan baca dokumen penuh.
+
+54
+00:06:37,006 --> 00:06:40,890
+Gap up boleh menggandakan risiko, dan ia bukan isyarat beli automatik.
+
+55
+00:06:40,970 --> 00:06:44,763
+Spread ialah ask tolak bid, dan barisan pesanan boleh hilang.
+
+56
+00:06:46,543 --> 00:06:50,838
+Semakan pengetahuan. Cuba jawab sebelum jawapan dipaparkan.
+
+57
+00:06:50,918 --> 00:06:58,324
+Soalan satu. Harga penutup RM2.00, harga pembukaan RM2.10. Berapakah peratus gap?
+
+58
+00:06:58,404 --> 00:07:06,597
+2.10 tolak 2.00, dibahagi 2.00, darab 100, sama dengan 5 peratus.
+
+59
+00:07:06,677 --> 00:07:15,047
+Soalan dua. Bid terbaik RM0.835, ask terbaik RM0.840. Berapakah spread?
+
+60
+00:07:15,127 --> 00:07:18,211
+Setengah sen, iaitu satu tick dalam julat harga itu.
+
+61
+00:07:18,291 --> 00:07:25,818
+Soalan tiga. Saham dalam watchlist ada pengumuman rights issue yang anda tidak faham. Perlukah anda berdagang?
+
+62
+00:07:25,898 --> 00:07:30,984
+Tidak. Fahami kesannya dahulu, atau lepaskan saham itu untuk hari ini.
+
+63
+00:07:33,164 --> 00:07:41,137
+Seterusnya, dalam Video 4.5B, kita laksanakan tiga strategi: breakout, pullback dan opening range breakout.
+
+64
+00:07:43,917 --> 00:07:46,821
+Rujukan untuk video ini dipaparkan di skrin.
+
+65
+00:07:50,601 --> 00:07:58,793
+Video ini untuk tujuan pendidikan sahaja. Ia bukan nasihat pelaburan atau cadangan untuk membeli atau menjual mana-mana sekuriti.
+
+66
+00:08:01,573 --> 00:08:07,362
+Capital Market Institute. Understanding Markets. Building Knowledge.

@@ -1,17 +1,17 @@
 # CMI · Modul 4 — Pro Style & Strategy (Siri Ekuiti)
-Siri 9 video motion graphics pendidikan ekuiti (**narasi & teks skrin English, sari kata Bahasa Melayu**). Susun atur dan tema dipadankan dengan video rujukan *MODUL 2 · ASAS MEMBACA CARTA*. Hanya CMI disebut sebagai penerbit.
+Siri 9 video (jumlah ≈ 89 minit) motion graphics pendidikan ekuiti (**narasi & teks skrin English, sari kata Bahasa Melayu**). Susun atur dan tema dipadankan dengan video rujukan *MODUL 2 · ASAS MEMBACA CARTA*. Hanya CMI disebut sebagai penerbit.
 
-| Video | Tajuk | Fail |
-|---|---|---|
-| 4.1A | Stock Screener Fundamentals & Filters | `episodes/m4_41a/build/M4_41A.mp4` |
-| 4.1B | Building Three Professional Screeners | `episodes/m4_41b/build/M4_41B.mp4` |
-| 4.2 | The Professional Weekend Routine | `episodes/m4_42/build/M4_42.mp4` |
-| 4.3A | Weekly Candles & the 52-Week High | `episodes/m4_43a/build/M4_43A.mp4` |
-| 4.3B | Resting at Support & Pullback Analysis | `episodes/m4_43b/build/M4_43B.mp4` |
-| 4.4 | Building a Professional Stock Watchlist | `episodes/m4_44/build/M4_44.mp4` |
-| 4.5A | Pre-Market Preparation & Market-Open Observation | `episodes/m4_45a/build/M4_45A.mp4` |
-| 4.5B | Breakout, Pullback & ORB Execution | `episodes/m4_45b/build/M4_45B.mp4` |
-| 4.5C | Risk Management, Execution & Post-Market Review | `episodes/m4_45c/build/M4_45C.mp4` |
+| Video | Tajuk | Durasi | Fail |
+|---|---|---|---|
+| 4.1A | Stock Screener Fundamentals & Filters | 11:39 | `episodes/m4_41a/build/M4_41A.mp4` |
+| 4.1B | Building Three Professional Screeners | 10:00 | `episodes/m4_41b/build/M4_41B.mp4` |
+| 4.2 | The Professional Weekend Routine | 10:31 | `episodes/m4_42/build/M4_42.mp4` |
+| 4.3A | Weekly Candles & the 52-Week High | 8:35 | `episodes/m4_43a/build/M4_43A.mp4` |
+| 4.3B | Resting at Support & Pullback Analysis | 9:59 | `episodes/m4_43b/build/M4_43B.mp4` |
+| 4.4 | Building a Professional Stock Watchlist | 9:16 | `episodes/m4_44/build/M4_44.mp4` |
+| 4.5A | Pre-Market Preparation & Market-Open Observation | 8:10 | `episodes/m4_45a/build/M4_45A.mp4` |
+| 4.5B | Breakout, Pullback & ORB Execution | 10:16 | `episodes/m4_45b/build/M4_45B.mp4` |
+| 4.5C | Risk Management, Execution & Post-Market Review | 11:27 | `episodes/m4_45c/build/M4_45C.mp4` |
 
 - Panduan siri (objektif, kandungan, arahan gerakan, penjenamaan PCSB): `docs/M4_01_SERIES_GUIDE.md`
 - Audit kualiti dan item yang perlu disahkan sebelum diterbitkan: `docs/M4_02_QUALITY_AUDIT.md`
