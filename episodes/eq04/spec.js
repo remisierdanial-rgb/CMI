@@ -103,18 +103,18 @@
           q('Activities that were previously assessed under a separate twenty percent benchmark, such as conventional stockbroking and rental received from non-compliant activities, now fall under the single benchmark.', 'Aktiviti yang sebelum ini dinilai di bawah penanda aras dua puluh peratus yang berasingan, seperti broker saham konvensional dan sewa daripada aktiviti tidak patuh, kini di bawah penanda aras tunggal.'),
           q('And finally, any other activity that the SAC determines to be non-compliant according to Shariah principles.', 'Dan akhir sekali, sebarang aktiviti lain yang ditentukan oleh SAC sebagai tidak patuh mengikut prinsip Shariah.')],
         cards: [
-          { n: '01', t: 'Conventional banking & lending', c: C.bear, k: 1 },
-          { n: '02', t: 'Conventional insurance', c: C.bear, k: 1, d: 2 },
-          { n: '03', t: 'Gambling', c: C.bear, k: 2 },
-          { n: '04', t: 'Liquor & liquor-related', c: C.bear, k: 2, d: 1 },
-          { n: '05', t: 'Pork & pork-related', c: C.bear, k: 2, d: 2 },
-          { n: '06', t: 'Non-halal food & beverages', c: C.bear, k: 3 },
-          { n: '07', t: 'Tobacco & tobacco-related', c: C.bear, k: 3, d: 1.5 },
-          { n: '08', t: 'Shariah non-compliant entertainment', c: C.bear, k: 3, d: 3 },
-          { n: '09', t: 'Non-compliant interest & dividends', b: 'Conventional accounts / instruments', c: C.amber, k: 4 },
-          { n: '10', t: 'Conventional stockbroking', b: 'Previously under 20%', c: C.amber, k: 5 },
-          { n: '11', t: 'Rent from non-compliant activities', b: 'Previously under 20%', c: C.amber, k: 5, d: 2 },
-          { n: '12', t: 'Other activities determined by the SAC', c: C.dim, k: 6 }]
+          { n: '01', ic: 'bank', t: 'Conventional banking & lending', c: C.bear, k: 1 },
+          { n: '02', ic: 'shield', t: 'Conventional insurance', c: C.bear, k: 1, d: 2 },
+          { n: '03', ic: 'ban', t: 'Gambling', c: C.bear, k: 2 },
+          { n: '04', ic: 'ban', t: 'Liquor & liquor-related', c: C.bear, k: 2, d: 1 },
+          { n: '05', ic: 'ban', t: 'Pork & pork-related', c: C.bear, k: 2, d: 2 },
+          { n: '06', ic: 'ban', t: 'Non-halal food & beverages', c: C.bear, k: 3 },
+          { n: '07', ic: 'ban', t: 'Tobacco & tobacco-related', c: C.bear, k: 3, d: 1.5 },
+          { n: '08', ic: 'ban', t: 'Shariah non-compliant entertainment', c: C.bear, k: 3, d: 3 },
+          { n: '09', ic: 'percent', t: 'Non-compliant interest & dividends', b: 'Conventional accounts / instruments', c: C.amber, k: 4 },
+          { n: '10', ic: 'candles', t: 'Conventional stockbroking', b: 'Previously under 20%', c: C.amber, k: 5 },
+          { n: '11', ic: 'home', t: 'Rent from non-compliant activities', b: 'Previously under 20%', c: C.amber, k: 5, d: 2 },
+          { n: '12', ic: 'book', t: 'Other activities determined by the SAC', c: C.dim, k: 6 }]
       }),
       /* 8 · D — revision timeline */
       L.table({

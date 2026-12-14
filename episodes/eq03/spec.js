@@ -38,8 +38,8 @@
           q('The second is dividend income: a share of the company\'s profits paid out to shareholders.', 'Kedua ialah pendapatan dividen: sebahagian keuntungan syarikat yang dibayar kepada pemegang saham.'),
           q('A share can provide one, both, or neither. And just as importantly, prices can fall and produce a capital loss.', 'Sesuatu saham boleh memberi satu, kedua-dua, atau tiada langsung. Dan sama penting, harga boleh jatuh dan menyebabkan kerugian modal.')],
         cards: [
-          { n: '01 · CAPITAL GAIN', t: 'Buy low, sell higher', b: 'Profit from the difference between the selling and buying price. It can also be a capital loss if the price falls.', c: C.elec, k: 1 },
-          { n: '02 · DIVIDEND INCOME', t: 'A share of the company\'s profit', b: 'Paid to eligible shareholders when the company declares a dividend. Not guaranteed.', c: C.amber, k: 2 }],
+          { n: '01 · CAPITAL GAIN', ic: 'trend', t: 'Buy low, sell higher', b: 'Profit from the difference between the selling and buying price. It can also be a capital loss if the price falls.', c: C.elec, k: 1 },
+          { n: '02 · DIVIDEND INCOME', ic: 'coins', t: 'A share of the company\'s profit', b: 'Paid to eligible shareholders when the company declares a dividend. Not guaranteed.', c: C.amber, k: 2 }],
         note: { t: 'A stock may give both, one, or neither — and it can also lose money.', k: 3 }
       }),
       /* 4 · B — capital gain chart */
@@ -200,15 +200,15 @@
           q('Investor sentiment, meaning the general mood of optimism or fear, can push prices beyond what fundamentals justify, in either direction.', 'Sentimen pelabur, iaitu suasana umum optimis atau takut, boleh menolak harga melebihi apa yang dijustifikasikan oleh asas syarikat, ke mana-mana arah.'),
           q('And corporate announcements, such as quarterly results, contracts, mergers, or dividend changes, can move prices quickly.', 'Dan pengumuman korporat, seperti keputusan suku tahunan, kontrak, penggabungan, atau perubahan dividen, boleh menggerakkan harga dengan pantas.')],
         cards: [
-          { n: '01', t: 'Supply & demand', b: 'More buyers → prices tend to rise', c: C.elec, k: 0 },
-          { n: '02', t: 'Company earnings', b: 'Revenue & profitability', c: C.green, k: 2 },
-          { n: '03', t: 'Future expectations', b: 'The market looks ahead', c: C.green, k: 3 },
-          { n: '04', t: 'Interest rates', b: 'Borrowing costs & investment alternatives', c: C.amber, k: 4 },
-          { n: '05', t: 'Economic conditions', b: 'Growth · jobs · spending', c: C.amber, k: 5 },
-          { n: '06', t: 'Industry outlook', b: 'Example: commodity prices, loan growth', c: C.amber, k: 6 },
-          { n: '07', t: 'Investor sentiment', b: 'Optimism or fear', c: C.poi, k: 7 },
-          { n: '08', t: 'Corporate announcements', b: 'Results · contracts · mergers · dividends', c: C.poi, k: 8 },
-          { n: '!', t: 'Many factors at once', b: 'No single factor sets the price', c: C.bear, k: 8, d: 3 }]
+          { n: '01', ic: 'scale', t: 'Supply & demand', b: 'More buyers → prices tend to rise', c: C.elec, k: 0 },
+          { n: '02', ic: 'coins', t: 'Company earnings', b: 'Revenue & profitability', c: C.green, k: 2 },
+          { n: '03', ic: 'target', t: 'Future expectations', b: 'The market looks ahead', c: C.green, k: 3 },
+          { n: '04', ic: 'percent', t: 'Interest rates', b: 'Borrowing costs & investment alternatives', c: C.amber, k: 4 },
+          { n: '05', ic: 'globe', t: 'Economic conditions', b: 'Growth · jobs · spending', c: C.amber, k: 5 },
+          { n: '06', ic: 'factory', t: 'Industry outlook', b: 'Example: commodity prices, loan growth', c: C.amber, k: 6 },
+          { n: '07', ic: 'users', t: 'Investor sentiment', b: 'Optimism or fear', c: C.poi, k: 7 },
+          { n: '08', ic: 'doc', t: 'Corporate announcements', b: 'Results · contracts · mergers · dividends', c: C.poi, k: 8 },
+          { n: '!', ic: 'layers', t: 'Many factors at once', b: 'No single factor sets the price', c: C.bear, k: 8, d: 3 }]
       }),
       /* 14 · profitable ≠ rising */
       L.calc({
