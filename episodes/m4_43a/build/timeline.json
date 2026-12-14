@@ -1,0 +1,458 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "cues": [
+    {
+     "start": 0.75,
+     "end": 6.694,
+     "text": "Selamat datang ke Video 4.3A. Dalam video ini, kita belajar membaca candle mingguan."
+    },
+    {
+     "start": 7.074,
+     "end": 11.461,
+     "text": "Kemudian kita kaji salah satu paras paling penting di carta: paras tertinggi 52 minggu."
+    },
+    {
+     "start": 11.841,
+     "end": 16.143,
+     "text": "Kita lihat bagaimana candle mingguan berkelakuan di paras itu, termasuk false breakout."
+    },
+    {
+     "start": 16.523,
+     "end": 22.036,
+     "text": "Akhir sekali, kita bincangkan kajian akademik George dan Hwang tentang paras tertinggi 52 minggu dan momentum."
+    }
+   ],
+   "end": 23.866
+  },
+  {
+   "start": 23.866,
+   "cues": [
+    {
+     "start": 24.616,
+     "end": 27.663,
+     "text": "Satu candle mingguan meringkaskan semua dagangan dalam satu minggu."
+    },
+    {
+     "start": 28.043,
+     "end": 33.003,
+     "text": "Open ialah harga pertama minggu itu. Close ialah harga terakhir minggu itu."
+    },
+    {
+     "start": 33.383,
+     "end": 37.318,
+     "text": "High ialah harga tertinggi yang didagangkan sepanjang minggu, dan Low ialah harga terendah."
+    },
+    {
+     "start": 37.698,
+     "end": 44.915,
+     "text": "Jika close lebih tinggi daripada open, candle itu bullish. Jika close lebih rendah daripada open, candle itu bearish."
+    }
+   ],
+   "end": 46.645
+  },
+  {
+   "start": 46.645,
+   "cues": [
+    {
+     "start": 47.395,
+     "end": 51.089,
+     "text": "Setiap bahagian candle memberitahu sesuatu tentang tingkah laku harga sepanjang minggu."
+    },
+    {
+     "start": 51.469,
+     "end": 58.392,
+     "text": "Body ialah jarak antara open dan close. Body yang besar menunjukkan satu pihak menguasai minggu itu dengan jelas."
+    },
+    {
+     "start": 58.772,
+     "end": 67.631,
+     "text": "Upper wick ialah jarak dari bahagian atas body ke high. Wick atas yang panjang bermaksud harga pernah lebih tinggi, tetapi ditolak turun sebelum penutupan."
+    },
+    {
+     "start": 68.011,
+     "end": 76.053,
+     "text": "Lower wick ialah jarak dari bahagian bawah body ke low. Wick bawah yang panjang bermaksud harga pernah jatuh, tetapi pembeli menolaknya naik semula."
+    },
+    {
+     "start": 76.433,
+     "end": 82.752,
+     "text": "Ingat: satu candle hanya satu bukti. Maknanya bergantung pada lokasi dan trend."
+    }
+   ],
+   "end": 84.082
+  },
+  {
+   "start": 84.082,
+   "cues": [
+    {
+     "start": 84.832,
+     "end": 90.83,
+     "text": "Bagaimana candle mingguan dibina? Lihat lima candle harian fiksyen ini, Isnin hingga Jumaat."
+    },
+    {
+     "start": 91.21,
+     "end": 98.825,
+     "text": "Open mingguan ialah open hari Isnin, RM1.50. Close mingguan ialah close hari Jumaat, RM1.58."
+    },
+    {
+     "start": 99.205,
+     "end": 107.769,
+     "text": "High mingguan ialah high tertinggi dalam lima hari, RM1.62. Low mingguan ialah low terendah, RM1.49."
+    },
+    {
+     "start": 108.149,
+     "end": 115.167,
+     "text": "Candle mingguan menapis bunyi harian. Sebab itu trader menggunakannya untuk melihat trend utama dan paras penting."
+    }
+   ],
+   "end": 116.897
+  },
+  {
+   "start": 116.897,
+   "cues": [
+    {
+     "start": 117.647,
+     "end": 123.13,
+     "text": "Paras tertinggi 52 minggu ialah harga tertinggi yang didagangkan dalam tempoh 52 minggu terakhir, kira-kira satu tahun."
+    },
+    {
+     "start": 123.51,
+     "end": 131.826,
+     "text": "Kenapa ia penting? Pertama, ia sering bertindak sebagai rintangan. Ramai pelabur menggunakannya sebagai titik rujukan psikologi."
+    },
+    {
+     "start": 132.206,
+     "end": 137.356,
+     "text": "Kedua, saham yang menghampiri paras tertinggi biasanya menunjukkan momentum dan relative strength berbanding pasaran."
+    },
+    {
+     "start": 137.736,
+     "end": 148.805,
+     "text": "Ketiga, di atas paras tertinggi, tiada pemegang saham yang membeli dalam setahun terakhir sedang rugi. Kurang bekalan daripada mereka yang mahu keluar pada harga pulang modal. Ini dipanggil price discovery."
+    },
+    {
+     "start": 149.185,
+     "end": 154.331,
+     "text": "Tetapi breakout di paras tertinggi boleh gagal. Kita lihat contoh false breakout sebentar lagi."
+    }
+   ],
+   "end": 155.661
+  },
+  {
+   "start": 155.661,
+   "cues": [
+    {
+     "start": 156.411,
+     "end": 162.789,
+     "text": "Contoh fiksyen: paras tertinggi 52 minggu ialah RM1.85, dan harga semasa ialah RM1.80."
+    },
+    {
+     "start": 163.169,
+     "end": 168.783,
+     "text": "Formula jarak: paras tertinggi tolak harga semasa, dibahagi paras tertinggi, darab 100."
+    },
+    {
+     "start": 169.163,
+     "end": 181.369,
+     "text": "1.85 tolak 1.80 ialah 0.05. 0.05 dibahagi 1.85, darab 100, sama dengan 2.70 peratus."
+    },
+    {
+     "start": 181.749,
+     "end": 190.727,
+     "text": "Harga hanya 2.70 peratus di bawah paras tertinggi, jadi saham ini dekat dengan rintangan utama. Ini calon untuk dipantau, bukan isyarat beli."
+    }
+   ],
+   "end": 192.457
+  },
+  {
+   "start": 192.457,
+   "cues": [
+    {
+     "start": 193.207,
+     "end": 200.057,
+     "text": "Sekarang kita lihat bagaimana candle mingguan di paras tertinggi 52 minggu memberi mesej yang berbeza. Semua contoh fiksyen."
+    },
+    {
+     "start": 200.437,
+     "end": 210.081,
+     "text": "Satu: candle bullish yang kuat, body besar, menembusi paras tertinggi dan ditutup berhampiran high minggu itu. Pembeli menguasai sehingga akhir minggu."
+    },
+    {
+     "start": 210.461,
+     "end": 219.977,
+     "text": "Dua: wick atas yang panjang. Harga menembusi paras tertinggi, tetapi ditolak turun dan ditutup hampir di paras asal. Ada bekalan yang kuat di atas."
+    },
+    {
+     "start": 220.357,
+     "end": 229.72,
+     "text": "Tiga: body kecil di bawah rintangan. Ini menunjukkan keraguan: pembeli dan penjual seimbang. Kita perlu tunggu minggu seterusnya."
+    }
+   ],
+   "end": 231.45
+  },
+  {
+   "start": 231.45,
+   "cues": [
+    {
+     "start": 232.2,
+     "end": 236.341,
+     "text": "Tiga lagi situasi, kali ini dengan fokus pada penutupan dan volume."
+    },
+    {
+     "start": 236.721,
+     "end": 244.308,
+     "text": "Empat: penutupan berhampiran high mingguan. Jika harga ditutup di bahagian atas julat minggu itu, pembeli tidak melepaskan kawalan."
+    },
+    {
+     "start": 244.688,
+     "end": 251.994,
+     "text": "Lima: breakout dengan volume yang meningkat jelas berbanding minggu-minggu sebelumnya. Ini menunjukkan penyertaan yang luas dalam pergerakan itu."
+    },
+    {
+     "start": 252.374,
+     "end": 262.494,
+     "text": "Enam: breakout dengan volume yang lemah, lebih rendah daripada purata. Harga naik, tetapi tidak ramai yang menyertai. Breakout jenis ini lebih mudah gagal."
+    },
+    {
+     "start": 262.874,
+     "end": 270.611,
+     "text": "Ini kecenderungan, bukan peraturan. Breakout dengan volume tinggi juga boleh gagal, dan breakout dengan volume rendah kadang-kadang berjaya."
+    }
+   ],
+   "end": 272.341
+  },
+  {
+   "start": 272.341,
+   "cues": [
+    {
+     "start": 273.091,
+     "end": 276.499,
+     "text": "Ini contoh fiksyen false breakout pada carta mingguan."
+    },
+    {
+     "start": 276.879,
+     "end": 284.328,
+     "text": "Harga menembusi paras tertinggi 52 minggu, dan minggu berikutnya ditutup lebih tinggi lagi. Nampak seperti breakout yang berjaya."
+    },
+    {
+     "start": 284.708,
+     "end": 292.713,
+     "text": "Tetapi minggu seterusnya, harga jatuh dengan kuat dan ditutup semula di bawah paras tertinggi, dengan volume yang tinggi. Pembeli breakout kini terperangkap."
+    },
+    {
+     "start": 293.093,
+     "end": 300.113,
+     "text": "Inilah sebabnya setiap dagangan breakout mesti ada stop-loss yang ditentukan lebih awal. Kita tidak tahu breakout mana yang akan gagal."
+    }
+   ],
+   "end": 301.843
+  },
+  {
+   "start": 301.843,
+   "cues": [
+    {
+     "start": 302.593,
+     "end": 307.89,
+     "text": "Prinsip penting: tafsiran candle mesti mengambil kira konteks, bukan rupa candle semata-mata."
+    },
+    {
+     "start": 308.27,
+     "end": 313.753,
+     "text": "Wick atas yang panjang dalam uptrend kuat, jauh daripada rintangan, mungkin hanya pengambilan untung biasa."
+    },
+    {
+     "start": 314.133,
+     "end": 319.612,
+     "text": "Wick atas yang sama di paras tertinggi 52 minggu, dengan volume tinggi, mempunyai maksud yang jauh lebih penting."
+    }
+   ],
+   "end": 320.942
+  },
+  {
+   "start": 320.942,
+   "cues": [
+    {
+     "start": 321.692,
+     "end": 332.479,
+     "text": "Paras tertinggi 52 minggu juga dikaji secara akademik. Satu kajian terkenal ialah The 52-Week High and Momentum Investing, oleh Thomas J. George dan Chuan-Yang Hwang."
+    },
+    {
+     "start": 332.859,
+     "end": 342.193,
+     "text": "Ia diterbitkan dalam The Journal of Finance, jilid 59, isu 5, tahun 2004, halaman 2145 hingga 2176."
+    },
+    {
+     "start": 342.573,
+     "end": 350.633,
+     "text": "Penemuan utamanya: kedekatan harga saham dengan paras tertinggi 52 minggunya mempunyai kuasa penjelasan yang bermakna terhadap keuntungan strategi momentum."
+    },
+    {
+     "start": 351.013,
+     "end": 360.097,
+     "text": "Penulis mencadangkan penjelasan tingkah laku: pelabur menggunakan paras tertinggi 52 minggu sebagai titik rujukan, dan bertindak balas secara perlahan terhadap maklumat baik apabila harga hampir dengan paras itu."
+    },
+    {
+     "start": 360.477,
+     "end": 368.688,
+     "text": "Kajian ini berdasarkan data pasaran saham Amerika Syarikat dan purata portfolio. Ia bukan bukti bahawa setiap saham yang menghampiri paras tertinggi akan naik."
+    }
+   ],
+   "end": 370.018
+  },
+  {
+   "start": 370.018,
+   "cues": [
+    {
+     "start": 370.768,
+     "end": 373.119,
+     "text": "Bagaimana trader profesional menggunakan maklumat ini?"
+    },
+    {
+     "start": 373.499,
+     "end": 380.716,
+     "text": "Paras tertinggi 52 minggu ialah alat untuk memilih calon, bukan isyarat masuk. Pengesahan masih diperlukan."
+    },
+    {
+     "start": 381.096,
+     "end": 386.12,
+     "text": "Gunakan carta mingguan untuk menilai kualiti breakout: body, penutupan dan volume."
+    },
+    {
+     "start": 386.5,
+     "end": 392.293,
+     "text": "Tentukan stop-loss dan invalidation sebelum masuk, kerana false breakout adalah sebahagian biasa daripada pasaran."
+    },
+    {
+     "start": 392.673,
+     "end": 399.158,
+     "text": "Bezakan pemerhatian sejarah, seperti hasil kajian, daripada jangkaan masa depan bagi satu saham."
+    }
+   ],
+   "end": 400.488
+  },
+  {
+   "start": 400.488,
+   "cues": [
+    {
+     "start": 401.238,
+     "end": 402.149,
+     "text": "Ringkasnya."
+    },
+    {
+     "start": 402.529,
+     "end": 407.401,
+     "text": "Candle mingguan: open Isnin, close Jumaat, serta high dan low minggu itu."
+    },
+    {
+     "start": 407.781,
+     "end": 413.183,
+     "text": "Body menunjukkan kawalan, wick menunjukkan penolakan, dan lokasi penutupan menunjukkan siapa yang lebih kuat di akhir minggu."
+    },
+    {
+     "start": 413.563,
+     "end": 417.823,
+     "text": "Jarak ialah tinggi tolak harga, dibahagi tinggi, darab 100."
+    },
+    {
+     "start": 418.203,
+     "end": 422.377,
+     "text": "Breakout boleh gagal. Volume dan kualiti penutupan penting."
+    },
+    {
+     "start": 422.757,
+     "end": 426.551,
+     "text": "Kajian George dan Hwang ialah bukti statistik, bukan jaminan."
+    }
+   ],
+   "end": 427.881
+  },
+  {
+   "start": 427.881,
+   "cues": [
+    {
+     "start": 428.631,
+     "end": 432.626,
+     "text": "Semakan pengetahuan. Cuba jawab sebelum jawapan dipaparkan."
+    },
+    {
+     "start": 433.006,
+     "end": 441.289,
+     "text": "Soalan satu. Paras tertinggi 52 minggu RM3.20, harga RM3.04. Berapakah jaraknya?"
+    },
+    {
+     "start": 441.669,
+     "end": 452.3,
+     "text": "Jawapan: 3.20 tolak 3.04, iaitu 0.16, dibahagi 3.20, darab 100, sama dengan 5 peratus."
+    },
+    {
+     "start": 452.68,
+     "end": 460.05,
+     "text": "Soalan dua. Candle mingguan menembusi paras tertinggi tetapi ditutup di bawah dengan wick atas yang panjang. Apa maksudnya?"
+    },
+    {
+     "start": 460.43,
+     "end": 465.593,
+     "text": "Ia penolakan, ada bekalan di atas paras tertinggi. Ini bukan breakout yang disahkan."
+    },
+    {
+     "start": 465.973,
+     "end": 471.468,
+     "text": "Soalan tiga. Adakah kajian George dan Hwang membuktikan saham yang dekat dengan paras tertinggi akan naik?"
+    },
+    {
+     "start": 471.848,
+     "end": 476.99,
+     "text": "Tidak. Ia bukti statistik pada peringkat portfolio, daripada data sejarah."
+    }
+   ],
+   "end": 478.72
+  },
+  {
+   "start": 478.72,
+   "cues": [
+    {
+     "start": 479.47,
+     "end": 486.148,
+     "text": "Seterusnya, dalam Video 4.3B, kita kaji saham yang berehat di sokongan dan cara mengenal pasti pullback yang sihat."
+    }
+   ],
+   "end": 488.478
+  },
+  {
+   "start": 488.478,
+   "cues": [
+    {
+     "start": 489.228,
+     "end": 491.832,
+     "text": "Rujukan untuk video ini dipaparkan di skrin."
+    }
+   ],
+   "end": 495.162
+  },
+  {
+   "start": 495.162,
+   "cues": [
+    {
+     "start": 495.912,
+     "end": 503.804,
+     "text": "Video ini untuk tujuan pendidikan sahaja. Ia bukan nasihat pelaburan atau cadangan untuk membeli atau menjual mana-mana sekuriti."
+    }
+   ],
+   "end": 506.134
+  },
+  {
+   "start": 506.134,
+   "cues": [
+    {
+     "start": 506.884,
+     "end": 512.372,
+     "text": "Capital Market Institute. Understanding Markets. Building Knowledge."
+    }
+   ],
+   "end": 515.902
+  }
+ ],
+ "total": 515.902
+}

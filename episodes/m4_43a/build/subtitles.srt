@@ -1,0 +1,275 @@
+1
+00:00:00,750 --> 00:00:06,994
+Selamat datang ke Video 4.3A. Dalam video ini, kita belajar membaca candle mingguan.
+
+2
+00:00:07,074 --> 00:00:11,761
+Kemudian kita kaji salah satu paras paling penting di carta: paras tertinggi 52 minggu.
+
+3
+00:00:11,841 --> 00:00:16,443
+Kita lihat bagaimana candle mingguan berkelakuan di paras itu, termasuk false breakout.
+
+4
+00:00:16,523 --> 00:00:22,336
+Akhir sekali, kita bincangkan kajian akademik George dan Hwang tentang paras tertinggi 52 minggu dan momentum.
+
+5
+00:00:24,616 --> 00:00:27,963
+Satu candle mingguan meringkaskan semua dagangan dalam satu minggu.
+
+6
+00:00:28,043 --> 00:00:33,303
+Open ialah harga pertama minggu itu. Close ialah harga terakhir minggu itu.
+
+7
+00:00:33,383 --> 00:00:37,618
+High ialah harga tertinggi yang didagangkan sepanjang minggu, dan Low ialah harga terendah.
+
+8
+00:00:37,698 --> 00:00:45,215
+Jika close lebih tinggi daripada open, candle itu bullish. Jika close lebih rendah daripada open, candle itu bearish.
+
+9
+00:00:47,395 --> 00:00:51,389
+Setiap bahagian candle memberitahu sesuatu tentang tingkah laku harga sepanjang minggu.
+
+10
+00:00:51,469 --> 00:00:58,692
+Body ialah jarak antara open dan close. Body yang besar menunjukkan satu pihak menguasai minggu itu dengan jelas.
+
+11
+00:00:58,772 --> 00:01:07,931
+Upper wick ialah jarak dari bahagian atas body ke high. Wick atas yang panjang bermaksud harga pernah lebih tinggi, tetapi ditolak turun sebelum penutupan.
+
+12
+00:01:08,011 --> 00:01:16,353
+Lower wick ialah jarak dari bahagian bawah body ke low. Wick bawah yang panjang bermaksud harga pernah jatuh, tetapi pembeli menolaknya naik semula.
+
+13
+00:01:16,433 --> 00:01:23,052
+Ingat: satu candle hanya satu bukti. Maknanya bergantung pada lokasi dan trend.
+
+14
+00:01:24,832 --> 00:01:31,130
+Bagaimana candle mingguan dibina? Lihat lima candle harian fiksyen ini, Isnin hingga Jumaat.
+
+15
+00:01:31,210 --> 00:01:39,125
+Open mingguan ialah open hari Isnin, RM1.50. Close mingguan ialah close hari Jumaat, RM1.58.
+
+16
+00:01:39,205 --> 00:01:48,069
+High mingguan ialah high tertinggi dalam lima hari, RM1.62. Low mingguan ialah low terendah, RM1.49.
+
+17
+00:01:48,149 --> 00:01:55,467
+Candle mingguan menapis bunyi harian. Sebab itu trader menggunakannya untuk melihat trend utama dan paras penting.
+
+18
+00:01:57,647 --> 00:02:03,430
+Paras tertinggi 52 minggu ialah harga tertinggi yang didagangkan dalam tempoh 52 minggu terakhir, kira-kira satu tahun.
+
+19
+00:02:03,510 --> 00:02:12,126
+Kenapa ia penting? Pertama, ia sering bertindak sebagai rintangan. Ramai pelabur menggunakannya sebagai titik rujukan psikologi.
+
+20
+00:02:12,206 --> 00:02:17,656
+Kedua, saham yang menghampiri paras tertinggi biasanya menunjukkan momentum dan relative strength berbanding pasaran.
+
+21
+00:02:17,736 --> 00:02:29,105
+Ketiga, di atas paras tertinggi, tiada pemegang saham yang membeli dalam setahun terakhir sedang rugi. Kurang bekalan daripada mereka yang mahu keluar pada harga pulang modal. Ini dipanggil price discovery.
+
+22
+00:02:29,185 --> 00:02:34,631
+Tetapi breakout di paras tertinggi boleh gagal. Kita lihat contoh false breakout sebentar lagi.
+
+23
+00:02:36,411 --> 00:02:43,089
+Contoh fiksyen: paras tertinggi 52 minggu ialah RM1.85, dan harga semasa ialah RM1.80.
+
+24
+00:02:43,169 --> 00:02:49,083
+Formula jarak: paras tertinggi tolak harga semasa, dibahagi paras tertinggi, darab 100.
+
+25
+00:02:49,163 --> 00:03:01,669
+1.85 tolak 1.80 ialah 0.05. 0.05 dibahagi 1.85, darab 100, sama dengan 2.70 peratus.
+
+26
+00:03:01,749 --> 00:03:11,027
+Harga hanya 2.70 peratus di bawah paras tertinggi, jadi saham ini dekat dengan rintangan utama. Ini calon untuk dipantau, bukan isyarat beli.
+
+27
+00:03:13,207 --> 00:03:20,357
+Sekarang kita lihat bagaimana candle mingguan di paras tertinggi 52 minggu memberi mesej yang berbeza. Semua contoh fiksyen.
+
+28
+00:03:20,437 --> 00:03:30,381
+Satu: candle bullish yang kuat, body besar, menembusi paras tertinggi dan ditutup berhampiran high minggu itu. Pembeli menguasai sehingga akhir minggu.
+
+29
+00:03:30,461 --> 00:03:40,277
+Dua: wick atas yang panjang. Harga menembusi paras tertinggi, tetapi ditolak turun dan ditutup hampir di paras asal. Ada bekalan yang kuat di atas.
+
+30
+00:03:40,357 --> 00:03:50,020
+Tiga: body kecil di bawah rintangan. Ini menunjukkan keraguan: pembeli dan penjual seimbang. Kita perlu tunggu minggu seterusnya.
+
+31
+00:03:52,200 --> 00:03:56,641
+Tiga lagi situasi, kali ini dengan fokus pada penutupan dan volume.
+
+32
+00:03:56,721 --> 00:04:04,608
+Empat: penutupan berhampiran high mingguan. Jika harga ditutup di bahagian atas julat minggu itu, pembeli tidak melepaskan kawalan.
+
+33
+00:04:04,688 --> 00:04:12,294
+Lima: breakout dengan volume yang meningkat jelas berbanding minggu-minggu sebelumnya. Ini menunjukkan penyertaan yang luas dalam pergerakan itu.
+
+34
+00:04:12,374 --> 00:04:22,794
+Enam: breakout dengan volume yang lemah, lebih rendah daripada purata. Harga naik, tetapi tidak ramai yang menyertai. Breakout jenis ini lebih mudah gagal.
+
+35
+00:04:22,874 --> 00:04:30,911
+Ini kecenderungan, bukan peraturan. Breakout dengan volume tinggi juga boleh gagal, dan breakout dengan volume rendah kadang-kadang berjaya.
+
+36
+00:04:33,091 --> 00:04:36,799
+Ini contoh fiksyen false breakout pada carta mingguan.
+
+37
+00:04:36,879 --> 00:04:44,628
+Harga menembusi paras tertinggi 52 minggu, dan minggu berikutnya ditutup lebih tinggi lagi. Nampak seperti breakout yang berjaya.
+
+38
+00:04:44,708 --> 00:04:53,013
+Tetapi minggu seterusnya, harga jatuh dengan kuat dan ditutup semula di bawah paras tertinggi, dengan volume yang tinggi. Pembeli breakout kini terperangkap.
+
+39
+00:04:53,093 --> 00:05:00,413
+Inilah sebabnya setiap dagangan breakout mesti ada stop-loss yang ditentukan lebih awal. Kita tidak tahu breakout mana yang akan gagal.
+
+40
+00:05:02,593 --> 00:05:08,190
+Prinsip penting: tafsiran candle mesti mengambil kira konteks, bukan rupa candle semata-mata.
+
+41
+00:05:08,270 --> 00:05:14,053
+Wick atas yang panjang dalam uptrend kuat, jauh daripada rintangan, mungkin hanya pengambilan untung biasa.
+
+42
+00:05:14,133 --> 00:05:19,912
+Wick atas yang sama di paras tertinggi 52 minggu, dengan volume tinggi, mempunyai maksud yang jauh lebih penting.
+
+43
+00:05:21,692 --> 00:05:32,779
+Paras tertinggi 52 minggu juga dikaji secara akademik. Satu kajian terkenal ialah The 52-Week High and Momentum Investing, oleh Thomas J. George dan Chuan-Yang Hwang.
+
+44
+00:05:32,859 --> 00:05:42,493
+Ia diterbitkan dalam The Journal of Finance, jilid 59, isu 5, tahun 2004, halaman 2145 hingga 2176.
+
+45
+00:05:42,573 --> 00:05:50,933
+Penemuan utamanya: kedekatan harga saham dengan paras tertinggi 52 minggunya mempunyai kuasa penjelasan yang bermakna terhadap keuntungan strategi momentum.
+
+46
+00:05:51,013 --> 00:06:00,397
+Penulis mencadangkan penjelasan tingkah laku: pelabur menggunakan paras tertinggi 52 minggu sebagai titik rujukan, dan bertindak balas secara perlahan terhadap maklumat baik apabila harga hampir dengan paras itu.
+
+47
+00:06:00,477 --> 00:06:08,988
+Kajian ini berdasarkan data pasaran saham Amerika Syarikat dan purata portfolio. Ia bukan bukti bahawa setiap saham yang menghampiri paras tertinggi akan naik.
+
+48
+00:06:10,768 --> 00:06:13,419
+Bagaimana trader profesional menggunakan maklumat ini?
+
+49
+00:06:13,499 --> 00:06:21,016
+Paras tertinggi 52 minggu ialah alat untuk memilih calon, bukan isyarat masuk. Pengesahan masih diperlukan.
+
+50
+00:06:21,096 --> 00:06:26,420
+Gunakan carta mingguan untuk menilai kualiti breakout: body, penutupan dan volume.
+
+51
+00:06:26,500 --> 00:06:32,593
+Tentukan stop-loss dan invalidation sebelum masuk, kerana false breakout adalah sebahagian biasa daripada pasaran.
+
+52
+00:06:32,673 --> 00:06:39,458
+Bezakan pemerhatian sejarah, seperti hasil kajian, daripada jangkaan masa depan bagi satu saham.
+
+53
+00:06:41,238 --> 00:06:42,449
+Ringkasnya.
+
+54
+00:06:42,529 --> 00:06:47,701
+Candle mingguan: open Isnin, close Jumaat, serta high dan low minggu itu.
+
+55
+00:06:47,781 --> 00:06:53,483
+Body menunjukkan kawalan, wick menunjukkan penolakan, dan lokasi penutupan menunjukkan siapa yang lebih kuat di akhir minggu.
+
+56
+00:06:53,563 --> 00:06:58,123
+Jarak ialah tinggi tolak harga, dibahagi tinggi, darab 100.
+
+57
+00:06:58,203 --> 00:07:02,677
+Breakout boleh gagal. Volume dan kualiti penutupan penting.
+
+58
+00:07:02,757 --> 00:07:06,851
+Kajian George dan Hwang ialah bukti statistik, bukan jaminan.
+
+59
+00:07:08,631 --> 00:07:12,926
+Semakan pengetahuan. Cuba jawab sebelum jawapan dipaparkan.
+
+60
+00:07:13,006 --> 00:07:21,589
+Soalan satu. Paras tertinggi 52 minggu RM3.20, harga RM3.04. Berapakah jaraknya?
+
+61
+00:07:21,669 --> 00:07:32,600
+Jawapan: 3.20 tolak 3.04, iaitu 0.16, dibahagi 3.20, darab 100, sama dengan 5 peratus.
+
+62
+00:07:32,680 --> 00:07:40,350
+Soalan dua. Candle mingguan menembusi paras tertinggi tetapi ditutup di bawah dengan wick atas yang panjang. Apa maksudnya?
+
+63
+00:07:40,430 --> 00:07:45,893
+Ia penolakan, ada bekalan di atas paras tertinggi. Ini bukan breakout yang disahkan.
+
+64
+00:07:45,973 --> 00:07:51,768
+Soalan tiga. Adakah kajian George dan Hwang membuktikan saham yang dekat dengan paras tertinggi akan naik?
+
+65
+00:07:51,848 --> 00:07:57,290
+Tidak. Ia bukti statistik pada peringkat portfolio, daripada data sejarah.
+
+66
+00:07:59,470 --> 00:08:06,448
+Seterusnya, dalam Video 4.3B, kita kaji saham yang berehat di sokongan dan cara mengenal pasti pullback yang sihat.
+
+67
+00:08:09,228 --> 00:08:12,132
+Rujukan untuk video ini dipaparkan di skrin.
+
+68
+00:08:15,912 --> 00:08:24,104
+Video ini untuk tujuan pendidikan sahaja. Ia bukan nasihat pelaburan atau cadangan untuk membeli atau menjual mana-mana sekuriti.
+
+69
+00:08:26,884 --> 00:08:32,672
+Capital Market Institute. Understanding Markets. Building Knowledge.

@@ -17,6 +17,8 @@ SR = 24000
 GAP, SCENE_IN, SCENE_OUT = 0.38, 0.75, 0.95
 
 def say_text(s):
+    s = re.sub(r'RM\s?0\.(\d\d)\b', lambda m: f'{int(m.group(1))} sen', s)
+    s = re.sub(r'RM\s?(\d[\d,]*)\.(\d\d)\b', lambda m: f'{m.group(1)} ringgit {int(m.group(2))}' if int(m.group(2)) else f'{m.group(1)} ringgit', s)
     s = re.sub(r'RM\s?(\d[\d,]*)', r'\1 ringgit', s)
     if A.lang == 'ms':
         s = re.sub(r'\b(\d+)H\b', r'\1 jam', s); s = re.sub(r'\b(\d+)M\b', r'\1 minit', s)

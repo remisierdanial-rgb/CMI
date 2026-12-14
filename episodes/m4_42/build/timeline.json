@@ -1,0 +1,556 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "cues": [
+    {
+     "start": 0.75,
+     "end": 6.926,
+     "text": "Selamat datang ke Video 4.2. Kita bina rutin persediaan hujung minggu yang boleh diulang setiap minggu."
+    },
+    {
+     "start": 7.306,
+     "end": 11.706,
+     "text": "Prinsipnya mudah: sediakan pada hujung minggu, laksanakan pada hari dagangan."
+    },
+    {
+     "start": 12.086,
+     "end": 19.483,
+     "text": "Kita lalui analisis top-down, semakan hasil screener, analisis carta pelbagai timeframe, dan kategori calon."
+    },
+    {
+     "start": 19.863,
+     "end": 24.289,
+     "text": "Akhirnya, kita sediakan pelan dagangan mingguan yang lengkap untuk setiap saham pilihan."
+    }
+   ],
+   "end": 26.119
+  },
+  {
+   "start": 26.119,
+   "cues": [
+    {
+     "start": 26.869,
+     "end": 31.013,
+     "text": "Ketika pasaran dibuka, harga bergerak pantas dan emosi mudah mengambil alih."
+    },
+    {
+     "start": 31.393,
+     "end": 37.969,
+     "text": "Pada hujung minggu, pasaran tutup. Tiada harga yang bergerak, jadi anda boleh berfikir dengan tenang dan objektif."
+    },
+    {
+     "start": 38.349,
+     "end": 46.45,
+     "text": "Keputusan penting dibuat sebelum pasaran dibuka. Pada hari dagangan, tugas anda ialah melaksanakan pelan, bukan mencipta pelan baru."
+    }
+   ],
+   "end": 47.78
+  },
+  {
+   "start": 47.78,
+   "cues": [
+    {
+     "start": 48.53,
+     "end": 52.008,
+     "text": "Kenapa semakan hujung minggu penting? Lima sebab."
+    },
+    {
+     "start": 52.388,
+     "end": 61.946,
+     "text": "Satu, persediaan pasaran: anda tahu keadaan pasaran sebelum loceng pembukaan. Dua, mengelakkan keputusan emosi kerana pelan sudah ditulis."
+    },
+    {
+     "start": 62.326,
+     "end": 71.576,
+     "text": "Tiga, mengurangkan imbasan carta yang tidak perlu semasa waktu dagangan. Empat, peluang dikenal pasti lebih awal, termasuk paras masuk dan keluar."
+    },
+    {
+     "start": 71.956,
+     "end": 77.008,
+     "text": "Lima, ia membina rutin dagangan mingguan yang berstruktur, yang boleh dinilai dan diperbaiki."
+    }
+   ],
+   "end": 78.338
+  },
+  {
+   "start": 78.338,
+   "cues": [
+    {
+     "start": 79.088,
+     "end": 83.715,
+     "text": "Rutin bermula dengan analisis top-down: daripada gambaran besar kepada butiran."
+    },
+    {
+     "start": 84.095,
+     "end": 87.239,
+     "text": "Pasaran dahulu: adakah keadaan keseluruhan menyokong posisi beli?"
+    },
+    {
+     "start": 87.619,
+     "end": 90.925,
+     "text": "Kemudian sektor: kumpulan industri mana yang lebih kuat daripada pasaran?"
+    },
+    {
+     "start": 91.305,
+     "end": 95.481,
+     "text": "Akhirnya saham: saham mana yang lebih kuat daripada sektornya dan pasaran?"
+    },
+    {
+     "start": 95.861,
+     "end": 102.907,
+     "text": "Kebanyakan saham cenderung bergerak bersama pasaran dan sektornya. Berdagang mengikut arah keseluruhan biasanya lebih mudah daripada melawannya."
+    }
+   ],
+   "end": 104.237
+  },
+  {
+   "start": 104.237,
+   "cues": [
+    {
+     "start": 104.987,
+     "end": 117.525,
+     "text": "Langkah pertama: pasaran. Di Bursa Malaysia, penanda aras utama ialah indeks FBM KLCI. Carta ini ilustrasi sahaja, bukan data FBM KLCI sebenar."
+    },
+    {
+     "start": 117.905,
+     "end": 125.25,
+     "text": "Tentukan trend keseluruhan. Dalam ilustrasi ini, indeks membentuk higher high dan higher low pada carta mingguan."
+    },
+    {
+     "start": 125.63,
+     "end": 134.286,
+     "text": "Tandakan sokongan dan rintangan utama. Di sini, sokongan sekitar 1545 mata dan rintangan sekitar 1615 mata."
+    },
+    {
+     "start": 134.666,
+     "end": 139.44,
+     "text": "Kemudian semak market breadth, iaitu berapa banyak saham yang naik berbanding yang turun."
+    },
+    {
+     "start": 139.82,
+     "end": 150.294,
+     "text": "Akhir sekali, sentimen global: pasaran utama dunia, kadar faedah, mata wang dan harga komoditi. Kita perincikan ini dalam Video 4.5A."
+    }
+   ],
+   "end": 152.024
+  },
+  {
+   "start": 152.024,
+   "cues": [
+    {
+     "start": 152.774,
+     "end": 159.224,
+     "text": "Market breadth mengukur penyertaan: adakah kenaikan indeks disokong oleh kebanyakan saham, atau hanya beberapa saham besar?"
+    },
+    {
+     "start": 159.604,
+     "end": 165.603,
+     "text": "Contoh fiksyen: dalam seminggu, 620 saham naik dan 380 saham turun."
+    },
+    {
+     "start": 165.983,
+     "end": 176.425,
+     "text": "Nisbah advance decline ialah 620 dibahagi 380, iaitu 1.63. Lebih banyak saham naik daripada turun, jadi penyertaan luas."
+    },
+    {
+     "start": 176.805,
+     "end": 185.654,
+     "text": "Jika indeks naik tetapi lebih banyak saham turun, kenaikan itu sempit dan bergantung pada beberapa saham berwajaran besar. Ini tanda untuk lebih berhati-hati."
+    }
+   ],
+   "end": 186.984
+  },
+  {
+   "start": 186.984,
+   "cues": [
+    {
+     "start": 187.734,
+     "end": 195.302,
+     "text": "Langkah kedua: sektor. Bursa Malaysia menerbitkan indeks bagi setiap sektor, jadi prestasi sektor boleh dibandingkan."
+    },
+    {
+     "start": 195.682,
+     "end": 203.374,
+     "text": "Bandingkan prestasi setiap sektor dengan pasaran bagi tempoh yang sama, contohnya satu bulan. Angka dalam jadual ini adalah fiksyen."
+    },
+    {
+     "start": 203.754,
+     "end": 211.659,
+     "text": "Relative strength sektor ialah prestasi sektor tolak prestasi pasaran. Positif bermaksud sektor itu mengatasi pasaran."
+    },
+    {
+     "start": 212.039,
+     "end": 218.165,
+     "text": "Dalam contoh ini, teknologi dan pembinaan memimpin, manakala perladangan dan telekomunikasi ketinggalan."
+    },
+    {
+     "start": 218.545,
+     "end": 225.429,
+     "text": "Calon terbaik biasanya datang daripada sektor yang memimpin. Kepimpinan sektor boleh bertukar, jadi semak semula setiap minggu."
+    }
+   ],
+   "end": 226.759
+  },
+  {
+   "start": 226.759,
+   "cues": [
+    {
+     "start": 227.509,
+     "end": 233.135,
+     "text": "Langkah ketiga: saham. Kita cari saham yang lebih kuat daripada sektornya dan pasaran."
+    },
+    {
+     "start": 233.515,
+     "end": 243.978,
+     "text": "Contoh fiksyen: dalam sebulan, pasaran naik 1.5 peratus, sektor teknologi naik 6.4 peratus, dan saham ABC naik 12 peratus."
+    },
+    {
+     "start": 244.358,
+     "end": 252.122,
+     "text": "ABC mengatasi pasaran sebanyak 10.5 mata peratusan, dan mengatasi sektornya sebanyak 5.6 mata peratusan."
+    },
+    {
+     "start": 252.502,
+     "end": 259.507,
+     "text": "Inilah idea relative strength yang ditekankan oleh William O'Neil dan Mark Minervini: pemimpin pasaran biasanya menunjukkan kekuatan lebih awal."
+    },
+    {
+     "start": 259.887,
+     "end": 266.254,
+     "text": "Tetapi kekuatan relatif ialah pemerhatian sejarah. Ia tidak menjamin saham itu terus mengatasi pasaran."
+    }
+   ],
+   "end": 267.584
+  },
+  {
+   "start": 267.584,
+   "cues": [
+    {
+     "start": 268.334,
+     "end": 272.468,
+     "text": "Seterusnya, semak hasil screener yang telah disimpan dalam Video 4.1B."
+    },
+    {
+     "start": 272.848,
+     "end": 282.248,
+     "text": "Buka setiap screen yang disimpan dan lihat senarai hasilnya. Buang calon yang tidak sesuai, contohnya saham yang ada pengumuman korporat besar yang belum anda faham."
+    },
+    {
+     "start": 282.628,
+     "end": 289.094,
+     "text": "Bandingkan kecairan dan aktiviti dagangan. Utamakan saham dengan volume yang konsisten, bukan satu lonjakan sahaja."
+    },
+    {
+     "start": 289.474,
+     "end": 294.761,
+     "text": "Kenal pasti saham dengan struktur harga yang kuat dan kemas, kemudian senarai pendekkan calon terbaik."
+    },
+    {
+     "start": 295.141,
+     "end": 304.145,
+     "text": "Jangan pilih saham hanya berdasarkan peratus kenaikan. Kenaikan terbesar selalunya paling jauh daripada sokongan, jadi stop-loss menjadi lebih luas dan risiko lebih besar."
+    }
+   ],
+   "end": 305.475
+  },
+  {
+   "start": 305.475,
+   "cues": [
+    {
+     "start": 306.225,
+     "end": 309.639,
+     "text": "Untuk setiap calon, lakukan analisis pelbagai timeframe."
+    },
+    {
+     "start": 310.019,
+     "end": 319.347,
+     "text": "Carta mingguan memberi konteks: trend utama, struktur jangka panjang, dan sokongan serta rintangan utama. Di sini, ABC dalam uptrend."
+    },
+    {
+     "start": 319.727,
+     "end": 329.805,
+     "text": "Carta harian menunjukkan struktur setup: konsolidasi, breakout atau pullback. Di sini, harga berkonsolidasi di bawah rintangan sekitar RM1.60."
+    },
+    {
+     "start": 330.185,
+     "end": 335.387,
+     "text": "Carta 4 jam atau 1 jam membantu memperhalusi masa masuk dan melihat pengesahan jangka pendek."
+    },
+    {
+     "start": 335.767,
+     "end": 344.099,
+     "text": "Peraturannya: timeframe tinggi memberi konteks, timeframe rendah membantu pelaksanaan. Jangan biarkan carta kecil membatalkan gambaran besar."
+    }
+   ],
+   "end": 345.829
+  },
+  {
+   "start": 345.829,
+   "cues": [
+    {
+     "start": 346.579,
+     "end": 350.836,
+     "text": "Selepas analisis carta, masukkan setiap calon ke dalam satu daripada empat kategori."
+    },
+    {
+     "start": 351.216,
+     "end": 359.288,
+     "text": "Breakout candidate: harga berkonsolidasi di bawah rintangan yang jelas. Pullback candidate: uptrend yang sedang menarik balik ke sokongan."
+    },
+    {
+     "start": 359.668,
+     "end": 363.983,
+     "text": "Momentum candidate: saham yang sedang bergerak kuat dengan struktur yang masih sihat."
+    },
+    {
+     "start": 364.363,
+     "end": 370.855,
+     "text": "Avoid atau Monitor: saham yang menarik tetapi belum ada setup yang jelas, atau risikonya terlalu besar sekarang."
+    },
+    {
+     "start": 371.235,
+     "end": 376.658,
+     "text": "Tidak setiap saham layak didagangkan segera. Menunggu juga satu keputusan profesional."
+    }
+   ],
+   "end": 377.988
+  },
+  {
+   "start": 377.988,
+   "cues": [
+    {
+     "start": 378.738,
+     "end": 384.331,
+     "text": "Sekarang kita tulis pelan dagangan mingguan untuk satu saham fiksyen, ABC, dalam kategori breakout."
+    },
+    {
+     "start": 384.711,
+     "end": 392.169,
+     "text": "Harga semasa RM1.56. Sokongan di RM1.48, dan rintangan di RM1.60."
+    },
+    {
+     "start": 392.549,
+     "end": 399.692,
+     "text": "Potensi entry di RM1.62, hanya jika harga menembusi dan diterima di atas rintangan RM1.60."
+    },
+    {
+     "start": 400.072,
+     "end": 408.419,
+     "text": "Stop-loss di RM1.54, kembali di dalam julat, di bawah low kecil terkini. Risiko sesaham ialah RM0.08."
+    },
+    {
+     "start": 408.799,
+     "end": 416.868,
+     "text": "Sasaran pertama RM1.78, iaitu 2 kali risiko. Sasaran kedua RM1.86, iaitu 3 kali risiko."
+    }
+   ],
+   "end": 418.598
+  },
+  {
+   "start": 418.598,
+   "cues": [
+    {
+     "start": 419.348,
+     "end": 423.469,
+     "text": "Inilah rekod pelan yang lengkap. Setiap medan mempunyai tujuan."
+    },
+    {
+     "start": 423.849,
+     "end": 432.193,
+     "text": "Invalidation level ialah syarat yang membatalkan idea dagangan: contohnya, harga ditutup di bawah RM1.48 sebelum breakout berlaku."
+    },
+    {
+     "start": 432.573,
+     "end": 442.602,
+     "text": "Nisbah risk-to-reward: risiko RM0.08, ganjaran ke sasaran pertama RM0.16. Ini 1 berbanding 2. Ke sasaran kedua, 1 berbanding 3."
+    },
+    {
+     "start": 442.982,
+     "end": 452.657,
+     "text": "Pelan ditulis sebelum minggu bermula. Jika syarat entry tidak dipenuhi, tiada dagangan. Itu juga pelan yang berjaya dilaksanakan."
+    }
+   ],
+   "end": 454.487
+  },
+  {
+   "start": 454.487,
+   "cues": [
+    {
+     "start": 455.237,
+     "end": 462.347,
+     "text": "Berikut contoh aliran kerja hujung minggu selama dua jam. Masa ini ialah panduan; sesuaikan dengan bilangan calon anda."
+    },
+    {
+     "start": 462.727,
+     "end": 467.169,
+     "text": "Lima belas minit untuk gambaran pasaran, dan lima belas minit untuk analisis sektor."
+    },
+    {
+     "start": 467.549,
+     "end": 473.946,
+     "text": "Dua puluh minit untuk menyemak hasil screener, dan empat puluh minit untuk analisis carta individu, bahagian yang paling penting."
+    },
+    {
+     "start": 474.326,
+     "end": 482.515,
+     "text": "Lima belas minit untuk menyediakan watchlist, dan lima belas minit terakhir untuk menulis pelan dagangan. Jumlahnya 120 minit."
+    }
+   ],
+   "end": 483.845
+  },
+  {
+   "start": 483.845,
+   "cues": [
+    {
+     "start": 484.595,
+     "end": 486.921,
+     "text": "Beberapa panduan supaya rutin ini berkesan."
+    },
+    {
+     "start": 487.301,
+     "end": 493.146,
+     "text": "Tulis semuanya. Pelan yang hanya ada dalam kepala mudah berubah apabila harga bergerak."
+    },
+    {
+     "start": 493.526,
+     "end": 499.986,
+     "text": "Hadkan bilangan saham. Lima hingga sepuluh calon yang dianalisis dengan baik lebih berguna daripada lima puluh yang dilihat sepintas lalu."
+    },
+    {
+     "start": 500.366,
+     "end": 509.951,
+     "text": "Jika pasaran lemah dan breadth negatif, kurangkan bilangan dagangan atau saiz posisi. Pelan juga boleh berkata: minggu ini kita lebih defensif."
+    },
+    {
+     "start": 510.331,
+     "end": 516.6,
+     "text": "Elakkan tip rawak. Jika satu saham tidak melalui proses anda, ia tidak masuk ke pelan anda."
+    }
+   ],
+   "end": 517.93
+  },
+  {
+   "start": 517.93,
+   "cues": [
+    {
+     "start": 518.68,
+     "end": 519.592,
+     "text": "Ringkasnya."
+    },
+    {
+     "start": 519.972,
+     "end": 522.724,
+     "text": "Sediakan pada hujung minggu, laksanakan pada hari dagangan."
+    },
+    {
+     "start": 523.104,
+     "end": 526.782,
+     "text": "Analisis top-down: pasaran, sektor, kemudian saham."
+    },
+    {
+     "start": 527.162,
+     "end": 530.048,
+     "text": "Relative strength ialah prestasi berbanding penanda aras."
+    },
+    {
+     "start": 530.428,
+     "end": 535.086,
+     "text": "Mingguan untuk konteks, harian untuk setup, 4 jam dan 1 jam untuk masa masuk."
+    },
+    {
+     "start": 535.466,
+     "end": 538.127,
+     "text": "Setiap calon diberi kategori dan pelan bertulis."
+    }
+   ],
+   "end": 539.457
+  },
+  {
+   "start": 539.457,
+   "cues": [
+    {
+     "start": 540.207,
+     "end": 544.202,
+     "text": "Semakan pengetahuan. Cuba jawab sebelum jawapan dipaparkan."
+    },
+    {
+     "start": 544.582,
+     "end": 553.11,
+     "text": "Soalan satu. 300 saham naik, 600 saham turun. Berapakah nisbah advance decline, dan apa maksudnya?"
+    },
+    {
+     "start": 553.49,
+     "end": 561.822,
+     "text": "Jawapan: 300 dibahagi 600 sama dengan 0.50. Lebih banyak saham turun, jadi penyertaan lemah."
+    },
+    {
+     "start": 562.202,
+     "end": 570.956,
+     "text": "Soalan dua. Pasaran naik 2 peratus, sektor 3 peratus, saham 1 peratus. Adakah ini calon kuat?"
+    },
+    {
+     "start": 571.336,
+     "end": 575.299,
+     "text": "Tidak. Saham ini ketinggalan berbanding sektor dan pasaran."
+    },
+    {
+     "start": 575.679,
+     "end": 583.605,
+     "text": "Soalan tiga. Entry RM2.00, stop RM1.90. Berapakah sasaran untuk nisbah 1 berbanding 2?"
+    },
+    {
+     "start": 583.985,
+     "end": 588.927,
+     "text": "Risiko RM0.10, jadi ganjaran RM0.20, dan sasaran ialah RM2.20."
+    }
+   ],
+   "end": 590.657
+  },
+  {
+   "start": 590.657,
+   "cues": [
+    {
+     "start": 591.407,
+     "end": 597.318,
+     "text": "Seterusnya, dalam Video 4.3A, kita perincikan candle mingguan dan paras tertinggi 52 minggu."
+    }
+   ],
+   "end": 599.648
+  },
+  {
+   "start": 599.648,
+   "cues": [
+    {
+     "start": 600.398,
+     "end": 607.461,
+     "text": "Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak sumber rasmi Bursa Malaysia untuk maklumat terkini."
+    }
+   ],
+   "end": 610.791
+  },
+  {
+   "start": 610.791,
+   "cues": [
+    {
+     "start": 611.541,
+     "end": 619.433,
+     "text": "Video ini untuk tujuan pendidikan sahaja. Ia bukan nasihat pelaburan atau cadangan untuk membeli atau menjual mana-mana sekuriti."
+    }
+   ],
+   "end": 621.763
+  },
+  {
+   "start": 621.763,
+   "cues": [
+    {
+     "start": 622.513,
+     "end": 628.001,
+     "text": "Capital Market Institute. Understanding Markets. Building Knowledge."
+    }
+   ],
+   "end": 631.531
+  }
+ ],
+ "total": 631.531
+}

@@ -163,7 +163,7 @@
       if (o.titleR) this.trEl = S.el(`<div class="ptitleR">${o.titleR}</div>`, { r: 24, y: 18, parent: box });
       const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('width', o.w); s.setAttribute('height', o.h); s.style.position = 'absolute'; s.style.left = 0; s.style.top = 0; s.style.overflow = 'hidden'; box.appendChild(s); this.svg = s;
       this.pl = 30; this.pt = 70; this.pr = 110; this.pb = 40;
-      this.pw = o.w - this.pl - this.pr; this.ph = o.h - this.pt - this.pb;
+      this.vh = o.volH || 0; this.pw = o.w - this.pl - this.pr; this.ph = o.h - this.pt - this.pb - (this.vh ? this.vh + 16 : 0);
       this.slots = o.slots || o.candles.length + 6;
       this.cw = this.pw / this.slots;
       S.anim(t => this.draw(t));
@@ -192,9 +192,23 @@
       // grid + axis
       const step = o.step || 10, ax = this.pl + this.pw + 8;
       g += `<line x1="${ax}" y1="${this.pt - 30}" x2="${ax}" y2="${this.pt + this.ph + 10}" stroke="rgba(148,170,210,.10)"/>`;
-      for (let p = Math.ceil(o.yMin / step) * step; p <= o.yMax; p += step) {
+      for (let j = Math.ceil(o.yMin / step - 1e-9); j * step <= o.yMax + 1e-9; j++) {
+        const p = j * step;
         g += `<line x1="${this.pl}" x2="${ax}" y1="${Y(p)}" y2="${Y(p)}" stroke="rgba(148,170,210,.045)"/>`;
-        g += `<text x="${ax + 14}" y="${Y(p) + 6}" font-family="JBM" font-size="16" fill="#4a5872">${fmt(p)}</text>`;
+        g += `<text x="${ax + 14}" y="${Y(p) + 6}" font-family="JBM" font-size="16" fill="#4a5872">${o.dec !== undefined ? p.toFixed(o.dec) : fmt(p)}</text>`;
+      }
+      if (this.vh) { // volume pane
+        const vb = this.pt + this.ph + 16 + this.vh, vmax = o.volMax || Math.max(...o.vol);
+        g += `<line x1="${this.pl}" x2="${ax}" y1="${vb}" y2="${vb}" stroke="rgba(148,170,210,.10)"/><text x="${ax + 14}" y="${vb - this.vh + 14}" font-family="JBM" font-size="14" fill="#4a5872">VOL</text>`;
+        o.vol.forEach((v, i) => { const ct = this.cT[i]; if (ct === undefined) return; const p = ease((t - ct) / .2); if (p <= 0) return; const c = o.candles[i], up = c[3] >= c[0], h = v / vmax * (this.vh - 6) * p, bw = Math.max(4, this.cw * .62);
+          const dim = o.dim && o.dim(i, t) ? .28 : 1; g += `<rect x="${X(i) - bw / 2}" y="${vb - h}" width="${bw}" height="${h}" fill="${up ? C.bull : C.bear}" opacity="${.55 * dim}"/>`; });
+        for (const a of (o.volLines || [])) { const p = ease((t - a.at) / .5); if (p <= 0) continue; const y = vb - a.v / vmax * (this.vh - 6); g += `<line x1="${this.pl}" x2="${this.pl + this.pw * p}" y1="${y}" y2="${y}" stroke="${a.c || C.amber}" stroke-dasharray="6 5" stroke-width="1.6"/>` + (a.label ? `<text x="${this.pl + 8}" y="${y - 7}" font-family="JBM" font-size="14" fill="${a.c || C.amber}" opacity="${p}">${esc(a.label)}</text>` : ''); }
+      }
+      for (const m of (o.ma || [])) { // moving-average overlays, drawn with revealed candles
+        const pa = m.at === undefined ? 1 : ease((t - m.at) / .6); if (pa <= 0) continue; let d = '';
+        m.vals.forEach((v, i) => { if (v == null || this.cT[i] === undefined || t < this.cT[i]) return; d += (d ? ' L' : 'M') + `${X(i)},${Y(v)}`; });
+        if (d) g += `<path d="${d}" fill="none" stroke="${m.c}" stroke-width="2.2" opacity="${.9 * pa}"/>`;
+        if (m.label && pa > 0) g += `<text x="${this.pl + this.pw - (m.row || 0) * 150}" y="${this.pt - 30}" text-anchor="end" font-family="JBM" font-weight="700" font-size="16" fill="${m.c}" opacity="${pa}">— ${esc(m.label)}</text>`;
       }
       // annotations below candles
       const vis = a => { let p = ease((t - a.at) / (a.dur || .5)); if (a.until !== undefined) p *= 1 - ease((t - a.until) / .4); return p; };
@@ -232,7 +246,7 @@
       const x = this.X(a.i), y = this.Y(a.p), up = a.pos !== 'below', col = a.c || C.text;
       let s = `<g opacity="${p}"><circle cx="${x}" cy="${y}" r="${7 + 3 * (1 - p)}" fill="none" stroke="${col}" stroke-width="2.4"/>`;
       if (a.t) s += `<text x="${x + (a.dx || 0)}" y="${up ? y - 18 : y + 34}" text-anchor="middle" font-family="Inter" font-weight="700" font-size="${a.fs || 22}" fill="${col}">${esc(a.t)}</text>`;
-      if (a.price) s += `<text x="${x + (a.dx || 0)}" y="${up ? y - 44 : y + 58}" text-anchor="middle" font-family="JBM" font-size="15" fill="#8794aa">${fmt(a.p)}</text>`;
+      if (a.price) s += `<text x="${x + (a.dx || 0)}" y="${up ? y - 44 : y + 58}" text-anchor="middle" font-family="JBM" font-size="15" fill="#8794aa">${this.o.dec !== undefined ? a.p.toFixed(this.o.dec) : fmt(a.p)}</text>`;
       return s + '</g>';
     }
     d_label(a, p) { return `<g opacity="${p}">${this.tagBox(this.X(a.i) + (a.dx || 0), this.Y(a.p) + (a.dy || 0), a.t, a.c || C.text, a.anchor || 'middle', a.fill, a.fs)}</g>`; }

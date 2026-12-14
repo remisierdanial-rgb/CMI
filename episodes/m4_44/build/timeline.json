@@ -1,0 +1,499 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "cues": [
+    {
+     "start": 0.75,
+     "end": 7.0,
+     "text": "Selamat datang ke Video 4.4. Kita sudah ada calon daripada screener dan analisis hujung minggu."
+    },
+    {
+     "start": 7.38,
+     "end": 12.862,
+     "text": "Sekarang kita susun calon itu ke dalam watchlist profesional, dengan kategori dan maklumat yang jelas."
+    },
+    {
+     "start": 13.242,
+     "end": 18.142,
+     "text": "Kita juga belajar menggunakan price alert, supaya pasaran memberitahu anda apabila harga sampai ke paras penting."
+    },
+    {
+     "start": 18.522,
+     "end": 21.887,
+     "text": "Akhir sekali, kita bincangkan cara menyelenggara watchlist setiap minggu."
+    }
+   ],
+   "end": 23.717
+  },
+  {
+   "start": 23.717,
+   "cues": [
+    {
+     "start": 24.467,
+     "end": 28.355,
+     "text": "Watchlist ialah senarai pendek saham yang telah anda pilih untuk dipantau secara aktif."
+    },
+    {
+     "start": 28.735,
+     "end": 38.517,
+     "text": "Bezanya dengan screener: screener ialah penapis automatik yang hasilnya berubah setiap kali data berubah. Watchlist dipilih oleh anda selepas analisis."
+    },
+    {
+     "start": 38.897,
+     "end": 46.591,
+     "text": "Screener menjawab: siapa yang layak dilihat? Watchlist menjawab: siapa yang saya pantau, dan pada paras mana saya bertindak?"
+    },
+    {
+     "start": 46.971,
+     "end": 52.505,
+     "text": "Kerana itu, setiap saham dalam watchlist profesional disertai paras dan status, bukan sekadar nama."
+    }
+   ],
+   "end": 53.835
+  },
+  {
+   "start": 53.835,
+   "cues": [
+    {
+     "start": 54.585,
+     "end": 56.928,
+     "text": "Kenapa trader profesional menyimpan senarai pendek?"
+    },
+    {
+     "start": 57.308,
+     "end": 62.655,
+     "text": "Pertama, fokus. Anda boleh memantau lima saham dengan teliti, tetapi bukan lima puluh."
+    },
+    {
+     "start": 63.035,
+     "end": 70.486,
+     "text": "Kedua, kesediaan. Paras masuk, stop-loss dan sasaran sudah ditentukan, jadi anda boleh bertindak tanpa panik."
+    },
+    {
+     "start": 70.866,
+     "end": 76.727,
+     "text": "Ketiga, disiplin. Jika saham tiada dalam watchlist, anda tidak berdagang saham itu secara spontan."
+    }
+   ],
+   "end": 78.057
+  },
+  {
+   "start": 78.057,
+   "cues": [
+    {
+     "start": 78.807,
+     "end": 82.303,
+     "text": "Kita bina empat watchlist yang berbeza, setiap satu dengan kriteria yang jelas."
+    },
+    {
+     "start": 82.683,
+     "end": 88.707,
+     "text": "Breakout watchlist: saham yang berkonsolidasi di bawah rintangan yang jelas, dengan trend naik dan volume yang sihat."
+    },
+    {
+     "start": 89.087,
+     "end": 93.614,
+     "text": "Pullback watchlist: saham dalam uptrend yang sedang menarik balik ke zon sokongan."
+    },
+    {
+     "start": 93.994,
+     "end": 100.637,
+     "text": "Momentum watchlist: saham yang sedang bergerak kuat dengan struktur yang sihat, tetapi memerlukan titik masuk dengan risiko yang munasabah."
+    },
+    {
+     "start": 101.017,
+     "end": 109.489,
+     "text": "Avoid atau Monitor: saham yang menarik tetapi belum bersedia, contohnya terlalu jauh daripada sokongan, ada berita yang belum jelas, atau struktur yang rosak."
+    }
+   ],
+   "end": 110.819
+  },
+  {
+   "start": 110.819,
+   "cues": [
+    {
+     "start": 111.569,
+     "end": 115.076,
+     "text": "Sebelum saham masuk ke watchlist, nilai enam perkara."
+    },
+    {
+     "start": 115.456,
+     "end": 121.355,
+     "text": "Trend: adakah trend utama menyokong setup? Kecairan: bolehkah anda masuk dan keluar dengan mudah?"
+    },
+    {
+     "start": 121.735,
+     "end": 129.721,
+     "text": "Momentum: adakah saham menunjukkan kekuatan? Lokasi harga: adakah harga dekat dengan paras yang bermakna, seperti sokongan atau rintangan?"
+    },
+    {
+     "start": 130.101,
+     "end": 138.769,
+     "text": "Risiko: di mana stop-loss yang logik, dan berapa jauh? Potensi ganjaran: adakah ruang ke sasaran cukup berbanding risiko?"
+    }
+   ],
+   "end": 140.099
+  },
+  {
+   "start": 140.099,
+   "cues": [
+    {
+     "start": 140.849,
+     "end": 147.206,
+     "text": "Satu konsep penting: syarikat yang baik, saham yang kuat, dan peluang masuk yang baik ialah tiga perkara berbeza."
+    },
+    {
+     "start": 147.586,
+     "end": 154.137,
+     "text": "Syarikat yang baik ialah perniagaan yang kukuh. Tetapi sahamnya boleh bergerak mendatar atau jatuh untuk tempoh yang lama."
+    },
+    {
+     "start": 154.517,
+     "end": 160.327,
+     "text": "Saham yang kuat ialah saham yang harganya menunjukkan permintaan dan momentum. Ia mungkin bukan syarikat terbaik."
+    },
+    {
+     "start": 160.707,
+     "end": 169.845,
+     "text": "Peluang masuk yang baik ialah lokasi di mana risiko jelas dan kecil berbanding potensi ganjaran. Saham kuat yang sudah terlanjur jauh bukan peluang masuk yang baik."
+    },
+    {
+     "start": 170.225,
+     "end": 174.23,
+     "text": "Watchlist trader memerlukan saham yang kuat, dan menunggu peluang masuk yang baik."
+    }
+   ],
+   "end": 175.56
+  },
+  {
+   "start": 175.56,
+   "cues": [
+    {
+     "start": 176.31,
+     "end": 182.714,
+     "text": "Ini contoh satu rekod watchlist untuk saham fiksyen ABC. Semua nombor ialah contoh pendidikan."
+    },
+    {
+     "start": 183.094,
+     "end": 190.142,
+     "text": "Harga semasa RM1.50. Sokongan RM1.42. Rintangan RM1.60."
+    },
+    {
+     "start": 190.522,
+     "end": 199.788,
+     "text": "Potensi entry RM1.52, stop-loss RM1.46, sasaran pertama RM1.65, dan sasaran kedua RM1.72."
+    },
+    {
+     "start": 200.168,
+     "end": 204.701,
+     "text": "Setup: breakout. Status: menunggu pengesahan."
+    }
+   ],
+   "end": 206.531
+  },
+  {
+   "start": 206.531,
+   "cues": [
+    {
+     "start": 207.281,
+     "end": 211.292,
+     "text": "Kenapa setiap maklumat ini penting? Mari lihat di carta."
+    },
+    {
+     "start": 211.672,
+     "end": 222.125,
+     "text": "Entry dan stop-loss menentukan risiko: RM1.52 tolak RM1.46 sama dengan RM0.06 sesaham. Tanpa stop-loss, risiko tidak boleh diukur."
+    },
+    {
+     "start": 222.505,
+     "end": 234.44,
+     "text": "Sasaran menentukan potensi ganjaran. Ke sasaran pertama, RM0.13, iaitu 1 berbanding 2.17. Ke sasaran kedua, RM0.20, iaitu 1 berbanding 3.33."
+    },
+    {
+     "start": 234.82,
+     "end": 246.078,
+     "text": "Perhatikan rintangan RM1.60 terletak di antara entry dan sasaran pertama. Harga mesti menembusi rintangan untuk sampai ke sasaran. Sebab itu statusnya menunggu pengesahan."
+    },
+    {
+     "start": 246.458,
+     "end": 251.258,
+     "text": "Lajur status memberitahu anda apa yang perlu dibuat esok: tunggu, bertindak, atau keluarkan daripada senarai."
+    }
+   ],
+   "end": 252.988
+  },
+  {
+   "start": 252.988,
+   "cues": [
+    {
+     "start": 253.738,
+     "end": 261.653,
+     "text": "Sekarang aliran kerja praktikal di TradingView. Nama menu boleh berubah, jadi rujuk Help Center TradingView untuk antara muka terkini."
+    },
+    {
+     "start": 262.033,
+     "end": 270.481,
+     "text": "Satu: buka TradingView. Dua: buka panel watchlist di bahagian kanan carta. Tiga: cipta senarai baru."
+    },
+    {
+     "start": 270.861,
+     "end": 283.624,
+     "text": "Empat: namakan setiap senarai mengikut kategori, contohnya Breakout, Pullback, Momentum dan Monitor. Lima: cari ticker saham. Enam: tambah saham yang dipilih ke senarai yang betul."
+    },
+    {
+     "start": 284.004,
+     "end": 290.577,
+     "text": "Tujuh: susun kaunter dalam senarai. Lapan: buka carta setiap saham dengan klik pada namanya."
+    },
+    {
+     "start": 290.957,
+     "end": 297.952,
+     "text": "Sembilan: tandakan sokongan dan rintangan menggunakan alat lukisan. Sepuluh: tetapkan price alert pada paras penting."
+    },
+    {
+     "start": 298.332,
+     "end": 304.558,
+     "text": "TradingView juga membolehkan anda mengimbas watchlist dalam screener, jadi anda boleh melihat data screener bagi saham dalam senarai anda sahaja."
+    }
+   ],
+   "end": 305.888
+  },
+  {
+   "start": 305.888,
+   "cues": [
+    {
+     "start": 306.638,
+     "end": 310.813,
+     "text": "Price alert ialah pemberitahuan automatik apabila harga memenuhi syarat yang anda tetapkan."
+    },
+    {
+     "start": 311.193,
+     "end": 318.316,
+     "text": "Anda menetapkan alert pada paras harga atau pada garisan yang dilukis. Apabila syarat dipenuhi, platform menghantar notifikasi."
+    },
+    {
+     "start": 318.696,
+     "end": 326.775,
+     "text": "Contohnya, alert apabila harga melintasi ke atas rintangan RM1.60. Ini memberitahu anda untuk menyemak sama ada breakout berlaku."
+    },
+    {
+     "start": 327.155,
+     "end": 334.332,
+     "text": "Dan alert apabila harga melintasi ke bawah sokongan RM1.42. Ini memberitahu anda bahawa idea dagangan mungkin telah batal."
+    },
+    {
+     "start": 334.712,
+     "end": 343.201,
+     "text": "Anda juga memilih kekerapan, contohnya sekali sahaja, atau setiap kali syarat dipenuhi. Pilihan tepat bergantung pada platform."
+    },
+    {
+     "start": 343.581,
+     "end": 351.051,
+     "text": "Penting: alert bukan isyarat dagangan automatik dan bukan pesanan. Ia hanya memanggil anda untuk menyemak carta dan pelan."
+    }
+   ],
+   "end": 352.781
+  },
+  {
+   "start": 352.781,
+   "cues": [
+    {
+     "start": 353.531,
+     "end": 356.573,
+     "text": "Apabila alert berbunyi, jangan terus membeli atau menjual."
+    },
+    {
+     "start": 356.953,
+     "end": 364.804,
+     "text": "Buka carta. Semak sama ada syarat entry dalam pelan anda benar-benar dipenuhi, contohnya penutupan di atas rintangan dengan volume yang meningkat."
+    },
+    {
+     "start": 365.184,
+     "end": 372.79,
+     "text": "Harga boleh melintasi satu paras secara intraday dan kembali semula. Alert hanya memberitahu harga telah sampai, bukan bahawa setup telah sah."
+    }
+   ],
+   "end": 374.12
+  },
+  {
+   "start": 374.12,
+   "cues": [
+    {
+     "start": 374.87,
+     "end": 379.487,
+     "text": "Watchlist mesti diselenggara setiap minggu. Berikut peraturan asas."
+    },
+    {
+     "start": 379.867,
+     "end": 388.345,
+     "text": "Kekalkan saham jika setup masih sah dan harga masih dalam pelan. Keluarkan saham jika struktur rosak atau tiada lagi setup yang jelas."
+    },
+    {
+     "start": 388.725,
+     "end": 395.57,
+     "text": "Tukar kategori apabila keadaan berubah, contohnya breakout yang berjaya kemudian menarik balik menjadi calon pullback."
+    },
+    {
+     "start": 395.95,
+     "end": 405.209,
+     "text": "Jika breakout gagal, nilai semula: alihkan ke Monitor, dan tunggu asas baru terbentuk. Jika sokongan pecah, idea pullback batal."
+    },
+    {
+     "start": 405.589,
+     "end": 412.242,
+     "text": "Jika sasaran tercapai, pantau sama ada saham membina setup baru, tetapi jangan masuk semula hanya kerana ia pernah memberi keuntungan."
+    }
+   ],
+   "end": 413.572
+  },
+  {
+   "start": 413.572,
+   "cues": [
+    {
+     "start": 414.322,
+     "end": 418.71,
+     "text": "Contoh fiksyen penyelenggaraan: saham ABC dalam watchlist breakout."
+    },
+    {
+     "start": 419.09,
+     "end": 425.557,
+     "text": "Harga ditutup di atas RM1.60. Syarat breakout dipenuhi, dan pelan diaktifkan."
+    },
+    {
+     "start": 425.937,
+     "end": 431.363,
+     "text": "Tetapi dalam dua hari, harga jatuh semula ke dalam julat. Breakout gagal."
+    },
+    {
+     "start": 431.743,
+     "end": 443.142,
+     "text": "Harga kemudian jatuh di bawah stop-loss RM1.46. Tindakan: stop-loss dihormati, rekod dibuat, dan ABC dialihkan ke kategori Monitor sehingga asas baru terbentuk."
+    }
+   ],
+   "end": 444.872
+  },
+  {
+   "start": 444.872,
+   "cues": [
+    {
+     "start": 445.622,
+     "end": 446.534,
+     "text": "Ringkasnya."
+    },
+    {
+     "start": 446.914,
+     "end": 451.172,
+     "text": "Screener ialah penapis automatik, watchlist ialah senarai pendek pilihan anda."
+    },
+    {
+     "start": 451.552,
+     "end": 455.842,
+     "text": "Empat senarai: breakout, pullback, momentum, dan avoid atau monitor."
+    },
+    {
+     "start": 456.222,
+     "end": 460.299,
+     "text": "Syarikat baik, saham kuat dan entry yang baik ialah tiga perkara berbeza."
+    },
+    {
+     "start": 460.679,
+     "end": 465.614,
+     "text": "Setiap rekod perlu paras, nisbah risk-to-reward, setup dan status."
+    },
+    {
+     "start": 465.994,
+     "end": 468.741,
+     "text": "Alert memanggil anda untuk menyemak, ia tidak berdagang untuk anda."
+    }
+   ],
+   "end": 470.071
+  },
+  {
+   "start": 470.071,
+   "cues": [
+    {
+     "start": 470.821,
+     "end": 474.816,
+     "text": "Semakan pengetahuan. Cuba jawab sebelum jawapan dipaparkan."
+    },
+    {
+     "start": 475.196,
+     "end": 484.35,
+     "text": "Soalan satu. Entry RM2.10, stop RM2.00, sasaran RM2.35. Berapakah nisbah risk-to-reward?"
+    },
+    {
+     "start": 484.73,
+     "end": 491.216,
+     "text": "Risiko 0.10, ganjaran 0.25, jadi nisbahnya 1 berbanding 2.5."
+    },
+    {
+     "start": 491.596,
+     "end": 497.232,
+     "text": "Soalan dua. Alert crossing up anda berbunyi. Perlukah anda beli segera?"
+    },
+    {
+     "start": 497.612,
+     "end": 503.622,
+     "text": "Tidak. Buka carta dan semak syarat entry dalam pelan, contohnya penutupan yang disahkan."
+    },
+    {
+     "start": 504.002,
+     "end": 510.396,
+     "text": "Soalan tiga. Breakout ditutup semula di dalam julat. Kategori apa sekarang?"
+    },
+    {
+     "start": 510.776,
+     "end": 515.544,
+     "text": "Nilai semula. Biasanya dialihkan ke Monitor sehingga asas baru terbentuk."
+    }
+   ],
+   "end": 517.274
+  },
+  {
+   "start": 517.274,
+   "cues": [
+    {
+     "start": 518.024,
+     "end": 526.367,
+     "text": "Seterusnya, dalam Video 4.5A, kita sediakan diri untuk pembukaan pasaran: semakan global, berita korporat, dan pemerhatian awal pasaran."
+    }
+   ],
+   "end": 528.697
+  },
+  {
+   "start": 528.697,
+   "cues": [
+    {
+     "start": 529.447,
+     "end": 532.05,
+     "text": "Rujukan untuk video ini dipaparkan di skrin."
+    }
+   ],
+   "end": 535.38
+  },
+  {
+   "start": 535.38,
+   "cues": [
+    {
+     "start": 536.13,
+     "end": 544.022,
+     "text": "Video ini untuk tujuan pendidikan sahaja. Ia bukan nasihat pelaburan atau cadangan untuk membeli atau menjual mana-mana sekuriti."
+    }
+   ],
+   "end": 546.352
+  },
+  {
+   "start": 546.352,
+   "cues": [
+    {
+     "start": 547.102,
+     "end": 552.591,
+     "text": "Capital Market Institute. Understanding Markets. Building Knowledge."
+    }
+   ],
+   "end": 556.121
+  }
+ ],
+ "total": 556.121
+}

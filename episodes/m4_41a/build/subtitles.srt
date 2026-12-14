@@ -1,0 +1,379 @@
+1
+00:00:00,750 --> 00:00:08,664
+Selamat datang ke Modul 4, Pro Style and Strategy. Modul ini membina satu sistem kerja yang boleh diulang setiap minggu.
+
+2
+00:00:08,745 --> 00:00:14,771
+Langkah pertama sistem itu ialah screening: mengecilkan ratusan saham kepada senarai kecil yang berbaloi untuk dianalisis.
+
+3
+00:00:14,851 --> 00:00:20,593
+Dalam video ini, kita fahami apa itu stock screener, dan setiap filter utama yang digunakan.
+
+4
+00:00:20,673 --> 00:00:25,757
+Kemudian kita pelajari dua alat penting secara terperinci: Relative Volume dan RSI.
+
+5
+00:00:28,037 --> 00:00:35,714
+Bursa Malaysia mempunyai ratusan syarikat tersenarai. Tiada trader yang mampu membuka setiap carta setiap minggu dengan teliti.
+
+6
+00:00:35,794 --> 00:00:40,967
+Tanpa proses, trader cenderung melihat saham yang sedang hangat, atau mengikut tip rawak.
+
+7
+00:00:41,047 --> 00:00:46,808
+Stock screener menyelesaikan masalah ini dengan menapis saham secara automatik berdasarkan kriteria yang anda tetapkan.
+
+8
+00:00:48,588 --> 00:00:51,968
+Proses screening profesional mengikut lima peringkat.
+
+9
+00:00:52,048 --> 00:00:55,465
+Pertama, universe: semua saham dalam pasaran yang dipilih.
+
+10
+00:00:55,545 --> 00:01:02,777
+Kedua, screening: filter automatik membuang saham yang tidak memenuhi syarat, contohnya kecairan yang terlalu rendah.
+
+11
+00:01:02,857 --> 00:01:07,551
+Ketiga, shortlisting: anda menyemak hasil dan memilih calon yang paling bersih.
+
+12
+00:01:07,631 --> 00:01:14,988
+Keempat, analisis carta secara manual. Kelima, keputusan dagangan, termasuk keputusan untuk tidak berdagang.
+
+13
+00:01:16,768 --> 00:01:19,970
+Screening dan analisis carta ialah dua kerja yang berbeza.
+
+14
+00:01:20,050 --> 00:01:27,492
+Screening bersifat automatik, pantas dan meliputi seluruh pasaran. Ia menjawab soalan: saham mana yang memenuhi syarat saya?
+
+15
+00:01:27,572 --> 00:01:35,542
+Analisis carta bersifat manual dan mendalam. Ia menjawab: adakah struktur harga ini memberi peluang dengan risiko yang jelas?
+
+16
+00:01:35,622 --> 00:01:44,350
+Screener tidak boleh melihat konteks seperti zon sokongan yang anda lukis, corak konsolidasi, atau berita syarikat. Itu kerja anda.
+
+17
+00:01:46,130 --> 00:01:48,440
+Filter boleh dibahagikan kepada dua jenis.
+
+18
+00:01:48,520 --> 00:01:55,280
+Screening fundamental menapis berdasarkan data perniagaan: contohnya pertumbuhan pendapatan, nisbah harga kepada pendapatan, atau hutang.
+
+19
+00:01:55,360 --> 00:02:02,264
+Screening teknikal menapis berdasarkan harga dan volume: prestasi, RSI, moving average, dan kecairan.
+
+20
+00:02:02,344 --> 00:02:11,747
+Modul ini memberi fokus kepada screening teknikal untuk trading. Ramai trader profesional menggabungkan kedua-duanya, contohnya kaedah CAN SLIM oleh William O'Neil.
+
+21
+00:02:13,527 --> 00:02:16,916
+Berikut ialah sembilan filter teras yang akan kita gunakan sepanjang modul ini.
+
+22
+00:02:16,996 --> 00:02:23,346
+Tiga filter pertama menapis saiz dan kecairan: Market Capitalization, Price dan Average Trading Volume.
+
+23
+00:02:23,426 --> 00:02:29,906
+Tiga seterusnya mengukur aktiviti dan prestasi: Relative Volume, prestasi satu minggu dan prestasi satu bulan.
+
+24
+00:02:29,986 --> 00:02:35,478
+Tiga terakhir ialah penunjuk teknikal: RSI, moving average dan Technical Rating.
+
+25
+00:02:35,558 --> 00:02:41,364
+Untuk setiap filter, kita tanya: apa yang ia ukur, kenapa ia berguna, dan bagaimana ia boleh mengelirukan.
+
+26
+00:02:43,144 --> 00:02:49,731
+Filter pertama, Market Capitalization, atau permodalan pasaran. Ia ialah harga saham didarab dengan jumlah saham diterbitkan.
+
+27
+00:02:49,811 --> 00:02:58,349
+Ia memberitahu saiz syarikat. Syarikat yang lebih besar biasanya lebih stabil dan lebih cair, tetapi saiz bukan ukuran kualiti perniagaan.
+
+28
+00:02:58,429 --> 00:03:07,477
+Filter kedua, Price. Trader menetapkan harga minimum untuk mengelak saham berharga sangat rendah, di mana satu tick harga mewakili peratusan yang besar.
+
+29
+00:03:07,557 --> 00:03:15,100
+Namun harga saham yang rendah tidak bermaksud saham itu murah. Murah atau mahal bergantung pada nilai, bukan harga seunit.
+
+30
+00:03:15,180 --> 00:03:21,080
+Filter ketiga, Average Trading Volume: purata bilangan saham yang didagangkan sehari dalam satu tempoh.
+
+31
+00:03:21,160 --> 00:03:27,678
+Ia mengukur kecairan. Kecairan yang cukup bermaksud anda boleh masuk dan keluar dengan spread yang lebih kecil dan slippage yang lebih rendah.
+
+32
+00:03:27,758 --> 00:03:35,044
+Hadnya: purata boleh dipengaruhi oleh satu hari yang luar biasa. Sentiasa semak volume harian di carta.
+
+33
+00:03:36,824 --> 00:03:43,579
+Filter keempat, Relative Volume, atau RVOL. Ia membandingkan volume semasa dengan volume purata.
+
+34
+00:03:43,659 --> 00:03:50,045
+Ia menunjukkan sama ada saham itu luar biasa aktif hari ini. Kita akan perincikan formulanya sebentar lagi.
+
+35
+00:03:50,125 --> 00:03:56,617
+Filter kelima dan keenam, prestasi satu minggu dan satu bulan, ialah perubahan harga dalam peratus bagi tempoh tersebut.
+
+36
+00:03:56,697 --> 00:04:02,364
+Trader menggunakannya untuk mencari saham yang sudah menunjukkan kekuatan, iaitu idea relative strength.
+
+37
+00:04:02,444 --> 00:04:08,689
+Tetapi peratus kenaikan yang besar boleh bermakna saham itu sudah terlalu jauh daripada sokongan, dan risiko untuk masuk menjadi lebih besar.
+
+38
+00:04:10,469 --> 00:04:18,576
+Filter ketujuh, RSI, mengukur momentum harga pada skala 0 hingga 100. Kita akan perincikannya selepas ini.
+
+39
+00:04:18,656 --> 00:04:27,832
+Filter kelapan, moving average, iaitu purata harga bergerak. Filter biasa ialah harga di atas moving average 50 hari atau 200 hari.
+
+40
+00:04:27,912 --> 00:04:36,006
+Ia ialah penapis trend yang ringkas. Hadnya: moving average ialah penunjuk lagging, ia bertindak selepas harga bergerak.
+
+41
+00:04:36,086 --> 00:04:42,693
+Filter kesembilan, Technical Rating, ialah ringkasan gabungan beberapa penunjuk teknikal yang dikira oleh platform.
+
+42
+00:04:42,773 --> 00:04:51,266
+Gunakannya sebagai penapis awal sahaja. Ia bukan cadangan beli atau jual, dan anda perlu faham apa yang ada di dalamnya sebelum bergantung kepadanya.
+
+43
+00:04:53,046 --> 00:04:55,752
+Sekarang kita perincikan Relative Volume.
+
+44
+00:04:55,832 --> 00:05:00,314
+Formulanya: RVOL sama dengan volume semasa dibahagi dengan volume purata.
+
+45
+00:05:00,394 --> 00:05:07,743
+Contoh fiksyen: volume purata ialah 500,000 saham. Volume hari ini ialah 1,000,000 saham.
+
+46
+00:05:07,823 --> 00:05:15,212
+1,000,000 dibahagi 500,000 sama dengan 2.0. Saham ini didagangkan dua kali ganda daripada kebiasaannya.
+
+47
+00:05:15,292 --> 00:05:25,930
+RVOL 1.0 bermaksud aktiviti biasa. Di atas 1.0 bermaksud lebih aktif daripada biasa. Di bawah 1.0 bermaksud lebih perlahan.
+
+48
+00:05:26,010 --> 00:05:37,199
+Penting: tempoh purata dan cara pengiraan berbeza mengikut platform. Sesetengahnya membandingkan volume pada waktu yang sama dalam hari dagangan. Semak definisi di platform anda.
+
+49
+00:05:38,979 --> 00:05:45,141
+Volume yang meningkat tidak secara automatik bermaksud bullish. Lihat tiga senario fiksyen ini.
+
+50
+00:05:45,221 --> 00:05:55,198
+Pertama, harga naik dan volume meningkat. Pembeli agresif dan permintaan menyokong kenaikan. Ini konsisten dengan momentum bullish.
+
+51
+00:05:55,278 --> 00:06:05,536
+Kedua, harga jatuh dan volume meningkat. Volume tinggi di sini menunjukkan tekanan jualan yang kuat. Ini bearish, walaupun RVOL tinggi.
+
+52
+00:06:05,616 --> 00:06:15,716
+Ketiga, harga mendatar tetapi volume meningkat. Ada pertarungan antara pembeli dan penjual. Arahnya belum diketahui sehingga harga keluar dari julat.
+
+53
+00:06:15,796 --> 00:06:23,423
+Kesimpulannya, volume memberitahu tahap penyertaan. Harga memberitahu siapa yang menang. Baca kedua-duanya bersama.
+
+54
+00:06:25,603 --> 00:06:35,826
+Seterusnya, RSI, atau Relative Strength Index, yang diperkenalkan oleh J. Welles Wilder Jr. dalam bukunya pada tahun 1978, New Concepts in Technical Trading Systems.
+
+55
+00:06:35,906 --> 00:06:42,596
+RSI membandingkan purata kenaikan dengan purata penurunan harga penutup dalam satu tempoh, biasanya 14 tempoh.
+
+56
+00:06:42,676 --> 00:06:52,521
+Pertama, kira RS: purata kenaikan dibahagi purata penurunan. Wilder menggunakan purata terlicin, jadi data lama masih memberi sedikit kesan.
+
+57
+00:06:52,601 --> 00:07:01,577
+Kemudian, RSI sama dengan 100 tolak 100 dibahagi dengan 1 tambah RS. Hasilnya sentiasa di antara 0 dan 100.
+
+58
+00:07:01,657 --> 00:07:16,341
+Contoh fiksyen: purata kenaikan 0.30, purata penurunan 0.15. RS sama dengan 2. RSI sama dengan 100 tolak 100 per 3, iaitu 66.67.
+
+59
+00:07:16,421 --> 00:07:24,302
+Jadi RSI yang tinggi bermaksud kenaikan baru-baru ini lebih besar daripada penurunan. Ia mengukur momentum, bukan nilai saham.
+
+60
+00:07:26,082 --> 00:07:31,317
+Mari lihat RSI pada carta. Ini saham fiksyen dalam uptrend.
+
+61
+00:07:31,397 --> 00:07:35,696
+Paras 70 dan 30 secara konvensional dipanggil overbought dan oversold.
+
+62
+00:07:35,776 --> 00:07:42,973
+Apabila trend menguat, RSI melepasi 70, dan kekal di atas 70 selama 23 sesi berturut-turut.
+
+63
+00:07:43,053 --> 00:07:49,840
+Jika anda menjual hanya kerana RSI melepasi 70, anda terlepas kenaikan lanjut sebanyak RM0.38 sesaham dalam contoh ini.
+
+64
+00:07:49,920 --> 00:08:00,418
+Dalam uptrend yang kuat, RSI tinggi menunjukkan momentum yang kuat. Perhatikan juga, semasa pullback, RSI hanya turun ke sekitar 50, tidak jatuh ke bawah 40.
+
+65
+00:08:00,498 --> 00:08:09,660
+Sebab itu ramai trader menggunakan RSI 50 sebagai rujukan momentum: di atas 50, momentum condong bullish; di bawah 50, condong bearish.
+
+66
+00:08:11,840 --> 00:08:16,700
+Sebaliknya, dalam downtrend, RSI boleh kekal oversold untuk tempoh yang lama.
+
+67
+00:08:16,780 --> 00:08:22,594
+Dalam contoh ini, selepas RSI jatuh di bawah 30, harga masih jatuh sebanyak RM0.50 lagi.
+
+68
+00:08:22,674 --> 00:08:27,663
+Membeli hanya kerana RSI oversold bermaksud anda melawan trend tanpa sebarang pengesahan.
+
+69
+00:08:27,743 --> 00:08:35,689
+Peraturannya: RSI memberi konteks momentum. Keputusan masuk memerlukan struktur harga, lokasi dan pengesahan.
+
+70
+00:08:37,869 --> 00:08:43,508
+RSI juga boleh menunjukkan divergence, iaitu apabila harga dan RSI bergerak berlawanan arah.
+
+71
+00:08:43,588 --> 00:08:50,709
+Di sini, harga membuat high yang lebih tinggi, tetapi RSI membuat high yang lebih rendah. Ini dipanggil bearish divergence.
+
+72
+00:08:50,789 --> 00:08:58,236
+Ia menunjukkan momentum kenaikan semakin lemah. Tetapi divergence boleh berterusan lama, dan harga boleh terus naik.
+
+73
+00:08:58,316 --> 00:09:04,663
+Gunakan divergence sebagai konteks tambahan, contohnya untuk lebih berhati-hati, bukan sebagai isyarat jual automatik.
+
+74
+00:09:06,843 --> 00:09:09,745
+Beberapa panduan profesional untuk menggunakan filter.
+
+75
+00:09:09,825 --> 00:09:17,231
+Pertama, gunakan filter kecairan dahulu. Peluang pada saham yang tidak boleh anda jual dengan mudah ialah risiko tersembunyi.
+
+76
+00:09:17,311 --> 00:09:25,241
+Kedua, setiap filter mesti ada sebab. Terlalu banyak filter akan menghasilkan senarai kosong; terlalu sedikit menghasilkan terlalu banyak saham.
+
+77
+00:09:25,321 --> 00:09:34,268
+Ketiga, nilai parameter seperti RSI 50 hingga 70 ialah pilihan strategi, bukan peraturan pasaran. Uji dan rekod hasilnya.
+
+78
+00:09:34,348 --> 00:09:42,879
+Keempat, data screener boleh ditangguhkan atau dikemas kini pada akhir hari bergantung pada langganan dan bursa. Sahkan pada carta.
+
+79
+00:09:44,659 --> 00:09:45,871
+Ringkasnya.
+
+80
+00:09:45,951 --> 00:09:49,178
+Screener menghasilkan calon, bukan isyarat beli.
+
+81
+00:09:49,258 --> 00:09:52,092
+Filter kecairan melindungi pelaksanaan dagangan anda.
+
+82
+00:09:52,172 --> 00:09:56,975
+RVOL ialah volume semasa dibahagi volume purata, dan ia tidak menunjukkan arah.
+
+83
+00:09:57,055 --> 00:10:01,074
+Overbought bukan isyarat jual, oversold bukan isyarat beli.
+
+84
+00:10:01,154 --> 00:10:05,967
+RSI 50 ialah rujukan momentum, dan divergence ialah konteks tambahan.
+
+85
+00:10:07,747 --> 00:10:12,042
+Semakan pengetahuan. Cuba jawab sebelum jawapan dipaparkan.
+
+86
+00:10:12,122 --> 00:10:20,278
+Soalan satu. Volume purata 400,000, volume hari ini 1,000,000. Berapakah RVOL?
+
+87
+00:10:20,358 --> 00:10:30,199
+Jawapan: 1,000,000 dibahagi 400,000 sama dengan 2.5. Aktiviti dua setengah kali ganda, tetapi arah masih belum diketahui.
+
+88
+00:10:30,279 --> 00:10:36,767
+Soalan dua. RSI ialah 76 dalam uptrend yang kuat. Perlukah anda jual?
+
+89
+00:10:36,847 --> 00:10:45,382
+Tidak secara automatik. Dalam trend kuat, RSI boleh kekal di atas 70. Cari struktur harga dan pengesahan.
+
+90
+00:10:45,462 --> 00:10:53,004
+Soalan tiga. Harga jatuh 6 peratus dengan RVOL 3.0. Adakah ini bullish?
+
+91
+00:10:53,084 --> 00:10:57,814
+Tidak. Volume tinggi ketika harga jatuh menunjukkan tekanan jualan yang kuat.
+
+92
+00:10:59,994 --> 00:11:05,615
+Seterusnya, dalam Video 4.1B, kita bina tiga screener profesional langkah demi langkah.
+
+93
+00:11:08,395 --> 00:11:15,894
+Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak dokumentasi rasmi platform untuk maklumat terkini.
+
+94
+00:11:19,674 --> 00:11:27,866
+Video ini untuk tujuan pendidikan sahaja. Ia bukan nasihat pelaburan atau cadangan untuk membeli atau menjual mana-mana sekuriti.
+
+95
+00:11:30,646 --> 00:11:36,435
+Capital Market Institute. Understanding Markets. Building Knowledge.

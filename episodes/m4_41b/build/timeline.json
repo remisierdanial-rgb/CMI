@@ -1,0 +1,539 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "cues": [
+    {
+     "start": 0.75,
+     "end": 6.997,
+     "text": "Selamat datang ke Video 4.1B. Dalam video sebelum ini, kita belajar maksud setiap filter."
+    },
+    {
+     "start": 7.377,
+     "end": 13.548,
+     "text": "Sekarang kita gabungkan filter itu menjadi tiga screener profesional: Momentum, Breakout dan Pullback at Support."
+    },
+    {
+     "start": 13.928,
+     "end": 19.459,
+     "text": "Untuk setiap parameter, kita terangkan sebabnya, supaya anda boleh mengubahnya dengan faham, bukan meniru."
+    },
+    {
+     "start": 19.839,
+     "end": 24.285,
+     "text": "Akhir sekali, kita lalui aliran kerja membina dan menyimpan screener di TradingView."
+    }
+   ],
+   "end": 26.115
+  },
+  {
+   "start": 26.115,
+   "cues": [
+    {
+     "start": 26.865,
+     "end": 30.867,
+     "text": "Setiap screener dibina untuk satu jenis setup, dan menjawab soalan yang berbeza."
+    },
+    {
+     "start": 31.247,
+     "end": 35.841,
+     "text": "Screener momentum bertanya: saham mana yang sedang bergerak kuat dengan sokongan volume?"
+    },
+    {
+     "start": 36.221,
+     "end": 42.344,
+     "text": "Screener breakout bertanya: saham mana yang menghampiri paras rintangan penting, seperti paras tertinggi 52 minggu?"
+    },
+    {
+     "start": 42.724,
+     "end": 47.574,
+     "text": "Screener pullback bertanya: saham mana yang berada dalam uptrend tetapi sedang menarik balik ke arah sokongan?"
+    }
+   ],
+   "end": 48.904
+  },
+  {
+   "start": 48.904,
+   "cues": [
+    {
+     "start": 49.654,
+     "end": 54.462,
+     "text": "Screener pertama: Momentum Stock. Kita bina filter satu demi satu."
+    },
+    {
+     "start": 54.842,
+     "end": 60.441,
+     "text": "Market: Malaysia. Ini menghadkan universe kepada saham tersenarai di Bursa Malaysia."
+    },
+    {
+     "start": 60.821,
+     "end": 69.333,
+     "text": "Price RM0.20 dan ke atas. Pada harga yang sangat rendah, satu tick harga ialah peratusan yang besar, jadi risiko dan slippage sukar dikawal."
+    },
+    {
+     "start": 69.713,
+     "end": 74.59,
+     "text": "Average Volume 100,000 saham dan ke atas, sebagai syarat kecairan minimum."
+    },
+    {
+     "start": 74.97,
+     "end": 84.929,
+     "text": "Perhatian: 100,000 saham pada harga RM0.20 hanya bernilai RM20,000 sehari. Ramai trader juga menyemak nilai dagangan, bukan hanya bilangan saham."
+    },
+    {
+     "start": 85.309,
+     "end": 92.329,
+     "text": "Relative Volume di atas 1.2: aktiviti hari ini sekurang-kurangnya 20 peratus di atas kebiasaan, tanda perhatian pasaran."
+    },
+    {
+     "start": 92.709,
+     "end": 98.46,
+     "text": "Prestasi satu minggu dan satu bulan positif: harga sudah menunjukkan kekuatan dalam jangka pendek dan sederhana."
+    },
+    {
+     "start": 98.84,
+     "end": 107.784,
+     "text": "RSI di antara 50 dan 70: momentum condong bullish, tetapi belum terlalu terlanjur. Ini pilihan parameter, bukan peraturan."
+    },
+    {
+     "start": 108.164,
+     "end": 114.031,
+     "text": "Hasilnya ialah senarai calon fiksyen. Setiap satu masih perlu dianalisis pada carta."
+    }
+   ],
+   "end": 115.761
+  },
+  {
+   "start": 115.761,
+   "cues": [
+    {
+     "start": 116.511,
+     "end": 124.07,
+     "text": "Apabila screener menghasilkan calon, langkah seterusnya ialah semakan carta. Ini contoh fiksyen calon momentum yang bersih."
+    },
+    {
+     "start": 124.45,
+     "end": 129.008,
+     "text": "Harga berada di atas moving average 50 hari, dan moving average itu sendiri sedang meningkat."
+    },
+    {
+     "start": 129.388,
+     "end": 134.243,
+     "text": "Struktur harga membentuk higher high dan higher low, iaitu definisi uptrend."
+    },
+    {
+     "start": 134.623,
+     "end": 140.006,
+     "text": "RSI pada candle terakhir ialah sekitar 69, dalam zon momentum yang kita cari."
+    },
+    {
+     "start": 140.386,
+     "end": 147.211,
+     "text": "Tetapi perhatikan jarak harga daripada sokongan terdekat. Lebih jauh harga, lebih besar risiko jika anda masuk sekarang."
+    }
+   ],
+   "end": 148.941
+  },
+  {
+   "start": 148.941,
+   "cues": [
+    {
+     "start": 149.691,
+     "end": 156.574,
+     "text": "Screener kedua: Breakout Candidate. Kita kekalkan filter asas kecairan, kemudian tambah syarat breakout."
+    },
+    {
+     "start": 156.954,
+     "end": 163.382,
+     "text": "Relative Volume di atas 1.2, kerana breakout yang sihat biasanya disertai penyertaan yang meningkat."
+    },
+    {
+     "start": 163.762,
+     "end": 169.604,
+     "text": "Prestasi satu minggu dan satu bulan positif, supaya kita mencari saham yang sudah kuat, bukan saham yang lemah."
+    },
+    {
+     "start": 169.984,
+     "end": 179.494,
+     "text": "RSI di antara 55 dan 75. Julat ini lebih tinggi daripada screener momentum, kerana saham yang menghampiri paras tertinggi biasanya mempunyai momentum yang lebih kuat."
+    },
+    {
+     "start": 179.874,
+     "end": 192.834,
+     "text": "Akhir sekali, harga menghampiri paras tertinggi 52 minggu. Jika screener anda menyediakan filter berasaskan paras tertinggi 52 minggu, gunakannya. Jika tidak, tambah lajur 52-week high dan kira jaraknya."
+    },
+    {
+     "start": 193.214,
+     "end": 203.699,
+     "text": "Jaraknya dikira begini: paras tertinggi 52 minggu tolak harga semasa, dibahagi paras tertinggi, darab 100. Contohnya, dalam lingkungan 5 peratus."
+    }
+   ],
+   "end": 205.429
+  },
+  {
+   "start": 205.429,
+   "cues": [
+    {
+     "start": 206.179,
+     "end": 208.735,
+     "text": "Ini contoh fiksyen calon breakout di carta."
+    },
+    {
+     "start": 209.115,
+     "end": 217.285,
+     "text": "Paras tertinggi dalam tempoh ini ialah RM1.71, dan harga telah diuji beberapa kali di sekitar kawasan ini. Ia bertindak sebagai rintangan."
+    },
+    {
+     "start": 217.665,
+     "end": 222.879,
+     "text": "Harga penutup terakhir RM1.67, iaitu 2.34 peratus di bawah paras tertinggi."
+    },
+    {
+     "start": 223.259,
+     "end": 229.802,
+     "text": "Volume meningkat ketika harga menghampiri rintangan. Ini tanda perhatian, tetapi bukan jaminan."
+    },
+    {
+     "start": 230.182,
+     "end": 241.579,
+     "text": "Breakout belum berlaku. Screener hanya memberitahu saham ini berbaloi dipantau. Pengesahan dan pelan masuk dibincangkan dalam Video 4.3 dan 4.5."
+    }
+   ],
+   "end": 243.309
+  },
+  {
+   "start": 243.309,
+   "cues": [
+    {
+     "start": 244.059,
+     "end": 249.433,
+     "text": "Screener ketiga: Pullback at Support. Screener ini paling banyak memerlukan kerja manual."
+    },
+    {
+     "start": 249.813,
+     "end": 254.075,
+     "text": "Prestasi satu bulan positif: saham masih kuat dalam jangka sederhana."
+    },
+    {
+     "start": 254.455,
+     "end": 260.483,
+     "text": "RSI di antara 40 dan 60: momentum telah menyejuk daripada paras tinggi, sesuai dengan fasa pullback."
+    },
+    {
+     "start": 260.863,
+     "end": 270.553,
+     "text": "Trend utama bullish. Screener tidak boleh menilai trend secara langsung, tetapi kita boleh menggunakan proksi automatik, contohnya harga di atas moving average 200 hari."
+    },
+    {
+     "start": 270.933,
+     "end": 277.814,
+     "text": "Tiga syarat seterusnya ialah manual: harga berhampiran sokongan, volume jualan yang berkurang, dan pengesahan pembalikan sebelum masuk."
+    },
+    {
+     "start": 278.194,
+     "end": 285.968,
+     "text": "Penting: screener tidak tahu zon sokongan yang anda lukis sendiri. Ia juga tidak boleh menilai struktur pasaran seperti mata manusia."
+    }
+   ],
+   "end": 287.698
+  },
+  {
+   "start": 287.698,
+   "cues": [
+    {
+     "start": 288.448,
+     "end": 291.737,
+     "text": "Mari kita jelaskan pembahagian kerja antara screener dan anda."
+    },
+    {
+     "start": 292.117,
+     "end": 298.702,
+     "text": "Screener boleh menapis data yang boleh diukur: harga, volume, prestasi, RSI dan moving average."
+    },
+    {
+     "start": 299.082,
+     "end": 305.851,
+     "text": "Anda perlu menilai perkara yang memerlukan konteks: zon sokongan dan rintangan, kualiti struktur, dan corak candle."
+    },
+    {
+     "start": 306.231,
+     "end": 311.078,
+     "text": "Anda juga perlu menyemak berita dan pengumuman korporat, serta menentukan pelan risiko sebelum masuk."
+    }
+   ],
+   "end": 312.408
+  },
+  {
+   "start": 312.408,
+   "cues": [
+    {
+     "start": 313.158,
+     "end": 315.086,
+     "text": "Ini contoh fiksyen calon pullback."
+    },
+    {
+     "start": 315.466,
+     "end": 320.047,
+     "text": "Trend utama masih naik, dan harga masih di atas moving average 50 hari."
+    },
+    {
+     "start": 320.427,
+     "end": 330.212,
+     "text": "Harga menarik balik ke zon sokongan sekitar RM1.44 hingga RM1.49, iaitu kawasan rintangan lama yang telah ditembusi. Zon ini dilukis secara manual."
+    },
+    {
+     "start": 330.592,
+     "end": 339.354,
+     "text": "Volume semasa pullback semakin kecil, dan RSI sekitar 49. Tekanan jualan nampak berkurang, tetapi itu sahaja belum cukup."
+    },
+    {
+     "start": 339.734,
+     "end": 348.952,
+     "text": "Kita tunggu pengesahan, contohnya candle bullish yang menembusi high kecil terdekat. Kita perincikan teknik ini dalam Video 4.3B."
+    }
+   ],
+   "end": 350.682
+  },
+  {
+   "start": 350.682,
+   "cues": [
+    {
+     "start": 351.432,
+     "end": 353.633,
+     "text": "Ringkasan tiga screener secara bersebelahan."
+    },
+    {
+     "start": 354.013,
+     "end": 363.553,
+     "text": "Momentum mencari kekuatan yang sedang berlaku. Breakout mencari saham di pinggir rintangan. Pullback mencari peluang masuk semula dalam uptrend."
+    },
+    {
+     "start": 363.933,
+     "end": 369.868,
+     "text": "Perhatikan julat RSI berbeza untuk setiap setup, kerana setiap setup berada pada fasa momentum yang berbeza."
+    },
+    {
+     "start": 370.248,
+     "end": 377.891,
+     "text": "Risiko utama juga berbeza: momentum berisiko masuk terlalu lewat, breakout berisiko false breakout, dan pullback berisiko sokongan gagal."
+    }
+   ],
+   "end": 379.221
+  },
+  {
+   "start": 379.221,
+   "cues": [
+    {
+     "start": 379.971,
+     "end": 388.928,
+     "text": "Sekarang aliran kerja praktikal di TradingView. Antara muka platform sentiasa dikemas kini, jadi rujuk Help Center TradingView untuk nama menu terkini."
+    },
+    {
+     "start": 389.308,
+     "end": 396.727,
+     "text": "Satu: buka TradingView dan log masuk. Dua: buka Stock Screener daripada menu produk atau halaman screener."
+    },
+    {
+     "start": 397.107,
+     "end": 405.253,
+     "text": "Tiga: pilih pasaran Malaysia. Empat: tambah filter yang anda perlukan. Lima: tetapkan nilai setiap filter."
+    },
+    {
+     "start": 405.633,
+     "end": 414.457,
+     "text": "Enam: susun lajur supaya data penting kelihatan, contohnya harga, volume, relative volume, prestasi dan RSI."
+    },
+    {
+     "start": 414.837,
+     "end": 425.723,
+     "text": "Tujuh: susun hasil dengan klik pada tajuk lajur. Lapan: simpan konfigurasi sebagai screen tersuai dengan nama yang jelas. Sembilan: semak senarai yang dihasilkan."
+    }
+   ],
+   "end": 427.053
+  },
+  {
+   "start": 427.053,
+   "cues": [
+    {
+     "start": 427.803,
+     "end": 433.32,
+     "text": "Ini gambaran skematik bahagian utama halaman screener. Ia bukan tangkapan skrin sebenar."
+    },
+    {
+     "start": 433.7,
+     "end": 438.534,
+     "text": "Di bahagian atas: pemilih pasaran, nama screen yang disimpan, dan barisan filter."
+    },
+    {
+     "start": 438.914,
+     "end": 445.929,
+     "text": "Di bawahnya: set lajur, contohnya Overview, Performance atau Technicals, yang menentukan data apa yang dipaparkan."
+    },
+    {
+     "start": 446.309,
+     "end": 451.973,
+     "text": "Kemudian jadual hasil. Klik tajuk lajur untuk menyusun, dan klik ticker untuk membuka carta."
+    },
+    {
+     "start": 452.353,
+     "end": 459.156,
+     "text": "Gunakan nama screen yang menerangkan setup, contohnya CMI Momentum MY, supaya mudah digunakan semula setiap minggu."
+    }
+   ],
+   "end": 460.486
+  },
+  {
+   "start": 460.486,
+   "cues": [
+    {
+     "start": 461.236,
+     "end": 463.636,
+     "text": "Lima kesilapan biasa apabila menggunakan screener."
+    },
+    {
+     "start": 464.016,
+     "end": 467.556,
+     "text": "Satu: membeli terus daripada senarai screener tanpa melihat carta."
+    },
+    {
+     "start": 467.936,
+     "end": 473.032,
+     "text": "Dua: memilih saham dengan peratus kenaikan tertinggi, yang selalunya paling jauh daripada sokongan."
+    },
+    {
+     "start": 473.412,
+     "end": 480.329,
+     "text": "Tiga: menukar parameter setiap hari sehingga hasil kelihatan menarik. Ini menjadikan proses tidak konsisten."
+    },
+    {
+     "start": 480.709,
+     "end": 488.855,
+     "text": "Empat: mengabaikan kecairan. Lima: menganggap screener faham zon sokongan dan berita. Ia tidak."
+    }
+   ],
+   "end": 490.185
+  },
+  {
+   "start": 490.185,
+   "cues": [
+    {
+     "start": 490.935,
+     "end": 491.846,
+     "text": "Ringkasnya."
+    },
+    {
+     "start": 492.226,
+     "end": 494.876,
+     "text": "Tiga screener, setiap satu menjawab soalan yang berbeza."
+    },
+    {
+     "start": 495.256,
+     "end": 497.939,
+     "text": "Setiap parameter ada sebab, dan boleh diuji."
+    },
+    {
+     "start": 498.319,
+     "end": 504.058,
+     "text": "Jarak ke paras tertinggi 52 minggu ialah tinggi tolak harga, dibahagi tinggi, darab 100."
+    },
+    {
+     "start": 504.438,
+     "end": 507.122,
+     "text": "Zon sokongan dan pengesahan ialah kerja manual."
+    },
+    {
+     "start": 507.502,
+     "end": 511.418,
+     "text": "Simpan screen dengan nama yang jelas, dan jalankan proses yang sama setiap minggu."
+    }
+   ],
+   "end": 512.748
+  },
+  {
+   "start": 512.748,
+   "cues": [
+    {
+     "start": 513.498,
+     "end": 517.493,
+     "text": "Semakan pengetahuan. Cuba jawab sebelum jawapan dipaparkan."
+    },
+    {
+     "start": 517.873,
+     "end": 526.019,
+     "text": "Soalan satu. Paras tertinggi 52 minggu RM2.50, harga RM2.40. Berapakah jaraknya?"
+    },
+    {
+     "start": 526.399,
+     "end": 534.815,
+     "text": "Jawapan: 2.50 tolak 2.40, dibahagi 2.50, darab 100, sama dengan 4 peratus."
+    },
+    {
+     "start": 535.195,
+     "end": 539.155,
+     "text": "Soalan dua. Bolehkah screener mencari zon sokongan yang anda lukis?"
+    },
+    {
+     "start": 539.535,
+     "end": 546.696,
+     "text": "Tidak. Zon yang dilukis ialah analisis manual. Gunakan proksi automatik, kemudian semak carta."
+    },
+    {
+     "start": 547.076,
+     "end": 551.862,
+     "text": "Soalan tiga. Kenapa julat RSI screener pullback lebih rendah?"
+    },
+    {
+     "start": 552.242,
+     "end": 557.754,
+     "text": "Kerana momentum menyejuk semasa retracement, dan saham dalam trend kuat selalunya bertahan di atas 40."
+    }
+   ],
+   "end": 559.484
+  },
+  {
+   "start": 559.484,
+   "cues": [
+    {
+     "start": 560.234,
+     "end": 565.711,
+     "text": "Seterusnya, dalam Video 4.2, kita gunakan screener ini dalam rutin hujung minggu profesional."
+    }
+   ],
+   "end": 568.041
+  },
+  {
+   "start": 568.041,
+   "cues": [
+    {
+     "start": 568.791,
+     "end": 575.99,
+     "text": "Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak dokumentasi rasmi platform untuk maklumat terkini."
+    }
+   ],
+   "end": 579.32
+  },
+  {
+   "start": 579.32,
+   "cues": [
+    {
+     "start": 580.07,
+     "end": 587.962,
+     "text": "Video ini untuk tujuan pendidikan sahaja. Ia bukan nasihat pelaburan atau cadangan untuk membeli atau menjual mana-mana sekuriti."
+    }
+   ],
+   "end": 590.292
+  },
+  {
+   "start": 590.292,
+   "cues": [
+    {
+     "start": 591.042,
+     "end": 596.531,
+     "text": "Capital Market Institute. Understanding Markets. Building Knowledge."
+    }
+   ],
+   "end": 600.061
+  }
+ ],
+ "total": 600.061
+}

@@ -1,0 +1,612 @@
+{
+ "scenes": [
+  {
+   "start": 0.0,
+   "cues": [
+    {
+     "start": 0.75,
+     "end": 8.364,
+     "text": "Selamat datang ke Modul 4, Pro Style and Strategy. Modul ini membina satu sistem kerja yang boleh diulang setiap minggu."
+    },
+    {
+     "start": 8.745,
+     "end": 14.471,
+     "text": "Langkah pertama sistem itu ialah screening: mengecilkan ratusan saham kepada senarai kecil yang berbaloi untuk dianalisis."
+    },
+    {
+     "start": 14.851,
+     "end": 20.293,
+     "text": "Dalam video ini, kita fahami apa itu stock screener, dan setiap filter utama yang digunakan."
+    },
+    {
+     "start": 20.673,
+     "end": 25.457,
+     "text": "Kemudian kita pelajari dua alat penting secara terperinci: Relative Volume dan RSI."
+    }
+   ],
+   "end": 27.287
+  },
+  {
+   "start": 27.287,
+   "cues": [
+    {
+     "start": 28.037,
+     "end": 35.414,
+     "text": "Bursa Malaysia mempunyai ratusan syarikat tersenarai. Tiada trader yang mampu membuka setiap carta setiap minggu dengan teliti."
+    },
+    {
+     "start": 35.794,
+     "end": 40.667,
+     "text": "Tanpa proses, trader cenderung melihat saham yang sedang hangat, atau mengikut tip rawak."
+    },
+    {
+     "start": 41.047,
+     "end": 46.508,
+     "text": "Stock screener menyelesaikan masalah ini dengan menapis saham secara automatik berdasarkan kriteria yang anda tetapkan."
+    }
+   ],
+   "end": 47.838
+  },
+  {
+   "start": 47.838,
+   "cues": [
+    {
+     "start": 48.588,
+     "end": 51.668,
+     "text": "Proses screening profesional mengikut lima peringkat."
+    },
+    {
+     "start": 52.048,
+     "end": 55.165,
+     "text": "Pertama, universe: semua saham dalam pasaran yang dipilih."
+    },
+    {
+     "start": 55.545,
+     "end": 62.477,
+     "text": "Kedua, screening: filter automatik membuang saham yang tidak memenuhi syarat, contohnya kecairan yang terlalu rendah."
+    },
+    {
+     "start": 62.857,
+     "end": 67.251,
+     "text": "Ketiga, shortlisting: anda menyemak hasil dan memilih calon yang paling bersih."
+    },
+    {
+     "start": 67.631,
+     "end": 74.688,
+     "text": "Keempat, analisis carta secara manual. Kelima, keputusan dagangan, termasuk keputusan untuk tidak berdagang."
+    }
+   ],
+   "end": 76.018
+  },
+  {
+   "start": 76.018,
+   "cues": [
+    {
+     "start": 76.768,
+     "end": 79.67,
+     "text": "Screening dan analisis carta ialah dua kerja yang berbeza."
+    },
+    {
+     "start": 80.05,
+     "end": 87.192,
+     "text": "Screening bersifat automatik, pantas dan meliputi seluruh pasaran. Ia menjawab soalan: saham mana yang memenuhi syarat saya?"
+    },
+    {
+     "start": 87.572,
+     "end": 95.242,
+     "text": "Analisis carta bersifat manual dan mendalam. Ia menjawab: adakah struktur harga ini memberi peluang dengan risiko yang jelas?"
+    },
+    {
+     "start": 95.622,
+     "end": 104.05,
+     "text": "Screener tidak boleh melihat konteks seperti zon sokongan yang anda lukis, corak konsolidasi, atau berita syarikat. Itu kerja anda."
+    }
+   ],
+   "end": 105.38
+  },
+  {
+   "start": 105.38,
+   "cues": [
+    {
+     "start": 106.13,
+     "end": 108.14,
+     "text": "Filter boleh dibahagikan kepada dua jenis."
+    },
+    {
+     "start": 108.52,
+     "end": 114.98,
+     "text": "Screening fundamental menapis berdasarkan data perniagaan: contohnya pertumbuhan pendapatan, nisbah harga kepada pendapatan, atau hutang."
+    },
+    {
+     "start": 115.36,
+     "end": 121.964,
+     "text": "Screening teknikal menapis berdasarkan harga dan volume: prestasi, RSI, moving average, dan kecairan."
+    },
+    {
+     "start": 122.344,
+     "end": 131.447,
+     "text": "Modul ini memberi fokus kepada screening teknikal untuk trading. Ramai trader profesional menggabungkan kedua-duanya, contohnya kaedah CAN SLIM oleh William O'Neil."
+    }
+   ],
+   "end": 132.777
+  },
+  {
+   "start": 132.777,
+   "cues": [
+    {
+     "start": 133.527,
+     "end": 136.616,
+     "text": "Berikut ialah sembilan filter teras yang akan kita gunakan sepanjang modul ini."
+    },
+    {
+     "start": 136.996,
+     "end": 143.046,
+     "text": "Tiga filter pertama menapis saiz dan kecairan: Market Capitalization, Price dan Average Trading Volume."
+    },
+    {
+     "start": 143.426,
+     "end": 149.606,
+     "text": "Tiga seterusnya mengukur aktiviti dan prestasi: Relative Volume, prestasi satu minggu dan prestasi satu bulan."
+    },
+    {
+     "start": 149.986,
+     "end": 155.178,
+     "text": "Tiga terakhir ialah penunjuk teknikal: RSI, moving average dan Technical Rating."
+    },
+    {
+     "start": 155.558,
+     "end": 161.064,
+     "text": "Untuk setiap filter, kita tanya: apa yang ia ukur, kenapa ia berguna, dan bagaimana ia boleh mengelirukan."
+    }
+   ],
+   "end": 162.394
+  },
+  {
+   "start": 162.394,
+   "cues": [
+    {
+     "start": 163.144,
+     "end": 169.431,
+     "text": "Filter pertama, Market Capitalization, atau permodalan pasaran. Ia ialah harga saham didarab dengan jumlah saham diterbitkan."
+    },
+    {
+     "start": 169.811,
+     "end": 178.049,
+     "text": "Ia memberitahu saiz syarikat. Syarikat yang lebih besar biasanya lebih stabil dan lebih cair, tetapi saiz bukan ukuran kualiti perniagaan."
+    },
+    {
+     "start": 178.429,
+     "end": 187.177,
+     "text": "Filter kedua, Price. Trader menetapkan harga minimum untuk mengelak saham berharga sangat rendah, di mana satu tick harga mewakili peratusan yang besar."
+    },
+    {
+     "start": 187.557,
+     "end": 194.8,
+     "text": "Namun harga saham yang rendah tidak bermaksud saham itu murah. Murah atau mahal bergantung pada nilai, bukan harga seunit."
+    },
+    {
+     "start": 195.18,
+     "end": 200.78,
+     "text": "Filter ketiga, Average Trading Volume: purata bilangan saham yang didagangkan sehari dalam satu tempoh."
+    },
+    {
+     "start": 201.16,
+     "end": 207.378,
+     "text": "Ia mengukur kecairan. Kecairan yang cukup bermaksud anda boleh masuk dan keluar dengan spread yang lebih kecil dan slippage yang lebih rendah."
+    },
+    {
+     "start": 207.758,
+     "end": 214.744,
+     "text": "Hadnya: purata boleh dipengaruhi oleh satu hari yang luar biasa. Sentiasa semak volume harian di carta."
+    }
+   ],
+   "end": 216.074
+  },
+  {
+   "start": 216.074,
+   "cues": [
+    {
+     "start": 216.824,
+     "end": 223.279,
+     "text": "Filter keempat, Relative Volume, atau RVOL. Ia membandingkan volume semasa dengan volume purata."
+    },
+    {
+     "start": 223.659,
+     "end": 229.745,
+     "text": "Ia menunjukkan sama ada saham itu luar biasa aktif hari ini. Kita akan perincikan formulanya sebentar lagi."
+    },
+    {
+     "start": 230.125,
+     "end": 236.317,
+     "text": "Filter kelima dan keenam, prestasi satu minggu dan satu bulan, ialah perubahan harga dalam peratus bagi tempoh tersebut."
+    },
+    {
+     "start": 236.697,
+     "end": 242.064,
+     "text": "Trader menggunakannya untuk mencari saham yang sudah menunjukkan kekuatan, iaitu idea relative strength."
+    },
+    {
+     "start": 242.444,
+     "end": 248.389,
+     "text": "Tetapi peratus kenaikan yang besar boleh bermakna saham itu sudah terlalu jauh daripada sokongan, dan risiko untuk masuk menjadi lebih besar."
+    }
+   ],
+   "end": 249.719
+  },
+  {
+   "start": 249.719,
+   "cues": [
+    {
+     "start": 250.469,
+     "end": 258.276,
+     "text": "Filter ketujuh, RSI, mengukur momentum harga pada skala 0 hingga 100. Kita akan perincikannya selepas ini."
+    },
+    {
+     "start": 258.656,
+     "end": 267.532,
+     "text": "Filter kelapan, moving average, iaitu purata harga bergerak. Filter biasa ialah harga di atas moving average 50 hari atau 200 hari."
+    },
+    {
+     "start": 267.912,
+     "end": 275.706,
+     "text": "Ia ialah penapis trend yang ringkas. Hadnya: moving average ialah penunjuk lagging, ia bertindak selepas harga bergerak."
+    },
+    {
+     "start": 276.086,
+     "end": 282.393,
+     "text": "Filter kesembilan, Technical Rating, ialah ringkasan gabungan beberapa penunjuk teknikal yang dikira oleh platform."
+    },
+    {
+     "start": 282.773,
+     "end": 290.966,
+     "text": "Gunakannya sebagai penapis awal sahaja. Ia bukan cadangan beli atau jual, dan anda perlu faham apa yang ada di dalamnya sebelum bergantung kepadanya."
+    }
+   ],
+   "end": 292.296
+  },
+  {
+   "start": 292.296,
+   "cues": [
+    {
+     "start": 293.046,
+     "end": 295.452,
+     "text": "Sekarang kita perincikan Relative Volume."
+    },
+    {
+     "start": 295.832,
+     "end": 300.014,
+     "text": "Formulanya: RVOL sama dengan volume semasa dibahagi dengan volume purata."
+    },
+    {
+     "start": 300.394,
+     "end": 307.443,
+     "text": "Contoh fiksyen: volume purata ialah 500,000 saham. Volume hari ini ialah 1,000,000 saham."
+    },
+    {
+     "start": 307.823,
+     "end": 314.912,
+     "text": "1,000,000 dibahagi 500,000 sama dengan 2.0. Saham ini didagangkan dua kali ganda daripada kebiasaannya."
+    },
+    {
+     "start": 315.292,
+     "end": 325.63,
+     "text": "RVOL 1.0 bermaksud aktiviti biasa. Di atas 1.0 bermaksud lebih aktif daripada biasa. Di bawah 1.0 bermaksud lebih perlahan."
+    },
+    {
+     "start": 326.01,
+     "end": 336.899,
+     "text": "Penting: tempoh purata dan cara pengiraan berbeza mengikut platform. Sesetengahnya membandingkan volume pada waktu yang sama dalam hari dagangan. Semak definisi di platform anda."
+    }
+   ],
+   "end": 338.229
+  },
+  {
+   "start": 338.229,
+   "cues": [
+    {
+     "start": 338.979,
+     "end": 344.841,
+     "text": "Volume yang meningkat tidak secara automatik bermaksud bullish. Lihat tiga senario fiksyen ini."
+    },
+    {
+     "start": 345.221,
+     "end": 354.898,
+     "text": "Pertama, harga naik dan volume meningkat. Pembeli agresif dan permintaan menyokong kenaikan. Ini konsisten dengan momentum bullish."
+    },
+    {
+     "start": 355.278,
+     "end": 365.236,
+     "text": "Kedua, harga jatuh dan volume meningkat. Volume tinggi di sini menunjukkan tekanan jualan yang kuat. Ini bearish, walaupun RVOL tinggi."
+    },
+    {
+     "start": 365.616,
+     "end": 375.416,
+     "text": "Ketiga, harga mendatar tetapi volume meningkat. Ada pertarungan antara pembeli dan penjual. Arahnya belum diketahui sehingga harga keluar dari julat."
+    },
+    {
+     "start": 375.796,
+     "end": 383.123,
+     "text": "Kesimpulannya, volume memberitahu tahap penyertaan. Harga memberitahu siapa yang menang. Baca kedua-duanya bersama."
+    }
+   ],
+   "end": 384.853
+  },
+  {
+   "start": 384.853,
+   "cues": [
+    {
+     "start": 385.603,
+     "end": 395.526,
+     "text": "Seterusnya, RSI, atau Relative Strength Index, yang diperkenalkan oleh J. Welles Wilder Jr. dalam bukunya pada tahun 1978, New Concepts in Technical Trading Systems."
+    },
+    {
+     "start": 395.906,
+     "end": 402.296,
+     "text": "RSI membandingkan purata kenaikan dengan purata penurunan harga penutup dalam satu tempoh, biasanya 14 tempoh."
+    },
+    {
+     "start": 402.676,
+     "end": 412.221,
+     "text": "Pertama, kira RS: purata kenaikan dibahagi purata penurunan. Wilder menggunakan purata terlicin, jadi data lama masih memberi sedikit kesan."
+    },
+    {
+     "start": 412.601,
+     "end": 421.277,
+     "text": "Kemudian, RSI sama dengan 100 tolak 100 dibahagi dengan 1 tambah RS. Hasilnya sentiasa di antara 0 dan 100."
+    },
+    {
+     "start": 421.657,
+     "end": 436.041,
+     "text": "Contoh fiksyen: purata kenaikan 0.30, purata penurunan 0.15. RS sama dengan 2. RSI sama dengan 100 tolak 100 per 3, iaitu 66.67."
+    },
+    {
+     "start": 436.421,
+     "end": 444.002,
+     "text": "Jadi RSI yang tinggi bermaksud kenaikan baru-baru ini lebih besar daripada penurunan. Ia mengukur momentum, bukan nilai saham."
+    }
+   ],
+   "end": 445.332
+  },
+  {
+   "start": 445.332,
+   "cues": [
+    {
+     "start": 446.082,
+     "end": 451.017,
+     "text": "Mari lihat RSI pada carta. Ini saham fiksyen dalam uptrend."
+    },
+    {
+     "start": 451.397,
+     "end": 455.396,
+     "text": "Paras 70 dan 30 secara konvensional dipanggil overbought dan oversold."
+    },
+    {
+     "start": 455.776,
+     "end": 462.673,
+     "text": "Apabila trend menguat, RSI melepasi 70, dan kekal di atas 70 selama 23 sesi berturut-turut."
+    },
+    {
+     "start": 463.053,
+     "end": 469.54,
+     "text": "Jika anda menjual hanya kerana RSI melepasi 70, anda terlepas kenaikan lanjut sebanyak RM0.38 sesaham dalam contoh ini."
+    },
+    {
+     "start": 469.92,
+     "end": 480.118,
+     "text": "Dalam uptrend yang kuat, RSI tinggi menunjukkan momentum yang kuat. Perhatikan juga, semasa pullback, RSI hanya turun ke sekitar 50, tidak jatuh ke bawah 40."
+    },
+    {
+     "start": 480.498,
+     "end": 489.36,
+     "text": "Sebab itu ramai trader menggunakan RSI 50 sebagai rujukan momentum: di atas 50, momentum condong bullish; di bawah 50, condong bearish."
+    }
+   ],
+   "end": 491.09
+  },
+  {
+   "start": 491.09,
+   "cues": [
+    {
+     "start": 491.84,
+     "end": 496.4,
+     "text": "Sebaliknya, dalam downtrend, RSI boleh kekal oversold untuk tempoh yang lama."
+    },
+    {
+     "start": 496.78,
+     "end": 502.294,
+     "text": "Dalam contoh ini, selepas RSI jatuh di bawah 30, harga masih jatuh sebanyak RM0.50 lagi."
+    },
+    {
+     "start": 502.674,
+     "end": 507.363,
+     "text": "Membeli hanya kerana RSI oversold bermaksud anda melawan trend tanpa sebarang pengesahan."
+    },
+    {
+     "start": 507.743,
+     "end": 515.389,
+     "text": "Peraturannya: RSI memberi konteks momentum. Keputusan masuk memerlukan struktur harga, lokasi dan pengesahan."
+    }
+   ],
+   "end": 517.119
+  },
+  {
+   "start": 517.119,
+   "cues": [
+    {
+     "start": 517.869,
+     "end": 523.208,
+     "text": "RSI juga boleh menunjukkan divergence, iaitu apabila harga dan RSI bergerak berlawanan arah."
+    },
+    {
+     "start": 523.588,
+     "end": 530.409,
+     "text": "Di sini, harga membuat high yang lebih tinggi, tetapi RSI membuat high yang lebih rendah. Ini dipanggil bearish divergence."
+    },
+    {
+     "start": 530.789,
+     "end": 537.936,
+     "text": "Ia menunjukkan momentum kenaikan semakin lemah. Tetapi divergence boleh berterusan lama, dan harga boleh terus naik."
+    },
+    {
+     "start": 538.316,
+     "end": 544.363,
+     "text": "Gunakan divergence sebagai konteks tambahan, contohnya untuk lebih berhati-hati, bukan sebagai isyarat jual automatik."
+    }
+   ],
+   "end": 546.093
+  },
+  {
+   "start": 546.093,
+   "cues": [
+    {
+     "start": 546.843,
+     "end": 549.445,
+     "text": "Beberapa panduan profesional untuk menggunakan filter."
+    },
+    {
+     "start": 549.825,
+     "end": 556.931,
+     "text": "Pertama, gunakan filter kecairan dahulu. Peluang pada saham yang tidak boleh anda jual dengan mudah ialah risiko tersembunyi."
+    },
+    {
+     "start": 557.311,
+     "end": 564.941,
+     "text": "Kedua, setiap filter mesti ada sebab. Terlalu banyak filter akan menghasilkan senarai kosong; terlalu sedikit menghasilkan terlalu banyak saham."
+    },
+    {
+     "start": 565.321,
+     "end": 573.968,
+     "text": "Ketiga, nilai parameter seperti RSI 50 hingga 70 ialah pilihan strategi, bukan peraturan pasaran. Uji dan rekod hasilnya."
+    },
+    {
+     "start": 574.348,
+     "end": 582.579,
+     "text": "Keempat, data screener boleh ditangguhkan atau dikemas kini pada akhir hari bergantung pada langganan dan bursa. Sahkan pada carta."
+    }
+   ],
+   "end": 583.909
+  },
+  {
+   "start": 583.909,
+   "cues": [
+    {
+     "start": 584.659,
+     "end": 585.571,
+     "text": "Ringkasnya."
+    },
+    {
+     "start": 585.951,
+     "end": 588.878,
+     "text": "Screener menghasilkan calon, bukan isyarat beli."
+    },
+    {
+     "start": 589.258,
+     "end": 591.792,
+     "text": "Filter kecairan melindungi pelaksanaan dagangan anda."
+    },
+    {
+     "start": 592.172,
+     "end": 596.675,
+     "text": "RVOL ialah volume semasa dibahagi volume purata, dan ia tidak menunjukkan arah."
+    },
+    {
+     "start": 597.055,
+     "end": 600.774,
+     "text": "Overbought bukan isyarat jual, oversold bukan isyarat beli."
+    },
+    {
+     "start": 601.154,
+     "end": 605.667,
+     "text": "RSI 50 ialah rujukan momentum, dan divergence ialah konteks tambahan."
+    }
+   ],
+   "end": 606.997
+  },
+  {
+   "start": 606.997,
+   "cues": [
+    {
+     "start": 607.747,
+     "end": 611.742,
+     "text": "Semakan pengetahuan. Cuba jawab sebelum jawapan dipaparkan."
+    },
+    {
+     "start": 612.122,
+     "end": 619.978,
+     "text": "Soalan satu. Volume purata 400,000, volume hari ini 1,000,000. Berapakah RVOL?"
+    },
+    {
+     "start": 620.358,
+     "end": 629.899,
+     "text": "Jawapan: 1,000,000 dibahagi 400,000 sama dengan 2.5. Aktiviti dua setengah kali ganda, tetapi arah masih belum diketahui."
+    },
+    {
+     "start": 630.279,
+     "end": 636.467,
+     "text": "Soalan dua. RSI ialah 76 dalam uptrend yang kuat. Perlukah anda jual?"
+    },
+    {
+     "start": 636.847,
+     "end": 645.082,
+     "text": "Tidak secara automatik. Dalam trend kuat, RSI boleh kekal di atas 70. Cari struktur harga dan pengesahan."
+    },
+    {
+     "start": 645.462,
+     "end": 652.704,
+     "text": "Soalan tiga. Harga jatuh 6 peratus dengan RVOL 3.0. Adakah ini bullish?"
+    },
+    {
+     "start": 653.084,
+     "end": 657.514,
+     "text": "Tidak. Volume tinggi ketika harga jatuh menunjukkan tekanan jualan yang kuat."
+    }
+   ],
+   "end": 659.244
+  },
+  {
+   "start": 659.244,
+   "cues": [
+    {
+     "start": 659.994,
+     "end": 665.315,
+     "text": "Seterusnya, dalam Video 4.1B, kita bina tiga screener profesional langkah demi langkah."
+    }
+   ],
+   "end": 667.645
+  },
+  {
+   "start": 667.645,
+   "cues": [
+    {
+     "start": 668.395,
+     "end": 675.594,
+     "text": "Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak dokumentasi rasmi platform untuk maklumat terkini."
+    }
+   ],
+   "end": 678.924
+  },
+  {
+   "start": 678.924,
+   "cues": [
+    {
+     "start": 679.674,
+     "end": 687.566,
+     "text": "Video ini untuk tujuan pendidikan sahaja. Ia bukan nasihat pelaburan atau cadangan untuk membeli atau menjual mana-mana sekuriti."
+    }
+   ],
+   "end": 689.896
+  },
+  {
+   "start": 689.896,
+   "cues": [
+    {
+     "start": 690.646,
+     "end": 696.135,
+     "text": "Capital Market Institute. Understanding Markets. Building Knowledge."
+    }
+   ],
+   "end": 699.665
+  }
+ ],
+ "total": 699.665
+}

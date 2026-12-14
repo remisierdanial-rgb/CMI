@@ -1,0 +1,335 @@
+1
+00:00:00,750 --> 00:00:07,297
+Selamat datang ke Video 4.1B. Dalam video sebelum ini, kita belajar maksud setiap filter.
+
+2
+00:00:07,377 --> 00:00:13,848
+Sekarang kita gabungkan filter itu menjadi tiga screener profesional: Momentum, Breakout dan Pullback at Support.
+
+3
+00:00:13,928 --> 00:00:19,759
+Untuk setiap parameter, kita terangkan sebabnya, supaya anda boleh mengubahnya dengan faham, bukan meniru.
+
+4
+00:00:19,839 --> 00:00:24,585
+Akhir sekali, kita lalui aliran kerja membina dan menyimpan screener di TradingView.
+
+5
+00:00:26,865 --> 00:00:31,167
+Setiap screener dibina untuk satu jenis setup, dan menjawab soalan yang berbeza.
+
+6
+00:00:31,247 --> 00:00:36,141
+Screener momentum bertanya: saham mana yang sedang bergerak kuat dengan sokongan volume?
+
+7
+00:00:36,221 --> 00:00:42,644
+Screener breakout bertanya: saham mana yang menghampiri paras rintangan penting, seperti paras tertinggi 52 minggu?
+
+8
+00:00:42,724 --> 00:00:47,874
+Screener pullback bertanya: saham mana yang berada dalam uptrend tetapi sedang menarik balik ke arah sokongan?
+
+9
+00:00:49,654 --> 00:00:54,762
+Screener pertama: Momentum Stock. Kita bina filter satu demi satu.
+
+10
+00:00:54,842 --> 00:01:00,741
+Market: Malaysia. Ini menghadkan universe kepada saham tersenarai di Bursa Malaysia.
+
+11
+00:01:00,821 --> 00:01:09,633
+Price RM0.20 dan ke atas. Pada harga yang sangat rendah, satu tick harga ialah peratusan yang besar, jadi risiko dan slippage sukar dikawal.
+
+12
+00:01:09,713 --> 00:01:14,890
+Average Volume 100,000 saham dan ke atas, sebagai syarat kecairan minimum.
+
+13
+00:01:14,970 --> 00:01:25,229
+Perhatian: 100,000 saham pada harga RM0.20 hanya bernilai RM20,000 sehari. Ramai trader juga menyemak nilai dagangan, bukan hanya bilangan saham.
+
+14
+00:01:25,309 --> 00:01:32,629
+Relative Volume di atas 1.2: aktiviti hari ini sekurang-kurangnya 20 peratus di atas kebiasaan, tanda perhatian pasaran.
+
+15
+00:01:32,709 --> 00:01:38,760
+Prestasi satu minggu dan satu bulan positif: harga sudah menunjukkan kekuatan dalam jangka pendek dan sederhana.
+
+16
+00:01:38,840 --> 00:01:48,084
+RSI di antara 50 dan 70: momentum condong bullish, tetapi belum terlalu terlanjur. Ini pilihan parameter, bukan peraturan.
+
+17
+00:01:48,164 --> 00:01:54,331
+Hasilnya ialah senarai calon fiksyen. Setiap satu masih perlu dianalisis pada carta.
+
+18
+00:01:56,511 --> 00:02:04,370
+Apabila screener menghasilkan calon, langkah seterusnya ialah semakan carta. Ini contoh fiksyen calon momentum yang bersih.
+
+19
+00:02:04,450 --> 00:02:09,308
+Harga berada di atas moving average 50 hari, dan moving average itu sendiri sedang meningkat.
+
+20
+00:02:09,388 --> 00:02:14,543
+Struktur harga membentuk higher high dan higher low, iaitu definisi uptrend.
+
+21
+00:02:14,623 --> 00:02:20,306
+RSI pada candle terakhir ialah sekitar 69, dalam zon momentum yang kita cari.
+
+22
+00:02:20,386 --> 00:02:27,511
+Tetapi perhatikan jarak harga daripada sokongan terdekat. Lebih jauh harga, lebih besar risiko jika anda masuk sekarang.
+
+23
+00:02:29,691 --> 00:02:36,874
+Screener kedua: Breakout Candidate. Kita kekalkan filter asas kecairan, kemudian tambah syarat breakout.
+
+24
+00:02:36,954 --> 00:02:43,682
+Relative Volume di atas 1.2, kerana breakout yang sihat biasanya disertai penyertaan yang meningkat.
+
+25
+00:02:43,762 --> 00:02:49,904
+Prestasi satu minggu dan satu bulan positif, supaya kita mencari saham yang sudah kuat, bukan saham yang lemah.
+
+26
+00:02:49,984 --> 00:02:59,794
+RSI di antara 55 dan 75. Julat ini lebih tinggi daripada screener momentum, kerana saham yang menghampiri paras tertinggi biasanya mempunyai momentum yang lebih kuat.
+
+27
+00:02:59,874 --> 00:03:13,134
+Akhir sekali, harga menghampiri paras tertinggi 52 minggu. Jika screener anda menyediakan filter berasaskan paras tertinggi 52 minggu, gunakannya. Jika tidak, tambah lajur 52-week high dan kira jaraknya.
+
+28
+00:03:13,214 --> 00:03:23,999
+Jaraknya dikira begini: paras tertinggi 52 minggu tolak harga semasa, dibahagi paras tertinggi, darab 100. Contohnya, dalam lingkungan 5 peratus.
+
+29
+00:03:26,179 --> 00:03:29,035
+Ini contoh fiksyen calon breakout di carta.
+
+30
+00:03:29,115 --> 00:03:37,585
+Paras tertinggi dalam tempoh ini ialah RM1.71, dan harga telah diuji beberapa kali di sekitar kawasan ini. Ia bertindak sebagai rintangan.
+
+31
+00:03:37,665 --> 00:03:43,179
+Harga penutup terakhir RM1.67, iaitu 2.34 peratus di bawah paras tertinggi.
+
+32
+00:03:43,259 --> 00:03:50,102
+Volume meningkat ketika harga menghampiri rintangan. Ini tanda perhatian, tetapi bukan jaminan.
+
+33
+00:03:50,182 --> 00:04:01,879
+Breakout belum berlaku. Screener hanya memberitahu saham ini berbaloi dipantau. Pengesahan dan pelan masuk dibincangkan dalam Video 4.3 dan 4.5.
+
+34
+00:04:04,059 --> 00:04:09,733
+Screener ketiga: Pullback at Support. Screener ini paling banyak memerlukan kerja manual.
+
+35
+00:04:09,813 --> 00:04:14,375
+Prestasi satu bulan positif: saham masih kuat dalam jangka sederhana.
+
+36
+00:04:14,455 --> 00:04:20,783
+RSI di antara 40 dan 60: momentum telah menyejuk daripada paras tinggi, sesuai dengan fasa pullback.
+
+37
+00:04:20,863 --> 00:04:30,853
+Trend utama bullish. Screener tidak boleh menilai trend secara langsung, tetapi kita boleh menggunakan proksi automatik, contohnya harga di atas moving average 200 hari.
+
+38
+00:04:30,933 --> 00:04:38,114
+Tiga syarat seterusnya ialah manual: harga berhampiran sokongan, volume jualan yang berkurang, dan pengesahan pembalikan sebelum masuk.
+
+39
+00:04:38,194 --> 00:04:46,268
+Penting: screener tidak tahu zon sokongan yang anda lukis sendiri. Ia juga tidak boleh menilai struktur pasaran seperti mata manusia.
+
+40
+00:04:48,448 --> 00:04:52,037
+Mari kita jelaskan pembahagian kerja antara screener dan anda.
+
+41
+00:04:52,117 --> 00:04:59,002
+Screener boleh menapis data yang boleh diukur: harga, volume, prestasi, RSI dan moving average.
+
+42
+00:04:59,082 --> 00:05:06,151
+Anda perlu menilai perkara yang memerlukan konteks: zon sokongan dan rintangan, kualiti struktur, dan corak candle.
+
+43
+00:05:06,231 --> 00:05:11,378
+Anda juga perlu menyemak berita dan pengumuman korporat, serta menentukan pelan risiko sebelum masuk.
+
+44
+00:05:13,158 --> 00:05:15,386
+Ini contoh fiksyen calon pullback.
+
+45
+00:05:15,466 --> 00:05:20,347
+Trend utama masih naik, dan harga masih di atas moving average 50 hari.
+
+46
+00:05:20,427 --> 00:05:30,512
+Harga menarik balik ke zon sokongan sekitar RM1.44 hingga RM1.49, iaitu kawasan rintangan lama yang telah ditembusi. Zon ini dilukis secara manual.
+
+47
+00:05:30,592 --> 00:05:39,654
+Volume semasa pullback semakin kecil, dan RSI sekitar 49. Tekanan jualan nampak berkurang, tetapi itu sahaja belum cukup.
+
+48
+00:05:39,734 --> 00:05:49,252
+Kita tunggu pengesahan, contohnya candle bullish yang menembusi high kecil terdekat. Kita perincikan teknik ini dalam Video 4.3B.
+
+49
+00:05:51,432 --> 00:05:53,933
+Ringkasan tiga screener secara bersebelahan.
+
+50
+00:05:54,013 --> 00:06:03,853
+Momentum mencari kekuatan yang sedang berlaku. Breakout mencari saham di pinggir rintangan. Pullback mencari peluang masuk semula dalam uptrend.
+
+51
+00:06:03,933 --> 00:06:10,168
+Perhatikan julat RSI berbeza untuk setiap setup, kerana setiap setup berada pada fasa momentum yang berbeza.
+
+52
+00:06:10,248 --> 00:06:18,191
+Risiko utama juga berbeza: momentum berisiko masuk terlalu lewat, breakout berisiko false breakout, dan pullback berisiko sokongan gagal.
+
+53
+00:06:19,971 --> 00:06:29,228
+Sekarang aliran kerja praktikal di TradingView. Antara muka platform sentiasa dikemas kini, jadi rujuk Help Center TradingView untuk nama menu terkini.
+
+54
+00:06:29,308 --> 00:06:37,027
+Satu: buka TradingView dan log masuk. Dua: buka Stock Screener daripada menu produk atau halaman screener.
+
+55
+00:06:37,107 --> 00:06:45,553
+Tiga: pilih pasaran Malaysia. Empat: tambah filter yang anda perlukan. Lima: tetapkan nilai setiap filter.
+
+56
+00:06:45,633 --> 00:06:54,757
+Enam: susun lajur supaya data penting kelihatan, contohnya harga, volume, relative volume, prestasi dan RSI.
+
+57
+00:06:54,837 --> 00:07:06,023
+Tujuh: susun hasil dengan klik pada tajuk lajur. Lapan: simpan konfigurasi sebagai screen tersuai dengan nama yang jelas. Sembilan: semak senarai yang dihasilkan.
+
+58
+00:07:07,803 --> 00:07:13,620
+Ini gambaran skematik bahagian utama halaman screener. Ia bukan tangkapan skrin sebenar.
+
+59
+00:07:13,700 --> 00:07:18,834
+Di bahagian atas: pemilih pasaran, nama screen yang disimpan, dan barisan filter.
+
+60
+00:07:18,914 --> 00:07:26,229
+Di bawahnya: set lajur, contohnya Overview, Performance atau Technicals, yang menentukan data apa yang dipaparkan.
+
+61
+00:07:26,309 --> 00:07:32,273
+Kemudian jadual hasil. Klik tajuk lajur untuk menyusun, dan klik ticker untuk membuka carta.
+
+62
+00:07:32,353 --> 00:07:39,456
+Gunakan nama screen yang menerangkan setup, contohnya CMI Momentum MY, supaya mudah digunakan semula setiap minggu.
+
+63
+00:07:41,236 --> 00:07:43,936
+Lima kesilapan biasa apabila menggunakan screener.
+
+64
+00:07:44,016 --> 00:07:47,856
+Satu: membeli terus daripada senarai screener tanpa melihat carta.
+
+65
+00:07:47,936 --> 00:07:53,332
+Dua: memilih saham dengan peratus kenaikan tertinggi, yang selalunya paling jauh daripada sokongan.
+
+66
+00:07:53,412 --> 00:08:00,629
+Tiga: menukar parameter setiap hari sehingga hasil kelihatan menarik. Ini menjadikan proses tidak konsisten.
+
+67
+00:08:00,709 --> 00:08:09,155
+Empat: mengabaikan kecairan. Lima: menganggap screener faham zon sokongan dan berita. Ia tidak.
+
+68
+00:08:10,935 --> 00:08:12,146
+Ringkasnya.
+
+69
+00:08:12,226 --> 00:08:15,176
+Tiga screener, setiap satu menjawab soalan yang berbeza.
+
+70
+00:08:15,256 --> 00:08:18,239
+Setiap parameter ada sebab, dan boleh diuji.
+
+71
+00:08:18,319 --> 00:08:24,358
+Jarak ke paras tertinggi 52 minggu ialah tinggi tolak harga, dibahagi tinggi, darab 100.
+
+72
+00:08:24,438 --> 00:08:27,422
+Zon sokongan dan pengesahan ialah kerja manual.
+
+73
+00:08:27,502 --> 00:08:31,718
+Simpan screen dengan nama yang jelas, dan jalankan proses yang sama setiap minggu.
+
+74
+00:08:33,498 --> 00:08:37,793
+Semakan pengetahuan. Cuba jawab sebelum jawapan dipaparkan.
+
+75
+00:08:37,873 --> 00:08:46,319
+Soalan satu. Paras tertinggi 52 minggu RM2.50, harga RM2.40. Berapakah jaraknya?
+
+76
+00:08:46,399 --> 00:08:55,115
+Jawapan: 2.50 tolak 2.40, dibahagi 2.50, darab 100, sama dengan 4 peratus.
+
+77
+00:08:55,195 --> 00:08:59,455
+Soalan dua. Bolehkah screener mencari zon sokongan yang anda lukis?
+
+78
+00:08:59,535 --> 00:09:06,996
+Tidak. Zon yang dilukis ialah analisis manual. Gunakan proksi automatik, kemudian semak carta.
+
+79
+00:09:07,076 --> 00:09:12,162
+Soalan tiga. Kenapa julat RSI screener pullback lebih rendah?
+
+80
+00:09:12,242 --> 00:09:18,054
+Kerana momentum menyejuk semasa retracement, dan saham dalam trend kuat selalunya bertahan di atas 40.
+
+81
+00:09:20,234 --> 00:09:26,011
+Seterusnya, dalam Video 4.2, kita gunakan screener ini dalam rutin hujung minggu profesional.
+
+82
+00:09:28,791 --> 00:09:36,290
+Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak dokumentasi rasmi platform untuk maklumat terkini.
+
+83
+00:09:40,070 --> 00:09:48,262
+Video ini untuk tujuan pendidikan sahaja. Ia bukan nasihat pelaburan atau cadangan untuk membeli atau menjual mana-mana sekuriti.
+
+84
+00:09:51,042 --> 00:09:56,831
+Capital Market Institute. Understanding Markets. Building Knowledge.
