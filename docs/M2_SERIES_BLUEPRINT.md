@@ -1,12 +1,14 @@
 # CMI Equity Series · Modul 2 — Company Analysis (Fundamentals)
-### Blueprint siri video · 12 video · narasi English, sari kata Bahasa Melayu
+### Blueprint siri video · 12 video · teks di skrin & narasi English, sari kata Bahasa Melayu
 
 Jenama di skrin: **Capital Market Institute (CMI)** sahaja. Tiada nama individu dipaparkan atau disebut.
-Gaya visual dipadankan pada video rujukan EQ06: latar navy dengan grid halus, lencana **M2** + tajuk kepala "MODUL 2 · COMPANY ANALYSIS (FUNDAMENTALS)", kicker emas, label babak BM, kotak sari kata BM di bawah, bar kemajuan emas, kad penafian "Educational Content Only" + "CAPITAL MARKET INSTITUTE · UNDERSTANDING MARKETS. BUILDING KNOWLEDGE." di akhir setiap video.
+Gaya visual dipadankan pada video rujukan EQ06: **pembuka logo CMI** (kad putih dengan logo, 3.0 s, kemudian pudar 0.6 s ke kandungan), latar navy dengan grid halus, lencana **M2** + tajuk kepala "MODULE 2 · COMPANY ANALYSIS (FUNDAMENTALS)", kicker emas, semua teks di skrin dalam English, kotak sari kata BM di bawah, bar kemajuan emas, kad penafian "Educational Content Only" + "CAPITAL MARKET INSTITUTE · UNDERSTANDING MARKETS. BUILDING KNOWLEDGE." di akhir setiap video.
 
 Struktur setiap video: **HOOK → pengenalan & objektif → kandungan → contoh praktikal → kesilapan biasa → perkara utama → rujukan → penafian**.
 
 Sumber kebenaran: `episodes/m2/vNN/spec.js` (setiap cue = `[sari kata BM, narasi English]`). Skrip penuh bermasa bagi setiap video: `episodes/m2/vNN/STORYBOARD.md` (dijana automatik). Durasi sebenar: `docs/M2_VIDEO_INDEX.md`.
+
+**Semakan v2 (Disember 2026):** logo CMI di permulaan setiap video; semua teks di skrin ditukar ke English (narasi & sari kata BM tidak berubah, kecuali pembetulan closed period V12); carta harga kini **candlestick** (V01 menerangkan cara membaca candle — buka, tinggi, rendah, tutup; hijau = tutup lebih tinggi, merah = tutup lebih rendah); rujukan disemak semula.
 
 ---
 
@@ -120,7 +122,7 @@ Suku tahunan (V10): revenue 115/120/128/137, untung bersih 12.0/13.5/15.0/16.5, 
 ### V12 — Insider Moves & Perubahan Pegangan Saham · Subtopik 7
 - **Objektif:** siapa insider; urus niaga pengarah; pemegang saham utama (≥5%); jenis pengumuman; closed period; urus niaga sah vs insider trading.
 - **Contoh (ilustrasi):** Pengarah A beli 200,000 × RM2.00 = RM400,000; B 24.8 juta (6.20%) jual 1.5 juta → 23.3 juta (≈5.83%), masih ≥5%.
-- **Undang-undang dirujuk:** Akta Syarikat 2016 s.8 (deemed interest), ss.136–139 (pemegang saham utama: 5%, notis dalam 3 hari), s.219 (kepentingan pengarah); MMLR Bab 14 (closed period 30 hari kalendar sebelum tarikh sasaran pengumuman keputusan); CMSA 2007 s.188 (insider trading: penjara sehingga 10 tahun dan denda tidak kurang RM1 juta).
+- **Undang-undang dirujuk:** Akta Syarikat 2016 s.8 (deemed interest), ss.136–139 (pemegang saham utama: 5%, notis dalam 3 hari), s.219 (kepentingan pengarah); MMLR Bab 14 (closed period bermula 30 hari kalendar sebelum tarikh sasaran pengumuman keputusan; pengarah & pegawai utama yang berurus niaga dalam tempoh ini mesti memberi notis terlebih dahulu dan urus niaga diumumkan — para 14.08); CMSA 2007 s.188 (insider trading: penjara sehingga 10 tahun dan denda tidak kurang RM1 juta).
 - **Takeaway:** urus niaga insider ialah petunjuk, bukan jawapan.
 
 ---
@@ -139,6 +141,9 @@ Suku tahunan (V10): revenue 115/120/128/137, untung bersih 12.0/13.5/15.0/16.5, 
 | 8 | Senarai sektor Bursa | Sahkan dengan senarai semasa Bursa |
 | 9 | Cukai dividen 2% (> RM100k, YA2025) | Video tidak menyebut "bebas cukai" |
 | 10 | Semua syarikat & angka | Rekaan / ilustrasi; dilabel di skrin dan dalam penafian |
+| 11 | Closed period V12 | **Dibetulkan:** narasi asal membayangkan larangan mutlak; MMLR membenarkan urus niaga dengan prosedur para 14.08 (notis sebelum berurus niaga + pengumuman) |
+| 12 | MFRS 101 | Digantikan oleh MFRS 18 bagi tempoh bermula 1 Jan 2027; dinyatakan dalam rujukan |
+| 13 | Data candlestick | Dijana secara deterministik untuk ilustrasi — bukan data pasaran sebenar |
 
 ## 5 · Rujukan
 
@@ -150,16 +155,20 @@ Suku tahunan (V10): revenue 115/120/128/137, untung bersih 12.0/13.5/15.0/16.5, 
 - Suruhanjaya Sekuriti, InvestSmart®: https://www.investsmartsc.my
 - Bank Negara Malaysia, Kenyataan Dasar Monetari (OPR): https://www.bnm.gov.my
 - Jabatan Perangkaan Malaysia (CPI & KDNK): https://www.dosm.gov.my
-- MASB, MFRS 101 / 107 / 133: https://www.masb.org.my
+- MASB, MFRS 101 (digantikan MFRS 18 dari 1 Jan 2027) / 107 / 133: https://www.masb.org.my
+- Warren Buffett, Berkshire Hathaway 2008 Letter to Shareholders: https://www.berkshirehathaway.com/letters/2008ltr.pdf
 - TradingView Help Center: https://www.tradingview.com/support/
 - i3investor: https://klse.i3investor.com
 - Phillip Capital Sdn Bhd, POEMS MY: https://www.phillip.com.my
-- Benjamin Graham, *The Intelligent Investor* (rev. ed., HarperBusiness, 2003)
+- Benjamin Graham, *The Intelligent Investor* (rev. ed., HarperBusiness, 2003), ISBN 978-0-06-055566-5
 - CFA Institute, bacaan equity valuation & financial reporting: https://www.cfainstitute.org
 
 ## 6 · Semakan kualiti (QC)
 
-- [x] Tajuk kepala setiap video: "MODUL 2 · COMPANY ANALYSIS (FUNDAMENTALS)"
+- [x] Pembuka logo CMI (seperti EQ06) pada setiap video
+- [x] Tajuk kepala setiap video: "MODULE 2 · COMPANY ANALYSIS (FUNDAMENTALS)"
+- [x] Teks di skrin dalam English; carta harga candlestick
+- [x] Teks cue (narasi & sari kata) dibandingkan dengan versi sebelum: sama, kecuali pembetulan V12
 - [x] Narasi English; sari kata BM kelihatan sepanjang video
 - [x] Grep "Danial / MSTA / CFTE / CMT / Remisier" pada spec, enjin, alat & dokumen: **tiada** (satu padanan palsu: "circumstances")
 - [x] Hanya jenama CMI di skrin dan dalam narasi
