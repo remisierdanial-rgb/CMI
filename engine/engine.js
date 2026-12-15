@@ -164,6 +164,7 @@
       const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('width', o.w); s.setAttribute('height', o.h); s.style.position = 'absolute'; s.style.left = 0; s.style.top = 0; s.style.overflow = 'hidden'; box.appendChild(s); this.svg = s;
       this.pl = 30; this.pt = 70; this.pr = 110; this.pb = 40;
       this.pw = o.w - this.pl - this.pr; this.ph = o.h - this.pt - this.pb;
+      if (o.vol) { this.vh = o.volH || 130; this.ph -= this.vh + 26; this.vt = this.pt + this.ph + 26; if (o.vol.length !== o.candles.length) throw new Error('volume length ' + o.name); }
       this.slots = o.slots || o.candles.length + 6;
       this.cw = this.pw / this.slots;
       S.anim(t => this.draw(t));
@@ -185,6 +186,9 @@
     measure(a) { a.k = 'measure'; return this.add(a); }
     candleHL(a) { a.k = 'chl'; return this.add(a); }
     question(a) { a.k = 'q'; return this.add(a); }
+    vavg(a) { a.k = 'vavg'; return this.add(a); }
+    vhl(a) { a.k = 'vhl'; return this.add(a); }
+    VY(v) { return this.vt + this.vh * (1 - v / this.o.vMax); }
     setTitleR(txt, at) { this.S.anim(t => { if (this.trEl && t >= at) this.trEl.innerHTML = txt; }); }
     draw(t) {
       const o = this.o, Y = p => this.Y(p), X = i => this.X(i);
@@ -196,9 +200,12 @@
         g += `<line x1="${this.pl}" x2="${ax}" y1="${Y(p)}" y2="${Y(p)}" stroke="rgba(148,170,210,.045)"/>`;
         g += `<text x="${ax + 14}" y="${Y(p) + 6}" font-family="JBM" font-size="16" fill="#4a5872">${fmt(p)}</text>`;
       }
+      if (o.vol) {
+        g += `<line x1="${this.pl}" x2="${ax}" y1="${this.vt - 13}" y2="${this.vt - 13}" stroke="rgba(148,170,210,.10)"/><text x="${ax + 14}" y="${this.vt + 14}" font-family="JBM" font-size="14" fill="#4a5872">VOL</text><text x="${ax + 14}" y="${this.vt + 34}" font-family="JBM" font-size="14" fill="#4a5872">${o.vUnit || ''}</text>`;
+      }
       // annotations below candles
       const vis = a => { let p = ease((t - a.at) / (a.dur || .5)); if (a.until !== undefined) p *= 1 - ease((t - a.until) / .4); return p; };
-      for (const a of this.ann) if (a.k === 'zone' || a.k === 'trade' || a.k === 'chl') { const p = vis(a); if (p > 0) g += this['d_' + a.k](a, p, t); }
+      for (const a of this.ann) if (a.k === 'zone' || a.k === 'trade' || a.k === 'chl' || a.k === 'vhl') { const p = vis(a); if (p > 0) g += this['d_' + a.k](a, p, t); }
       // candles
       o.candles.forEach((c, i) => {
         const ct = this.cT[i]; if (ct === undefined) return; const p = ease((t - ct) / .2); if (p <= 0) return;
@@ -207,8 +214,9 @@
         const yo = Y(mid + (op - mid) * sc), yc = Y(mid + (cl - mid) * sc), yh = Y(mid + (hi - mid) * sc), yl = Y(mid + (lo - mid) * sc);
         const dim = o.dim && o.dim(i, t) ? .28 : 1;
         g += `<g opacity="${p * dim}"><line x1="${x}" x2="${x}" y1="${yh}" y2="${yl}" stroke="${col}" stroke-width="2"/><rect x="${x - bw / 2}" y="${Math.min(yo, yc)}" width="${bw}" height="${Math.max(2, Math.abs(yc - yo))}" fill="${col}" rx="1"/></g>`;
+        if (o.vol) { const vy = this.VY(o.vol[i] * p); g += `<rect x="${x - bw / 2}" y="${vy}" width="${bw}" height="${this.vt + this.vh - vy}" fill="${col}" opacity="${.5 * dim}" rx="1"/>`; }
       });
-      for (const a of this.ann) if (!['zone', 'trade', 'chl'].includes(a.k)) { const p = vis(a); if (p > 0) g += this['d_' + a.k](a, p, t); }
+      for (const a of this.ann) if (!['zone', 'trade', 'chl', 'vhl'].includes(a.k)) { const p = vis(a); if (p > 0) g += this['d_' + a.k](a, p, t); }
       this.svg.innerHTML = g;
     }
     xr(v) { return v === 'end' ? this.pl + this.pw : (typeof v === 'number' ? this.X(v) : this.pl); }
@@ -248,7 +256,7 @@
     }
     d_chl(a, p) { // highlight band around candles
       const x1 = this.X(a.i1) - this.cw * .55, x2 = this.X(a.i2) + this.cw * .55, y1 = this.Y(a.p2), y2 = this.Y(a.p1);
-      return `<rect x="${x1}" y="${y1}" width="${x2 - x1}" height="${y2 - y1}" rx="6" fill="${a.c}" fill-opacity="${.10 * p}" stroke="${a.c}" stroke-opacity="${.8 * p}" stroke-width="1.5" stroke-dasharray="5 4"/>` + (a.t ? `<text x="${a.side === 'left' ? x1 - 8 : (x1 + x2) / 2}" y="${a.side === 'left' ? (y1 + y2) / 2 + 6 : a.below ? y2 + 26 : y1 - 10}" text-anchor="${a.side === 'left' ? 'end' : 'middle'}" font-family="JBM" font-weight="700" font-size="16" fill="${a.c}" opacity="${p}">${esc(a.t)}</text>` : '');
+      return `<rect x="${x1}" y="${y1}" width="${x2 - x1}" height="${y2 - y1}" rx="6" fill="${a.c}" fill-opacity="${.10 * p}" stroke="${a.c}" stroke-opacity="${.8 * p}" stroke-width="1.5" stroke-dasharray="5 4"/>` + (a.t ? `<text x="${a.side === 'left' ? x1 - 8 : (x1 + x2) / 2 + (a.dx || 0)}" y="${a.side === 'left' ? (y1 + y2) / 2 + 6 : a.below ? y2 + 26 : y1 - 10}" text-anchor="${a.side === 'left' ? 'end' : 'middle'}" font-family="JBM" font-weight="700" font-size="16" fill="${a.c}" opacity="${p}">${esc(a.t)}</text>` : '');
     }
     d_trade(a, p) { // position tool: risk (SL) and reward (TP) boxes
       const x1 = this.X(a.i) - this.cw * .5, x2f = this.xr(a.to === undefined ? 'end' : a.to), x2 = x1 + (x2f - x1) * p;
@@ -265,6 +273,14 @@
       s += `<g opacity="${op}">${this.tagBox(lx, yt + (long ? -18 : 18), `TP ${fmt(a.tp)} · +${d1} pts`, C.bull, 'end')}${this.tagBox(lx, ye + (a.eOff || 0), `ENTRY ${fmt(a.entry)}`, C.text, 'end')}${this.tagBox(lx, ys + (long ? 18 : -18), `SL ${fmt(a.sl)} · −${d2} pts`, C.bear, 'end')}`;
       if (a.tp1) s += this.tagBox(lx, this.Y(a.tp1), `TP1 ${fmt(a.tp1)}`, C.bull, 'end');
       return s + '</g>';
+    }
+    d_vavg(a, p) {
+      const y = this.VY(a.v), x1 = this.pl, x2 = x1 + (this.pl + this.pw - x1) * p;
+      return `<line x1="${x1}" x2="${x2}" y1="${y}" y2="${y}" stroke="${a.c || '#e8b44c'}" stroke-width="1.6" stroke-dasharray="7 5"/>` + (a.label ? `<text x="${this.pl + 6}" y="${y - 7}" font-family="JBM" font-size="14" fill="${a.c || '#e8b44c'}" opacity="${p}">${esc(a.label)}</text>` : '');
+    }
+    d_vhl(a, p) {
+      const x1 = this.X(a.i1) - this.cw * .5, x2 = this.X(a.i2) + this.cw * .5, y1 = this.vt - 6, y2 = this.vt + this.vh;
+      return `<rect x="${x1}" y="${y1}" width="${x2 - x1}" height="${y2 - y1}" rx="5" fill="${a.c}" fill-opacity="${.10 * p}" stroke="${a.c}" stroke-opacity="${.8 * p}" stroke-dasharray="5 4"/>` + (a.t ? `<text x="${(a.anchor === 'end' ? x2 : x1) + (a.dx || 0)}" y="${y1 - 8 + (a.dy || 0)}" text-anchor="${a.anchor || 'start'}" font-family="JBM" font-weight="700" font-size="15" fill="${a.c}" opacity="${p}">${esc(a.t)}</text>` : '');
     }
     d_q(a, p) { // "?" placeholder for future area (no look-ahead)
       const x1 = this.X(a.i), x2 = this.pl + this.pw;

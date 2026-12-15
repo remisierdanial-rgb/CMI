@@ -167,6 +167,49 @@
     out.piv = piv; return out;
   };
 
+
+  /* ===================================================== Module 5 shared pieces */
+  L.card = (S, x, y, w, h, kicker, title, at, color) => {
+    const p = S.el('', { x, y, w, h, cls: 'panel' }, { at, dy: 10 });
+    S.el(`<div class="kicker" style="font-size:17px;${color ? 'color:' + color : ''}">${kicker}</div>`, { x: 28, y: 26, parent: p });
+    if (title) S.el(`<div class="h3" style="font-size:29px;line-height:1.2">${title}</div>`, { x: 28, y: 58, w: w - 56, parent: p });
+    return p;
+  };
+  L.ptxt = (S, p, html, x, y, at, w) => S.el(html, { x, y, w, parent: p }, { at, dy: 0, dx: -10 });
+  L.kv = (k, v, col, w = 500, fs = 23) => `<div class="calc" style="font-size:${fs}px;display:flex;justify-content:space-between;width:${w}px"><span style="color:#9aa8be">${k}</span><span style="color:${col || '#f1f5fb'}">${v}</span></div>`;
+  L.M5 = { badge: 'M5', hl1: 'MODULE 5 · BEFORE YOU HIT “BUY”', hl2: 'CAPITAL MARKET INSTITUTE · EQUITY SERIES' };
+  L.M5V = ['Invalidation — The Point Where You Admit You Are Wrong', 'Risk-to-Reward — Make Every Trade Worth the Risk', 'Price & Volume Action — Understanding Market Participation', 'Emotional Control — Master Your Trading Psychology', 'Position Sizing — Protect Your Capital', 'Practical Equity Workshop — Before You Hit Buy'];
+  L.m5series = (n, cues) => ({
+    label: 'MODULE 5 · SERIES', hold: .8, cues, build(S, C) {
+      S.heading('MODULE 5 · BEFORE YOU HIT “BUY”', 'Six videos · one decision process', S.at(0, -.3));
+      L.M5V.forEach((v, i) => {
+        const cur = i === n - 1, nx = i === n;
+        const d = S.el(`<div style="display:flex;gap:22px;align-items:center;height:100%"><span class="mono" style="color:${cur ? '#e8b44c' : i < n - 1 ? '#26a69a' : '#5f6e86'};font-size:20px">0${i + 1}</span><span style="font:${cur ? 700 : 500} 25px Inter;color:${cur || nx ? '#f1f5fb' : '#9aa8be'}">${v}</span></div>`, { x: 60, y: 160 + i * 84, w: 1100, h: 68, cls: 'panel', style: 'padding:0 24px' }, { at: S.at(0, .3 + i * .25) });
+        if (cur) { d.style.borderColor = '#e8b44c'; S.el('<span class="tag" style="color:#e8b44c;border-color:#e8b44c">YOU ARE HERE</span>', { x: 1190, y: 178 + i * 84 }, { at: S.at(0, 2) }); }
+        if (i < n - 1) S.el('<span class="tag" style="color:#26a69a;border-color:#26a69a88">COMPLETED</span>', { x: 1190, y: 178 + i * 84 }, { at: S.at(0, 2.2) });
+        if (nx && cues.length > 1) { S.hl(d, S.at(1, .3), null, 'rgba(91,141,239,.7)'); S.el('<span class="tag" style="color:#5b8def;border-color:#5b8def">UP NEXT</span>', { x: 1190, y: 178 + i * 84 }, { at: S.at(1, .5) }); }
+      });
+    }
+  });
+  L.m5close = (next) => ({
+    label: 'DISCLAIMER', hold: 2.6,
+    cues: [
+      { t: 'Video ini untuk tujuan pendidikan sahaja. Ia bukan nasihat pelaburan atau cadangan untuk membeli atau menjual mana-mana sekuriti.', en: 'This video is for educational purposes only. It is not investment advice, or a recommendation to buy or sell any security.' },
+      { t: 'Capital Market Institute. Understanding Markets. Building Knowledge.', en: 'Capital Market Institute. Understanding Markets. Building Knowledge.' }
+    ],
+    build(S, C) {
+      S.el(`<div style="text-align:center"><div style="font-size:40px;color:#e8b44c">⚠</div><div class="kicker" style="margin-top:8px">DISCLAIMER</div>
+        <div class="h3" style="margin-top:14px;font-size:32px">Educational Content Only.</div>
+        <div class="body" style="margin-top:14px;font-size:22px;color:#d6deea">This content is intended for general educational purposes and does not constitute investment advice or a recommendation to buy or sell any securities. Equity investing and trading involve risk, including the potential loss of capital.</div>
+        <div class="mono" style="margin-top:16px;font-size:16px;color:#5f6e86">All prices and charts in this video are hypothetical illustrations — not historical or live market data.</div></div>`,
+        { x: 460, y: 60, w: 1000, h: 390, cls: 'panel', style: 'border-color:#e8b44c55;display:flex;align-items:center;padding:30px 56px' }, { at: S.at(0, -.3) });
+      S.el(`<div style="text-align:center;width:1920px"><div style="font:800 34px Inter;letter-spacing:4px;color:#f1f5fb">CAPITAL MARKET INSTITUTE</div><div class="mono" style="margin-top:8px;font-size:16px;letter-spacing:5px;color:#5b8def">UNDERSTANDING MARKETS. BUILDING KNOWLEDGE.</div><div class="small" style="margin-top:22px;font-size:21px">Think First. Calculate Risk. Execute with Discipline.</div>${next ? `<div class="small" style="margin-top:10px;font-size:20px;color:#5f6e86">${next}</div>` : ''}</div>`, { x: 0, y: 500 }, { at: S.at(1, -.4) });
+    }
+  });
+  L.m5refs = items => L.refs({ say: { t: 'Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak sumber rasmi untuk maklumat terkini.', en: 'The references for this video are shown on screen. Always check official sources for current information.' }, items });
+  /* volume series helper: base volume with per-index multipliers, in millions */
+  L.vols = (n, base, mult = {}, seed = 3) => { let s = seed; const r = () => (s = (s * 16807) % 2147483647) / 2147483647; return Array.from({ length: n }, (_, i) => Math.round(base * (mult[i] !== undefined ? mult[i] : .8 + r() * .4) * 10) / 10); };
+
   /* ------------------------------------------------------------ standard ends */
   L.title = o => ({
     label: 'INTRODUCTION', hold: .5, cues: o.cues, build(S, C) {

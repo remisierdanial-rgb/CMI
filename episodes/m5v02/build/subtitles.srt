@@ -1,0 +1,343 @@
+1
+00:00:04,150 --> 00:00:10,517
+Dua trade, saham yang sama, risiko yang sama: lima dolar sesaham.
+
+2
+00:00:10,597 --> 00:00:15,240
+Trade pertama menyasarkan tiga dolar. Trade kedua menyasarkan sepuluh dolar.
+
+3
+00:00:15,320 --> 00:00:22,811
+Trade pertama mesti menang lebih daripada enam puluh dua peratus masa hanya untuk pulang modal. Trade kedua hanya memerlukan kira-kira tiga puluh tiga peratus.
+
+4
+00:00:22,891 --> 00:00:26,861
+Sebelum anda menekan Buy, anda perlu tahu sama ada ganjaran itu berbaloi dengan risikonya.
+
+5
+00:00:29,241 --> 00:00:35,142
+Ini Video 2 dalam Modul 5: Risk-to-Reward, bagaimana memastikan setiap trade berbaloi dengan risikonya.
+
+6
+00:00:35,222 --> 00:00:39,739
+Kita mulakan dengan definisi Risk-to-Reward Ratio dan cara mengiranya.
+
+7
+00:00:39,819 --> 00:00:45,384
+Kemudian matematik break-even win rate, dan mengapa CMI menggunakan 1:2 sebagai penanda aras.
+
+8
+00:00:45,464 --> 00:00:52,193
+Seterusnya expectancy: gabungan win rate dan RRR, termasuk kos dagangan dan saiz sampel.
+
+9
+00:00:52,273 --> 00:00:58,487
+Akhir sekali, cara menentukan Take Profit, dan dua kajian kes hipotetikal: NVDA dan AVGO.
+
+10
+00:01:00,767 --> 00:01:05,859
+Risk-to-Reward Ratio membandingkan potensi ganjaran sesuatu trade dengan jumlah yang anda pertaruhkan.
+
+11
+00:01:05,939 --> 00:01:12,383
+Risiko ialah jarak dari entry ke Stop Loss. Ganjaran ialah jarak dari entry ke Take Profit.
+
+12
+00:01:12,463 --> 00:01:21,248
+RRR bersamaan potensi ganjaran dibahagi dengan potensi risiko. Dalam modul ini, kita menulisnya sebagai Risk berbanding Reward, contohnya 1:2.
+
+13
+00:01:21,328 --> 00:01:29,175
+Perhatikan perkataan potensi. Take Profit ialah sasaran, bukan keuntungan yang dijamin. Harga mungkin tidak sampai ke sana.
+
+14
+00:01:29,255 --> 00:01:36,760
+Dan RRR mesti dikira sebelum entry. Selepas entry, kebanyakan trader mengubah sasaran untuk menyesuaikan dengan perasaan mereka.
+
+15
+00:01:38,540 --> 00:01:40,875
+Mari lihat empat nisbah biasa.
+
+16
+00:01:40,955 --> 00:01:48,049
+Pada 1:1, anda mempertaruhkan satu dolar untuk potensi satu dolar. Pada 1:2, satu dolar untuk dua dolar.
+
+17
+00:01:48,129 --> 00:01:53,356
+Pada 1:3 dan 1:4, potensi ganjaran semakin besar berbanding risiko.
+
+18
+00:01:53,436 --> 00:02:00,503
+Tetapi sasaran yang lebih jauh biasanya lebih jarang dicapai. RRR yang lebih tinggi lazimnya datang bersama win rate yang lebih rendah.
+
+19
+00:02:02,783 --> 00:02:08,430
+Mengapa RRR penting? Kerana ia menentukan win rate minimum yang diperlukan untuk pulang modal.
+
+20
+00:02:08,510 --> 00:02:12,679
+Break-even win rate bersamaan risiko dibahagi dengan jumlah risiko dan ganjaran.
+
+21
+00:02:12,759 --> 00:02:23,001
+Pada 1:1, anda perlu menang lima puluh peratus. Pada 1:2, tiga puluh tiga perpuluhan tiga tiga peratus. Pada 1:3, dua puluh lima peratus.
+
+22
+00:02:23,081 --> 00:02:31,425
+Semak 1:2: dalam tiga trade, satu menang dua R, dua kalah satu R setiap satu. Hasil bersih: sifar.
+
+23
+00:02:31,505 --> 00:02:40,821
+Ini angka teori sebelum komisen, spread, slippage dan kos lain. Dalam dunia sebenar, win rate yang diperlukan lebih tinggi.
+
+24
+00:02:42,601 --> 00:02:46,641
+Mengapa CMI menggunakan 1:2 sebagai penanda aras pendidikan minimum?
+
+25
+00:02:46,721 --> 00:02:53,487
+Pertama, ia memberi ruang untuk kesilapan. Anda boleh salah pada kebanyakan trade dan masih pulang modal secara teori.
+
+26
+00:02:53,567 --> 00:02:59,693
+Kedua, ia memberi penampan untuk kos dagangan dan slippage, yang mengurangkan ganjaran dan menambah kerugian.
+
+27
+00:02:59,773 --> 00:03:07,336
+Ketiga, ia memaksa disiplin: jika tiada sasaran struktur yang munasabah pada 1:2, mungkin tiada trade.
+
+28
+00:03:07,416 --> 00:03:15,245
+Tetapi 1:2 bukan jaminan keuntungan. Jika win rate anda di bawah paras break-even, anda tetap rugi, walau apa pun nisbahnya.
+
+29
+00:03:17,025 --> 00:03:25,665
+Win rate sahaja tidak bermakna. RRR sahaja juga tidak bermakna. Kedua-duanya mesti digabungkan melalui expectancy.
+
+30
+00:03:25,745 --> 00:03:31,288
+Expectancy bersamaan win rate darab purata keuntungan, tolak loss rate darab purata kerugian.
+
+31
+00:03:31,368 --> 00:03:35,750
+Ia ialah purata keuntungan atau kerugian yang dijangka bagi setiap trade, dalam jangka panjang.
+
+32
+00:03:35,830 --> 00:03:44,572
+Expectancy positif bermakna sistem anda, secara purata, menghasilkan wang. Expectancy negatif bermakna ia kehilangan wang, walaupun kerap menang.
+
+33
+00:03:46,352 --> 00:03:48,689
+Bandingkan dua trader hipotetikal.
+
+34
+00:03:48,769 --> 00:03:57,749
+Trader A menang tujuh puluh peratus masa. Purata keuntungan seratus dolar, purata kerugian tiga ratus dolar.
+
+35
+00:03:57,829 --> 00:04:08,342
+Expectancy: kosong perpuluhan tujuh darab seratus, tolak kosong perpuluhan tiga darab tiga ratus. Tujuh puluh tolak sembilan puluh: negatif dua puluh dolar setiap trade.
+
+36
+00:04:08,422 --> 00:04:19,614
+Trader B menang hanya empat puluh peratus. Purata keuntungan tiga ratus dolar, purata kerugian seratus dolar, iaitu nisbah 1:3.
+
+37
+00:04:19,694 --> 00:04:25,207
+Expectancy: seratus dua puluh tolak enam puluh: positif enam puluh dolar setiap trade.
+
+38
+00:04:25,287 --> 00:04:32,490
+Selepas seratus trade, secara purata, Trader A rugi kira-kira dua ribu dolar, manakala Trader B untung kira-kira enam ribu dolar.
+
+39
+00:04:32,570 --> 00:04:39,073
+Trader yang lebih kerap menang adalah trader yang rugi. Kekerapan menang tidak sama dengan keuntungan.
+
+40
+00:04:41,653 --> 00:04:46,586
+Dua faktor lagi mengubah expectancy: kos dagangan dan saiz sampel.
+
+41
+00:04:46,666 --> 00:04:57,285
+Andaikan kos sepuluh dolar bagi setiap trade untuk Trader B. Keuntungan menjadi dua ratus sembilan puluh, kerugian menjadi seratus sepuluh. Expectancy turun daripada enam puluh kepada lima puluh dolar.
+
+42
+00:04:57,365 --> 00:05:06,093
+Bagi trade 1:2 dengan risiko seratus dolar dan kos yang sama, break-even win rate naik daripada tiga puluh tiga kepada kira-kira tiga puluh tujuh peratus.
+
+43
+00:05:06,173 --> 00:05:15,974
+Kedua, saiz sampel. Dengan win rate sebenar empat puluh peratus, peluang kalah lima kali berturut-turut ialah kira-kira lapan peratus pada mana-mana lima trade.
+
+44
+00:05:16,054 --> 00:05:22,005
+Dalam seratus trade, kemungkinan berlaku sekurang-kurangnya satu rentetan lima kekalahan adalah lebih sembilan puluh tujuh peratus.
+
+45
+00:05:22,085 --> 00:05:30,610
+Win rate daripada dua puluh trade boleh tersasar kira-kira sebelas mata peratus. Jadi, jangan menilai strategi daripada beberapa trade sahaja.
+
+46
+00:05:33,190 --> 00:05:38,273
+Bagaimana trader profesional menentukan Take Profit? Sasaran datang daripada carta.
+
+47
+00:05:38,353 --> 00:05:44,826
+Swing high atau swing low sebelumnya, dan paras support serta resistance, ialah titik di mana harga pernah berhenti.
+
+48
+00:05:44,906 --> 00:05:54,877
+Fibonacci extension, seperti 1.272 atau 1.618, digunakan sesetengah trader untuk mengunjurkan sasaran, terutamanya apabila harga berada di paras tertinggi baharu.
+
+49
+00:05:54,957 --> 00:06:01,558
+Kawasan supply dan demand, serta kawasan liquidity seperti equal highs, boleh menarik harga, atau menghentikannya.
+
+50
+00:06:01,638 --> 00:06:08,335
+ATR memberi gambaran sejauh mana harga lazimnya bergerak, dan market structure memberitahu sama ada trend masih menyokong sasaran.
+
+51
+00:06:10,115 --> 00:06:14,635
+Kesilapan biasa: memaksa Take Profit semata-mata untuk mendapatkan 1:2.
+
+52
+00:06:14,715 --> 00:06:23,047
+Entry seratus, Stop Loss sembilan puluh lima, risiko lima dolar. Tetapi resistance yang kuat berada pada seratus empat.
+
+53
+00:06:23,127 --> 00:06:32,512
+Ganjaran realistik hanya empat dolar, nisbah 1:0.8. Menulis sasaran seratus sepuluh tidak mengubah resistance itu.
+
+54
+00:06:32,592 --> 00:06:36,713
+Pilihan yang betul: lepaskan trade ini, atau tunggu entry yang lebih baik.
+
+55
+00:06:36,793 --> 00:06:45,630
+Jika harga pullback ke sembilan puluh lapan dengan stop yang sama, risiko menjadi tiga dolar dan ganjaran ke resistance menjadi enam dolar: 1:2 yang sebenar.
+
+56
+00:06:48,210 --> 00:06:56,295
+Kajian kes pertama: NVDA. Semua harga adalah hipotetikal, bukan harga sejarah atau harga semasa.
+
+57
+00:06:56,375 --> 00:07:04,991
+Harga membentuk higher low pada 136 selepas pullback dari 145, dan ditutup pada 140 dengan momentum yang kembali.
+
+58
+00:07:05,071 --> 00:07:16,284
+Entry 140. Stop Loss 135, di bawah higher low pada 136. Risiko: lima dolar sesaham.
+
+59
+00:07:16,364 --> 00:07:25,036
+Take Profit 150, sedikit di bawah swing high terdahulu pada 151. Ganjaran: sepuluh dolar sesaham.
+
+60
+00:07:25,116 --> 00:07:34,886
+Dengan seratus saham, potensi kerugian ialah lima ratus dolar dan potensi keuntungan seribu dolar. Lima ratus berbanding seribu: 1:2.
+
+61
+00:07:34,966 --> 00:07:44,216
+Nota: seratus saham di sini hanya untuk ilustrasi. Bilangan saham sebenar dikira melalui position sizing dalam Video 5.
+
+62
+00:07:46,796 --> 00:07:51,141
+Kajian kes kedua: AVGO, juga dengan harga hipotetikal.
+
+63
+00:07:51,221 --> 00:08:00,637
+Harga membina asas antara 286 dan 298, kemudian menembusi resistance dan ditutup pada 300. Ini pelan breakout.
+
+64
+00:08:00,717 --> 00:08:18,378
+Entry 300, Stop Loss 285 di bawah low asas. Risiko lima belas dolar. Take Profit 330, di bawah swing high 332. Ganjaran tiga puluh dolar: 1:2.
+
+65
+00:08:18,458 --> 00:08:31,029
+Tetapi lihat lower high pada 322. Ia ialah potensi resistance sebelum sasaran. Ganjaran ke 322 hanya dua puluh dua dolar, kira-kira 1:1.5.
+
+66
+00:08:31,109 --> 00:08:40,953
+Jadi, nisbah 1:2 bergantung pada harga menembusi 322. Trader profesional menyedari halangan ini sebelum entry, dan mungkin mengambil sebahagian keuntungan di sana.
+
+67
+00:08:41,033 --> 00:08:50,129
+Dan ingat: fundamental Broadcom yang kukuh tidak menjamin entry yang baik. Syarikat yang bagus masih boleh menjadi trade yang buruk pada harga yang salah.
+
+68
+00:08:52,709 --> 00:08:54,806
+Kesilapan biasa berkaitan Risk-to-Reward.
+
+69
+00:08:54,886 --> 00:08:58,707
+Menganggap 1:2 menjamin keuntungan, dan mengabaikan win rate.
+
+70
+00:08:58,787 --> 00:09:02,452
+Memaksa sasaran melepasi resistance supaya nisbah kelihatan cantik.
+
+71
+00:09:02,532 --> 00:09:06,165
+Mengecilkan stop ke dalam noise semata-mata untuk meningkatkan nisbah.
+
+72
+00:09:06,245 --> 00:09:10,690
+Mengabaikan kos dagangan, dan menilai strategi daripada beberapa trade sahaja.
+
+73
+00:09:10,770 --> 00:09:15,343
+Mengejar ganjaran besar, seperti 1:10, yang hampir tidak pernah dicapai.
+
+74
+00:09:17,123 --> 00:09:18,991
+Pengajaran utama video ini:
+
+75
+00:09:19,071 --> 00:09:25,450
+Jangan kejar ganjaran yang tinggi. Cari peluang di mana potensi ganjaran berbaloi dengan risikonya.
+
+76
+00:09:27,230 --> 00:09:28,441
+Ringkasnya.
+
+77
+00:09:28,521 --> 00:09:34,498
+RRR ialah ganjaran dibahagi risiko, ditulis Risk berbanding Reward, dan dikira sebelum entry.
+
+78
+00:09:34,578 --> 00:09:43,628
+Break-even win rate ialah risiko dibahagi jumlah risiko dan ganjaran. Bagi 1:2, tiga puluh tiga perpuluhan tiga tiga peratus sebelum kos.
+
+79
+00:09:43,708 --> 00:09:50,074
+Expectancy menggabungkan win rate dan RRR. Kos menurunkannya, dan sampel mesti besar.
+
+80
+00:09:50,154 --> 00:09:55,085
+Sasaran datang daripada struktur. Jangan paksa sasaran untuk mencapai 1:2.
+
+81
+00:09:55,165 --> 00:09:58,930
+Semak halangan antara entry dan sasaran sebelum anda membeli.
+
+82
+00:10:00,710 --> 00:10:03,859
+Ini ialah video kedua daripada enam video dalam Modul 5.
+
+83
+00:10:03,939 --> 00:10:11,124
+Seterusnya, dalam Video 3, kita belajar membaca harga bersama volume, untuk memahami penyertaan pasaran di sebalik setiap pergerakan.
+
+84
+00:10:13,704 --> 00:10:20,221
+Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak sumber rasmi untuk maklumat terkini.
+
+85
+00:10:24,001 --> 00:10:32,356
+Video ini untuk tujuan pendidikan sahaja. Ia bukan nasihat pelaburan atau cadangan untuk membeli atau menjual mana-mana sekuriti.
+
+86
+00:10:32,436 --> 00:10:38,225
+Capital Market Institute. Understanding Markets. Building Knowledge.
