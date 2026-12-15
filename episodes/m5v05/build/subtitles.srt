@@ -1,0 +1,391 @@
+1
+00:00:04,150 --> 00:00:16,354
+Dua trader. Akaun yang sama, sepuluh ribu dolar. Setup NVDA yang sama: entry 140, Stop Loss 135. Harga hipotetikal.
+
+2
+00:00:16,434 --> 00:00:22,664
+Trader A mengira saiz: dua puluh saham, risiko seratus dolar, satu peratus akaun.
+
+3
+00:00:22,744 --> 00:00:30,694
+Trader B membeli mengikut perasaan: tujuh puluh saham, hampir sepuluh ribu dolar. Risikonya tiga ratus lima puluh dolar.
+
+4
+00:00:30,774 --> 00:00:34,783
+Kemudian kedua-duanya mengalami lima kerugian berturut-turut pada setup yang serupa.
+
+5
+00:00:34,863 --> 00:00:46,826
+Trader A turun lima peratus. Trader B turun tujuh belas setengah peratus. Analisis yang sama, keputusan yang sangat berbeza. Perbezaannya ialah saiz posisi.
+
+6
+00:00:49,206 --> 00:00:54,571
+Ini Video 5 dalam Modul 5: Position Sizing, cara melindungi modal anda.
+
+7
+00:00:54,651 --> 00:01:00,538
+Kita bezakan modal yang digunakan daripada modal yang berisiko, dan bina formula saiz posisi langkah demi langkah.
+
+8
+00:01:00,618 --> 00:01:07,381
+Kemudian contoh NVDA, AVGO dan TSLA, saiz berasaskan volatiliti, dan risiko gap.
+
+9
+00:01:07,461 --> 00:01:13,522
+Seterusnya risiko portfolio: jumlah risiko terbuka dan korelasi antara saham dalam sektor yang sama.
+
+10
+00:01:13,602 --> 00:01:19,027
+Akhir sekali, matematik drawdown dan pemulihan, serta aliran kerja saiz posisi yang lengkap.
+
+11
+00:01:21,307 --> 00:01:25,329
+Position sizing menjawab satu soalan: berapa banyak saham yang patut saya beli?
+
+12
+00:01:25,409 --> 00:01:33,513
+Jawapannya bukan berdasarkan keyakinan, atau berapa banyak tunai yang ada. Ia berdasarkan berapa banyak anda sanggup rugi jika anda salah.
+
+13
+00:01:33,593 --> 00:01:40,619
+Tiga input diperlukan: saiz akaun, peratus risiko setiap trade, dan jarak dari entry ke Stop Loss.
+
+14
+00:01:40,699 --> 00:01:49,559
+Perhatikan urutannya. Invalidation dan Stop Loss ditentukan dahulu, daripada struktur. Saiz ialah keputusan terakhir, bukan yang pertama.
+
+15
+00:01:51,339 --> 00:01:56,501
+Salah faham yang paling biasa: modal yang digunakan dan modal yang berisiko adalah perkara yang berbeza.
+
+16
+00:01:56,581 --> 00:02:02,135
+Anda membeli dua puluh saham pada 100 dolar. Modal yang digunakan ialah dua ribu dolar.
+
+17
+00:02:02,215 --> 00:02:08,391
+Dengan Stop Loss pada 95, risiko yang dirancang hanyalah lima dolar sesaham, atau seratus dolar.
+
+18
+00:02:08,471 --> 00:02:13,920
+Jika Stop Loss diletakkan pada 80, posisi dua ribu dolar yang sama membawa risiko empat ratus dolar.
+
+19
+00:02:14,000 --> 00:02:23,389
+Dan tanpa Stop Loss, atau jika harga gap melepasi Stop Loss, kerugian sebenar boleh menjadi lebih besar. Stop Loss mentakrifkan risiko yang dirancang, bukan risiko maksimum yang dijamin.
+
+20
+00:02:25,169 --> 00:02:28,396
+Inilah formula saiz posisi untuk posisi long.
+
+21
+00:02:28,476 --> 00:02:33,315
+Langkah satu: risiko maksimum dalam dolar bersamaan saiz akaun didarab peratus risiko.
+
+22
+00:02:33,395 --> 00:02:37,822
+Langkah dua: risiko sesaham bersamaan harga entry tolak Stop Loss.
+
+23
+00:02:37,902 --> 00:02:46,368
+Langkah tiga: bilangan saham bersamaan risiko maksimum dibahagi risiko sesaham. Sentiasa bundarkan ke bawah, supaya risiko tidak melebihi had.
+
+24
+00:02:46,448 --> 00:02:55,543
+Langkah empat: nilai posisi bersamaan bilangan saham didarab harga entry. Langkah lima: semak nilai itu terhadap tunai dan had pemusatan anda.
+
+25
+00:02:57,323 --> 00:03:09,480
+Contoh pertama: NVDA, harga hipotetikal. Akaun sepuluh ribu dolar, entry 140, Stop Loss 135. Risiko lima dolar sesaham.
+
+26
+00:03:09,560 --> 00:03:19,287
+Pada risiko satu peratus, risiko maksimum ialah seratus dolar. Seratus dibahagi lima ialah dua puluh saham, dengan modal dua ribu lapan ratus dolar.
+
+27
+00:03:19,367 --> 00:03:29,106
+Pada dua peratus: empat puluh saham, lima ribu enam ratus dolar. Pada tiga peratus: enam puluh saham, lapan ribu empat ratus dolar.
+
+28
+00:03:29,186 --> 00:03:40,110
+Perhatikan lajur terakhir. Pada tiga peratus, lapan puluh empat peratus akaun berada dalam satu saham. Risiko mungkin terkawal, tetapi pemusatan modal sangat tinggi.
+
+29
+00:03:41,890 --> 00:03:45,706
+Jadi saiz posisi profesional menggunakan dua had, bukan satu.
+
+30
+00:03:45,786 --> 00:03:51,078
+Had risiko: satu peratus akaun, iaitu seratus dolar, memberikan dua puluh saham.
+
+31
+00:03:51,158 --> 00:04:02,509
+Had modal: contohnya, tiada satu posisi melebihi dua puluh lima peratus akaun. Dua ribu lima ratus dolar dibahagi 140 ialah tujuh belas saham, dibundarkan ke bawah.
+
+32
+00:04:02,589 --> 00:04:10,125
+Ambil yang lebih kecil: tujuh belas saham. Risiko sebenar kini lapan puluh lima dolar, di bawah had satu peratus.
+
+33
+00:04:10,205 --> 00:04:17,795
+Dua puluh lima peratus ialah angka ilustrasi. Tetapkan had pemusatan anda sendiri berdasarkan profil dan objektif anda.
+
+34
+00:04:19,575 --> 00:04:23,976
+Dua lagi contoh dengan risiko satu peratus, seratus dolar.
+
+35
+00:04:24,056 --> 00:04:35,788
+AVGO: entry 300, Stop Loss 290. Risiko sepuluh dolar sesaham. Seratus dibahagi sepuluh ialah sepuluh saham, modal tiga ribu dolar.
+
+36
+00:04:35,868 --> 00:04:47,177
+TSLA: entry 300, Stop Loss 285. Risiko lima belas dolar sesaham. Seratus dibahagi lima belas ialah enam perpuluhan enam tujuh.
+
+37
+00:04:47,257 --> 00:04:58,018
+Bundarkan ke bawah kepada enam saham. Risiko sembilan puluh dolar, modal seribu lapan ratus dolar. Jika dibundarkan ke atas kepada tujuh, risiko menjadi seratus lima dolar, melebihi had.
+
+38
+00:04:58,098 --> 00:05:05,581
+Perhatikan: harga saham yang sama, tetapi Stop Loss yang lebih jauh memberikan bilangan saham yang lebih kecil. Risiko dolar kekal sama.
+
+39
+00:05:07,361 --> 00:05:15,037
+Jadual ini menunjukkan hubungan antara jarak Stop Loss dan saiz posisi, dengan risiko tetap seratus dolar dan entry 140.
+
+40
+00:05:15,117 --> 00:05:22,142
+Stop Loss dua dolar: lima puluh saham, tujuh ribu dolar. Lima dolar: dua puluh saham.
+
+41
+00:05:22,222 --> 00:05:29,004
+Sepuluh dolar: sepuluh saham. Dua puluh dolar: lima saham, hanya tujuh ratus dolar.
+
+42
+00:05:29,084 --> 00:05:37,691
+Jangan sesekali mengecilkan Stop Loss semata-mata untuk membeli lebih banyak saham. Stop Loss yang terlalu ketat mudah terkena oleh pergerakan biasa, walaupun idea anda betul.
+
+43
+00:05:39,471 --> 00:05:47,586
+Saham yang berbeza mempunyai volatiliti yang berbeza. Average True Range, atau ATR, mengukur julat pergerakan purata.
+
+44
+00:05:47,666 --> 00:05:59,827
+Andaikan ATR TSLA ialah dua belas dolar. Stop Loss satu setengah kali ATR ialah lapan belas dolar. Entry 300, jadi Stop Loss pada 282.
+
+45
+00:05:59,907 --> 00:06:09,710
+Seratus dibahagi lapan belas ialah lima perpuluhan lima lima. Bundarkan ke bawah: lima saham, risiko sembilan puluh dolar, modal seribu lima ratus.
+
+46
+00:06:09,790 --> 00:06:19,650
+Jika ATR NVDA ialah empat dolar, satu setengah kali ATR ialah enam dolar. Enam belas saham, risiko sembilan puluh enam dolar.
+
+47
+00:06:19,730 --> 00:06:33,016
+Ingat: ATR tidak menunjukkan arah. Ia hanya mengukur saiz pergerakan. Stop Loss masih perlu berada di luar invalidation struktur. ATR membantu memastikan ia tidak berada dalam bunyi pasaran biasa.
+
+48
+00:06:34,796 --> 00:06:39,985
+Saiz posisi mengandaikan anda keluar pada Stop Loss. Tetapi itu tidak dijamin.
+
+49
+00:06:40,065 --> 00:06:52,112
+Andaikan NVDA dibuka gap turun ke 128 selepas berita semalaman. Stop market akan dicetuskan dan dilaksanakan pada harga terbaik yang ada, mungkin berhampiran 128.
+
+50
+00:06:52,192 --> 00:07:00,203
+Kerugian menjadi dua ratus empat puluh dolar, dua perpuluhan empat kali kerugian yang dirancang. Stop limit pula mungkin tidak dilaksanakan langsung.
+
+51
+00:07:00,283 --> 00:07:08,234
+Itulah sebabnya ramai trader mengurangkan saiz sebelum laporan pendapatan, atau tidak memegang posisi melalui peristiwa besar, dan mengekalkan had modal bagi setiap posisi.
+
+52
+00:07:10,014 --> 00:07:17,381
+Saiz posisi bukan hanya tentang satu trade. Anda juga mesti mengukur jumlah risiko semua posisi terbuka.
+
+53
+00:07:17,461 --> 00:07:24,047
+Ini dipanggil portfolio heat. Tiga posisi dengan risiko satu peratus setiap satu memberikan heat tiga peratus.
+
+54
+00:07:24,127 --> 00:07:32,829
+Ramai trader menetapkan had heat maksimum, contohnya lima hingga enam peratus. Apabila had dicapai, tiada posisi baharu sehingga risiko berkurang.
+
+55
+00:07:32,909 --> 00:07:38,868
+Risiko berkurang apabila Stop Loss dinaikkan ke paras yang lebih selamat mengikut struktur, atau posisi ditutup.
+
+56
+00:07:40,648 --> 00:07:50,555
+Sekarang lihat papan pemuka portfolio hipotetikal ini: NVDA, AVGO, dan satu lagi saham semikonduktor, AMD, semuanya dengan risiko satu peratus.
+
+57
+00:07:50,635 --> 00:07:58,389
+Jumlah modal tujuh ribu tujuh ratus dua puluh dolar, dan jumlah risiko dua ratus sembilan puluh enam dolar, hampir tiga peratus.
+
+58
+00:07:58,469 --> 00:08:08,455
+Tetapi seratus peratus pendedahan berada dalam satu sektor. Saham semikonduktor sering bergerak bersama, terutamanya semasa berita sektor atau penjualan pasaran yang luas.
+
+59
+00:08:08,535 --> 00:08:16,046
+Dalam keadaan itu, tiga posisi kecil bertindak seperti satu posisi besar. Tiga Stop Loss boleh terkena pada hari yang sama.
+
+60
+00:08:16,126 --> 00:08:29,238
+Satu penyelesaian: had risiko sektor. Contohnya, kurangkan setiap posisi kepada setengah peratus. Saiz menjadi sepuluh, lima dan enam saham, dengan jumlah risiko seratus empat puluh lapan dolar.
+
+61
+00:08:31,818 --> 00:08:39,335
+Sekarang matematik drawdown. Andaikan sepuluh kerugian berturut-turut, dan setiap kerugian ialah peratusan daripada baki ekuiti.
+
+62
+00:08:39,415 --> 00:08:48,403
+Pada risiko satu peratus, selepas lima kerugian akaun turun empat perpuluhan sembilan peratus. Selepas sepuluh, turun sembilan perpuluhan lima enam peratus.
+
+63
+00:08:48,483 --> 00:08:57,995
+Pada risiko dua peratus, selepas sepuluh kerugian akaun tinggal lapan ribu seratus tujuh puluh dolar. Drawdown lapan belas perpuluhan dua sembilan peratus.
+
+64
+00:08:58,075 --> 00:09:08,034
+Dan untuk pulih, anda memerlukan keuntungan yang lebih besar daripada drawdown itu: sepuluh perpuluhan lima tujuh peratus pada risiko satu peratus, dan dua puluh dua perpuluhan tiga sembilan peratus pada risiko dua peratus.
+
+65
+00:09:09,814 --> 00:09:15,028
+Inilah sebabnya melindungi modal adalah keutamaan. Pemulihan tidak simetri.
+
+66
+00:09:15,108 --> 00:09:22,478
+Drawdown sepuluh peratus memerlukan keuntungan sebelas perpuluhan satu peratus. Drawdown dua puluh peratus memerlukan dua puluh lima peratus.
+
+67
+00:09:22,558 --> 00:09:32,266
+Drawdown tiga puluh peratus memerlukan empat puluh dua perpuluhan sembilan peratus. Dan drawdown lima puluh peratus memerlukan seratus peratus, menggandakan akaun hanya untuk kembali ke titik permulaan.
+
+68
+00:09:32,346 --> 00:09:38,849
+Semakin dalam lubangnya, semakin sukar untuk keluar. Saiz posisi yang kecil memastikan lubang itu kekal cetek.
+
+69
+00:09:41,229 --> 00:09:46,276
+Kaedah yang kita gunakan dipanggil fixed-fractional: risiko ialah peratusan tetap daripada ekuiti semasa.
+
+70
+00:09:46,356 --> 00:09:54,999
+Jika akaun turun ke sembilan ribu dolar, satu peratus kini sembilan puluh dolar. Saiz posisi mengecil secara automatik semasa drawdown.
+
+71
+00:09:55,079 --> 00:09:59,136
+Apabila akaun berkembang, saiz posisi berkembang secara perlahan bersama-samanya.
+
+72
+00:09:59,216 --> 00:10:08,571
+Risiko dolar tetap lebih mudah, tetapi ia tidak mengecil semasa drawdown. Apa pun kaedahnya, pilih satu, tulis, dan gunakan secara konsisten.
+
+73
+00:10:10,351 --> 00:10:14,695
+Ringkasan pelaksanaan Stop Loss, kerana saiz posisi bergantung padanya.
+
+74
+00:10:14,775 --> 00:10:21,948
+Stop market menjadi arahan pasaran apabila dicetuskan. Ia biasanya dilaksanakan, tetapi harganya tidak dijamin.
+
+75
+00:10:22,028 --> 00:10:29,117
+Stop limit menjadi arahan had. Harganya dikawal, tetapi ia mungkin tidak dilaksanakan langsung jika harga bergerak melepasinya.
+
+76
+00:10:29,197 --> 00:10:37,837
+Semak sama ada arahan anda aktif semasa waktu dagangan lanjutan, dan sentiasa letakkan Stop Loss sejurus selepas entry. Peraturan setiap broker mungkin berbeza.
+
+77
+00:10:39,617 --> 00:10:42,241
+Inilah aliran kerja lengkap saiz posisi.
+
+78
+00:10:42,321 --> 00:10:48,067
+Tentukan invalidation daripada struktur, kemudian letakkan Stop Loss di luar paras itu dan semak ATR.
+
+79
+00:10:48,147 --> 00:10:53,524
+Kira risiko sesaham dan risiko dolar maksimum, kemudian bilangan saham, dibundarkan ke bawah.
+
+80
+00:10:53,604 --> 00:10:57,659
+Semak had modal, portfolio heat dan pendedahan sektor.
+
+81
+00:10:57,739 --> 00:11:02,258
+Semak peristiwa seperti laporan pendapatan, kemudian letakkan arahan entry dan Stop Loss bersama-sama.
+
+82
+00:11:04,038 --> 00:11:06,232
+Kesilapan biasa dalam saiz posisi.
+
+83
+00:11:06,312 --> 00:11:10,494
+Menyamakan modal yang digunakan dengan risiko, dan memilih saiz dahulu sebelum Stop Loss.
+
+84
+00:11:10,574 --> 00:11:13,766
+Mengecilkan Stop Loss untuk membeli lebih banyak saham, dan membundarkan ke atas.
+
+85
+00:11:13,846 --> 00:11:18,642
+Mengabaikan korelasi dan risiko gap, dan menambah saiz untuk menebus kerugian.
+
+86
+00:11:20,422 --> 00:11:22,290
+Pengajaran utama video ini:
+
+87
+00:11:22,370 --> 00:11:28,368
+Position sizing bukan tentang berapa banyak yang anda boleh beli. Ia tentang berapa banyak yang anda mampu rugi.
+
+88
+00:11:30,148 --> 00:11:31,359
+Ringkasnya.
+
+89
+00:11:31,439 --> 00:11:36,121
+Modal yang digunakan bukan modal yang berisiko, dan Stop Loss bukan had maksimum yang dijamin.
+
+90
+00:11:36,201 --> 00:11:40,731
+Bilangan saham ialah risiko dolar dibahagi risiko sesaham, sentiasa dibundarkan ke bawah.
+
+91
+00:11:40,811 --> 00:11:44,547
+Gunakan dua had, risiko dan modal, dan ambil yang lebih kecil.
+
+92
+00:11:44,627 --> 00:11:49,682
+Ukur portfolio heat. Posisi yang berkorelasi bertindak seperti satu posisi.
+
+93
+00:11:49,762 --> 00:11:55,087
+Drawdown berkembang dengan cepat dan pemulihan tidak simetri. Kekalkan risiko kecil.
+
+94
+00:11:56,867 --> 00:12:00,059
+Ini ialah video kelima daripada enam video dalam Modul 5.
+
+95
+00:12:00,139 --> 00:12:10,536
+Seterusnya, dalam Video 6, kita gabungkan semuanya dalam bengkel praktikal: NVDA, AVGO dan TSLA, dari analisis hingga ke senarai semak sebelum menekan Buy.
+
+96
+00:12:13,116 --> 00:12:19,632
+Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak sumber rasmi untuk maklumat terkini.
+
+97
+00:12:23,412 --> 00:12:31,768
+Video ini untuk tujuan pendidikan sahaja. Ia bukan nasihat pelaburan atau cadangan untuk membeli atau menjual mana-mana sekuriti.
+
+98
+00:12:31,848 --> 00:12:37,636
+Capital Market Institute. Understanding Markets. Building Knowledge.

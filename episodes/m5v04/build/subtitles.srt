@@ -1,0 +1,447 @@
+1
+00:00:04,150 --> 00:00:10,804
+Dua trader menggunakan sistem yang sama, dengan setup yang sama, risiko yang sama, dan nisbah 1:2 yang sama.
+
+2
+00:00:10,884 --> 00:00:15,826
+Kedua-duanya mengalami tiga kerugian berturut-turut. Itu perkara biasa dalam mana-mana sistem.
+
+3
+00:00:15,906 --> 00:00:22,702
+Trader A mengambil dua setup seterusnya seperti yang dirancang. Kedua-duanya menang, dan dia kembali positif satu R.
+
+4
+00:00:22,782 --> 00:00:29,955
+Trader B takut untuk kalah lagi, lalu melangkau kedua-dua setup itu. Dia kekal pada negatif tiga R.
+
+5
+00:00:30,035 --> 00:00:36,957
+Sistem yang sama. Pasaran yang sama. Perbezaannya hanyalah keputusan yang dibuat di bawah tekanan emosi.
+
+6
+00:00:39,337 --> 00:00:45,235
+Ini Video 4 dalam Modul 5: Emotional Control, menguasai psikologi trading anda.
+
+7
+00:00:45,315 --> 00:00:50,651
+Kita mulakan dengan mengapa emosi mempengaruhi keputusan, dan kitaran emosi dalam setiap trade.
+
+8
+00:00:50,731 --> 00:01:00,410
+Kemudian lapan bias utama: takut, tamak, FOMO, revenge trading, terlalu yakin, loss aversion, confirmation bias dan anchoring.
+
+9
+00:01:00,490 --> 00:01:07,068
+Seterusnya empat senario hipotetikal: NVDA, TSLA, AVGO, dan satu portfolio.
+
+10
+00:01:07,148 --> 00:01:11,908
+Akhir sekali, pemikiran berasaskan kebarangkalian dan alat disiplin yang boleh anda gunakan setiap hari.
+
+11
+00:01:14,188 --> 00:01:16,745
+Mengapa emosi begitu penting dalam trading?
+
+12
+00:01:16,825 --> 00:01:25,906
+Pelan trading biasanya dibuat ketika pasaran tutup, dalam keadaan tenang. Tetapi keputusan dibuat ketika harga bergerak dan wang sebenar berisiko.
+
+13
+00:01:25,986 --> 00:01:33,361
+Otak manusia bertindak balas terhadap kerugian kewangan seperti ancaman. Reaksi semula jadi ialah melarikan diri, atau melawan.
+
+14
+00:01:33,441 --> 00:01:40,392
+Pasaran pula penuh ketidakpastian. Tiada setup yang menjamin keputusan, jadi setiap trade membawa tekanan.
+
+15
+00:01:40,472 --> 00:01:48,540
+Matlamatnya bukan menghapuskan emosi. Itu mustahil. Matlamatnya ialah supaya emosi tidak mengubah pelan anda.
+
+16
+00:01:50,320 --> 00:01:53,014
+Setiap trade melalui satu kitaran emosi.
+
+17
+00:01:53,094 --> 00:01:58,893
+Ia bermula dengan pelan dan harapan. Kemudian entry, dan harga mula bergerak.
+
+18
+00:01:58,973 --> 00:02:05,530
+Jika harga bergerak menentang anda, takut dan harapan muncul. Inilah titik di mana ramai trader menyimpang daripada pelan.
+
+19
+00:02:05,610 --> 00:02:13,136
+Keputusannya, sama ada untung atau rugi, mencetuskan emosi baharu: lega, kecewa, marah atau terlalu yakin.
+
+20
+00:02:13,216 --> 00:02:19,362
+Dan emosi itu dibawa ke dalam trade seterusnya. Tanpa disiplin, kitaran ini menjadi semakin kuat.
+
+21
+00:02:21,142 --> 00:02:24,834
+Dua bias pertama ialah yang paling asas: takut dan tamak.
+
+22
+00:02:24,914 --> 00:02:33,744
+Takut ialah kebimbangan untuk rugi, atau untuk salah sekali lagi. Ia muncul kerana kerugian terkini terasa lebih besar dan lebih mungkin berulang.
+
+23
+00:02:33,824 --> 00:02:43,033
+Contohnya, selepas tiga kerugian, setup yang sah muncul, tetapi anda ragu-ragu dan melangkaunya. Akibatnya, anda terlepas trade yang menang yang diperlukan sistem.
+
+24
+00:02:43,113 --> 00:02:49,923
+Penyelesaiannya: tentukan setup lebih awal. Jika ia memenuhi semua peraturan, laksanakan dengan saiz yang dirancang.
+
+25
+00:02:50,003 --> 00:02:54,921
+Tamak pula ialah keinginan untuk lebih daripada apa yang dibenarkan pelan: saiz lebih besar, atau sasaran lebih jauh.
+
+26
+00:02:55,001 --> 00:03:03,899
+Contohnya, harga mencapai Take Profit, tetapi anda membatalkan arahan keluar dengan harapan untuk lebih. Trade yang sepatutnya menang boleh menjadi breakeven atau rugi.
+
+27
+00:03:03,979 --> 00:03:08,898
+Penyelesaiannya: tetapkan sasaran daripada struktur sebelum entry, dan ubah hanya berdasarkan peraturan.
+
+28
+00:03:11,178 --> 00:03:15,117
+Bias ketiga dan keempat: FOMO dan revenge trading.
+
+29
+00:03:15,197 --> 00:03:24,314
+FOMO, atau takut terlepas peluang, bermaksud masuk kerana harga sedang bergerak, bukan kerana setup wujud. Ia didorong oleh melihat orang lain mendapat untung.
+
+30
+00:03:24,394 --> 00:03:34,493
+Contohnya, saham naik lima belas peratus dalam seminggu dan anda membeli di puncak candle yang panjang. Entry jauh daripada invalidation, jadi risiko menjadi besar.
+
+31
+00:03:34,573 --> 00:03:41,078
+Penyelesaiannya mudah: tiada setup, tiada trade. Tunggu pullback atau struktur baharu.
+
+32
+00:03:41,158 --> 00:03:48,383
+Revenge trading ialah trading untuk mendapatkan semula kerugian dengan cepat, selalunya dengan saiz yang lebih besar. Kerugian terasa peribadi.
+
+33
+00:03:48,463 --> 00:03:57,660
+Contohnya, selepas terkena Stop Loss, anda terus masuk semula dengan saiz dua kali ganda. Kerugian boleh berganda, dan satu hari yang buruk boleh merosakkan akaun.
+
+34
+00:03:57,740 --> 00:04:04,314
+Penyelesaiannya: berhenti seketika selepas kerugian, gunakan had kerugian harian, dan jangan sekali-kali menambah saiz untuk menebus kerugian.
+
+35
+00:04:06,594 --> 00:04:10,811
+Bias kelima dan keenam: terlalu yakin, dan loss aversion.
+
+36
+00:04:10,891 --> 00:04:20,459
+Terlalu yakin bermaksud mempercayai bahawa keputusan terkini membuktikan kemahiran, sedangkan sampelnya terlalu kecil. Rentetan kemenangan terasa seperti mengawal pasaran.
+
+37
+00:04:20,539 --> 00:04:29,431
+Contohnya, selepas lima kemenangan, anda menggandakan saiz tiga kali dan melangkau senarai semak. Satu kerugian biasa pada saiz itu boleh memadamkan beberapa kemenangan.
+
+38
+00:04:29,511 --> 00:04:36,120
+Penyelesaiannya: kekalkan risiko setiap trade, dan nilai prestasi anda berdasarkan lima puluh hingga seratus trade, bukan lima.
+
+39
+00:04:36,200 --> 00:04:44,274
+Loss aversion bermaksud kerugian lazimnya terasa kira-kira dua kali lebih menyakitkan berbanding keseronokan keuntungan yang sama. Ini dikaji dalam prospect theory.
+
+40
+00:04:44,354 --> 00:04:52,469
+Akibatnya, trader memegang saham yang rugi dengan harapan ia pulih, tetapi menjual saham yang untung terlalu awal. Untung kecil, rugi besar.
+
+41
+00:04:52,549 --> 00:04:58,669
+Penyelesaiannya: anggap Stop Loss sebagai kos perniagaan yang dirancang, dan keluar pada invalidation tanpa perdebatan.
+
+42
+00:05:00,949 --> 00:05:04,997
+Dua bias terakhir: confirmation bias dan anchoring.
+
+43
+00:05:05,077 --> 00:05:13,576
+Confirmation bias ialah mencari maklumat yang menyokong posisi anda dan mengabaikan yang bercanggah. Mengaku salah terasa tidak selesa.
+
+44
+00:05:13,656 --> 00:05:22,953
+Contohnya, saham anda memecahkan support, tetapi anda hanya membaca pendapat yang bullish. Invalidation diabaikan, dan pelan digantikan dengan cerita.
+
+45
+00:05:23,033 --> 00:05:28,206
+Penyelesaiannya: sebelum entry, tulis apa yang akan membuktikan anda salah, dan semak perkara itu dahulu.
+
+46
+00:05:28,286 --> 00:05:34,647
+Anchoring ialah berpaut pada harga rujukan yang tiada makna bagi pasaran, seperti harga entry anda atau paras tertinggi lama.
+
+47
+00:05:34,727 --> 00:05:42,389
+Contohnya: saya akan jual apabila harga kembali ke harga entry saya. Keputusan bergantung pada entry anda, bukan pada struktur semasa.
+
+48
+00:05:42,469 --> 00:05:47,401
+Penyelesaiannya: tanya diri anda, adakah saya akan membeli saham ini di sini, hari ini, dengan struktur ini?
+
+49
+00:05:49,681 --> 00:05:56,952
+Senario pertama, NVDA, dengan harga hipotetikal. Trader ini baru mengalami tiga kerugian berturut-turut.
+
+50
+00:05:57,032 --> 00:06:13,835
+Pelannya jelas: harga menembusi 140, kemudian membentuk higher low pada 137. Entry 138.50, Stop Loss 136, Take Profit 143.50. Nisbah 1:2.
+
+51
+00:06:13,915 --> 00:06:19,754
+Setup itu muncul. Tetapi trader ini takut kalah kali keempat, dan tidak menekan Buy.
+
+52
+00:06:19,834 --> 00:06:23,970
+Harga mencapai sasaran, kemudian terus naik ke 150.
+
+53
+00:06:24,050 --> 00:06:38,352
+Kini takut bertukar menjadi FOMO. Trader itu membeli pada 149.50. Invalidation logik masih di bawah 137, jadi risiko kini tiga belas setengah dolar sesaham, bukan dua setengah.
+
+54
+00:06:38,432 --> 00:06:44,067
+Satu emosi membawa kepada emosi seterusnya. Pelan yang baik tidak berguna jika ia tidak dilaksanakan.
+
+55
+00:06:46,447 --> 00:06:57,171
+Senario kedua: TSLA, harga hipotetikal. Saham ini membentuk higher low pada 261, dan setup pullback dirancang berhampiran 265.
+
+56
+00:06:57,251 --> 00:07:05,384
+Trader itu tidak berada di depan skrin. Apabila dia kembali, harga sudah berada pada 300, hampir lima belas peratus di atas higher low.
+
+57
+00:07:05,464 --> 00:07:11,491
+Media sosial penuh dengan cerita keuntungan. Dia membeli serta-merta pada 300.
+
+58
+00:07:11,571 --> 00:07:21,606
+Masalahnya: invalidation yang logik masih di bawah 261. Risiko kini empat puluh dolar sesaham, berbanding lima dolar dalam pelan asal.
+
+59
+00:07:21,686 --> 00:07:32,774
+Dengan risiko seratus dolar, pelan asal membenarkan dua puluh saham. Entry FOMO hanya membenarkan dua saham, atau trader itu meletakkan Stop Loss yang terlalu ketat tanpa sebab struktur.
+
+60
+00:07:32,854 --> 00:07:37,856
+Peluang yang terlepas bukan kerugian. Trade yang dipaksa boleh menjadi kerugian.
+
+61
+00:07:40,236 --> 00:07:53,281
+Senario ketiga: AVGO, harga hipotetikal. Trader membeli breakout pada 303, dengan Stop Loss pada 297. Risiko enam dolar sesaham, atau satu R.
+
+62
+00:07:53,361 --> 00:07:59,143
+Breakout itu gagal. Harga jatuh kembali ke dalam julat dan menghampiri Stop Loss.
+
+63
+00:07:59,223 --> 00:08:09,391
+Daripada menerima kerugian kecil, trader itu memindahkan Stop Loss ke bawah. Kemudian membatalkannya. Ini loss aversion dan anchoring pada harga entry.
+
+64
+00:08:09,471 --> 00:08:15,713
+Harga terus jatuh ke 285. Kerugian kini tiga R, dan masih terbuka.
+
+65
+00:08:15,793 --> 00:08:24,406
+Kerugian yang dirancang ialah satu R. Kerugian yang tidak dirancang tiada had. Keluar pada invalidation adalah satu kemahiran, bukan kegagalan.
+
+66
+00:08:26,786 --> 00:08:33,278
+Senario keempat ialah portfolio. Trader ini biasanya merisikokan satu peratus akaun bagi setiap trade.
+
+67
+00:08:33,358 --> 00:08:40,780
+Selepas lima kemenangan, dia rasa tidak boleh salah. Dia membuka tiga posisi dalam saham semikonduktor, setiap satu dengan risiko tiga peratus.
+
+68
+00:08:40,860 --> 00:08:48,524
+Saham-saham ini dalam sektor yang sama dan sering bergerak bersama. Jika sektor jatuh, ketiga-tiga Stop Loss mungkin terkena serentak.
+
+69
+00:08:48,604 --> 00:08:56,233
+Itu kerugian sembilan peratus dalam satu pergerakan, berbanding tiga peratus di bawah pelan biasa. Dan gap boleh menjadikannya lebih teruk.
+
+70
+00:08:56,313 --> 00:09:01,187
+Terlalu yakin jarang terasa seperti risiko. Ia terasa seperti keyakinan.
+
+71
+00:09:02,967 --> 00:09:07,743
+Untuk mengawal emosi, anda perlu berfikir dalam kebarangkalian, bukan dalam satu trade.
+
+72
+00:09:07,823 --> 00:09:14,612
+Jadual ini menunjukkan kebarangkalian sekurang-kurangnya satu rentetan kerugian dalam seratus trade, dengan andaian setiap trade bebas.
+
+73
+00:09:14,692 --> 00:09:25,046
+Dengan win rate empat puluh peratus, rentetan lima kerugian berlaku dalam kira-kira sembilan puluh tujuh perpuluhan enam peratus kes. Enam kerugian, lapan puluh tujuh perpuluhan tiga peratus.
+
+74
+00:09:25,126 --> 00:09:30,423
+Malah lapan kerugian berturut-turut berlaku dalam hampir separuh kes, kira-kira empat puluh sembilan peratus.
+
+75
+00:09:30,503 --> 00:09:36,517
+Dengan win rate lima puluh peratus, lima kerugian berturut-turut masih berlaku dalam kira-kira lapan puluh satu peratus kes.
+
+76
+00:09:36,597 --> 00:09:45,872
+Jadi rentetan kerugian bukan bukti sistem rosak. Ia sebahagian daripada kebarangkalian. Yang penting ialah saiz risiko supaya anda boleh terus bertahan.
+
+77
+00:09:47,652 --> 00:09:52,877
+Disiplin bukan sifat semula jadi. Ia dibina dengan alat dan peraturan.
+
+78
+00:09:52,957 --> 00:10:02,796
+Pertama, jurnal trading: rekod setiap trade, termasuk emosi anda. Kedua, senarai semak sebelum trade, supaya setiap entry mengikut peraturan yang sama.
+
+79
+00:10:02,876 --> 00:10:08,688
+Ketiga, semakan berkala, setiap minggu atau setiap dua puluh trade, untuk mencari corak kesilapan.
+
+80
+00:10:08,768 --> 00:10:16,271
+Keempat, had kerugian harian. Kelima, had drawdown maksimum, yang memaksa anda berhenti dan menilai semula.
+
+81
+00:10:16,351 --> 00:10:22,389
+Keenam, peraturan rentetan kerugian: selepas beberapa kerugian berturut-turut, ambil rehat sebelum trade seterusnya.
+
+82
+00:10:24,169 --> 00:10:31,369
+Mari jadikan had ini nyata, dengan contoh akaun sepuluh ribu dolar dan risiko satu peratus setiap trade, iaitu seratus dolar.
+
+83
+00:10:31,449 --> 00:10:38,884
+Had kerugian harian tiga peratus bermaksud tiga ratus dolar. Selepas tiga kerugian penuh, anda berhenti untuk hari itu.
+
+84
+00:10:38,964 --> 00:10:44,855
+Peraturan rentetan: selepas tiga kerugian berturut-turut, berehat dan semak jurnal sebelum trade seterusnya.
+
+85
+00:10:44,935 --> 00:10:52,230
+Had drawdown maksimum sepuluh peratus, atau seribu dolar daripada puncak akaun, bermaksud berhenti dan nilai semula keseluruhan pelan.
+
+86
+00:10:52,310 --> 00:11:00,800
+Ini angka ilustrasi, bukan standard. Tentukan had anda sendiri, tetapi tentukan sebelum sesi bermula, bukan semasa anda sedang rugi.
+
+87
+00:11:02,580 --> 00:11:07,293
+Inilah contoh catatan jurnal untuk trade NVDA yang hipotetikal tadi.
+
+88
+00:11:07,373 --> 00:11:13,520
+Rekod setup, entry, Stop Loss, Take Profit, nisbah dan saiz, semuanya sebelum trade.
+
+89
+00:11:13,600 --> 00:11:18,444
+Kemudian rekod emosi anda pada skala satu hingga lima, dan sama ada anda mengikut pelan.
+
+90
+00:11:18,524 --> 00:11:25,974
+Lajur terpenting ialah pengajaran. Selepas dua puluh trade, corak akan kelihatan: bila anda melanggar peraturan, dan mengapa.
+
+91
+00:11:27,754 --> 00:11:31,219
+Sebelum menekan Buy, tanya enam soalan ini.
+
+92
+00:11:31,299 --> 00:11:37,182
+Adakah saya cuba menebus kerugian? Adakah saya menemui setup ini sebelum harga bergerak, atau selepas?
+
+93
+00:11:37,262 --> 00:11:42,964
+Adakah invalidation saya jelas? Adakah saiz posisi mengikut pelan?
+
+94
+00:11:43,044 --> 00:11:48,455
+Adakah saya akan mengambil trade ini jika trade terakhir saya menang? Dan bolehkah saya menerima kerugian ini dengan tenang?
+
+95
+00:11:48,535 --> 00:11:54,220
+Jika mana-mana jawapan membimbangkan anda, jangan masuk. Pasaran akan menawarkan peluang lain.
+
+96
+00:11:56,000 --> 00:11:57,824
+Kesilapan biasa berkaitan emosi.
+
+97
+00:11:57,904 --> 00:12:03,021
+Memindahkan Stop Loss ke bawah untuk mengelak kerugian, dan menambah posisi yang rugi tanpa pelan.
+
+98
+00:12:03,101 --> 00:12:07,321
+Menambah saiz selepas kemenangan atau kerugian, dan trading kerana bosan.
+
+99
+00:12:07,401 --> 00:12:16,070
+Menilai sistem berdasarkan beberapa trade sahaja, dan mempercayai bahawa trader profesional tidak mempunyai emosi. Mereka ada. Mereka cuma mempunyai peraturan.
+
+100
+00:12:17,850 --> 00:12:19,718
+Pengajaran utama video ini:
+
+101
+00:12:19,798 --> 00:12:25,544
+Trading profesional bukan tentang mengawal pasaran. Ia tentang mengawal keputusan anda.
+
+102
+00:12:27,324 --> 00:12:28,536
+Ringkasnya.
+
+103
+00:12:28,616 --> 00:12:33,166
+Emosi adalah normal. Matlamatnya ialah emosi tidak mengubah pelan anda.
+
+104
+00:12:33,246 --> 00:12:42,019
+Lapan bias: takut, tamak, FOMO, revenge, terlalu yakin, loss aversion, confirmation bias dan anchoring.
+
+105
+00:12:42,099 --> 00:12:47,533
+Rentetan kerugian adalah normal secara statistik. Saizkan risiko supaya anda boleh bertahan.
+
+106
+00:12:47,613 --> 00:12:54,427
+Gunakan jurnal, senarai semak, semakan, had kerugian harian, had drawdown maksimum dan rehat.
+
+107
+00:12:54,507 --> 00:12:58,428
+Tetapkan setiap had sebelum sesi bermula, bukan semasa anda sedang rugi.
+
+108
+00:13:00,208 --> 00:13:03,336
+Ini ialah video keempat daripada enam video dalam Modul 5.
+
+109
+00:13:03,416 --> 00:13:11,760
+Seterusnya, dalam Video 5, kita pelajari position sizing secara terperinci: berapa banyak saham untuk dibeli, supaya kerugian kekal dalam had yang anda tetapkan.
+
+110
+00:13:14,340 --> 00:13:20,856
+Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak sumber rasmi untuk maklumat terkini.
+
+111
+00:13:24,636 --> 00:13:32,992
+Video ini untuk tujuan pendidikan sahaja. Ia bukan nasihat pelaburan atau cadangan untuk membeli atau menjual mana-mana sekuriti.
+
+112
+00:13:33,072 --> 00:13:38,861
+Capital Market Institute. Understanding Markets. Building Knowledge.
