@@ -1,0 +1,371 @@
+1
+00:00:04,150 --> 00:00:08,118
+Dua carta ini menunjukkan breakout harga yang sama, candle demi candle.
+
+2
+00:00:08,198 --> 00:00:17,056
+Tetapi lihat volume di bawah. Di sebelah kiri, penyertaan melonjak semasa breakout. Di sebelah kanan, ia hampir tiada.
+
+3
+00:00:17,136 --> 00:00:23,790
+Harga menunjukkan ke mana pasaran bergerak. Volume membantu anda menilai berapa ramai yang menyertai pergerakan itu.
+
+4
+00:00:26,170 --> 00:00:32,249
+Ini Video 3 dalam Modul 5: Price and Volume Action, memahami penyertaan pasaran.
+
+5
+00:00:32,329 --> 00:00:36,683
+Kita mulakan dengan ulang kaji price action, kemudian maksud sebenar volume.
+
+6
+00:00:36,763 --> 00:00:43,547
+Seterusnya empat hubungan harga dan volume, serta konsep Effort versus Result daripada Volume Price Analysis.
+
+7
+00:00:43,627 --> 00:00:48,776
+Kemudian Relative Volume, pengesahan breakout, dan perbezaan data volume ekuiti.
+
+8
+00:00:48,856 --> 00:00:54,131
+Dan akhir sekali, contoh hipotetikal pada NVDA, AVGO dan TSLA.
+
+9
+00:00:56,411 --> 00:00:59,098
+Pertama, ulang kaji ringkas price action.
+
+10
+00:00:59,178 --> 00:01:09,290
+Market structure dan arah trend dibaca melalui higher high, higher low, lower high dan lower low, serta BOS dan CHoCH, seperti dalam Video 1.
+
+11
+00:01:09,370 --> 00:01:17,091
+Support dan resistance menunjukkan di mana harga pernah bertindak balas. Breakout dan breakdown berlaku apabila harga keluar daripada paras itu.
+
+12
+00:01:17,171 --> 00:01:25,083
+Rejection bermaksud harga cuba melepasi paras tetapi ditolak. Continuation bermaksud harga terus bergerak mengikut arah trend.
+
+13
+00:01:25,163 --> 00:01:33,398
+Badan candle menunjukkan jarak antara open dan close. Wick yang panjang menunjukkan harga yang dicuba tetapi tidak diterima pada penutupan.
+
+14
+00:01:33,478 --> 00:01:39,525
+Tetapi harga sahaja tidak menunjukkan berapa banyak dagangan berlaku. Untuk itu, kita perlukan volume.
+
+15
+00:01:41,305 --> 00:01:45,596
+Volume ialah bilangan saham yang didagangkan dalam satu tempoh, contohnya satu hari.
+
+16
+00:01:45,676 --> 00:01:53,930
+Setiap dagangan yang dilaksanakan mempunyai pembeli dan penjual. Jika seratus saham bertukar tangan, volume ialah seratus, bukan dua ratus.
+
+17
+00:01:54,010 --> 00:02:02,257
+Jadi volume bukan kiraan pembeli berbanding penjual. Volume tinggi bermaksud aktiviti dan penyertaan tinggi, dari kedua-dua belah pihak.
+
+18
+00:02:02,337 --> 00:02:08,889
+Untuk menilai volume, kita bandingkan dengan purata, contohnya average daily volume bagi dua puluh atau lima puluh hari.
+
+19
+00:02:08,969 --> 00:02:16,361
+Volume digunakan sebagai pengesahan: adakah pergerakan harga disokong oleh penyertaan yang luar biasa, atau berlaku dalam keadaan sepi?
+
+20
+00:02:18,741 --> 00:02:24,319
+Sekarang empat hubungan harga dan volume. Pertama, apabila harga naik.
+
+21
+00:02:24,399 --> 00:02:32,844
+Harga naik dengan volume meningkat: penyertaan menyokong pergerakan. Ia lazimnya dibaca sebagai pengesahan, dan kemungkinan continuation.
+
+22
+00:02:32,924 --> 00:02:38,099
+Perhatikan sama ada harga ditutup kukuh dan sama ada pullback berikutnya berlaku dengan volume yang lebih rendah.
+
+23
+00:02:38,179 --> 00:02:46,731
+Harga naik dengan volume menurun: pergerakan berlaku dengan penyertaan yang semakin berkurang. Ini mungkin tanda momentum melemah, atau exhaustion.
+
+24
+00:02:46,811 --> 00:02:56,559
+Tetapi ia tidak bermaksud harga mesti berbalik. Trend boleh terus naik dengan volume rendah untuk tempoh yang lama. Tunggu struktur berubah sebagai pengesahan.
+
+25
+00:02:58,939 --> 00:03:01,012
+Kedua, apabila harga turun.
+
+26
+00:03:01,092 --> 00:03:08,413
+Harga turun dengan volume meningkat: tekanan jualan disertai penyertaan yang besar. Ia lazimnya mengesahkan kelemahan.
+
+27
+00:03:08,493 --> 00:03:18,286
+Namun, lonjakan volume yang sangat ekstrem selepas penurunan panjang kadangkala berlaku berhampiran capitulation. Ia hanya boleh disahkan oleh tingkah laku harga selepasnya.
+
+28
+00:03:18,366 --> 00:03:27,299
+Harga turun dengan volume menurun: penurunan berlaku dengan penyertaan yang sedikit. Dalam uptrend, ini sering dilihat sebagai pullback yang sihat.
+
+29
+00:03:27,379 --> 00:03:36,102
+Ingat: tiada satu hubungan harga dan volume yang menjamin arah pasaran. Ia membantu anda menimbang bukti, bukan meramal dengan pasti.
+
+30
+00:03:38,482 --> 00:03:46,006
+Volume Price Analysis, seperti yang diterangkan oleh Anna Coulling berdasarkan kerja Wyckoff, menggunakan idea Effort versus Result.
+
+31
+00:03:46,086 --> 00:03:54,045
+Volume ialah usaha. Julat dan arah harga ialah hasil. Kita bertanya: adakah hasil sepadan dengan usaha?
+
+32
+00:03:54,125 --> 00:03:59,720
+Volume tinggi dengan pergerakan besar: usaha dan hasil sepadan. Pergerakan itu disokong.
+
+33
+00:03:59,800 --> 00:04:08,587
+Volume tinggi dengan pergerakan kecil: usaha besar, hasil kecil. Ini mungkin absorption, di mana satu pihak menyerap tekanan pihak yang lain.
+
+34
+00:04:08,667 --> 00:04:17,049
+Volume rendah dengan pergerakan besar: hasil tanpa usaha. Ia mungkin menunjukkan liquidity yang nipis, dan pergerakan sebegini boleh menjadi kurang stabil.
+
+35
+00:04:17,129 --> 00:04:22,386
+Volume rendah dengan pergerakan kecil: minat yang rendah. Pasaran sedang menunggu.
+
+36
+00:04:22,466 --> 00:04:28,844
+Setiap tafsiran ini ialah hipotesis. Ia perlu disahkan oleh tingkah laku harga seterusnya.
+
+37
+00:04:31,224 --> 00:04:33,764
+Lihat contoh absorption dalam carta hipotetikal ini.
+
+38
+00:04:33,844 --> 00:04:44,512
+Harga naik ke kawasan 71 hingga 72. Volume melonjak hampir tiga kali ganda purata, tetapi candle menjadi sempit dan harga tidak bergerak lebih tinggi.
+
+39
+00:04:44,592 --> 00:04:53,409
+Usaha besar, hasil kecil. Satu tafsiran: jualan sedang menyerap belian berhampiran resistance. Ini mungkin distribution.
+
+40
+00:04:53,489 --> 00:04:58,916
+Pengesahan datang kemudian, apabila harga jatuh di bawah julat itu dengan volume yang masih tinggi.
+
+41
+00:04:58,996 --> 00:05:10,434
+Berhati-hati: volume tinggi tidak membuktikan pembelian atau jualan institusi. Kita tidak tahu siapa yang berdagang. Accumulation dan distribution ialah tafsiran, bukan fakta.
+
+42
+00:05:12,814 --> 00:05:17,532
+Relative Volume, atau RVOL, membandingkan volume semasa dengan volume purata.
+
+43
+00:05:17,612 --> 00:05:28,152
+Contoh: volume hari ini enam puluh juta saham. Purata ialah empat puluh juta. RVOL bersamaan enam puluh dibahagi empat puluh: 1.5.
+
+44
+00:05:28,232 --> 00:05:34,979
+RVOL melebihi satu bermaksud aktiviti melebihi biasa. RVOL melebihi dua bermaksud dua kali ganda aktiviti biasa.
+
+45
+00:05:35,059 --> 00:05:42,752
+Ia berguna kerana ia menyeragamkan volume. Lima juta saham mungkin besar bagi satu saham, tetapi kecil bagi saham lain.
+
+46
+00:05:42,832 --> 00:05:52,208
+Ambang seperti 1.5 atau 2 hanyalah ilustrasi, bukan piawaian universal. Ia berbeza mengikut saham, strategi dan keadaan pasaran.
+
+47
+00:05:53,988 --> 00:05:56,275
+RVOL mempunyai batasan yang penting.
+
+48
+00:05:56,355 --> 00:06:05,565
+Pertama, bandingkan sesi yang setara. Volume tidak tersebar sekata sepanjang hari; ia biasanya tinggi pada pembukaan dan penutupan.
+
+49
+00:06:05,645 --> 00:06:16,801
+Contoh: satu jam selepas pembukaan, saham telah berdagang dua belas juta saham. Berbanding purata harian empat puluh juta, RVOL kelihatan 0.3, iaitu rendah.
+
+50
+00:06:16,881 --> 00:06:23,461
+Tetapi jika purata jam pertama biasanya lapan juta, RVOL bagi tempoh setara ialah 1.5, iaitu tinggi.
+
+51
+00:06:23,541 --> 00:06:30,143
+Kedua, volume pra-pasaran dan selepas waktu biasanya jauh lebih nipis, jadi jangan bandingkannya terus dengan sesi biasa.
+
+52
+00:06:30,223 --> 00:06:37,757
+Ketiga, hari luar biasa seperti pengumuman pendapatan, rebalancing indeks atau hari separuh sesi boleh memesongkan purata.
+
+53
+00:06:40,137 --> 00:06:44,678
+Sekarang contoh breakout yang terperinci, menggunakan NVDA hipotetikal.
+
+54
+00:06:44,758 --> 00:06:49,834
+Satu: resistance terbentuk pada 138.50 selepas dua ujian.
+
+55
+00:06:49,914 --> 00:06:55,953
+Dua dan tiga: harga menembusi resistance, dan volume berkembang melebihi dua kali purata.
+
+56
+00:06:56,033 --> 00:06:59,991
+Empat: candle ditutup di atas resistance, bukan sekadar wick.
+
+57
+00:07:00,071 --> 00:07:07,563
+Lima: harga pullback untuk retest paras itu, dengan volume yang jauh lebih rendah. Penjual tidak menunjukkan penyertaan yang besar.
+
+58
+00:07:07,643 --> 00:07:12,938
+Enam: retest bertahan dan harga meneruskan kenaikan dengan volume yang kembali meningkat.
+
+59
+00:07:13,018 --> 00:07:19,467
+Retest berguna, tetapi tidak wajib. Banyak breakout yang kuat tidak pernah kembali ke paras asal.
+
+60
+00:07:21,847 --> 00:07:26,841
+Sekarang alternatifnya: breakout yang gagal, menggunakan AVGO hipotetikal.
+
+61
+00:07:26,921 --> 00:07:34,295
+Harga menembusi 300, tetapi volume semasa breakout berada di bawah purata. Penyertaan tidak menyokong pergerakan itu.
+
+62
+00:07:34,375 --> 00:07:39,346
+Harga kemudian kembali ke dalam julat, dan kali ini volume meningkat semasa penurunan.
+
+63
+00:07:39,426 --> 00:07:46,349
+Retest dari bawah gagal pada 300, dan harga jatuh dengan volume yang tinggi. Breakout telah gagal.
+
+64
+00:07:46,429 --> 00:07:55,602
+Volume rendah semasa breakout tidak menjamin kegagalan, tetapi ia mengurangkan keyakinan. Itulah sebabnya invalidation dan Stop Loss mesti sentiasa dirancang.
+
+65
+00:07:57,982 --> 00:08:02,170
+Satu perkara teknikal: data volume ekuiti berbeza daripada data futures.
+
+66
+00:08:02,250 --> 00:08:11,849
+Volume ekuiti ialah bilangan saham yang didagangkan. Bagi saham AS, consolidated volume menggabungkan dagangan di pelbagai bursa dan venue luar bursa.
+
+67
+00:08:11,929 --> 00:08:22,916
+Sesi biasa bagi bursa utama AS ialah 9:30 pagi hingga 4 petang waktu New York. Dagangan extended-hours berlaku sebelum dan selepasnya, dengan liquidity yang lebih nipis.
+
+68
+00:08:22,996 --> 00:08:29,942
+Pembekal data mungkin memaparkan angka berbeza, bergantung pada sama ada mereka memasukkan extended hours, atau hanya bursa utama.
+
+69
+00:08:30,022 --> 00:08:40,241
+Futures pula mengira kontrak, dan mempunyai open interest, iaitu bilangan kontrak yang masih terbuka. Open interest bukan volume, dan saham tidak mempunyai open interest.
+
+70
+00:08:42,021 --> 00:08:51,562
+Dua lagi corak, menggunakan TSLA hipotetikal. Data sejarah yang disahkan tidak digunakan; semua carta ialah ilustrasi.
+
+71
+00:08:51,642 --> 00:08:57,885
+Di sebelah kiri, price-volume divergence: harga membuat high baharu, tetapi setiap high berlaku dengan volume yang lebih rendah.
+
+72
+00:08:57,965 --> 00:09:06,818
+Ini amaran bahawa penyertaan semakin lemah. Ia bukan isyarat jual. Struktur masih bullish sehingga higher low gagal.
+
+73
+00:09:06,898 --> 00:09:14,964
+Di sebelah kanan, volume berkembang selepas pengumuman pendapatan: harga gap naik kira-kira sepuluh peratus dengan volume lebih tiga kali purata.
+
+74
+00:09:15,044 --> 00:09:23,457
+Volume yang tinggi selepas pendapatan menunjukkan pasaran sedang menilai semula saham itu. Tetapi gap juga boleh ditutup, jadi rancang invalidation seperti biasa.
+
+75
+00:09:25,837 --> 00:09:27,907
+Kesilapan biasa dalam membaca volume.
+
+76
+00:09:27,987 --> 00:09:31,128
+Menganggap volume sebagai kiraan pembeli berbanding penjual.
+
+77
+00:09:31,208 --> 00:09:34,249
+Menganggap volume tinggi membuktikan pembelian institusi.
+
+78
+00:09:34,329 --> 00:09:37,911
+Menganggap harga naik dengan volume turun mesti berbalik.
+
+79
+00:09:37,991 --> 00:09:43,920
+Membandingkan volume separuh hari dengan purata sehari penuh, atau mencampurkan sesi extended dengan sesi biasa.
+
+80
+00:09:44,000 --> 00:09:48,805
+Mengelirukan volume dengan open interest, dan menggunakan volume tanpa konteks harga.
+
+81
+00:09:50,585 --> 00:09:52,453
+Pengajaran utama video ini:
+
+82
+00:09:52,533 --> 00:09:58,888
+Harga menunjukkan ke mana pasaran bergerak. Volume membantu anda memahami penyertaan di sebalik pergerakan itu.
+
+83
+00:10:00,668 --> 00:10:01,880
+Ringkasnya.
+
+84
+00:10:01,960 --> 00:10:07,196
+Volume ialah bilangan saham yang didagangkan. Setiap dagangan mempunyai pembeli dan penjual.
+
+85
+00:10:07,276 --> 00:10:12,377
+Empat hubungan harga dan volume memberi petunjuk, tetapi tidak pernah menjamin.
+
+86
+00:10:12,457 --> 00:10:19,191
+Effort versus result: volume tinggi dengan pergerakan kecil mungkin absorption. Sahkan dengan harga.
+
+87
+00:10:19,271 --> 00:10:24,690
+RVOL ialah volume semasa dibahagi purata. Bandingkan sesi yang setara.
+
+88
+00:10:24,770 --> 00:10:31,889
+Breakout: volume berkembang dan penutupan di atas paras. Retest berguna, tetapi tidak wajib.
+
+89
+00:10:33,669 --> 00:10:36,779
+Ini ialah video ketiga daripada enam video dalam Modul 5.
+
+90
+00:10:36,859 --> 00:10:43,789
+Seterusnya, dalam Video 4, kita beralih daripada carta kepada trader: bagaimana emosi mempengaruhi setiap keputusan sebelum anda menekan Buy.
+
+91
+00:10:46,369 --> 00:10:52,886
+Rujukan untuk video ini dipaparkan di skrin. Sentiasa semak sumber rasmi untuk maklumat terkini.
+
+92
+00:10:56,666 --> 00:11:05,021
+Video ini untuk tujuan pendidikan sahaja. Ia bukan nasihat pelaburan atau cadangan untuk membeli atau menjual mana-mana sekuriti.
+
+93
+00:11:05,101 --> 00:11:10,890
+Capital Market Institute. Understanding Markets. Building Knowledge.
