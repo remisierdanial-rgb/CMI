@@ -136,6 +136,37 @@
     }
   });
 
+
+  /* ------------------------------------------------- equity candle generator
+   * L.gen(start, legs, o): legs = [[n, target], ...]. Each leg moves from the current price to
+   * `target` in n candles; the leg's last candle prints the exact swing extreme (high for an up-leg,
+   * low for a down-leg) and every candle in the leg stays inside [from, target], so the swing
+   * points are guaranteed to be the true extremes. Returns candles with .piv = [{i, p}] per leg end.
+   * Deterministic (seeded) so renders are reproducible. Prices rounded to cents.
+   */
+  L.gen = (start, legs, o = {}) => {
+    let seed = o.seed || 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+    const r2 = x => Math.round(x * 100) / 100, out = [], piv = []; let cur = start;
+    for (const leg of legs) {
+      const [n, tgt, lo = {}] = leg, from = cur, dir = tgt >= from ? 1 : -1, amp = lo.amp || o.amp || Math.abs(tgt - from) / n * .9 + .3;
+      const lowB = Math.min(from, tgt), hiB = Math.max(from, tgt);
+      for (let j = 1; j <= n; j++) {
+        const op = out.length ? out[out.length - 1][3] : start;
+        let c;
+        if (j === n) c = tgt - dir * Math.max(.15, amp * (lo.ci !== undefined ? lo.ci : .3));
+        else { c = from + (tgt - from) * j / n + (j % 3 === 2 && n > 3 ? -dir * amp * .9 : (rnd() - .5) * amp * .5); }
+        c = Math.min(hiB - .1, Math.max(lowB + .1, c));
+        let h = Math.max(op, c) + rnd() * amp * .45 + .05, l = Math.min(op, c) - rnd() * amp * .45 - .05;
+        h = Math.min(h, hiB); l = Math.max(l, lowB);
+        if (j === n) { if (dir > 0) h = tgt; else l = tgt; }
+        h = Math.max(h, op, c); l = Math.min(l, op, c);
+        out.push([r2(op), r2(h), r2(l), r2(c)]);
+      }
+      cur = out[out.length - 1][3]; piv.push({ i: out.length - 1, p: tgt });
+    }
+    out.piv = piv; return out;
+  };
+
   /* ------------------------------------------------------------ standard ends */
   L.title = o => ({
     label: 'INTRODUCTION', hold: .5, cues: o.cues, build(S, C) {

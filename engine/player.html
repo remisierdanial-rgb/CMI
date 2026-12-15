@@ -7,6 +7,7 @@
   <div id="content"></div>
   <div id="subs"><span></span></div>
   <div id="progbg"></div><div id="prog"></div>
+  <div id="logo"><img src="assets/cmi_logo.png" alt="CMI"></div>
 </div>
 <script src="engine.js"></script>
 <script>
@@ -17,6 +18,7 @@
   await load(`../episodes/${ep}/spec.js`);
   await load(`../episodes/${ep}/build/timeline.js`);
   await document.fonts.ready;
+  await new Promise(r => { const i = document.querySelector('#logo img'); if (i.complete) r(); else { i.onload = r; i.onerror = r; } });
   for (const f of ['400 20px Inter','500 20px Inter','600 20px Inter','700 20px Inter','800 20px Inter','400 20px JBM','500 20px JBM','700 20px JBM']) await document.fonts.load(f);
   CMI.P.init(window.EPISODE, window.TIMELINE);
   window.__total = CMI.P.tl.total;

@@ -286,10 +286,12 @@
       document.getElementById('badge').textContent = ep.badge || 'L9';
       document.getElementById('hl1').textContent = ep.hl1 || 'LEVEL 9 · CMI SMC';
       document.getElementById('hl2').textContent = ep.hl2 || 'SMC TRADING STRATEGY';
-      document.getElementById('hr1').textContent = `${ep.video} — ${ep.title.toUpperCase()}`;
+      document.getElementById('hr1').textContent = `${ep.video} — ${(ep.short || ep.title).toUpperCase()}`;
+      this.intro = this.tl.intro || 0;
+      document.getElementById('logo').style.display = this.intro > 0 ? 'block' : 'none';
     },
     render(t) {
-      const tl = this.tl; let k = tl.scenes.findIndex(s => t >= s.start && t < s.end); if (k < 0) k = t < 0 ? 0 : tl.scenes.length - 1;
+      const tl = this.tl; let k = tl.scenes.findIndex(s => t >= s.start && t < s.end); if (k < 0) k = t < tl.scenes[0].start ? 0 : tl.scenes.length - 1;
       if (k !== this.cur) {
         const content = document.getElementById('content'); content.innerHTML = '';
         const root = document.createElement('div'); root.className = 'scene'; content.appendChild(root);
@@ -303,6 +305,7 @@
       const cue = sc.cues.find(c => t >= c.start - .05 && t < c.end + .3);
       const subs = document.querySelector('#subs span'); const txt = cue ? cue.text : '';
       if (subs.textContent !== txt) subs.textContent = txt;
+      if (this.intro > 0) { const lg = document.getElementById('logo'); const o = 1 - ease((t - (this.intro - .45)) / .45); lg.style.opacity = o; lg.style.display = o > 0.001 ? 'block' : 'none'; }
       document.getElementById('prog').style.width = (clamp(t / tl.total) * 100) + '%';
     }
   };

@@ -82,3 +82,7 @@ table.t tr.hl td{background:rgba(232,180,76,.10)}
 .calc .em{color:var(--amber)}
 .tag{display:inline-block;font:500 17px JBM;letter-spacing:1.4px;padding:6px 12px;border-radius:5px;border:1px solid}
 .statement{font:800 64px/1.2 Inter;letter-spacing:-.6px}
+
+/* CMI logo intro card (matched to reference EQ06: white card ~3.2 s, then fade to navy) */
+#logo{position:absolute;inset:0;background:#fff;z-index:20;display:none}
+#logo img{position:absolute;left:363px;top:359px;width:1195px;height:364px}
