@@ -21,41 +21,45 @@ def tone(freq,dur,a=0.005,d=0.3,kind='sine'):
     return w*env(n,a,d)
 mid=lambda m:440*2**((m-69)/12)
 
-# ---------------- music bed: 92 BPM, Am9 - Fmaj7 - C(add9) - G6 ----------------
-BPM=92*SPEED**0  # keep musical tempo; video is longer so more bars
-beat=60/BPM; bar=4*beat
-prog=[[57,60,64,67,71],[53,57,60,64,69],[48,55,60,64,62+12],[55,59,62,64,67]]
+# ---------------- music bed: upbeat 122 BPM, I-V-vi-IV in C ----------------
+BPM=122; beat=60/BPM; bar=4*beat; s16=beat/4
+prog=[[48,60,64,67,72],[43,59,62,67,71],[45,60,64,69,72],[41,60,65,69,72]]
 mus=np.zeros(N); musR=np.zeros(N)
+def put(buf,x,j,g):
+    if 0<=j<N: buf[j:j+len(x)][:N-j]+=x[:N-j]*g
+kn=int(0.3*SR); kt=np.arange(kn)/SR; KICK=np.sin(2*np.pi*np.cumsum(45+110*np.exp(-kt*35))/SR)*np.exp(-kt*11)
+cn=int(0.18*SR); CLAP=hp(rng.standard_normal(cn),1500)*np.exp(-np.arange(cn)/SR*25)
+hn=int(0.05*SR); HAT=hp(rng.standard_normal(hn),8000)*np.exp(-np.arange(hn)/SR*90)
+on=int(0.22*SR); OHAT=hp(rng.standard_normal(on),7000)*np.exp(-np.arange(on)/SR*14)
 nb=int(DUR/bar)+1
 for b in range(nb):
-    ch=prog[b%4]; i=int(b*bar*SR); n=int(bar*SR*1.15)
-    t=np.arange(n)/SR; e=np.minimum(1,t/0.8)*np.minimum(1,np.maximum(0,(bar*1.15-t)/0.5))
-    pad=sum(np.sin(2*np.pi*mid(m)*t*(1+dt))*(0.5 if k==0 else 0.33) for k,m in enumerate(ch) for dt in (-0.002,0.002))
-    sl=slice(i,min(N,i+n)); mus[sl]+=(pad*e)[:sl.stop-sl.start]*0.05
-    # bass
-    bn=int(bar*SR); bt=np.arange(bn)/SR
-    bass=np.sin(2*np.pi*mid(ch[0]-12)*bt)*env(bn,0.01,1.2)
-    sl=slice(i,min(N,i+bn)); mus[sl]+=bass[:sl.stop-sl.start]*0.16
-    # arpeggio plucks (8ths), from bar 1
-    if b>=1:
-        pat=[0,2,4,2,1,3,4,3]
-        for k in range(8):
-            m=ch[pat[k]]+12; j=i+int(k*beat/2*SR)
-            p=tone(mid(m),0.5,0.003,0.18,'saw')
-            if j<N: musR[j:j+len(p)][:N-j]+=p[:N-j]*0.045*(0.6+0.4*(k%2==0))
-    # drums from bar 2: soft kick on 1&3, hat on off-beats, clap 2&4 from bar 4
-    if b>=2:
-        for k in range(4):
-            j=i+int(k*beat*SR)
-            if k%2==0:
-                kn=int(0.35*SR); kt=np.arange(kn)/SR; f=50+90*np.exp(-kt*30)
-                kick=np.sin(2*np.pi*np.cumsum(f)/SR)*np.exp(-kt*9)
-                if j<N: mus[j:j+kn][:N-j]+=kick[:N-j]*0.32
-            elif b>=4:
-                cn=int(0.2*SR); clap=hp(rng.standard_normal(cn),1200)*np.exp(-np.arange(cn)/SR*22)
-                if j<N: mus[j:j+cn][:N-j]+=clap[:N-j]*0.05
-            hj=j+int(beat/2*SR); hn=int(0.06*SR); hat=hp(rng.standard_normal(hn),7000)*np.exp(-np.arange(hn)/SR*70)
-            if hj<N: musR[hj:hj+hn][:N-hj]+=hat[:N-hj]*0.05
+    ch=prog[b%4]; i=int(b*bar*SR)
+    # light pad underneath
+    n=int(bar*SR); t=np.arange(n)/SR; e=np.minimum(1,t/0.05)*np.minimum(1,(bar-t)/0.05)
+    pad=sum(np.sin(2*np.pi*mid(m)*t*(1+dt)) for m in ch[1:] for dt in (-0.003,0.003))
+    put(mus,pad*e,i,0.018)
+    # offbeat pumping bass (8ths on the "and")
+    for k in range(4):
+        bnn=int(beat/2*SR); bt=np.arange(bnn)/SR
+        bs=(np.sin(2*np.pi*mid(ch[0]-12+12)*bt)+0.4*np.sin(2*np.pi*mid(ch[0])*2*bt))*env(bnn,0.004,0.12)
+        put(mus,bs,i+int((k+0.5)*beat*SR),0.20)
+    # 16th pluck arpeggio
+    pat=[1,2,3,4,3,2,4,3,1,2,3,4,2,3,4,3]
+    for k in range(16):
+        if k%4==3 and b%2==0: continue
+        p=tone(mid(ch[pat[k]]+12),0.25,0.002,0.07,'saw')
+        put(musR,p,i+int(k*s16*SR),0.05*(1.0 if k%2==0 else 0.7))
+    # drums: four-on-the-floor, claps 2&4, closed hats 16ths, open hat offbeats
+    for k in range(4):
+        j=i+int(k*beat*SR)
+        put(mus,KICK,j,0.42)
+        if k%2==1: put(mus,CLAP,j,0.10)
+        put(musR,OHAT,j+int(beat/2*SR),0.035)
+        for h in range(4):
+            put(musR,HAT,j+int(h*s16*SR),0.03 if h%2 else 0.018)
+    # snare roll + riser into every 4th bar
+    if b%4==3:
+        for k in range(8): put(mus,CLAP,i+int((2*beat+k*s16)*SR),0.03+0.01*k)
 mus=lp(mus,6000); 
 # simple reverb on music
 irn=int(1.8*SR); ir=rng.standard_normal(irn)*np.exp(-np.arange(irn)/SR*3.2); ir=lp(ir,4000); ir/=np.abs(ir).sum()**.5*6
@@ -64,10 +68,10 @@ def verb(x):
 ml=mus+musR*0.6; mr=mus+musR
 ml+=verb(ml)*0.35; mr+=verb(mr)*0.35
 fade=np.ones(N); fi=int(1.5*SR); fade[:fi]=np.linspace(0,1,fi); fo=int(3.0*SR); fade[-fo:]=np.linspace(1,0,fo)
-L+=ml*fade; R+=mr*fade
+MUSL=ml*fade; MUSR=mr*fade
 
 # ---------------- SFX ----------------
-def whoosh(t,g=0.18,d=0.55):
+def whoosh(t,g=0.18,d=0.42):
     n=int(d/SPEED*SR); x=rng.standard_normal(n); tt=np.linspace(0,1,n)
     # sweep via filtering chunks
     out=np.zeros(n); seg=n//12
@@ -76,7 +80,7 @@ def whoosh(t,g=0.18,d=0.55):
     out*=np.sin(np.pi*tt)**2; add(out,at(t)-int(n*0.4),g)
 def shimmer(t,g=0.11,root=76):   # highlight box
     for k,m in enumerate([root,root+7,root+12,root+16]):
-        add(tone(mid(m),0.9,0.004,0.35),at(t)+int(k*0.045/SPEED*SR),g*(1-k*0.12),pan=(-.3+.2*k))
+        add(tone(mid(m),0.5,0.002,0.16,'saw'),at(t)+int(k*0.03/SPEED*SR),g*(1-k*0.12),pan=(-.3+.2*k))
 def pop(t,g=0.12,f=880):
     n=int(0.12*SR); tt=np.arange(n)/SR; fr=f*(1+1.5*np.exp(-tt*60))
     add(np.sin(2*np.pi*np.cumsum(fr)/SR)*np.exp(-tt*35),at(t),g)
@@ -85,9 +89,9 @@ def click(t,g=0.06):
 def typing(a,b,chars):
     for k in range(chars): click(a+(b-a)*k/max(1,chars-1))
 def ding(t,m=84,g=0.13):
-    add(tone(mid(m),1.2,0.002,0.45)+0.4*tone(mid(m+12),1.2,0.002,0.25),at(t),g)
+    add(tone(mid(m),0.7,0.002,0.22)+0.4*tone(mid(m+12),0.7,0.002,0.12),at(t),g)
 def success(t):
-    for k,m in enumerate([72,76,79,84]): add(tone(mid(m),1.4,0.004,0.6,'saw'),at(t)+int(k*0.07/SPEED*SR),0.07)
+    for k,m in enumerate([72,76,79,84]): add(tone(mid(m),0.8,0.003,0.3,'saw'),at(t)+int(k*0.05/SPEED*SR),0.09)
 def impact(t,g=0.5):
     n=int(1.2*SR); tt=np.arange(n)/SR; f=40+120*np.exp(-tt*18)
     b=np.sin(2*np.pi*np.cumsum(f)/SR)*np.exp(-tt*3.5); nz=lp(rng.standard_normal(n),2500)*np.exp(-tt*10)*0.3
@@ -117,6 +121,9 @@ impact(49.95,0.35);
 # CTA pulse heartbeat
 for k in range(6): pop(U+32.6+k*1.57,0.05,440)
 
+MG=0.30/max(np.abs(MUSL).max(),1e-9); _a=np.abs(np.stack([L,R])); SG=0.85/max(np.percentile(_a[_a>1e-3],99.5),1e-9)
+L=np.tanh(L*SG)/SG; R=np.tanh(R*SG)/SG  # soft-limit big hits
+L=MUSL*MG+L*SG; R=MUSR*MG+R*SG
 mix=np.stack([L,R],1); peak=np.abs(mix).max(); mix=mix/peak*0.89
 mix=np.tanh(mix*1.2)/np.tanh(1.2)
 with wave.open(OUT,'wb') as w:
