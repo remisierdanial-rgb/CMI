@@ -1,11 +1,13 @@
 # Place a single-take voiceover recording onto the video timeline.
-# usage: python3 -I place_recording.py <recording> <segs.json> <out.wav>
+# usage: python3 -I place_recording.py <recording> <segs.json> <out.wav> [place.json]
+#   place.json: [[video_start_sec, tempo], ...] per line (default: PLACE below)
 #   segs.json: [[start,end],...] seconds in the recording, one per script line (see SKRIP_VOICEOVER.md)
 import json, subprocess, sys
 REC, SEGS, OUT = sys.argv[1:4]
 segs = json.load(open(SEGS))
 # (video start sec, tempo) per line; tempo>1 speeds a line up slightly to fit its scene
 PLACE = [(0.6,1),(10.4,1),(17.4,1),(23.5,1),(29.4,1),(39.1,1),(43.8,1),(48.3,1),(52.7,1.08),(58.1,1),(64.5,1)]
+if len(sys.argv)>4: PLACE=[tuple(p) for p in json.load(open(sys.argv[4]))]
 parts=[]; flt=[]
 for k,((a,b),(t,tempo)) in enumerate(zip(segs,PLACE)):
     a=max(0,a-0.06); b=b+0.12
