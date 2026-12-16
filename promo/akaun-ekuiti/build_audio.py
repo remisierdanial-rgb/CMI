@@ -78,7 +78,7 @@ def whoosh(t,g=0.07,d=0.5):
     for k in range(12):
         s=x[k*seg:(k+1)*seg]; out[k*seg:(k+1)*seg]=lp(s,400+1800*np.sin(np.pi*(k+.5)/12))
     out*=np.sin(np.pi*tt)**2; add(out,at(t)-int(n*0.4),g)
-def shimmer(t,g=0.11,root=76):   # highlight box
+def shimmer(t,g=0.045,root=76):   # highlight box
     for k,m in enumerate([root,root+7,root+12,root+16]):
         add(tone(mid(m),0.5,0.002,0.16,'saw'),at(t)+int(k*0.03/SPEED*SR),g*(1-k*0.12),pan=(-.3+.2*k))
 def pop(t,g=0.12,f=880):
@@ -88,10 +88,10 @@ def click(t,g=0.06):
     n=int(0.03*SR); add(hp(rng.standard_normal(n),2500)*np.exp(-np.arange(n)/SR*180),at(t),g,pan=rng.uniform(-.3,.3))
 def typing(a,b,chars):
     for k in range(chars): click(a+(b-a)*k/max(1,chars-1))
-def ding(t,m=84,g=0.13):
+def ding(t,m=84,g=0.10):
     add(tone(mid(m),0.7,0.002,0.22)+0.4*tone(mid(m+12),0.7,0.002,0.12),at(t),g)
 def success(t):
-    for k,m in enumerate([72,76,79,84]): add(tone(mid(m),0.8,0.003,0.3,'saw'),at(t)+int(k*0.05/SPEED*SR),0.09)
+    for k,m in enumerate([72,76,79,84]): add(tone(mid(m),0.8,0.003,0.3,'saw'),at(t)+int(k*0.05/SPEED*SR),0.06)
 def impact(t,g=0.5):
     n=int(1.2*SR); tt=np.arange(n)/SR; f=40+120*np.exp(-tt*18)
     b=np.sin(2*np.pi*np.cumsum(f)/SR)*np.exp(-tt*3.5); nz=lp(rng.standard_normal(n),2500)*np.exp(-tt*10)*0.3
@@ -121,7 +121,7 @@ impact(47.95,0.35);
 # CTA pulse heartbeat
 for k in range(6): pop(U+32.6+k*1.57,0.05,440)
 
-MG=0.10/max(np.abs(MUSL).max(),1e-9); _a=np.abs(np.stack([L,R])); SG=0.42/max(np.percentile(_a[_a>1e-3],99.5),1e-9)
+MG=0.10/max(np.abs(MUSL).max(),1e-9); _a=np.abs(np.stack([L,R])); SG=1.7375  # fixed SFX bus gain (was percentile-normalised)
 L=np.tanh(L*SG)/SG; R=np.tanh(R*SG)/SG  # soft-limit big hits
 L=MUSL*MG+L*SG; R=MUSR*MG+R*SG
 mix=np.stack([L,R],1); peak=np.abs(mix).max(); mix=mix/peak*0.89
