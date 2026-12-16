@@ -48,15 +48,15 @@ for b in range(nb):
     for k in range(16):
         if k%4==3 and b%2==0: continue
         p=tone(mid(ch[pat[k]]+12),0.25,0.002,0.07,'saw')
-        put(musR,p,i+int(k*s16*SR),0.05*(1.0 if k%2==0 else 0.7))
+        put(musR,p,i+int(k*s16*SR),0.018*(1.0 if k%2==0 else 0.7))
     # drums: four-on-the-floor, claps 2&4, closed hats 16ths, open hat offbeats
     for k in range(4):
         j=i+int(k*beat*SR)
         put(mus,KICK,j,0.42)
         if k%2==1: put(mus,CLAP,j,0.10)
-        put(musR,OHAT,j+int(beat/2*SR),0.035)
+        put(musR,OHAT,j+int(beat/2*SR),0.015)
         for h in range(4):
-            put(musR,HAT,j+int(h*s16*SR),0.03 if h%2 else 0.018)
+            put(musR,HAT,j+int(h*s16*SR),0.012 if h%2 else 0.007)
     # snare roll + riser into every 4th bar
     if b%4==3:
         for k in range(8): put(mus,CLAP,i+int((2*beat+k*s16)*SR),0.03+0.01*k)
@@ -121,7 +121,7 @@ impact(47.95,0.35);
 # CTA pulse heartbeat
 for k in range(6): pop(U+32.6+k*1.57,0.05,440)
 
-MG=0.14/max(np.abs(MUSL).max(),1e-9); _a=np.abs(np.stack([L,R])); SG=0.42/max(np.percentile(_a[_a>1e-3],99.5),1e-9)
+MG=0.10/max(np.abs(MUSL).max(),1e-9); _a=np.abs(np.stack([L,R])); SG=0.42/max(np.percentile(_a[_a>1e-3],99.5),1e-9)
 L=np.tanh(L*SG)/SG; R=np.tanh(R*SG)/SG  # soft-limit big hits
 L=MUSL*MG+L*SG; R=MUSR*MG+R*SG
 mix=np.stack([L,R],1); peak=np.abs(mix).max(); mix=mix/peak*0.89
