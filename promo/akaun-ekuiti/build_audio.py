@@ -2,7 +2,7 @@
 # usage: python3 -I build_audio.py <speed> <out.wav>
 import sys, re, wave, numpy as np
 SPEED=float(sys.argv[1]); OUT=sys.argv[2]
-SR=44100; T0=54.8; DUR=T0/SPEED+0.6; N=int(DUR*SR)
+SR=44100; T0=53.8; DUR=T0/SPEED+0.6; N=int(DUR*SR)
 rng=np.random.default_rng(3)
 L=np.zeros(N); R=np.zeros(N)
 def at(t): return int(t/SPEED*SR)          # timeline seconds -> sample
@@ -105,23 +105,23 @@ def coins(t):
 html=open('index.html').read()
 outs=sorted({float(v) for v in re.findall(r'data-out="([\d.]+)"',html) if float(v)<99})
 for t in outs: whoosh(t)
-for t in (33.6+18.3-14.8, 33.6+21.6-14.8): whoosh(t,0.05)        # step swaps
+for t in (32.6+18.3-14.8, 32.6+21.6-14.8): whoosh(t,0.05)        # step swaps
 for t in sorted({float(v) for v in re.findall(r'data-hl="([\d.]+)"',html)}): shimmer(t)
 for t in [2.6,3.4,4.2,5.0,5.8]: whoosh(t,0.035,0.35); pop(t+0.05,0.10,660+110*[2.6,3.4,4.2,5.0,5.8].index(t))
 pops=[float(v) for v in re.findall(r'data-fx="pop" data-t="([\d.]+)"',html)]
 for t in pops: pop(t,0.08)
-U=18.8
+U=17.8
 typing(U+15.9,U+16.6,13); typing(U+16.7,U+17.3,14); typing(U+17.35,U+17.8,12); pop(U+17.85,0.12,520)
 riser(U+18.6,U+20.6,0.03)
 ding(U+19.6,84); ding(U+20.2,88)
 success(U+21.8); typing(U+22.6,U+23.3,7)
 for i in range(3): ding(U+26.9+i*0.45,79+i*4)
-riser(19.2,20.9,0.05); impact(21.0,0.45); coins(21.0)
-impact(48.95,0.35); 
+riser(23.8,25.5,0.05); impact(25.6,0.45); coins(25.6)
+impact(47.95,0.35); 
 # CTA pulse heartbeat
 for k in range(6): pop(U+32.6+k*1.57,0.05,440)
 
-MG=0.14/max(np.abs(MUSL).max(),1e-9); _a=np.abs(np.stack([L,R])); SG=0.75/max(np.percentile(_a[_a>1e-3],99.5),1e-9)
+MG=0.14/max(np.abs(MUSL).max(),1e-9); _a=np.abs(np.stack([L,R])); SG=0.42/max(np.percentile(_a[_a>1e-3],99.5),1e-9)
 L=np.tanh(L*SG)/SG; R=np.tanh(R*SG)/SG  # soft-limit big hits
 L=MUSL*MG+L*SG; R=MUSR*MG+R*SG
 mix=np.stack([L,R],1); peak=np.abs(mix).max(); mix=mix/peak*0.89
