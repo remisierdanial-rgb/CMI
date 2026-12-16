@@ -2,7 +2,7 @@
 # usage: python3 -I build_audio.py <speed> <out.wav>
 import sys, re, wave, numpy as np
 SPEED=float(sys.argv[1]); OUT=sys.argv[2]
-SR=44100; T0=55.8; DUR=T0/SPEED+0.6; N=int(DUR*SR)
+SR=44100; T0=54.8; DUR=T0/SPEED+0.6; N=int(DUR*SR)
 rng=np.random.default_rng(3)
 L=np.zeros(N); R=np.zeros(N)
 def at(t): return int(t/SPEED*SR)          # timeline seconds -> sample
@@ -71,12 +71,12 @@ fade=np.ones(N); fi=int(1.5*SR); fade[:fi]=np.linspace(0,1,fi); fo=int(3.0*SR); 
 MUSL=ml*fade; MUSR=mr*fade
 
 # ---------------- SFX ----------------
-def whoosh(t,g=0.18,d=0.42):
+def whoosh(t,g=0.07,d=0.5):
     n=int(d/SPEED*SR); x=rng.standard_normal(n); tt=np.linspace(0,1,n)
     # sweep via filtering chunks
     out=np.zeros(n); seg=n//12
     for k in range(12):
-        s=x[k*seg:(k+1)*seg]; out[k*seg:(k+1)*seg]=lp(s,600+5000*np.sin(np.pi*(k+.5)/12))
+        s=x[k*seg:(k+1)*seg]; out[k*seg:(k+1)*seg]=lp(s,400+1800*np.sin(np.pi*(k+.5)/12))
     out*=np.sin(np.pi*tt)**2; add(out,at(t)-int(n*0.4),g)
 def shimmer(t,g=0.11,root=76):   # highlight box
     for k,m in enumerate([root,root+7,root+12,root+16]):
@@ -105,19 +105,19 @@ def coins(t):
 html=open('index.html').read()
 outs=sorted({float(v) for v in re.findall(r'data-out="([\d.]+)"',html) if float(v)<99})
 for t in outs: whoosh(t)
-for t in (34.6+18.3-14.8, 34.6+21.6-14.8): whoosh(t,0.12)        # step swaps
+for t in (33.6+18.3-14.8, 33.6+21.6-14.8): whoosh(t,0.05)        # step swaps
 for t in sorted({float(v) for v in re.findall(r'data-hl="([\d.]+)"',html)}): shimmer(t)
-for t in [2.6,3.4,4.2,5.0,5.8]: whoosh(t,0.07,0.35); pop(t+0.05,0.10,660+110*[2.6,3.4,4.2,5.0,5.8].index(t))
+for t in [2.6,3.4,4.2,5.0,5.8]: whoosh(t,0.035,0.35); pop(t+0.05,0.10,660+110*[2.6,3.4,4.2,5.0,5.8].index(t))
 pops=[float(v) for v in re.findall(r'data-fx="pop" data-t="([\d.]+)"',html)]
-for t in pops: pop(t,0.07 if 19<t<21 else 0.10)
-U=19.8
+for t in pops: pop(t,0.08)
+U=18.8
 typing(U+15.9,U+16.6,13); typing(U+16.7,U+17.3,14); typing(U+17.35,U+17.8,12); pop(U+17.85,0.12,520)
 riser(U+18.6,U+20.6,0.03)
 ding(U+19.6,84); ding(U+20.2,88)
 success(U+21.8); typing(U+22.6,U+23.3,7)
 for i in range(3): ding(U+26.9+i*0.45,79+i*4)
-riser(29.8,31.5,0.05); impact(31.6,0.45); coins(31.6)
-impact(49.95,0.35); 
+riser(19.2,20.9,0.05); impact(21.0,0.45); coins(21.0)
+impact(48.95,0.35); 
 # CTA pulse heartbeat
 for k in range(6): pop(U+32.6+k*1.57,0.05,440)
 
