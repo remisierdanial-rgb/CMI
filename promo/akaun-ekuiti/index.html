@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8"><title>CMI · Buka Akaun Ekuiti — Phillip Capital</title>
+<style>
+@font-face{font-family:Inter;src:url(../../engine/fonts/Inter-Regular.otf);font-weight:400}
+@font-face{font-family:Inter;src:url(../../engine/fonts/Inter-Medium.otf);font-weight:500}
+@font-face{font-family:Inter;src:url(../../engine/fonts/Inter-SemiBold.otf);font-weight:600}
+@font-face{font-family:Inter;src:url(../../engine/fonts/Inter-Bold.otf);font-weight:700}
+@font-face{font-family:Inter;src:url(../../engine/fonts/Inter-ExtraBold.otf);font-weight:800}
+@font-face{font-family:JBM;src:url(../../engine/fonts/JetBrainsMono-400.ttf);font-weight:400}
+@font-face{font-family:JBM;src:url(../../engine/fonts/JetBrainsMono-500.ttf);font-weight:500}
+@font-face{font-family:JBM;src:url(../../engine/fonts/JetBrainsMono-700.ttf);font-weight:700}
+:root{--bg0:#040b17;--panel:#0e192d;--panel2:#111f37;--line:rgba(148,170,210,.14);--text:#f1f5fb;--sub:#9aa8be;--dim:#5f6e86;
+--amber:#e8b44c;--teal:#26a69a;--bear:#ef5350;--blue:#2f80ff;--green:#34d399}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg0)}
+body{font-family:Inter,sans-serif;color:var(--text);-webkit-font-smoothing:antialiased}
+#stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(900px 1100px at 50% 38%,#0e1c36 0%,#081226 55%,#040b17 100%)}
+#grid{position:absolute;inset:0;background-image:linear-gradient(rgba(148,170,210,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(148,170,210,.045) 1px,transparent 1px);background-size:54px 54px}
+#glow{position:absolute;width:900px;height:900px;border-radius:50%;left:90px;top:420px;background:radial-gradient(circle,rgba(38,166,154,.16),transparent 65%)}
+.mono{font-family:JBM,monospace}
+.abs{position:absolute}
+.c{left:0;right:0;text-align:center}
+/* header */
+#hdr{position:absolute;left:0;right:0;top:0;height:120px;border-bottom:1px solid var(--line);z-index:5}
+#badge{position:absolute;left:48px;top:34px;width:54px;height:54px;border-radius:10px;background:var(--amber);color:#1a1405;font:800 20px Inter;display:flex;align-items:center;justify-content:center}
+#hl1{position:absolute;left:124px;top:33px;font:700 25px Inter;color:var(--amber)}
+#hl2{position:absolute;left:124px;top:66px;font:500 22px Inter;color:#c7d0de}
+#progbg{position:absolute;left:0;right:0;bottom:0;height:8px;background:#1b2740;z-index:6}
+#prog{position:absolute;left:0;bottom:0;height:8px;background:var(--amber);z-index:7}
+/* type */
+.kicker{font:500 26px JBM;letter-spacing:5px;color:var(--amber);text-transform:uppercase}
+.h1{font:800 104px/1.04 Inter;letter-spacing:-2.5px}
+.lead{font:400 38px/1.35 Inter;color:var(--sub)}
+.hl{position:relative;display:inline-block;padding:0 14px;color:var(--amber)}
+.hl .bx{position:absolute;inset:6px 0 2px 0;border:2.5px solid var(--amber);transform-origin:left center}
+.hl .bx i{position:absolute;width:12px;height:12px;background:var(--bg0);border:2.5px solid var(--amber)}
+.hl .bx i:nth-child(1){left:-7px;top:-7px}.hl .bx i:nth-child(2){right:-7px;top:-7px}
+.hl .bx i:nth-child(3){left:-7px;bottom:-7px}.hl .bx i:nth-child(4){right:-7px;bottom:-7px}
+.panel{background:var(--panel);border:1.5px solid var(--line);border-radius:22px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.ptitle{font:500 22px JBM;letter-spacing:2.5px;color:var(--dim);text-transform:uppercase}
+.btn{border-radius:16px;background:var(--teal);color:#fff;font:700 36px Inter;display:flex;align-items:center;justify-content:center;gap:14px}
+.chip{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:10px 22px;font:600 24px Inter;background:rgba(38,166,154,.16);color:#5fd3c6;border:1.5px solid rgba(38,166,154,.5)}
+.field{margin-bottom:26px}
+.field .lb{font:500 22px JBM;letter-spacing:1.5px;color:var(--dim);text-transform:uppercase;margin-bottom:10px}
+.field .in{height:78px;border-radius:12px;border:1.5px solid var(--line);background:#0a1426;font:500 34px Inter;color:var(--text);display:flex;align-items:center;padding:0 24px}
+.field .in.on{border-color:var(--amber)}
+.caret{display:inline-block;width:3px;height:38px;background:var(--amber);margin-left:3px}
+.row{display:flex;align-items:center;justify-content:space-between}
+.stg{height:104px;border-radius:16px;border:1.5px solid var(--line);background:var(--panel2);display:flex;align-items:center;justify-content:space-between;padding:0 30px;margin-bottom:18px}
+.stg b{font:700 36px Inter}.stg small{display:block;font:400 22px JBM;color:var(--dim);margin-top:4px}
+.lock{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:700 26px Inter}
+.fnode{position:absolute;left:140px;right:140px;height:150px;border-radius:18px;border:1.5px solid var(--line);background:var(--panel2);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.fnode .ft{font:700 40px Inter}.fnode .fs{font:400 22px JBM;letter-spacing:2px;color:var(--sub);margin-top:8px;text-transform:uppercase}
+.arrow{position:absolute;left:538px;width:4px;background:linear-gradient(var(--amber),var(--amber));transform-origin:top}
+.arrow::after{content:'';position:absolute;left:-11px;bottom:-4px;border-left:13px solid transparent;border-right:13px solid transparent;border-top:18px solid var(--amber)}
+</style></head><body>
+<div id="stage">
+  <div id="grid"></div><div id="glow"></div>
+  <svg id="bgchart" class="abs" style="left:0;top:1280px" width="1080" height="520"></svg>
+
+  <div id="hdr"><div id="badge">CMI</div><div id="hl1">AKAUN EKUITI · BURSA MALAYSIA</div><div id="hl2">CAPITAL MARKET INSTITUTE · EQUITY SERIES</div></div>
+
+  <!-- S1 HOOK -->
+  <div class="sc" data-in="0.2" data-out="4.6">
+    <div class="abs c kicker" style="top:470px" data-fx="up" data-t="0.3">Siri Ekuiti · Langkah Pertama</div>
+    <div class="abs c h1" style="top:540px" data-fx="blur" data-t="0.55">Mula melabur<br>di <span class="hl" data-hl="1.2"><span class="bx"><i></i><i></i><i></i><i></i></span>Bursa.</span></div>
+    <div class="abs c lead" style="top:800px" data-fx="up" data-t="1.6">Semuanya bermula dengan satu<br><b style="color:#fff">akaun ekuiti.</b></div>
+    <div class="abs" style="left:190px;top:1000px" data-fx="pop" data-t="2.1">
+      <div class="panel" style="width:700px;padding:34px 40px">
+        <div class="row"><span class="ptitle">Watchlist</span><span class="chip" style="font-size:20px;padding:6px 16px">● LIVE</span></div>
+        <div id="tick" style="margin-top:18px"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- S2 TWO ACCOUNTS -->
+  <div class="sc" data-in="4.6" data-out="9.8">
+    <div class="abs c kicker" style="top:330px" data-fx="up" data-t="4.75">Apa yang anda perlukan</div>
+    <div class="abs c h1" style="top:400px" data-fx="blur" data-t="4.9">Dua akaun,<br><span class="hl" data-hl="5.6"><span class="bx"><i></i><i></i><i></i><i></i></span>satu broker.</span></div>
+    <div class="abs" style="left:80px;top:720px" data-fx="up" data-t="6.0">
+      <div class="panel" style="width:440px;height:470px;padding:40px">
+        <div class="ptitle" style="color:var(--amber)">Akaun 01</div>
+        <div style="font:800 54px/1.1 Inter;margin-top:22px">Akaun<br>CDS</div>
+        <div style="font:400 30px/1.4 Inter;color:var(--sub);margin-top:22px">Merekod pemilikan saham anda.</div>
+        <div class="mono" style="font-size:20px;color:var(--dim);margin-top:30px;letter-spacing:1px">BURSA MALAYSIA<br>DEPOSITORY</div>
+      </div>
+    </div>
+    <div class="abs" style="left:560px;top:720px" data-fx="up" data-t="6.35">
+      <div class="panel" style="width:440px;height:470px;padding:40px">
+        <div class="ptitle" style="color:var(--amber)">Akaun 02</div>
+        <div style="font:800 54px/1.1 Inter;margin-top:22px">Akaun<br>Dagangan</div>
+        <div style="font:400 30px/1.4 Inter;color:var(--sub);margin-top:22px">Menghantar pesanan beli &amp; jual.</div>
+        <div class="row" style="margin-top:26px;gap:14px"><div class="btn" style="flex:1;height:58px;font-size:24px">BELI</div><div class="btn" style="flex:1;height:58px;font-size:24px;background:transparent;border:2px solid var(--bear);color:var(--bear)">JUAL</div></div>
+      </div>
+    </div>
+    <div class="abs c" style="top:1250px" data-fx="pop" data-t="7.3"><span class="chip" style="font-size:30px;padding:16px 32px">✓ Kedua-duanya dibuka melalui broker anda</span></div>
+  </div>
+
+  <!-- S3 BROKER -->
+  <div class="sc" data-in="9.8" data-out="14.8">
+    <div class="abs c kicker" style="top:300px" data-fx="up" data-t="9.95">Broker anda</div>
+    <div class="abs c h1" style="top:370px" data-fx="blur" data-t="10.1">Buka dengan<br><span class="hl" data-hl="10.8"><span class="bx"><i></i><i></i><i></i><i></i></span>Phillip Capital.</span></div>
+    <div class="abs c" style="top:630px;font:600 34px Inter;color:#c7d0de" data-fx="up" data-t="11.0">🏛 Phillip Capital Sdn Bhd <span style="color:var(--dim)">→</span> <span style="color:var(--amber)">POEMS MY</span></div>
+    <div class="fnode" style="top:760px" data-fx="pop" data-t="11.4"><div class="ft">Anda</div><div class="fs">Pelabur</div></div>
+    <div class="arrow" style="top:915px;height:70px" data-fx="grow" data-t="11.9"></div>
+    <div class="fnode" style="top:1000px;border-color:var(--amber);background:rgba(232,180,76,.08)" data-fx="pop" data-t="12.2"><div class="ft">Phillip Capital Sdn Bhd</div><div class="fs">Broker · Akaun CDS &amp; Dagangan</div></div>
+    <div class="arrow" style="top:1155px;height:70px" data-fx="grow" data-t="12.7"></div>
+    <div class="fnode" style="top:1240px" data-fx="pop" data-t="13.0"><div class="ft" style="color:var(--amber)">Bursa Malaysia</div><div class="fs">Pasaran saham</div></div>
+  </div>
+
+  <!-- S4 STEPS -->
+  <div class="sc" data-in="14.8" data-out="25.0">
+    <div class="abs c kicker step" style="top:250px" data-fx="up" data-t="14.95" id="stepk">Langkah 1 · Isi borang</div>
+    <div class="abs c h1" style="top:320px;font-size:96px" data-fx="blur" data-t="15.1" id="steph"></div>
+    <div class="abs" style="left:110px;top:620px" data-fx="up" data-t="15.4">
+      <div class="panel" style="width:860px;height:1000px;padding:0;overflow:hidden">
+        <div class="mono" style="height:62px;border-bottom:1.5px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:22px;color:var(--dim)">poems.com.my · buka akaun</div>
+        <div style="padding:44px 50px;position:relative;height:938px">
+          <div class="row"><div style="font:800 46px Inter">Permohonan Akaun Ekuiti</div></div>
+          <div class="row" style="margin:22px 0 34px;gap:10px" id="dots"></div>
+          <!-- form -->
+          <div id="form" class="abs" style="left:50px;right:50px;top:190px">
+            <div class="field"><div class="lb">Nama penuh</div><div class="in" id="f1"></div></div>
+            <div class="field"><div class="lb">No. MyKad</div><div class="in" id="f2"></div></div>
+            <div class="field"><div class="lb">No. telefon</div><div class="in" id="f3"></div></div>
+            <div class="btn" id="sub1" style="height:92px;margin-top:40px">Seterusnya →</div>
+          </div>
+          <!-- ekyc -->
+          <div id="kyc" class="abs" style="left:50px;right:50px;top:190px">
+            <div class="row" style="gap:30px">
+              <div style="flex:1;height:300px;border-radius:18px;border:1.5px solid var(--line);background:#0a1426;position:relative;overflow:hidden;padding:26px">
+                <div class="ptitle">MyKad</div>
+                <div style="position:absolute;left:26px;top:80px;width:110px;height:140px;border-radius:10px;background:#1b2a46"></div>
+                <div style="position:absolute;left:156px;top:92px;width:150px;height:16px;border-radius:8px;background:#22324f"></div>
+                <div style="position:absolute;left:156px;top:126px;width:110px;height:16px;border-radius:8px;background:#22324f"></div>
+                <div style="position:absolute;left:156px;top:160px;width:130px;height:16px;border-radius:8px;background:#22324f"></div>
+                <div class="scan" style="position:absolute;left:0;right:0;height:4px;background:var(--amber);box-shadow:0 0 24px var(--amber)"></div>
+              </div>
+              <div style="flex:1;height:300px;border-radius:18px;border:1.5px solid var(--line);background:#0a1426;position:relative;overflow:hidden;padding:26px">
+                <div class="ptitle">Swafoto</div>
+                <div style="position:absolute;left:50%;top:70px;margin-left:-70px;width:140px;height:180px;border-radius:70px;border:3px dashed var(--sub)"></div>
+                <div class="scan" style="position:absolute;left:0;right:0;height:4px;background:var(--amber);box-shadow:0 0 24px var(--amber)"></div>
+              </div>
+            </div>
+            <div style="margin-top:44px">
+              <div class="kc row stg" data-k="0"><div><b>MyKad disahkan</b><small>eKYC</small></div><div class="lock">…</div></div>
+              <div class="kc row stg" data-k="1"><div><b>Wajah sepadan</b><small>Pengesahan biometrik</small></div><div class="lock">…</div></div>
+            </div>
+          </div>
+          <!-- approved -->
+          <div id="ok" class="abs" style="left:50px;right:50px;top:190px;text-align:center">
+            <div id="okc" style="width:200px;height:200px;border-radius:50%;margin:20px auto 0;background:rgba(38,166,154,.16);border:3px solid var(--teal);display:flex;align-items:center;justify-content:center;font:800 110px Inter;color:#5fd3c6">✓</div>
+            <div style="font:800 52px Inter;margin-top:40px">Akaun ekuiti aktif</div>
+            <div style="font:400 30px Inter;color:var(--sub);margin-top:14px">CDS + Akaun Dagangan · POEMS MY</div>
+            <div class="panel" style="margin-top:50px;padding:30px 36px;text-align:left;background:#0a1426;box-shadow:none">
+              <div class="ptitle">Client Code anda</div>
+              <div class="mono" id="code" style="font:700 64px JBM;color:var(--amber);margin-top:12px;letter-spacing:4px"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- S5 CMI TIE-IN -->
+  <div class="sc" data-in="25.0" data-out="30.0">
+    <div class="abs c kicker" style="top:290px" data-fx="up" data-t="25.15">Bonus pelajar CMI</div>
+    <div class="abs c h1" style="top:360px;font-size:96px" data-fx="blur" data-t="25.3">Client Code<br>buka <span class="hl" data-hl="26.0"><span class="bx"><i></i><i></i><i></i><i></i></span>semua stage.</span></div>
+    <div class="abs" style="left:120px;right:120px;top:660px" data-fx="up" data-t="26.1">
+      <div class="panel" style="padding:40px">
+        <div class="row" style="margin-bottom:30px"><span class="ptitle">Kursus CMI · Saham &amp; Niaga Hadapan</span></div>
+        <div class="stg cs" data-s="0"><div><b>Basic</b><small>PERCUMA</small></div><div class="lock">✓</div></div>
+        <div class="stg cs" data-s="1"><div><b>Intermediate</b><small>STAGE 2</small></div><div class="lock">🔒</div></div>
+        <div class="stg cs" data-s="2"><div><b>Advanced</b><small>STAGE 3</small></div><div class="lock">🔒</div></div>
+        <div class="stg cs" data-s="3"><div><b>Professional</b><small>STAGE 4</small></div><div class="lock">🔒</div></div>
+      </div>
+    </div>
+    <div class="abs c" style="top:1440px" data-fx="pop" data-t="28.2"><span class="chip" style="font-size:30px;padding:16px 32px">✓ Akses penuh diluluskan</span></div>
+  </div>
+
+  <!-- S6 CTA -->
+  <div class="sc" data-in="30.0" data-out="99">
+    <div class="abs c" style="top:360px" data-fx="pop" data-t="30.15">
+      <div style="display:inline-flex;align-items:center;gap:30px">
+        <div style="font:800 120px/1 Inter;letter-spacing:-4px;position:relative">CMI<div style="position:absolute;left:-14px;right:-30px;top:54px;height:10px;background:linear-gradient(90deg,transparent,var(--blue));transform:rotate(-14deg);border-radius:6px"></div></div>
+        <div style="width:3px;height:120px;background:#c7d0de"></div>
+        <div style="text-align:left;font:600 34px/1.12 Inter;letter-spacing:5px">CAPITAL<br>MARKET<br><span style="color:var(--blue)">INSTITUTE</span></div>
+      </div>
+    </div>
+    <div class="abs c h1" style="top:620px" data-fx="blur" data-t="30.5">Buka akaun<br>ekuiti anda<br><span class="hl" data-hl="31.3"><span class="bx"><i></i><i></i><i></i><i></i></span>hari ini.</span></div>
+    <div class="abs c lead" style="top:1000px" data-fx="up" data-t="31.6">bersama <b style="color:#fff">Phillip Capital Sdn Bhd</b></div>
+    <div class="abs" style="left:190px;top:1130px" data-fx="pop" data-t="32.0"><div class="btn" id="cta" style="width:700px;height:120px;font-size:44px;box-shadow:0 20px 60px rgba(38,166,154,.45)">Buka Akaun Sekarang →</div></div>
+    <div class="abs c mono" style="top:1290px;font-size:26px;color:var(--sub);letter-spacing:1px" data-fx="up" data-t="32.4">Hubungi kami untuk bantuan pembukaan akaun</div>
+    <div class="abs c" style="top:1680px;font:400 23px/1.45 Inter;color:var(--dim)" data-fx="up" data-t="32.8">Untuk tujuan pendidikan sahaja. Bukan nasihat pelaburan.<br>Paparan skrin ialah ilustrasi. Pelaburan saham melibatkan risiko.</div>
+  </div>
+  <div id="progbg"></div><div id="prog"></div>
+</div>
+<script>
+const TOTAL = 36;
+const cl = (x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const eo = x=>1-Math.pow(1-cl(x),3);
+const eb = x=>{x=cl(x);const c=1.6;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const P = (t,a,d)=>cl((t-a)/d);
+const $ = s=>document.querySelector(s), $$ = s=>[...document.querySelectorAll(s)];
+
+// background candlestick chart (deterministic)
+(function(){
+  const svg=$('#bgchart'); let p=300, s='', seed=7; const r=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+  for(let i=0;i<34;i++){const o=p; p=p-(r()-.36)*34; const c=p; const hi=Math.min(o,c)-r()*18, lo=Math.max(o,c)+r()*18; const x=20+i*31; const col=c<o?'#26a69a':'#ef5350';
+    s+=`<g class="cd" data-i="${i}"><line x1="${x+8}" x2="${x+8}" y1="${hi}" y2="${lo}" stroke="${col}" stroke-width="2"/><rect x="${x}" y="${Math.min(o,c)}" width="16" height="${Math.max(3,Math.abs(c-o))}" fill="${col}"/></g>`;}
+  svg.innerHTML=s;
+})();
+// ticker rows
+const TK=[['MAYBANK','9.84',+0.06],['TENAGA','13.52',+0.10],['PBBANK','4.41',-0.02],['CIMB','7.95',+0.03]];
+$('#tick').innerHTML=TK.map((k,i)=>`<div class="row tr" style="height:70px;border-bottom:1px solid var(--line);font:600 32px Inter"><span>${k[0]}</span><span class="mono" style="font-size:30px">${k[1]} <span style="color:${k[2]>=0?'#26a69a':'#ef5350'}">${k[2]>=0?'+':''}${k[2].toFixed(2)}</span></span></div>`).join('');
+$('#dots').innerHTML=[0,1,2].map(i=>`<div class="sd" style="flex:1;height:10px;border-radius:5px;background:#1b2740"></div>`).join('');
+
+function typed(el,str,t,a,b,on){const n=Math.round(str.length*cl((t-a)/(b-a)));el.innerHTML=str.slice(0,n)+(on&&t>=a-0.3&&t<b+0.5&&(Math.floor(t*2.5)%2===0)?'<span class="caret"></span>':'');el.classList.toggle('on',on&&t>=a-0.3&&t<b+0.5);}
+const HL=(txt,bx)=>`${txt}`;
+const STEPS=[
+  {a:14.8,k:'Langkah 1 · Isi borang',h:'Isi butiran<br><span class="hl" data-hl="15.8"><span class="bx"><i></i><i></i><i></i><i></i></span>anda.</span>'},
+  {a:18.3,k:'Langkah 2 · Sahkan identiti',h:'Sahkan<br><span class="hl" data-hl="18.9"><span class="bx"><i></i><i></i><i></i><i></i></span>identiti.</span>'},
+  {a:21.6,k:'Langkah 3 · Akaun diluluskan',h:'Akaun<br><span class="hl" data-hl="22.2"><span class="bx"><i></i><i></i><i></i><i></i></span>diluluskan.</span>'}];
+let curStep=-1;
+
+function render(t){
+  // header + progress
+  $('#prog').style.width=(cl(t/TOTAL)*1080)+'px';
+  $('#glow').style.transform=`translate(${Math.sin(t*.4)*80}px,${Math.cos(t*.3)*120}px)`;
+  $('#grid').style.backgroundPosition=`0 ${-t*12}px`;
+  // bg chart reveal
+  $$('.cd').forEach(g=>{const i=+g.dataset.i;const v=eo(P(t,0.4+i*0.06,0.4));g.style.opacity=v*0.22;});
+  // step text swap
+  let s=STEPS.reduce((acc,st,i)=>t>=st.a?i:acc,0);
+  if(s!==curStep){curStep=s;$('#stepk').textContent=STEPS[s].k;$('#steph').innerHTML=STEPS[s].h;}
+  // scenes
+  $$('.sc').forEach(sc=>{
+    const a=+sc.dataset.in,b=+sc.dataset.out; const vis=t>=a-0.01&&t<b+0.6; sc.style.display=vis?'block':'none'; if(!vis)return;
+    const q=eo(P(t,b,0.45));
+    sc.style.opacity=1-q; sc.style.transform=`translateY(${-60*q}px) scale(${1-0.04*q})`; sc.style.filter=q>0?`blur(${q*14}px)`:'none';
+    sc.querySelectorAll('[data-fx]').forEach(el=>{
+      const st=+el.dataset.t, fx=el.dataset.fx;
+      if(fx==='up'){const p=eo(P(t,st,0.6));el.style.opacity=p;el.style.transform=`translateY(${(1-p)*50}px)`;}
+      else if(fx==='pop'){const p=P(t,st,0.55);el.style.opacity=eo(p*1.6);el.style.transform=`scale(${0.86+0.14*eb(p)})`;}
+      else if(fx==='blur'){const p=eo(P(t,st,0.7));el.style.opacity=p;el.style.filter=`blur(${(1-p)*22}px)`;el.style.transform=`translateY(${(1-p)*30}px)`;}
+      else if(fx==='grow'){const p=eo(P(t,st,0.4));el.style.transform=`scaleY(${p})`;el.style.opacity=p>0?1:0;}
+    });
+  });
+  // re-blur step headline on each swap
+  const sa=STEPS[curStep].a; if(curStep>0){const p=eo(P(t,sa,0.6)),h=$('#steph'),k=$('#stepk');h.style.opacity=p;h.style.filter=`blur(${(1-p)*22}px)`;k.style.opacity=p;}
+  // highlight boxes
+  $$('.hl').forEach(h=>{const st=+h.dataset.hl;const p=eo(P(t,st,0.5));const bx=h.querySelector('.bx');bx.style.transform=`scaleX(${p})`;bx.style.opacity=p>0?1:0;
+    h.style.color=p>0.3?'var(--amber)':'var(--text)';});
+  // S1 ticker flicker
+  $$('.tr').forEach((r,i)=>{const p=eo(P(t,2.4+i*0.15,0.4));r.style.opacity=p;r.style.transform=`translateX(${(1-p)*40}px)`;});
+  // S4 form/kyc/ok panels
+  const f=$('#form'),k=$('#kyc'),o=$('#ok');
+  const pf=1-eo(P(t,18.0,0.4)), pk=eo(P(t,18.3,0.5))*(1-eo(P(t,21.3,0.4))), po=eo(P(t,21.6,0.5));
+  f.style.opacity=pf;f.style.transform=`translateX(${-(1-pf)*120}px)`;
+  k.style.opacity=pk;k.style.transform=`translateX(${t<21?(1-pk)*120:-(1-pk)*120}px)`;
+  o.style.opacity=po;o.style.transform=`translateX(${(1-po)*120}px)`;
+  typed($('#f1'),'Aiman Hakim',t,15.9,16.6,true);
+  typed($('#f2'),'900101-14-••••',t,16.7,17.3,true);
+  typed($('#f3'),'012-345 6789',t,17.35,17.8,true);
+  const press=P(t,17.85,0.2); $('#sub1').style.transform=`scale(${1-0.05*Math.sin(press*Math.PI)})`;
+  $$('.sd').forEach((d,i)=>{const on=t>=[15.5,18.3,21.6][i];d.style.background=on?'var(--amber)':'#1b2740';});
+  $$('.scan').forEach(sc=>{const v=(t-18.6)/1.1;sc.style.top=(30+Math.abs(((v%2)+2)%2-1)*250)+'px';sc.style.opacity=(t>18.6&&t<20.8)?1:0;});
+  $$('.kc').forEach(c=>{const i=+c.dataset.k;const tt=19.6+i*0.6;const ok=t>=tt;const l=c.querySelector('.lock');
+    l.textContent=ok?'✓':'…';l.style.background=ok?'rgba(38,166,154,.2)':'#1b2740';l.style.color=ok?'#5fd3c6':'var(--dim)';
+    c.style.borderColor=ok?'rgba(38,166,154,.55)':'var(--line)';l.style.transform=`scale(${ok?0.8+0.2*eb(P(t,tt,0.4)):1})`;});
+  $('#okc').style.transform=`scale(${eb(P(t,21.8,0.6))})`;
+  typed($('#code'),'12AB345',t,22.6,23.3,false);
+  // S5 stages unlock
+  $$('.cs').forEach(c=>{const i=+c.dataset.s;const tt=i===0?0:26.8+i*0.45;const ok=t>=tt;const l=c.querySelector('.lock');const p=P(t,26.2+i*0.12,0.5);
+    c.style.opacity=eo(p);c.style.transform=`translateY(${(1-eo(p))*30}px)`;
+    l.textContent=ok?'✓':'🔒';l.style.background=ok?'rgba(38,166,154,.2)':'#1b2740';l.style.color=ok?'#5fd3c6':'var(--dim)';
+    c.style.borderColor=ok&&i>0?'rgba(38,166,154,.55)':'var(--line)';l.style.transform=`scale(${ok&&i>0?0.8+0.2*eb(P(t,tt,0.4)):1})`;
+    c.querySelector('small').textContent=ok&&i>0?'DIBUKA':c.querySelector('small').dataset.o||(c.querySelector('small').dataset.o=c.querySelector('small').textContent);});
+  // CTA pulse
+  const pu=t>32.6?0.5+0.5*Math.sin((t-32.6)*4):0; $('#cta').style.boxShadow=`0 20px 60px rgba(38,166,154,.45),0 0 0 ${pu*16}px rgba(38,166,154,${0.25*(1-pu)})`;
+}
+window.__render=render; window.__total=TOTAL;
+document.fonts.ready.then(()=>{render(0);window.__ready=true;});
+if(!location.search.includes('capture')){const t0=performance.now();(function loop(){render(((performance.now()-t0)/1000)%TOTAL);requestAnimationFrame(loop)})();}
+</script>
+</body></html>
