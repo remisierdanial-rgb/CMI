@@ -153,7 +153,7 @@ body{font-family:Inter,sans-serif;color:var(--text);-webkit-font-smoothing:antia
 
   <!-- S4 STEPS -->
   <div class="sc" data-in="32.6" data-out="42.8">
-    <div class="abs c kicker step" style="top:250px" data-fx="up" data-t="32.75" id="stepk">Langkah 1 · Isi borang</div>
+    <div class="abs c" style="top:150px" data-fx="up" data-t="32.75"><span id="stepk" style="display:inline-block;background:var(--amber);color:#1a1405;font:800 46px Inter;letter-spacing:1px;text-transform:uppercase;border-radius:999px;padding:18px 40px;box-shadow:0 16px 50px rgba(232,180,76,.35)">Langkah 1 · Isi borang</span></div>
     <div class="abs c h1" style="top:320px;font-size:96px" data-fx="blur" data-t="32.9" id="steph"></div>
     <div class="abs" style="left:110px;top:620px" data-fx="up" data-t="33.2">
       <div class="panel" style="width:860px;height:1000px;padding:0;overflow:hidden">
@@ -302,6 +302,7 @@ function render(t){
   });
   // re-blur step headline on each swap
   const sa=STEPS[curStep].a; if(curStep>0){const p=eo(P(u,sa,0.6)),h=$('#steph'),k=$('#stepk');h.style.opacity=p;h.style.filter=`blur(${(1-p)*22}px)`;k.style.opacity=p;}
+  { const k=$('#stepk'); const sp=curStep>0?P(u,STEPS[curStep].a,0.55):1; k.style.transform=`scale(${curStep>0?0.6+0.4*eb(sp):1})`; }
   // highlight boxes
   $$('.hl').forEach(h=>{const st=+h.dataset.hl;const p=eo(P(t,st,0.5));const bx=h.querySelector('.bx');bx.style.transform=`scaleX(${p})`;bx.style.opacity=p>0?1:0;
     h.style.color=p>0.3?'var(--amber)':'var(--text)';});

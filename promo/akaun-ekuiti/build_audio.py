@@ -121,7 +121,7 @@ impact(47.95,0.35);
 # CTA pulse heartbeat
 for k in range(6): pop(U+32.6+k*1.57,0.05,440)
 
-MG=0.10/max(np.abs(MUSL).max(),1e-9); _a=np.abs(np.stack([L,R])); SG=1.7375  # fixed SFX bus gain (was percentile-normalised)
+MG=0.07/max(np.abs(MUSL).max(),1e-9); _a=np.abs(np.stack([L,R])); SG=1.7375  # fixed SFX bus gain (was percentile-normalised)
 L=np.tanh(L*SG)/SG; R=np.tanh(R*SG)/SG  # soft-limit big hits
 L=MUSL*MG+L*SG; R=MUSR*MG+R*SG
 mix=np.stack([L,R],1); peak=np.abs(mix).max(); mix=mix/peak*0.89
