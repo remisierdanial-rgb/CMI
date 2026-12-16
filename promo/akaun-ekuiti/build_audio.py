@@ -111,7 +111,7 @@ for t in [2.6,3.4,4.2,5.0,5.8]: whoosh(t,0.07,0.35); pop(t+0.05,0.10,660+110*[2.
 pops=[float(v) for v in re.findall(r'data-fx="pop" data-t="([\d.]+)"',html)]
 for t in pops: pop(t,0.07 if 19<t<21 else 0.10)
 U=19.8
-typing(U+15.9,U+16.6,11); typing(U+16.7,U+17.3,14); typing(U+17.35,U+17.8,12); pop(U+17.85,0.12,520)
+typing(U+15.9,U+16.6,13); typing(U+16.7,U+17.3,14); typing(U+17.35,U+17.8,12); pop(U+17.85,0.12,520)
 riser(U+18.6,U+20.6,0.03)
 ding(U+19.6,84); ding(U+20.2,88)
 success(U+21.8); typing(U+22.6,U+23.3,7)
@@ -121,7 +121,7 @@ impact(49.95,0.35);
 # CTA pulse heartbeat
 for k in range(6): pop(U+32.6+k*1.57,0.05,440)
 
-MG=0.30/max(np.abs(MUSL).max(),1e-9); _a=np.abs(np.stack([L,R])); SG=0.85/max(np.percentile(_a[_a>1e-3],99.5),1e-9)
+MG=0.14/max(np.abs(MUSL).max(),1e-9); _a=np.abs(np.stack([L,R])); SG=0.75/max(np.percentile(_a[_a>1e-3],99.5),1e-9)
 L=np.tanh(L*SG)/SG; R=np.tanh(R*SG)/SG  # soft-limit big hits
 L=MUSL*MG+L*SG; R=MUSR*MG+R*SG
 mix=np.stack([L,R],1); peak=np.abs(mix).max(); mix=mix/peak*0.89
