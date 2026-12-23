@@ -117,6 +117,9 @@
     return sc; };
   /* ---- chart-pattern lesson. rows = [[LABEL, text, a, color]] ---- */
   Z.lesson = o => Z.chart(Object.assign({ h: 610 }, o, { panel: Object.assign({ fs: 20 }, o.panel) }));
+  /* entry / SL / target boxes with price labels. li = index where labels end */
+  Z.tr = (i, e, s, t, a, li, o = {}) => { const up = t > e; return [Object.assign({ k: 'trade', i, entry: e, sl: s, tp: t, a, to: li }, o), ...[['TARGET ', t, C.bull, up ? -18 : 18], ['ENTRY ', e, C.text, 0], ['SL ', s, C.bear, up ? 18 : -18]].map(([l, p, c, dy], j) => ({ k: 'label', i: li, p, t: l + p.toFixed(2), c, dy, anchor: 'end', a: [[].concat(a)[0], ([].concat(a)[1] || 0) + .4 + j * .15], u: o.u }))]; };
+  Z.rr = (e, s, t) => Math.abs(t - e) / Math.abs(e - s);
   Z.plan = (S0, rows) => ({ kicker: 'TRADE PLAN · RM PER SHARE', kv: true, step: 52, rows });
 
   Z.episode = (n, title, scenes, checks) => { scenes[0].lead = 3.3; const E = { id: `m3v0${n}`, theme: 'eq', intro: 3.05, badge: 'M3', hl1: 'MODULE 3 · READING CHART & MARKET', hl2: 'CAPITAL MARKET INSTITUTE · EQUITY SERIES', video: `VIDEO 0${n}`, title, scenes, checks: () => (checks ? checks() : []).concat(scenes.flatMap(s => s.chk || [])) }; if (br) window.EPISODE = E; return E; };

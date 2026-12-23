@@ -1,0 +1,535 @@
+1
+00:00:04,050 --> 00:00:09,550
+Dua hari dagangan. Harga pembukaan sama, dan harga penutup juga sama.
+
+2
+00:00:09,630 --> 00:00:13,362
+Hari pertama tenang. Harga hampir tidak bergerak jauh.
+
+3
+00:00:13,442 --> 00:00:18,312
+Hari kedua, harga jatuh dengan teruk, kemudian pulih semula sebelum pasaran ditutup.
+
+4
+00:00:18,392 --> 00:00:24,396
+Jika anda hanya melihat harga penutup, anda terlepas seluruh cerita itu. Candlestick merekodkannya.
+
+5
+00:00:26,176 --> 00:00:29,241
+Selamat datang ke Video 2: membaca candlestick.
+
+6
+00:00:29,321 --> 00:00:34,809
+Kita mula dengan anatomi: open, high, low, close, badan dan wick.
+
+7
+00:00:34,889 --> 00:00:39,352
+Kemudian kita lihat bagaimana setiap candle terbentuk, dan apa maksud harga penutup.
+
+8
+00:00:39,432 --> 00:00:44,538
+Selepas itu, sembilan corak yang biasa, bersama pengesahan dan invalidation masing-masing.
+
+9
+00:00:44,618 --> 00:00:48,647
+Dan yang paling penting: kenapa satu candle sahaja tidak pernah cukup.
+
+10
+00:00:50,927 --> 00:00:57,689
+Satu candle merumuskan satu tempoh masa: satu minggu, satu hari, atau 5 minit, bergantung pada carta anda.
+
+11
+00:00:57,769 --> 00:01:00,399
+Open ialah harga dagangan pertama dalam tempoh itu.
+
+12
+00:01:00,479 --> 00:01:04,983
+High ialah harga tertinggi yang dicapai. Low ialah harga terendah.
+
+13
+00:01:05,063 --> 00:01:10,285
+Close ialah harga terakhir. Ramai penganalisis memberi perhatian paling banyak kepadanya.
+
+14
+00:01:10,365 --> 00:01:17,097
+Jika close lebih tinggi daripada open, candle itu bullish. Jika lebih rendah, ia bearish.
+
+15
+00:01:17,177 --> 00:01:22,733
+Warna hanya satu tetapan. Dalam video ini, hijau ialah bullish dan merah ialah bearish.
+
+16
+00:01:24,513 --> 00:01:30,092
+Bahagian tebal dipanggil real body. Ia jarak antara open dan close.
+
+17
+00:01:30,172 --> 00:01:35,672
+Garis nipis di atas ialah upper wick. Harga pernah sampai ke sana, tetapi tidak ditutup di sana.
+
+18
+00:01:35,752 --> 00:01:41,454
+Garis nipis di bawah ialah lower wick. Konsepnya sama, di arah yang bertentangan.
+
+19
+00:01:41,534 --> 00:01:44,744
+Badan yang besar menunjukkan satu pihak menguasai tempoh itu.
+
+20
+00:01:44,824 --> 00:01:50,806
+Badan yang kecil menunjukkan open dan close hampir sama. Tiada pihak yang jelas menang.
+
+21
+00:01:50,886 --> 00:01:55,819
+Besar atau kecil mesti dibandingkan dengan candle berhampiran, bukan dengan satu ukuran tetap.
+
+22
+00:01:57,599 --> 00:02:03,799
+Mari lihat satu candle harian terbentuk secara langsung. Pasaran dibuka pada 2.10.
+
+23
+00:02:03,879 --> 00:02:12,749
+Penjual menguasai separuh pertama hari itu. Harga jatuh ke 1.96. Pada saat ini, candle kelihatan sangat bearish.
+
+24
+00:02:12,829 --> 00:02:17,320
+Kemudian pembeli bertindak balas, dan harga naik semula hingga ke penutup.
+
+25
+00:02:17,400 --> 00:02:22,622
+Badan merah yang besar tadi hilang. Yang tinggal ialah wick bawah yang panjang.
+
+26
+00:02:22,702 --> 00:02:27,017
+Wick ini menunjukkan penolakan: harga yang lebih rendah telah diuji, tetapi tidak dapat bertahan.
+
+27
+00:02:28,797 --> 00:02:35,244
+Sekarang yang sebaliknya. Harga dibuka pada 2.10 dan naik dengan pantas ke 2.25.
+
+28
+00:02:35,324 --> 00:02:40,826
+Tetapi ia tidak dapat bertahan. Penjual menolaknya semula, dan ia ditutup berhampiran tempat ia bermula.
+
+29
+00:02:40,906 --> 00:02:43,942
+Sesiapa yang membeli di puncak kini berada dalam kerugian.
+
+30
+00:02:44,022 --> 00:02:49,890
+Tetapi wick panjang bukan bermakna harga mesti berpatah. Ia hanya memberitahu apa yang berlaku pada hari itu.
+
+31
+00:02:51,670 --> 00:02:57,943
+Kadangkala tiada siapa menang. Harga naik, kemudian turun, kemudian naik semula.
+
+32
+00:02:58,023 --> 00:03:03,624
+Akhirnya ia ditutup hampir tepat pada harga pembukaan. Ini dipanggil doji.
+
+33
+00:03:03,704 --> 00:03:09,756
+Doji menggambarkan keseimbangan sementara, atau ketidakpastian. Dengan sendirinya, ia bersifat neutral.
+
+34
+00:03:11,536 --> 00:03:17,574
+Kenapa harga penutup begitu penting? Lihat dua carta ini, dengan paras resistance yang sama.
+
+35
+00:03:17,654 --> 00:03:25,223
+Di kiri, harga menembusi paras itu semasa hari dagangan, tetapi ditutup semula di bawahnya. Pasaran menolak harga tersebut.
+
+36
+00:03:25,303 --> 00:03:32,322
+Di kanan, high-nya sama. Tetapi kali ini harga ditutup di atas paras, dan bertahan pada hari berikutnya.
+
+37
+00:03:32,402 --> 00:03:37,056
+Itu lebih hampir kepada penerimaan harga: pasaran sanggup berdagang di atas paras itu.
+
+38
+00:03:37,136 --> 00:03:42,811
+Sebab itu, tunggu candle ditutup. Candle yang belum selesai masih boleh bertukar rupa sepenuhnya.
+
+39
+00:03:44,591 --> 00:03:49,150
+Candle tidak dibaca satu persatu. Bacalah ia sebagai sebahagian daripada trend.
+
+40
+00:03:49,230 --> 00:03:53,266
+Dalam uptrend ini, candle yang mengikut trend mempunyai badan yang lebih besar.
+
+41
+00:03:53,346 --> 00:03:59,471
+Semasa pullback, badannya mengecil. Penjual ada, tetapi mereka tidak membuat banyak kemajuan.
+
+42
+00:03:59,551 --> 00:04:03,567
+Kemudian badan besar kembali ke arah trend asal.
+
+43
+00:04:03,647 --> 00:04:10,060
+Jika sebaliknya berlaku, iaitu badan pullback menjadi lebih besar daripada badan kenaikan, itu tanda untuk berhati-hati.
+
+44
+00:04:11,840 --> 00:04:14,068
+Candle boleh memainkan dua peranan yang berbeza.
+
+45
+00:04:14,148 --> 00:04:21,979
+Candle continuation muncul dalam arah trend, selalunya selepas satu rehat. Ia mencadangkan trend itu mungkin bersambung.
+
+46
+00:04:22,059 --> 00:04:29,435
+Candle reversal muncul selepas satu pergerakan yang panjang, dan bertentangan dengannya. Ia mencadangkan pergerakan itu mungkin melemah.
+
+47
+00:04:29,515 --> 00:04:35,015
+Perhatikan perkataan "mungkin". Kedua-duanya memerlukan pengesahan daripada harga seterusnya.
+
+48
+00:04:36,795 --> 00:04:43,835
+Corak pertama, hammer. Badan kecil di bahagian atas, dengan wick bawah sekurang-kurangnya dua kali ganda badan.
+
+49
+00:04:43,915 --> 00:04:47,867
+Konteksnya ialah selepas penurunan, sebaiknya berhampiran kawasan support.
+
+50
+00:04:47,947 --> 00:04:54,732
+Tafsirannya: tekanan jualan berjaya diserap dalam tempoh itu. Warna badan kurang penting.
+
+51
+00:04:54,812 --> 00:04:59,053
+Pengesahan boleh datang daripada candle berikutnya yang ditutup di atas high hammer.
+
+52
+00:04:59,133 --> 00:05:03,580
+Jika harga berdagang di bawah low hammer, tafsiran itu terbatal.
+
+53
+00:05:03,660 --> 00:05:09,004
+Kesilapan biasa: memanggil setiap wick bawah yang panjang sebagai hammer, tanpa melihat trend sebelumnya.
+
+54
+00:05:10,784 --> 00:05:14,009
+Hanging man mempunyai bentuk yang sama seperti hammer.
+
+55
+00:05:14,089 --> 00:05:19,768
+Yang berbeza hanyalah lokasi. Ia muncul selepas kenaikan, bukan selepas penurunan.
+
+56
+00:05:19,848 --> 00:05:25,172
+Ia memberi amaran bahawa jualan yang kuat sudah muncul dalam uptrend, walaupun pembeli sempat memulihkannya.
+
+57
+00:05:25,252 --> 00:05:31,028
+Pengesahan sangat penting di sini. Cari penutupan di bawah badan candle itu.
+
+58
+00:05:31,108 --> 00:05:35,023
+Jika harga naik melepasi high corak, amaran itu terbatal.
+
+59
+00:05:35,103 --> 00:05:40,337
+Kesilapan biasa: terus menjual hanya kerana bentuknya, sedangkan uptrend masih kukuh.
+
+60
+00:05:42,117 --> 00:05:47,937
+Shooting star ialah terbalikannya. Badan kecil di bawah, dengan wick atas yang panjang.
+
+61
+00:05:48,017 --> 00:05:51,527
+Ia muncul selepas kenaikan, sebaiknya berhampiran resistance.
+
+62
+00:05:51,607 --> 00:05:56,354
+Tafsirannya: harga lebih tinggi telah diuji, tetapi ditolak sebelum penutup.
+
+63
+00:05:56,434 --> 00:05:59,883
+Pengesahan boleh datang daripada penutupan di bawah low corak ini.
+
+64
+00:05:59,963 --> 00:06:03,039
+Pergerakan melepasi high-nya membatalkan tafsiran itu.
+
+65
+00:06:03,119 --> 00:06:08,545
+Kesilapan biasa: menganggap setiap shooting star sebagai puncak, walaupun trend sangat kuat.
+
+66
+00:06:10,325 --> 00:06:13,441
+Inverted hammer berkongsi bentuk dengan shooting star.
+
+67
+00:06:13,521 --> 00:06:15,515
+Tetapi ia muncul selepas penurunan.
+
+68
+00:06:15,595 --> 00:06:19,697
+Pembeli cuba menaikkan harga, walaupun percubaan pertama itu tidak bertahan.
+
+69
+00:06:19,777 --> 00:06:26,020
+Kerana harga ditutup jauh daripada high, corak ini sangat memerlukan pengesahan: penutupan kukuh di atasnya.
+
+70
+00:06:26,100 --> 00:06:29,304
+Penurunan di bawah low corak membatalkan idea itu.
+
+71
+00:06:29,384 --> 00:06:34,954
+Kesilapan biasa: menganggapnya sekuat hammer. Ia hanya petunjuk awal.
+
+72
+00:06:36,734 --> 00:06:43,495
+Bullish engulfing memerlukan dua candle. Badan hijau menutupi keseluruhan badan merah sebelumnya.
+
+73
+00:06:43,575 --> 00:06:45,480
+Ia dicari selepas penurunan.
+
+74
+00:06:45,560 --> 00:06:52,238
+Tafsirannya: pembeli bukan sahaja menghentikan jualan, tetapi membalikkan kerugian tempoh sebelumnya.
+
+75
+00:06:52,318 --> 00:06:56,188
+Pengesahan: harga seterusnya ditutup di atas high corak.
+
+76
+00:06:56,268 --> 00:06:59,555
+Invalidation berada di bawah low kedua-dua candle.
+
+77
+00:06:59,635 --> 00:07:05,744
+Kesilapan biasa: membandingkan wick. Definisi klasik hanya melihat real body.
+
+78
+00:07:07,524 --> 00:07:14,072
+Bearish engulfing ialah versi sebaliknya. Badan merah menutupi keseluruhan badan hijau sebelumnya.
+
+79
+00:07:14,152 --> 00:07:16,098
+Ia dicari selepas kenaikan.
+
+80
+00:07:16,178 --> 00:07:19,051
+Penjual telah membalikkan keuntungan tempoh sebelumnya.
+
+81
+00:07:19,131 --> 00:07:22,181
+Pengesahan: penutupan di bawah low corak.
+
+82
+00:07:22,261 --> 00:07:25,728
+Invalidation: harga bergerak melepasi high corak.
+
+83
+00:07:25,808 --> 00:07:31,400
+Kesilapan biasa: menggunakannya di tengah-tengah julat mendatar, di mana corak ini kerap muncul tanpa makna.
+
+84
+00:07:33,180 --> 00:07:36,967
+Doji: open dan close sama, atau hampir sama.
+
+85
+00:07:37,047 --> 00:07:41,249
+Ia lebih bermakna selepas pergerakan yang panjang, berbanding di dalam pasaran mendatar.
+
+86
+00:07:41,329 --> 00:07:47,193
+Ia menunjukkan keraguan. Pergerakan berhenti seketika, tetapi belum tentu berpatah.
+
+87
+00:07:47,273 --> 00:07:54,028
+Arah datang daripada candle seterusnya. Dalam contoh ini, harga ditutup di bawah low doji.
+
+88
+00:07:54,108 --> 00:07:59,227
+Jika harga sebaliknya bergerak melepasi high doji, bacaan bearish itu terbatal.
+
+89
+00:07:59,307 --> 00:08:05,860
+Kesilapan biasa: membaca doji sebagai reversal automatik. Trend selalu bersambung selepas doji.
+
+90
+00:08:07,640 --> 00:08:14,073
+Morning star menggunakan tiga candle: badan merah yang panjang, badan kecil, dan badan hijau yang panjang.
+
+91
+00:08:14,153 --> 00:08:19,932
+Ia muncul selepas penurunan. Candle ketiga patut ditutup jauh ke dalam badan candle pertama.
+
+92
+00:08:20,012 --> 00:08:24,793
+Ceritanya: jualan kuat, kemudian keraguan, kemudian pembeli mengambil alih.
+
+93
+00:08:24,873 --> 00:08:28,368
+Pengesahan: harga ditutup di atas high corak.
+
+94
+00:08:28,448 --> 00:08:32,397
+Invalidation: harga berdagang di bawah low terendah corak.
+
+95
+00:08:32,477 --> 00:08:39,433
+Kesilapan biasa: mengumumkannya sebelum candle ketiga ditutup. Sesetengah definisi juga memerlukan gap.
+
+96
+00:08:41,213 --> 00:08:47,421
+Evening star ialah pasangannya: badan hijau yang panjang, badan kecil, kemudian badan merah yang panjang.
+
+97
+00:08:47,501 --> 00:08:49,378
+Ia muncul selepas kenaikan.
+
+98
+00:08:49,458 --> 00:08:52,379
+Belian menjadi perlahan, kemudian penjual mengambil alih.
+
+99
+00:08:52,459 --> 00:08:55,508
+Pengesahan: penutupan di bawah low corak.
+
+100
+00:08:55,588 --> 00:08:59,428
+Invalidation: harga bergerak melepasi high tertinggi corak.
+
+101
+00:08:59,508 --> 00:09:04,588
+Kesilapan biasa: mengabaikan trend pada timeframe lebih tinggi, yang mungkin masih kuat menaik.
+
+102
+00:09:06,368 --> 00:09:11,492
+Perhatikan sesuatu yang menarik. Empat corak ini hanya mempunyai dua bentuk.
+
+103
+00:09:11,572 --> 00:09:16,688
+Wick bawah yang panjang: hammer selepas penurunan, hanging man selepas kenaikan.
+
+104
+00:09:16,768 --> 00:09:22,450
+Wick atas yang panjang: inverted hammer selepas penurunan, shooting star selepas kenaikan.
+
+105
+00:09:22,530 --> 00:09:26,882
+Bentuk memberi anda soalan. Lokasi memberi anda maknanya.
+
+106
+00:09:28,662 --> 00:09:31,446
+Inilah hammer yang cantik, selepas satu penurunan.
+
+107
+00:09:31,526 --> 00:09:37,160
+Seorang pemula membeli serta-merta. Tetapi harga tidak pernah ditutup di atas high hammer itu.
+
+108
+00:09:37,240 --> 00:09:41,842
+Sebaliknya, ia menembusi low hammer, dan downtrend bersambung.
+
+109
+00:09:41,922 --> 00:09:48,305
+Kenapa? Satu candle hanya mewakili satu tempoh. Trend dibina daripada banyak tempoh.
+
+110
+00:09:48,385 --> 00:09:54,626
+Reversal memerlukan lebih banyak bukti: konteks, pengesahan, dan akhirnya perubahan dalam struktur swing.
+
+111
+00:09:56,406 --> 00:09:58,487
+Gunakan urutan ini untuk mana-mana candle.
+
+112
+00:09:58,567 --> 00:10:07,391
+Pertama, trend: apa yang berlaku sebelum candle ini? Kedua, lokasi: adakah ia di support, resistance, atau di tengah-tengah?
+
+113
+00:10:07,471 --> 00:10:12,473
+Ketiga, badan dan wick: siapa menguasai, dan harga mana yang ditolak?
+
+114
+00:10:12,553 --> 00:10:19,844
+Keempat, penutup: tunggu sehingga candle selesai. Kelima, pengesahan daripada harga seterusnya.
+
+115
+00:10:19,924 --> 00:10:24,060
+Dan keenam, invalidation: harga yang membuktikan bacaan anda salah.
+
+116
+00:10:25,840 --> 00:10:30,442
+Semakan pengetahuan. Hentikan video seketika dan cuba jawab dahulu.
+
+117
+00:10:30,522 --> 00:10:38,176
+Soalan satu. Badan kecil dengan wick bawah yang panjang muncul selepas kenaikan kuat. Apakah namanya?
+
+118
+00:10:38,256 --> 00:10:42,785
+Hanging man. Bentuk yang sama selepas penurunan dipanggil hammer.
+
+119
+00:10:42,865 --> 00:10:50,829
+Soalan dua. Harga menembusi resistance semasa hari dagangan, tetapi ditutup di bawahnya. Adakah breakout itu sah?
+
+120
+00:10:50,909 --> 00:10:55,741
+Tidak. Penutup menunjukkan harga lebih tinggi itu tidak diterima pada hari tersebut.
+
+121
+00:10:55,821 --> 00:11:02,734
+Soalan tiga. Morning star yang sempurna terbentuk dalam downtrend. Adakah reversal sudah disahkan?
+
+122
+00:11:02,814 --> 00:11:07,779
+Belum. Cari pengesahan, kemudian perubahan dalam struktur swing.
+
+123
+00:11:09,959 --> 00:11:11,314
+Mari kita rumuskan.
+
+124
+00:11:11,394 --> 00:11:16,221
+Setiap candle menyimpan empat harga: open, high, low dan close.
+
+125
+00:11:16,301 --> 00:11:19,991
+Badan menunjukkan penguasaan, dan wick menunjukkan harga yang ditolak.
+
+126
+00:11:20,071 --> 00:11:22,646
+Penutup memberitahu kita harga mana yang diterima.
+
+127
+00:11:22,726 --> 00:11:26,401
+Bentuk yang sama boleh membawa maksud berbeza, bergantung pada lokasi.
+
+128
+00:11:26,481 --> 00:11:29,929
+Sentiasa cari pengesahan, dan tentukan invalidation.
+
+129
+00:11:30,009 --> 00:11:32,963
+Dan satu candle sahaja tidak pernah mengesahkan reversal.
+
+130
+00:11:35,343 --> 00:11:37,290
+Anda telah selesai Video 2.
+
+131
+00:11:37,370 --> 00:11:43,784
+Seterusnya, kita kembali kepada prinsip: empat peraturan Technical Analysis, dan dari mana ia sebenarnya datang.
+
+132
+00:11:46,364 --> 00:11:49,268
+Rujukan untuk video ini dipaparkan di skrin.
+
+133
+00:11:53,048 --> 00:12:01,403
+Video ini untuk tujuan pendidikan sahaja. Ia bukan nasihat pelaburan atau cadangan untuk membeli atau menjual mana-mana sekuriti.
+
+134
+00:12:01,483 --> 00:12:07,273
+Capital Market Institute. Understanding Markets. Building Knowledge.

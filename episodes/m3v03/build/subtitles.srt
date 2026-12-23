@@ -1,0 +1,355 @@
+1
+00:00:04,050 --> 00:00:08,877
+Syarikat pertama mengumumkan keuntungan yang baik. Harga gagal naik.
+
+2
+00:00:08,957 --> 00:00:15,133
+Syarikat kedua mengumumkan keputusan yang lemah. Harga berhenti jatuh, dan mula naik.
+
+3
+00:00:15,213 --> 00:00:20,336
+Syarikat ketiga membuat pengumuman yang tidak dijangka. Harga melompat dalam sekelip mata.
+
+4
+00:00:20,416 --> 00:00:25,920
+Tiga reaksi yang nampak pelik. Beberapa prinsip lama boleh membantu kita memikirkannya.
+
+5
+00:00:27,700 --> 00:00:31,843
+Selamat datang ke Video 3: empat peraturan Technical Analysis.
+
+6
+00:00:31,923 --> 00:00:35,159
+Pertama, kita jelaskan dari mana peraturan ini datang, dengan jujur.
+
+7
+00:00:35,239 --> 00:00:39,908
+Kemudian, tiga prinsip klasik, bersama contoh dan had masing-masing.
+
+8
+00:00:39,988 --> 00:00:44,114
+Selepas itu, prinsip keempat yang kami tambah untuk tujuan pengajaran.
+
+9
+00:00:44,194 --> 00:00:47,599
+Dan akhirnya, kita gunakan keempat-empatnya pada satu carta.
+
+10
+00:00:49,879 --> 00:00:55,303
+Mari kita jujur: tiada empat undang-undang Technical Analysis yang diiktiraf di seluruh dunia.
+
+11
+00:00:55,383 --> 00:01:03,273
+Pada awal abad ke-20, Charles Dow menulis tentang tingkah laku pasaran. Penulis lain kemudian menyusunnya menjadi Dow Theory.
+
+12
+00:01:03,353 --> 00:01:09,698
+Dua prinsip pertama berkait rapat dengannya: pasaran mendiskaun maklumat, dan harga bergerak dalam trend.
+
+13
+00:01:09,778 --> 00:01:15,966
+Prinsip ketiga, sejarah cenderung berulang, biasanya diajar bersama kedua-duanya dalam buku teks moden.
+
+14
+00:01:16,046 --> 00:01:22,390
+Yang keempat ialah prinsip pengajaran tambahan dalam kursus ini. Ia bukan prinsip klasik Dow Theory.
+
+15
+00:01:22,470 --> 00:01:26,471
+Jadi anggaplah keempat-empatnya sebagai cara berfikir, bukan undang-undang alam.
+
+16
+00:01:28,251 --> 00:01:33,496
+Peraturan pertama: harga cenderung mencerminkan maklumat yang diketahui, serta jangkaan tentang masa depan.
+
+17
+00:01:33,576 --> 00:01:38,923
+Kembali kepada syarikat pertama. Keuntungannya positif, tetapi harga gagal naik.
+
+18
+00:01:39,002 --> 00:01:46,879
+Mungkin pasaran sudah menjangkakannya. Mungkin pasaran mahukan lebih lagi. Atau mungkin faktor lain sedang mempengaruhi harga.
+
+19
+00:01:46,959 --> 00:01:52,210
+Syarikat kedua pula menunjukkan sebaliknya: berita lemah mungkin tidak seburuk yang ditakuti.
+
+20
+00:01:52,290 --> 00:01:58,403
+Jadi soalan yang lebih baik bukan "adakah berita ini bagus?", tetapi "bagaimana harga bertindak balas terhadapnya?"
+
+21
+00:02:00,183 --> 00:02:04,287
+Tetapi berhati-hati dengan peraturan ini. Ia sering disalah ertikan.
+
+22
+00:02:04,367 --> 00:02:10,869
+Ia tidak bermakna carta mengetahui segala-galanya. Maklumat yang benar-benar baharu boleh menyebabkan gap, seperti di sini.
+
+23
+00:02:10,949 --> 00:02:17,298
+Ia tidak bermakna harga sentiasa adil. Pasaran boleh terlalu optimistik, atau terlalu takut.
+
+24
+00:02:17,378 --> 00:02:22,842
+Dan ia tidak memberitahu kita sebab sebenar sesuatu pergerakan. Itu kekal sebagai tafsiran.
+
+25
+00:02:24,622 --> 00:02:27,351
+Peraturan kedua: harga bergerak dalam trend.
+
+26
+00:02:27,431 --> 00:02:34,763
+Dow Theory membezakan beberapa lapisan. Trend utama ialah arah besar, yang boleh berlangsung selama berbulan-bulan atau lebih.
+
+27
+00:02:34,843 --> 00:02:40,066
+Di dalamnya terdapat reaksi sekunder: pergerakan yang bertentangan dengan arah besar buat sementara waktu.
+
+28
+00:02:40,146 --> 00:02:43,802
+Dan pergerakan harian yang kecil, yang kebanyakannya hanyalah bunyi bising.
+
+29
+00:02:43,882 --> 00:02:49,546
+Idea praktikalnya: satu trend dianggap masih berjalan sehingga ada bukti yang jelas bahawa ia telah berubah.
+
+30
+00:02:51,326 --> 00:02:55,749
+Peraturan ini juga ada hadnya. Pasaran tidak sentiasa berada dalam trend.
+
+31
+00:02:55,829 --> 00:03:00,799
+Dalam pasaran mendatar seperti ini, orang yang membeli setiap kenaikan akan sering tersilap.
+
+32
+00:03:00,879 --> 00:03:05,864
+Ini dipanggil whipsaw: signal ke satu arah, diikuti dengan pembalikan yang cepat.
+
+33
+00:03:05,944 --> 00:03:11,994
+Dan trend hanya jelas selepas ia berjalan. Pada permulaannya, tiada sesiapa yang pasti.
+
+34
+00:03:12,074 --> 00:03:17,547
+Jadi peraturan kedua bermakna: kenal pasti sama ada trend wujud, sebelum anda mengikutnya.
+
+35
+00:03:19,327 --> 00:03:22,345
+Peraturan ketiga: sejarah cenderung berulang.
+
+36
+00:03:22,425 --> 00:03:26,630
+Bukan kerana carta itu ajaib, tetapi kerana peserta pasaran ialah manusia.
+
+37
+00:03:26,710 --> 00:03:33,192
+Selepas kejatuhan, ramai yang masih ragu-ragu. Apabila harga naik, keyakinan mula tumbuh.
+
+38
+00:03:33,272 --> 00:03:37,229
+Hampir di puncak, keghairahan dan rasa takut ketinggalan menjadi biasa.
+
+39
+00:03:37,309 --> 00:03:41,603
+Kemudian datang penafian, dan akhirnya ketakutan, apabila harga terus jatuh.
+
+40
+00:03:41,683 --> 00:03:48,582
+Emosi ini tidak boleh diukur secara tepat pada carta. Tetapi ia satu sebab kenapa bentuk yang serupa muncul semula.
+
+41
+00:03:50,362 --> 00:03:53,483
+Tetapi "cenderung berulang" bukan bermaksud "akan berulang".
+
+42
+00:03:53,563 --> 00:03:58,502
+Tiga carta ini bermula dengan sejarah yang sama: satu kenaikan, kemudian julat yang sempit.
+
+43
+00:03:58,582 --> 00:04:00,415
+Yang pertama menembusi ke atas.
+
+44
+00:04:00,495 --> 00:04:02,478
+Yang kedua menembusi ke bawah.
+
+45
+00:04:02,558 --> 00:04:05,135
+Yang ketiga terus bergerak mendatar.
+
+46
+00:04:05,215 --> 00:04:11,929
+Berhati-hati juga dengan ingatan kita. Kita cenderung mengingati corak yang berjaya, dan melupakan yang gagal.
+
+47
+00:04:13,709 --> 00:04:18,121
+Peraturan keempat ialah prinsip pengajaran kami: struktur pasaran dan pengesahan adalah penting.
+
+48
+00:04:18,201 --> 00:04:26,763
+Ia mempunyai tujuh bahagian. Trend: ke mana arah umum? Struktur swing: adakah high dan low masih menyokongnya?
+
+49
+00:04:26,843 --> 00:04:34,013
+Support dan resistance: di mana harga pernah bertindak balas? Volume: adakah penyertaan menyokong pergerakan itu?
+
+50
+00:04:34,093 --> 00:04:40,924
+Pengesahan: adakah harga benar-benar melakukan apa yang kita jangkakan? Invalidation: harga mana yang membuktikan kita salah?
+
+51
+00:04:41,004 --> 00:04:45,044
+Dan pengurusan risiko: berapa yang kita sanggup rugi jika salah?
+
+52
+00:04:45,124 --> 00:04:50,653
+Tiga peraturan pertama menerangkan pasaran. Yang keempat mengawal keputusan kita.
+
+53
+00:04:52,433 --> 00:04:59,108
+Lihat peraturan keempat dalam amalan. Saham ini menaik, dan menghampiri resistance buat kali kedua.
+
+54
+00:04:59,188 --> 00:05:01,979
+Membeli di sini bermakna meneka bahawa paras ini akan ditembusi.
+
+55
+00:05:02,059 --> 00:05:06,440
+Kemudian harga ditutup di atas resistance, dengan volume yang jauh lebih tinggi daripada biasa.
+
+56
+00:05:06,520 --> 00:05:12,004
+Harga menguji semula kawasan itu dan bertahan. Sekarang ada lebih banyak bukti.
+
+57
+00:05:12,084 --> 00:05:17,496
+Tetapi kita masih memerlukan invalidation: satu penutupan di bawah low terakhir akan merosakkan struktur ini.
+
+58
+00:05:17,576 --> 00:05:23,946
+Menunggu pengesahan bermakna membayar harga yang sedikit lebih tinggi. Itu kos bagi bukti tambahan.
+
+59
+00:05:25,726 --> 00:05:29,397
+Sekarang gunakan keempat-empat peraturan pada satu carta hipotetikal.
+
+60
+00:05:29,477 --> 00:05:35,342
+Peraturan satu: perhatikan reaksi. Harga berundur, tetapi penurunannya terkawal.
+
+61
+00:05:35,422 --> 00:05:41,974
+Peraturan dua: trend. High dan low terus meningkat, jadi trend dianggap masih berjalan.
+
+62
+00:05:42,054 --> 00:05:50,971
+Peraturan tiga: tingkah laku berulang. Pembeli pernah muncul di sekitar high lama. Mereka mungkin muncul lagi, atau mungkin tidak.
+
+63
+00:05:51,051 --> 00:05:58,143
+Peraturan empat: tunggu pengesahan. Selepas penolakan harga rendah, candle seterusnya ditutup lebih tinggi.
+
+64
+00:05:58,223 --> 00:06:04,038
+Invalidation berada di bawah low pullback. Hanya selepas itu, kita bercakap tentang entry.
+
+65
+00:06:04,118 --> 00:06:11,596
+Dalam contoh ini harga bersambung naik. Dalam contoh lain, ia mungkin tidak, dan sebab itulah kita menentukan risiko dahulu.
+
+66
+00:06:13,376 --> 00:06:15,370
+Setiap peraturan boleh disalahgunakan.
+
+67
+00:06:15,450 --> 00:06:19,984
+Peraturan satu dijadikan alasan untuk mengabaikan berita dan asas syarikat sepenuhnya.
+
+68
+00:06:20,064 --> 00:06:23,928
+Peraturan dua dijadikan alasan untuk mengejar harga selepas kenaikan yang panjang.
+
+69
+00:06:24,008 --> 00:06:27,768
+Peraturan tiga dijadikan alasan untuk mempercayai bahawa corak "mesti menjadi".
+
+70
+00:06:27,848 --> 00:06:35,235
+Dan peraturan empat dijadikan alasan untuk menunggu selama-lamanya. Pengesahan mengurangkan ketidakpastian, tetapi tidak pernah menghapuskannya.
+
+71
+00:06:37,015 --> 00:06:41,618
+Semakan pengetahuan. Hentikan video seketika dan cuba jawab dahulu.
+
+72
+00:06:41,698 --> 00:06:46,314
+Soalan satu. Peraturan manakah yang bukan prinsip klasik?
+
+73
+00:06:46,394 --> 00:06:50,856
+Peraturan keempat. Ia prinsip pengajaran tambahan dalam kursus ini.
+
+74
+00:06:50,936 --> 00:06:58,577
+Soalan dua. Keuntungan positif, tetapi tiada rally. Adakah carta membuktikan berita itu sudah diambil kira?
+
+75
+00:06:58,657 --> 00:07:04,848
+Tidak. Itu satu penjelasan yang mungkin. Faktor lain juga boleh terlibat.
+
+76
+00:07:04,928 --> 00:07:10,717
+Soalan tiga. Satu corak berjaya bulan lepas. Adakah ia akan berjaya hari ini?
+
+77
+00:07:10,797 --> 00:07:16,249
+Tidak semestinya. Corak boleh berulang tanpa menghasilkan keputusan yang sama.
+
+78
+00:07:18,429 --> 00:07:19,783
+Mari kita rumuskan.
+
+79
+00:07:19,863 --> 00:07:23,906
+Satu: pasaran cenderung mendiskaun maklumat dan jangkaan.
+
+80
+00:07:23,986 --> 00:07:27,655
+Dua: harga bergerak dalam trend, tetapi bukan sepanjang masa.
+
+81
+00:07:27,735 --> 00:07:31,580
+Tiga: sejarah cenderung berulang, tanpa keputusan yang serupa.
+
+82
+00:07:31,660 --> 00:07:37,807
+Empat: struktur dan pengesahan penting. Ini prinsip pengajaran, bukan prinsip klasik.
+
+83
+00:07:37,887 --> 00:07:39,781
+Setiap peraturan ada hadnya.
+
+84
+00:07:39,861 --> 00:07:42,372
+Dan risiko mesti ditentukan sebelum bertindak.
+
+85
+00:07:44,752 --> 00:07:46,715
+Anda telah selesai Video 3.
+
+86
+00:07:46,795 --> 00:07:52,518
+Seterusnya, kita dalami peraturan kedua: trend, struktur swing, dan fasa pasaran.
+
+87
+00:07:55,098 --> 00:07:58,002
+Rujukan untuk video ini dipaparkan di skrin.
+
+88
+00:08:01,782 --> 00:08:10,137
+Video ini untuk tujuan pendidikan sahaja. Ia bukan nasihat pelaburan atau cadangan untuk membeli atau menjual mana-mana sekuriti.
+
+89
+00:08:10,217 --> 00:08:16,006
+Capital Market Institute. Understanding Markets. Building Knowledge.

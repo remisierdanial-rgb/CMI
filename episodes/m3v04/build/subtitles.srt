@@ -1,0 +1,411 @@
+1
+00:00:04,050 --> 00:00:12,223
+Dua orang melihat saham ini. Seorang berkata, "Ia dalam uptrend." Seorang lagi berkata, "Tidak, ia sedang jatuh."
+
+2
+00:00:12,303 --> 00:00:16,152
+Kedua-duanya mungkin betul, kerana mereka mungkin mengukur perkara yang berbeza.
+
+3
+00:00:16,232 --> 00:00:19,846
+Untuk membincangkan trend dengan jelas, kita memerlukan definisi yang jelas.
+
+4
+00:00:21,626 --> 00:00:25,067
+Selamat datang ke Video 4: trend dan fasa pasaran.
+
+5
+00:00:25,147 --> 00:00:30,888
+Kita akan mengenal pasti swing yang bermakna, dan membaca uptrend, downtrend dan pasaran mendatar.
+
+6
+00:00:30,968 --> 00:00:35,499
+Kita akan lihat bagaimana trend bersambung, melemah, dan mungkin berpatah.
+
+7
+00:00:35,579 --> 00:00:39,854
+Kemudian, empat fasa kitaran pasaran, bersama had penggunaannya.
+
+8
+00:00:42,134 --> 00:00:48,381
+Trend dibina daripada swing. Swing high ialah puncak, dengan harga yang lebih rendah di kedua-dua belah.
+
+9
+00:00:48,461 --> 00:00:52,462
+Swing low ialah lembah, dengan harga yang lebih tinggi di kedua-dua belah.
+
+10
+00:00:52,542 --> 00:00:56,894
+Tetapi jika kita menanda setiap turun naik yang kecil, carta menjadi bising dan mengelirukan.
+
+11
+00:00:56,974 --> 00:01:02,126
+Jadi fokus pada swing yang bermakna: yang berbeza dengan jelas daripada pergerakan di sekelilingnya.
+
+12
+00:01:02,206 --> 00:01:07,827
+Tiada satu ukuran yang tepat. Yang penting, gunakan kaedah yang sama secara konsisten.
+
+13
+00:01:07,907 --> 00:01:12,798
+Ingat juga: sesuatu swing hanya boleh disahkan selepas harga bergerak menjauhinya.
+
+14
+00:01:14,578 --> 00:01:20,758
+Sekarang bandingkan setiap swing dengan swing sejenis yang sebelumnya. Hanya empat label diperlukan.
+
+15
+00:01:20,838 --> 00:01:27,485
+Higher high, HH: puncak lebih tinggi daripada puncak sebelumnya. Higher low, HL: lembah lebih tinggi daripada lembah sebelumnya.
+
+16
+00:01:27,565 --> 00:01:34,405
+Lower high, LH: puncak yang lebih rendah. Lower low, LL: lembah yang lebih rendah.
+
+17
+00:01:34,485 --> 00:01:39,478
+Perhatikan bahawa swing pertama tidak mempunyai label ini, kerana tiada apa untuk dibandingkan.
+
+18
+00:01:41,258 --> 00:01:44,805
+Dengan label itu, kita boleh menerangkan tiga keadaan pasaran.
+
+19
+00:01:44,885 --> 00:01:51,935
+Uptrend: siri higher high dan higher low. Pembeli sanggup bertindak pada harga yang semakin tinggi.
+
+20
+00:01:52,015 --> 00:01:58,807
+Downtrend: siri lower high dan lower low. Setiap lantunan berhenti lebih rendah daripada yang sebelumnya.
+
+21
+00:01:58,887 --> 00:02:04,267
+Sideways, atau range: high dan low berada di sekitar kawasan yang hampir sama.
+
+22
+00:02:04,347 --> 00:02:10,637
+Range bukan masalah untuk diselesaikan. Ia satu keadaan yang sah, dan ia memerlukan pendekatan yang berbeza.
+
+23
+00:02:12,417 --> 00:02:19,652
+Harga jarang naik dalam garis lurus. Pergerakan sementara menentang trend dipanggil pullback, atau retracement.
+
+24
+00:02:19,732 --> 00:02:25,811
+Kita boleh mengukur kedalamannya berbanding kenaikan sebelumnya. Di sini, kira-kira 40 peratus.
+
+25
+00:02:25,891 --> 00:02:30,136
+Pullback yang cetek dan perlahan biasanya menunjukkan tekanan jualan yang terhad.
+
+26
+00:02:30,216 --> 00:02:35,770
+Pullback yang dalam dan pantas menuntut lebih banyak perhatian, walaupun trend belum semestinya tamat.
+
+27
+00:02:35,850 --> 00:02:41,619
+Tiada peratusan ajaib yang memisahkan pullback daripada reversal. Struktur swing yang menentukannya.
+
+28
+00:02:43,399 --> 00:02:46,547
+Apabila harga keluar dari satu julat, kita menggunakan dua istilah.
+
+29
+00:02:46,627 --> 00:02:51,178
+Breakout: harga bergerak dan ditutup di atas kawasan resistance.
+
+30
+00:02:51,258 --> 00:02:55,863
+Breakdown: harga bergerak dan ditutup di bawah kawasan support.
+
+31
+00:02:55,943 --> 00:02:59,437
+Kedua-duanya boleh memulakan trend baharu, atau menyambung trend yang lama.
+
+32
+00:02:59,517 --> 00:03:03,724
+Dan kedua-duanya boleh gagal. Kita akan melihat contohnya sebentar lagi.
+
+33
+00:03:05,504 --> 00:03:09,396
+Mari ikuti satu trend dari permulaan hingga perubahan.
+
+34
+00:03:09,476 --> 00:03:15,508
+Pada mulanya trend bersambung. Setiap high dan low lebih tinggi daripada yang sebelumnya.
+
+35
+00:03:15,588 --> 00:03:21,481
+Kemudian ia melemah. High baharu masih terbentuk, tetapi hanya sedikit di atas yang lama.
+
+36
+00:03:21,561 --> 00:03:29,087
+Seterusnya, harga gagal membuat high baharu. Ini lower high yang pertama: satu amaran awal, bukan pengesahan.
+
+37
+00:03:29,167 --> 00:03:35,392
+Kemudian harga ditutup di bawah higher low terakhir yang bermakna. Struktur uptrend kini rosak.
+
+38
+00:03:35,472 --> 00:03:43,076
+Kebarangkalian reversal meningkat. Tetapi struktur yang rosak juga boleh menjadi range, bukan semestinya downtrend.
+
+39
+00:03:43,156 --> 00:03:47,603
+Dalam contoh ini, lower high dan lower low yang seterusnya melengkapkan perubahan itu.
+
+40
+00:03:49,383 --> 00:03:52,148
+Sekarang kita lihat gambaran yang lebih besar: kitaran pasaran.
+
+41
+00:03:52,228 --> 00:03:57,053
+Rangka kerja yang dikaitkan dengan Richard Wyckoff membahagikan kitaran ini kepada empat fasa.
+
+42
+00:03:57,133 --> 00:03:59,964
+Accumulation: julat selepas satu penurunan.
+
+43
+00:04:00,044 --> 00:04:02,378
+Markup: fasa menaik.
+
+44
+00:04:02,458 --> 00:04:05,121
+Distribution: julat selepas satu kenaikan.
+
+45
+00:04:05,201 --> 00:04:07,754
+Dan markdown: fasa menurun.
+
+46
+00:04:07,834 --> 00:04:13,286
+Ia satu rangka tafsiran. Ia bukan jadual yang mesti diikuti oleh setiap saham.
+
+47
+00:04:15,066 --> 00:04:20,604
+Accumulation: selepas penurunan yang panjang, harga berhenti membuat kemajuan ke bawah.
+
+48
+00:04:20,684 --> 00:04:25,699
+Ia bergerak dalam julat. Jualan dan belian menjadi lebih seimbang.
+
+49
+00:04:25,779 --> 00:04:30,339
+Yang kita perhatikan: low yang bertahan, dan percubaan untuk keluar dari bahagian atas julat.
+
+50
+00:04:30,419 --> 00:04:34,885
+Kita hanya boleh memanggilnya accumulation dengan lebih yakin selepas harga menembusi ke atas.
+
+51
+00:04:34,965 --> 00:04:40,824
+Dan carta sahaja tidak membuktikan siapa yang membeli. Nama fasa ini ialah tafsiran.
+
+52
+00:04:42,604 --> 00:04:47,582
+Markup: harga meninggalkan julat dan membentuk higher high dan higher low.
+
+53
+00:04:47,662 --> 00:04:51,281
+Pullback adalah normal, dan selalunya berhenti di atas low sebelumnya.
+
+54
+00:04:51,361 --> 00:04:55,244
+Untuk pendekatan mengikut trend, inilah fasa yang paling mudah dibaca.
+
+55
+00:04:55,324 --> 00:04:59,270
+Risikonya ialah masuk terlalu lewat, selepas kenaikan yang sudah jauh.
+
+56
+00:05:01,050 --> 00:05:05,454
+Distribution: selepas kenaikan yang panjang, kemajuan ke atas terhenti.
+
+57
+00:05:05,534 --> 00:05:09,494
+Harga kembali bergerak dalam julat, dan turun naiknya kadangkala menjadi lebih kasar.
+
+58
+00:05:09,574 --> 00:05:15,048
+Yang kita perhatikan: high baharu yang gagal bertahan, dan ujian berulang di bahagian bawah julat.
+
+59
+00:05:15,128 --> 00:05:22,892
+Sekali lagi, ia hanya jelas selepas harga menembusi ke bawah. Sebelum itu, ia mungkin sekadar rehat dalam uptrend.
+
+60
+00:05:24,672 --> 00:05:30,070
+Markdown: harga jatuh di bawah julat, dan membentuk lower high dan lower low.
+
+61
+00:05:30,150 --> 00:05:35,553
+Lantunan berlaku, dan ia boleh menjadi pantas. Tetapi ia cenderung berhenti pada paras yang lebih rendah.
+
+62
+00:05:35,633 --> 00:05:41,393
+Saham yang "murah" boleh menjadi lebih murah. Harga rendah sahaja bukan sebab untuk membeli.
+
+63
+00:05:41,473 --> 00:05:45,650
+Fasa ini akan melemah apabila low berhenti jatuh, dan kitaran mungkin bermula semula.
+
+64
+00:05:47,430 --> 00:05:50,563
+Kesilapan yang paling biasa ialah menamakan fasa terlalu awal.
+
+65
+00:05:50,643 --> 00:05:56,326
+Di kiri, satu julat selepas downtrend. Ramai akan memanggilnya accumulation.
+
+66
+00:05:56,406 --> 00:06:02,026
+Tetapi harga menembusi ke bawah. Julat itu hanyalah rehat sebelum penurunan bersambung.
+
+67
+00:06:02,106 --> 00:06:07,563
+Di kanan, satu julat selepas uptrend. Ramai akan memanggilnya distribution.
+
+68
+00:06:07,643 --> 00:06:10,873
+Tetapi harga menembusi ke atas, dan uptrend bersambung.
+
+69
+00:06:10,953 --> 00:06:14,721
+Jadi sebelum harga keluar, panggil sahaja ia dengan nama sebenarnya: satu range.
+
+70
+00:06:16,501 --> 00:06:19,022
+Ada dua lagi had yang perlu diterima.
+
+71
+00:06:19,102 --> 00:06:26,522
+Pertama, breakout tidak selalunya tulen. Harga ditutup di atas resistance, kemudian jatuh semula ke dalam julat.
+
+72
+00:06:26,602 --> 00:06:33,097
+Kedua, struktur boleh menjadi kabur. Di sini, low lebih rendah, tetapi high pula lebih tinggi.
+
+73
+00:06:33,177 --> 00:06:37,025
+Ini bukan uptrend yang jelas, dan bukan juga downtrend yang jelas.
+
+74
+00:06:37,105 --> 00:06:42,968
+"Saya tidak pasti" ialah satu analisis yang sah. Anda tidak perlu mempunyai pendapat tentang setiap carta.
+
+75
+00:06:44,748 --> 00:06:47,618
+Sekarang kita boleh menjawab soalan di awal video.
+
+76
+00:06:47,698 --> 00:06:50,344
+Carta mingguan saham ini menunjukkan uptrend.
+
+77
+00:06:50,424 --> 00:06:53,748
+Tetapi enam minggu terakhir pada carta harian menunjukkan penurunan.
+
+78
+00:06:53,828 --> 00:07:00,405
+Kedua-duanya benar pada masa yang sama. Datanya sama, hanya jaraknya yang berbeza.
+
+79
+00:07:00,485 --> 00:07:03,708
+Jadi sentiasa sebut timeframe apabila anda bercakap tentang trend.
+
+80
+00:07:05,488 --> 00:07:08,179
+Gunakan senarai semak ini setiap kali anda menilai trend.
+
+81
+00:07:08,259 --> 00:07:18,660
+Satu, pilih timeframe. Dua, tandakan swing yang bermakna. Tiga, labelkan HH, HL, LH atau LL.
+
+82
+00:07:18,740 --> 00:07:23,880
+Empat, namakan keadaannya: uptrend, downtrend, range, atau tidak jelas.
+
+83
+00:07:23,960 --> 00:07:28,596
+Lima, semak kesihatan trend: adakah kemajuan semakin besar atau semakin kecil?
+
+84
+00:07:28,676 --> 00:07:31,770
+Enam, tentukan paras yang akan mengubah pendapat anda.
+
+85
+00:07:33,550 --> 00:07:38,153
+Semakan pengetahuan. Hentikan video seketika dan cuba jawab dahulu.
+
+86
+00:07:38,233 --> 00:07:44,547
+Soalan satu. Satu uptrend membentuk lower high yang pertama. Adakah reversal sudah disahkan?
+
+87
+00:07:44,627 --> 00:07:50,352
+Tidak. Ia satu amaran awal. Perhatikan higher low terakhir yang bermakna.
+
+88
+00:07:50,432 --> 00:07:57,278
+Soalan dua. Satu saham bergerak mendatar selepas penurunan yang panjang. Adakah ini accumulation?
+
+89
+00:07:57,358 --> 00:08:01,506
+Kita belum tahu. Ia hanyalah range sehingga harga keluar daripadanya.
+
+90
+00:08:01,586 --> 00:08:08,549
+Soalan tiga. Carta mingguan naik, carta harian turun. Carta mana yang salah?
+
+91
+00:08:08,629 --> 00:08:12,352
+Tiada. Setiap satu menerangkan timeframe yang berbeza.
+
+92
+00:08:14,532 --> 00:08:15,886
+Mari kita rumuskan.
+
+93
+00:08:15,966 --> 00:08:18,703
+Kenal pasti trend menggunakan swing yang bermakna.
+
+94
+00:08:18,783 --> 00:08:24,997
+Higher high dan higher low ialah uptrend. Lower high dan lower low ialah downtrend.
+
+95
+00:08:25,077 --> 00:08:27,355
+Pullback adalah sebahagian normal daripada trend.
+
+96
+00:08:27,435 --> 00:08:30,630
+Amaran awal tidak sama dengan reversal yang disahkan.
+
+97
+00:08:30,710 --> 00:08:34,878
+Empat fasa pasaran ialah rangka tafsiran, bukan peraturan.
+
+98
+00:08:34,958 --> 00:08:36,878
+Dan sentiasa nyatakan timeframe.
+
+99
+00:08:39,258 --> 00:08:44,121
+Anda telah selesai Video 4. Kita kini di pertengahan modul.
+
+100
+00:08:44,201 --> 00:08:50,569
+Seterusnya, pelajaran yang sangat penting: mencari setup dalam uptrend menggunakan higher high dan higher low.
+
+101
+00:08:53,149 --> 00:08:56,053
+Rujukan untuk video ini dipaparkan di skrin.
+
+102
+00:08:59,833 --> 00:09:08,188
+Video ini untuk tujuan pendidikan sahaja. Ia bukan nasihat pelaburan atau cadangan untuk membeli atau menjual mana-mana sekuriti.
+
+103
+00:09:08,268 --> 00:09:14,058
+Capital Market Institute. Understanding Markets. Building Knowledge.

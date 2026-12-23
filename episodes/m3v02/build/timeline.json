@@ -1,0 +1,837 @@
+{
+ "scenes": [
+  {
+   "start": 3.3,
+   "cues": [
+    {
+     "start": 4.05,
+     "end": 9.25,
+     "text": "Dua hari dagangan. Harga pembukaan sama, dan harga penutup juga sama."
+    },
+    {
+     "start": 9.63,
+     "end": 13.062,
+     "text": "Hari pertama tenang. Harga hampir tidak bergerak jauh."
+    },
+    {
+     "start": 13.442,
+     "end": 18.012,
+     "text": "Hari kedua, harga jatuh dengan teruk, kemudian pulih semula sebelum pasaran ditutup."
+    },
+    {
+     "start": 18.392,
+     "end": 24.096,
+     "text": "Jika anda hanya melihat harga penutup, anda terlepas seluruh cerita itu. Candlestick merekodkannya."
+    }
+   ],
+   "end": 25.426
+  },
+  {
+   "start": 25.426,
+   "cues": [
+    {
+     "start": 26.176,
+     "end": 28.941,
+     "text": "Selamat datang ke Video 2: membaca candlestick."
+    },
+    {
+     "start": 29.321,
+     "end": 34.509,
+     "text": "Kita mula dengan anatomi: open, high, low, close, badan dan wick."
+    },
+    {
+     "start": 34.889,
+     "end": 39.052,
+     "text": "Kemudian kita lihat bagaimana setiap candle terbentuk, dan apa maksud harga penutup."
+    },
+    {
+     "start": 39.432,
+     "end": 44.238,
+     "text": "Selepas itu, sembilan corak yang biasa, bersama pengesahan dan invalidation masing-masing."
+    },
+    {
+     "start": 44.618,
+     "end": 48.347,
+     "text": "Dan yang paling penting: kenapa satu candle sahaja tidak pernah cukup."
+    }
+   ],
+   "end": 50.177
+  },
+  {
+   "start": 50.177,
+   "cues": [
+    {
+     "start": 50.927,
+     "end": 57.389,
+     "text": "Satu candle merumuskan satu tempoh masa: satu minggu, satu hari, atau 5 minit, bergantung pada carta anda."
+    },
+    {
+     "start": 57.769,
+     "end": 60.099,
+     "text": "Open ialah harga dagangan pertama dalam tempoh itu."
+    },
+    {
+     "start": 60.479,
+     "end": 64.683,
+     "text": "High ialah harga tertinggi yang dicapai. Low ialah harga terendah."
+    },
+    {
+     "start": 65.063,
+     "end": 69.985,
+     "text": "Close ialah harga terakhir. Ramai penganalisis memberi perhatian paling banyak kepadanya."
+    },
+    {
+     "start": 70.365,
+     "end": 76.797,
+     "text": "Jika close lebih tinggi daripada open, candle itu bullish. Jika lebih rendah, ia bearish."
+    },
+    {
+     "start": 77.177,
+     "end": 82.433,
+     "text": "Warna hanya satu tetapan. Dalam video ini, hijau ialah bullish dan merah ialah bearish."
+    }
+   ],
+   "end": 83.763
+  },
+  {
+   "start": 83.763,
+   "cues": [
+    {
+     "start": 84.513,
+     "end": 89.792,
+     "text": "Bahagian tebal dipanggil real body. Ia jarak antara open dan close."
+    },
+    {
+     "start": 90.172,
+     "end": 95.372,
+     "text": "Garis nipis di atas ialah upper wick. Harga pernah sampai ke sana, tetapi tidak ditutup di sana."
+    },
+    {
+     "start": 95.752,
+     "end": 101.154,
+     "text": "Garis nipis di bawah ialah lower wick. Konsepnya sama, di arah yang bertentangan."
+    },
+    {
+     "start": 101.534,
+     "end": 104.444,
+     "text": "Badan yang besar menunjukkan satu pihak menguasai tempoh itu."
+    },
+    {
+     "start": 104.824,
+     "end": 110.506,
+     "text": "Badan yang kecil menunjukkan open dan close hampir sama. Tiada pihak yang jelas menang."
+    },
+    {
+     "start": 110.886,
+     "end": 115.519,
+     "text": "Besar atau kecil mesti dibandingkan dengan candle berhampiran, bukan dengan satu ukuran tetap."
+    }
+   ],
+   "end": 116.849
+  },
+  {
+   "start": 116.849,
+   "cues": [
+    {
+     "start": 117.599,
+     "end": 123.499,
+     "text": "Mari lihat satu candle harian terbentuk secara langsung. Pasaran dibuka pada 2.10."
+    },
+    {
+     "start": 123.879,
+     "end": 132.449,
+     "text": "Penjual menguasai separuh pertama hari itu. Harga jatuh ke 1.96. Pada saat ini, candle kelihatan sangat bearish."
+    },
+    {
+     "start": 132.829,
+     "end": 137.02,
+     "text": "Kemudian pembeli bertindak balas, dan harga naik semula hingga ke penutup."
+    },
+    {
+     "start": 137.4,
+     "end": 142.322,
+     "text": "Badan merah yang besar tadi hilang. Yang tinggal ialah wick bawah yang panjang."
+    },
+    {
+     "start": 142.702,
+     "end": 146.717,
+     "text": "Wick ini menunjukkan penolakan: harga yang lebih rendah telah diuji, tetapi tidak dapat bertahan."
+    }
+   ],
+   "end": 148.047
+  },
+  {
+   "start": 148.047,
+   "cues": [
+    {
+     "start": 148.797,
+     "end": 154.944,
+     "text": "Sekarang yang sebaliknya. Harga dibuka pada 2.10 dan naik dengan pantas ke 2.25."
+    },
+    {
+     "start": 155.324,
+     "end": 160.526,
+     "text": "Tetapi ia tidak dapat bertahan. Penjual menolaknya semula, dan ia ditutup berhampiran tempat ia bermula."
+    },
+    {
+     "start": 160.906,
+     "end": 163.642,
+     "text": "Sesiapa yang membeli di puncak kini berada dalam kerugian."
+    },
+    {
+     "start": 164.022,
+     "end": 169.59,
+     "text": "Tetapi wick panjang bukan bermakna harga mesti berpatah. Ia hanya memberitahu apa yang berlaku pada hari itu."
+    }
+   ],
+   "end": 170.92
+  },
+  {
+   "start": 170.92,
+   "cues": [
+    {
+     "start": 171.67,
+     "end": 177.643,
+     "text": "Kadangkala tiada siapa menang. Harga naik, kemudian turun, kemudian naik semula."
+    },
+    {
+     "start": 178.023,
+     "end": 183.324,
+     "text": "Akhirnya ia ditutup hampir tepat pada harga pembukaan. Ini dipanggil doji."
+    },
+    {
+     "start": 183.704,
+     "end": 189.456,
+     "text": "Doji menggambarkan keseimbangan sementara, atau ketidakpastian. Dengan sendirinya, ia bersifat neutral."
+    }
+   ],
+   "end": 190.786
+  },
+  {
+   "start": 190.786,
+   "cues": [
+    {
+     "start": 191.536,
+     "end": 197.274,
+     "text": "Kenapa harga penutup begitu penting? Lihat dua carta ini, dengan paras resistance yang sama."
+    },
+    {
+     "start": 197.654,
+     "end": 204.923,
+     "text": "Di kiri, harga menembusi paras itu semasa hari dagangan, tetapi ditutup semula di bawahnya. Pasaran menolak harga tersebut."
+    },
+    {
+     "start": 205.303,
+     "end": 212.022,
+     "text": "Di kanan, high-nya sama. Tetapi kali ini harga ditutup di atas paras, dan bertahan pada hari berikutnya."
+    },
+    {
+     "start": 212.402,
+     "end": 216.756,
+     "text": "Itu lebih hampir kepada penerimaan harga: pasaran sanggup berdagang di atas paras itu."
+    },
+    {
+     "start": 217.136,
+     "end": 222.511,
+     "text": "Sebab itu, tunggu candle ditutup. Candle yang belum selesai masih boleh bertukar rupa sepenuhnya."
+    }
+   ],
+   "end": 223.841
+  },
+  {
+   "start": 223.841,
+   "cues": [
+    {
+     "start": 224.591,
+     "end": 228.85,
+     "text": "Candle tidak dibaca satu persatu. Bacalah ia sebagai sebahagian daripada trend."
+    },
+    {
+     "start": 229.23,
+     "end": 232.966,
+     "text": "Dalam uptrend ini, candle yang mengikut trend mempunyai badan yang lebih besar."
+    },
+    {
+     "start": 233.346,
+     "end": 239.171,
+     "text": "Semasa pullback, badannya mengecil. Penjual ada, tetapi mereka tidak membuat banyak kemajuan."
+    },
+    {
+     "start": 239.551,
+     "end": 243.267,
+     "text": "Kemudian badan besar kembali ke arah trend asal."
+    },
+    {
+     "start": 243.647,
+     "end": 249.76,
+     "text": "Jika sebaliknya berlaku, iaitu badan pullback menjadi lebih besar daripada badan kenaikan, itu tanda untuk berhati-hati."
+    }
+   ],
+   "end": 251.09
+  },
+  {
+   "start": 251.09,
+   "cues": [
+    {
+     "start": 251.84,
+     "end": 253.768,
+     "text": "Candle boleh memainkan dua peranan yang berbeza."
+    },
+    {
+     "start": 254.148,
+     "end": 261.679,
+     "text": "Candle continuation muncul dalam arah trend, selalunya selepas satu rehat. Ia mencadangkan trend itu mungkin bersambung."
+    },
+    {
+     "start": 262.059,
+     "end": 269.135,
+     "text": "Candle reversal muncul selepas satu pergerakan yang panjang, dan bertentangan dengannya. Ia mencadangkan pergerakan itu mungkin melemah."
+    },
+    {
+     "start": 269.515,
+     "end": 274.715,
+     "text": "Perhatikan perkataan \"mungkin\". Kedua-duanya memerlukan pengesahan daripada harga seterusnya."
+    }
+   ],
+   "end": 276.045
+  },
+  {
+   "start": 276.045,
+   "cues": [
+    {
+     "start": 276.795,
+     "end": 283.535,
+     "text": "Corak pertama, hammer. Badan kecil di bahagian atas, dengan wick bawah sekurang-kurangnya dua kali ganda badan."
+    },
+    {
+     "start": 283.915,
+     "end": 287.567,
+     "text": "Konteksnya ialah selepas penurunan, sebaiknya berhampiran kawasan support."
+    },
+    {
+     "start": 287.947,
+     "end": 294.432,
+     "text": "Tafsirannya: tekanan jualan berjaya diserap dalam tempoh itu. Warna badan kurang penting."
+    },
+    {
+     "start": 294.812,
+     "end": 298.753,
+     "text": "Pengesahan boleh datang daripada candle berikutnya yang ditutup di atas high hammer."
+    },
+    {
+     "start": 299.133,
+     "end": 303.28,
+     "text": "Jika harga berdagang di bawah low hammer, tafsiran itu terbatal."
+    },
+    {
+     "start": 303.66,
+     "end": 308.704,
+     "text": "Kesilapan biasa: memanggil setiap wick bawah yang panjang sebagai hammer, tanpa melihat trend sebelumnya."
+    }
+   ],
+   "end": 310.034
+  },
+  {
+   "start": 310.034,
+   "cues": [
+    {
+     "start": 310.784,
+     "end": 313.709,
+     "text": "Hanging man mempunyai bentuk yang sama seperti hammer."
+    },
+    {
+     "start": 314.089,
+     "end": 319.468,
+     "text": "Yang berbeza hanyalah lokasi. Ia muncul selepas kenaikan, bukan selepas penurunan."
+    },
+    {
+     "start": 319.848,
+     "end": 324.872,
+     "text": "Ia memberi amaran bahawa jualan yang kuat sudah muncul dalam uptrend, walaupun pembeli sempat memulihkannya."
+    },
+    {
+     "start": 325.252,
+     "end": 330.728,
+     "text": "Pengesahan sangat penting di sini. Cari penutupan di bawah badan candle itu."
+    },
+    {
+     "start": 331.108,
+     "end": 334.723,
+     "text": "Jika harga naik melepasi high corak, amaran itu terbatal."
+    },
+    {
+     "start": 335.103,
+     "end": 340.037,
+     "text": "Kesilapan biasa: terus menjual hanya kerana bentuknya, sedangkan uptrend masih kukuh."
+    }
+   ],
+   "end": 341.367
+  },
+  {
+   "start": 341.367,
+   "cues": [
+    {
+     "start": 342.117,
+     "end": 347.637,
+     "text": "Shooting star ialah terbalikannya. Badan kecil di bawah, dengan wick atas yang panjang."
+    },
+    {
+     "start": 348.017,
+     "end": 351.227,
+     "text": "Ia muncul selepas kenaikan, sebaiknya berhampiran resistance."
+    },
+    {
+     "start": 351.607,
+     "end": 356.054,
+     "text": "Tafsirannya: harga lebih tinggi telah diuji, tetapi ditolak sebelum penutup."
+    },
+    {
+     "start": 356.434,
+     "end": 359.583,
+     "text": "Pengesahan boleh datang daripada penutupan di bawah low corak ini."
+    },
+    {
+     "start": 359.963,
+     "end": 362.739,
+     "text": "Pergerakan melepasi high-nya membatalkan tafsiran itu."
+    },
+    {
+     "start": 363.119,
+     "end": 368.245,
+     "text": "Kesilapan biasa: menganggap setiap shooting star sebagai puncak, walaupun trend sangat kuat."
+    }
+   ],
+   "end": 369.575
+  },
+  {
+   "start": 369.575,
+   "cues": [
+    {
+     "start": 370.325,
+     "end": 373.141,
+     "text": "Inverted hammer berkongsi bentuk dengan shooting star."
+    },
+    {
+     "start": 373.521,
+     "end": 375.215,
+     "text": "Tetapi ia muncul selepas penurunan."
+    },
+    {
+     "start": 375.595,
+     "end": 379.397,
+     "text": "Pembeli cuba menaikkan harga, walaupun percubaan pertama itu tidak bertahan."
+    },
+    {
+     "start": 379.777,
+     "end": 385.72,
+     "text": "Kerana harga ditutup jauh daripada high, corak ini sangat memerlukan pengesahan: penutupan kukuh di atasnya."
+    },
+    {
+     "start": 386.1,
+     "end": 389.004,
+     "text": "Penurunan di bawah low corak membatalkan idea itu."
+    },
+    {
+     "start": 389.384,
+     "end": 394.654,
+     "text": "Kesilapan biasa: menganggapnya sekuat hammer. Ia hanya petunjuk awal."
+    }
+   ],
+   "end": 395.984
+  },
+  {
+   "start": 395.984,
+   "cues": [
+    {
+     "start": 396.734,
+     "end": 403.195,
+     "text": "Bullish engulfing memerlukan dua candle. Badan hijau menutupi keseluruhan badan merah sebelumnya."
+    },
+    {
+     "start": 403.575,
+     "end": 405.18,
+     "text": "Ia dicari selepas penurunan."
+    },
+    {
+     "start": 405.56,
+     "end": 411.938,
+     "text": "Tafsirannya: pembeli bukan sahaja menghentikan jualan, tetapi membalikkan kerugian tempoh sebelumnya."
+    },
+    {
+     "start": 412.318,
+     "end": 415.888,
+     "text": "Pengesahan: harga seterusnya ditutup di atas high corak."
+    },
+    {
+     "start": 416.268,
+     "end": 419.255,
+     "text": "Invalidation berada di bawah low kedua-dua candle."
+    },
+    {
+     "start": 419.635,
+     "end": 425.444,
+     "text": "Kesilapan biasa: membandingkan wick. Definisi klasik hanya melihat real body."
+    }
+   ],
+   "end": 426.774
+  },
+  {
+   "start": 426.774,
+   "cues": [
+    {
+     "start": 427.524,
+     "end": 433.772,
+     "text": "Bearish engulfing ialah versi sebaliknya. Badan merah menutupi keseluruhan badan hijau sebelumnya."
+    },
+    {
+     "start": 434.152,
+     "end": 435.798,
+     "text": "Ia dicari selepas kenaikan."
+    },
+    {
+     "start": 436.178,
+     "end": 438.751,
+     "text": "Penjual telah membalikkan keuntungan tempoh sebelumnya."
+    },
+    {
+     "start": 439.131,
+     "end": 441.881,
+     "text": "Pengesahan: penutupan di bawah low corak."
+    },
+    {
+     "start": 442.261,
+     "end": 445.428,
+     "text": "Invalidation: harga bergerak melepasi high corak."
+    },
+    {
+     "start": 445.808,
+     "end": 451.1,
+     "text": "Kesilapan biasa: menggunakannya di tengah-tengah julat mendatar, di mana corak ini kerap muncul tanpa makna."
+    }
+   ],
+   "end": 452.43
+  },
+  {
+   "start": 452.43,
+   "cues": [
+    {
+     "start": 453.18,
+     "end": 456.667,
+     "text": "Doji: open dan close sama, atau hampir sama."
+    },
+    {
+     "start": 457.047,
+     "end": 460.949,
+     "text": "Ia lebih bermakna selepas pergerakan yang panjang, berbanding di dalam pasaran mendatar."
+    },
+    {
+     "start": 461.329,
+     "end": 466.893,
+     "text": "Ia menunjukkan keraguan. Pergerakan berhenti seketika, tetapi belum tentu berpatah."
+    },
+    {
+     "start": 467.273,
+     "end": 473.728,
+     "text": "Arah datang daripada candle seterusnya. Dalam contoh ini, harga ditutup di bawah low doji."
+    },
+    {
+     "start": 474.108,
+     "end": 478.927,
+     "text": "Jika harga sebaliknya bergerak melepasi high doji, bacaan bearish itu terbatal."
+    },
+    {
+     "start": 479.307,
+     "end": 485.56,
+     "text": "Kesilapan biasa: membaca doji sebagai reversal automatik. Trend selalu bersambung selepas doji."
+    }
+   ],
+   "end": 486.89
+  },
+  {
+   "start": 486.89,
+   "cues": [
+    {
+     "start": 487.64,
+     "end": 493.773,
+     "text": "Morning star menggunakan tiga candle: badan merah yang panjang, badan kecil, dan badan hijau yang panjang."
+    },
+    {
+     "start": 494.153,
+     "end": 499.632,
+     "text": "Ia muncul selepas penurunan. Candle ketiga patut ditutup jauh ke dalam badan candle pertama."
+    },
+    {
+     "start": 500.012,
+     "end": 504.493,
+     "text": "Ceritanya: jualan kuat, kemudian keraguan, kemudian pembeli mengambil alih."
+    },
+    {
+     "start": 504.873,
+     "end": 508.068,
+     "text": "Pengesahan: harga ditutup di atas high corak."
+    },
+    {
+     "start": 508.448,
+     "end": 512.097,
+     "text": "Invalidation: harga berdagang di bawah low terendah corak."
+    },
+    {
+     "start": 512.477,
+     "end": 519.133,
+     "text": "Kesilapan biasa: mengumumkannya sebelum candle ketiga ditutup. Sesetengah definisi juga memerlukan gap."
+    }
+   ],
+   "end": 520.463
+  },
+  {
+   "start": 520.463,
+   "cues": [
+    {
+     "start": 521.213,
+     "end": 527.121,
+     "text": "Evening star ialah pasangannya: badan hijau yang panjang, badan kecil, kemudian badan merah yang panjang."
+    },
+    {
+     "start": 527.501,
+     "end": 529.078,
+     "text": "Ia muncul selepas kenaikan."
+    },
+    {
+     "start": 529.458,
+     "end": 532.079,
+     "text": "Belian menjadi perlahan, kemudian penjual mengambil alih."
+    },
+    {
+     "start": 532.459,
+     "end": 535.208,
+     "text": "Pengesahan: penutupan di bawah low corak."
+    },
+    {
+     "start": 535.588,
+     "end": 539.128,
+     "text": "Invalidation: harga bergerak melepasi high tertinggi corak."
+    },
+    {
+     "start": 539.508,
+     "end": 544.288,
+     "text": "Kesilapan biasa: mengabaikan trend pada timeframe lebih tinggi, yang mungkin masih kuat menaik."
+    }
+   ],
+   "end": 545.618
+  },
+  {
+   "start": 545.618,
+   "cues": [
+    {
+     "start": 546.368,
+     "end": 551.192,
+     "text": "Perhatikan sesuatu yang menarik. Empat corak ini hanya mempunyai dua bentuk."
+    },
+    {
+     "start": 551.572,
+     "end": 556.388,
+     "text": "Wick bawah yang panjang: hammer selepas penurunan, hanging man selepas kenaikan."
+    },
+    {
+     "start": 556.768,
+     "end": 562.15,
+     "text": "Wick atas yang panjang: inverted hammer selepas penurunan, shooting star selepas kenaikan."
+    },
+    {
+     "start": 562.53,
+     "end": 566.582,
+     "text": "Bentuk memberi anda soalan. Lokasi memberi anda maknanya."
+    }
+   ],
+   "end": 567.912
+  },
+  {
+   "start": 567.912,
+   "cues": [
+    {
+     "start": 568.662,
+     "end": 571.146,
+     "text": "Inilah hammer yang cantik, selepas satu penurunan."
+    },
+    {
+     "start": 571.526,
+     "end": 576.86,
+     "text": "Seorang pemula membeli serta-merta. Tetapi harga tidak pernah ditutup di atas high hammer itu."
+    },
+    {
+     "start": 577.24,
+     "end": 581.542,
+     "text": "Sebaliknya, ia menembusi low hammer, dan downtrend bersambung."
+    },
+    {
+     "start": 581.922,
+     "end": 588.005,
+     "text": "Kenapa? Satu candle hanya mewakili satu tempoh. Trend dibina daripada banyak tempoh."
+    },
+    {
+     "start": 588.385,
+     "end": 594.326,
+     "text": "Reversal memerlukan lebih banyak bukti: konteks, pengesahan, dan akhirnya perubahan dalam struktur swing."
+    }
+   ],
+   "end": 595.656
+  },
+  {
+   "start": 595.656,
+   "cues": [
+    {
+     "start": 596.406,
+     "end": 598.187,
+     "text": "Gunakan urutan ini untuk mana-mana candle."
+    },
+    {
+     "start": 598.567,
+     "end": 607.091,
+     "text": "Pertama, trend: apa yang berlaku sebelum candle ini? Kedua, lokasi: adakah ia di support, resistance, atau di tengah-tengah?"
+    },
+    {
+     "start": 607.471,
+     "end": 612.173,
+     "text": "Ketiga, badan dan wick: siapa menguasai, dan harga mana yang ditolak?"
+    },
+    {
+     "start": 612.553,
+     "end": 619.544,
+     "text": "Keempat, penutup: tunggu sehingga candle selesai. Kelima, pengesahan daripada harga seterusnya."
+    },
+    {
+     "start": 619.924,
+     "end": 623.76,
+     "text": "Dan keenam, invalidation: harga yang membuktikan bacaan anda salah."
+    }
+   ],
+   "end": 625.09
+  },
+  {
+   "start": 625.09,
+   "cues": [
+    {
+     "start": 625.84,
+     "end": 630.142,
+     "text": "Semakan pengetahuan. Hentikan video seketika dan cuba jawab dahulu."
+    },
+    {
+     "start": 630.522,
+     "end": 637.876,
+     "text": "Soalan satu. Badan kecil dengan wick bawah yang panjang muncul selepas kenaikan kuat. Apakah namanya?"
+    },
+    {
+     "start": 638.256,
+     "end": 642.485,
+     "text": "Hanging man. Bentuk yang sama selepas penurunan dipanggil hammer."
+    },
+    {
+     "start": 642.865,
+     "end": 650.529,
+     "text": "Soalan dua. Harga menembusi resistance semasa hari dagangan, tetapi ditutup di bawahnya. Adakah breakout itu sah?"
+    },
+    {
+     "start": 650.909,
+     "end": 655.441,
+     "text": "Tidak. Penutup menunjukkan harga lebih tinggi itu tidak diterima pada hari tersebut."
+    },
+    {
+     "start": 655.821,
+     "end": 662.434,
+     "text": "Soalan tiga. Morning star yang sempurna terbentuk dalam downtrend. Adakah reversal sudah disahkan?"
+    },
+    {
+     "start": 662.814,
+     "end": 667.479,
+     "text": "Belum. Cari pengesahan, kemudian perubahan dalam struktur swing."
+    }
+   ],
+   "end": 669.209
+  },
+  {
+   "start": 669.209,
+   "cues": [
+    {
+     "start": 669.959,
+     "end": 671.014,
+     "text": "Mari kita rumuskan."
+    },
+    {
+     "start": 671.394,
+     "end": 675.921,
+     "text": "Setiap candle menyimpan empat harga: open, high, low dan close."
+    },
+    {
+     "start": 676.301,
+     "end": 679.691,
+     "text": "Badan menunjukkan penguasaan, dan wick menunjukkan harga yang ditolak."
+    },
+    {
+     "start": 680.071,
+     "end": 682.346,
+     "text": "Penutup memberitahu kita harga mana yang diterima."
+    },
+    {
+     "start": 682.726,
+     "end": 686.101,
+     "text": "Bentuk yang sama boleh membawa maksud berbeza, bergantung pada lokasi."
+    },
+    {
+     "start": 686.481,
+     "end": 689.629,
+     "text": "Sentiasa cari pengesahan, dan tentukan invalidation."
+    },
+    {
+     "start": 690.009,
+     "end": 692.663,
+     "text": "Dan satu candle sahaja tidak pernah mengesahkan reversal."
+    }
+   ],
+   "end": 694.593
+  },
+  {
+   "start": 694.593,
+   "cues": [
+    {
+     "start": 695.343,
+     "end": 696.99,
+     "text": "Anda telah selesai Video 2."
+    },
+    {
+     "start": 697.37,
+     "end": 703.484,
+     "text": "Seterusnya, kita kembali kepada prinsip: empat peraturan Technical Analysis, dan dari mana ia sebenarnya datang."
+    }
+   ],
+   "end": 705.614
+  },
+  {
+   "start": 705.614,
+   "cues": [
+    {
+     "start": 706.364,
+     "end": 708.968,
+     "text": "Rujukan untuk video ini dipaparkan di skrin."
+    }
+   ],
+   "end": 712.298
+  },
+  {
+   "start": 712.298,
+   "cues": [
+    {
+     "start": 713.048,
+     "end": 721.103,
+     "text": "Video ini untuk tujuan pendidikan sahaja. Ia bukan nasihat pelaburan atau cadangan untuk membeli atau menjual mana-mana sekuriti."
+    },
+    {
+     "start": 721.483,
+     "end": 726.973,
+     "text": "Capital Market Institute. Understanding Markets. Building Knowledge."
+    }
+   ],
+   "end": 730.903
+  }
+ ],
+ "total": 730.903
+}

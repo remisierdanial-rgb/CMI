@@ -1,0 +1,652 @@
+{
+ "scenes": [
+  {
+   "start": 3.3,
+   "cues": [
+    {
+     "start": 4.05,
+     "end": 11.923,
+     "text": "Dua orang melihat saham ini. Seorang berkata, \"Ia dalam uptrend.\" Seorang lagi berkata, \"Tidak, ia sedang jatuh.\""
+    },
+    {
+     "start": 12.303,
+     "end": 15.852,
+     "text": "Kedua-duanya mungkin betul, kerana mereka mungkin mengukur perkara yang berbeza."
+    },
+    {
+     "start": 16.232,
+     "end": 19.546,
+     "text": "Untuk membincangkan trend dengan jelas, kita memerlukan definisi yang jelas."
+    }
+   ],
+   "end": 20.876
+  },
+  {
+   "start": 20.876,
+   "cues": [
+    {
+     "start": 21.626,
+     "end": 24.767,
+     "text": "Selamat datang ke Video 4: trend dan fasa pasaran."
+    },
+    {
+     "start": 25.147,
+     "end": 30.588,
+     "text": "Kita akan mengenal pasti swing yang bermakna, dan membaca uptrend, downtrend dan pasaran mendatar."
+    },
+    {
+     "start": 30.968,
+     "end": 35.199,
+     "text": "Kita akan lihat bagaimana trend bersambung, melemah, dan mungkin berpatah."
+    },
+    {
+     "start": 35.579,
+     "end": 39.554,
+     "text": "Kemudian, empat fasa kitaran pasaran, bersama had penggunaannya."
+    }
+   ],
+   "end": 41.384
+  },
+  {
+   "start": 41.384,
+   "cues": [
+    {
+     "start": 42.134,
+     "end": 48.081,
+     "text": "Trend dibina daripada swing. Swing high ialah puncak, dengan harga yang lebih rendah di kedua-dua belah."
+    },
+    {
+     "start": 48.461,
+     "end": 52.162,
+     "text": "Swing low ialah lembah, dengan harga yang lebih tinggi di kedua-dua belah."
+    },
+    {
+     "start": 52.542,
+     "end": 56.594,
+     "text": "Tetapi jika kita menanda setiap turun naik yang kecil, carta menjadi bising dan mengelirukan."
+    },
+    {
+     "start": 56.974,
+     "end": 61.826,
+     "text": "Jadi fokus pada swing yang bermakna: yang berbeza dengan jelas daripada pergerakan di sekelilingnya."
+    },
+    {
+     "start": 62.206,
+     "end": 67.527,
+     "text": "Tiada satu ukuran yang tepat. Yang penting, gunakan kaedah yang sama secara konsisten."
+    },
+    {
+     "start": 67.907,
+     "end": 72.498,
+     "text": "Ingat juga: sesuatu swing hanya boleh disahkan selepas harga bergerak menjauhinya."
+    }
+   ],
+   "end": 73.828
+  },
+  {
+   "start": 73.828,
+   "cues": [
+    {
+     "start": 74.578,
+     "end": 80.458,
+     "text": "Sekarang bandingkan setiap swing dengan swing sejenis yang sebelumnya. Hanya empat label diperlukan."
+    },
+    {
+     "start": 80.838,
+     "end": 87.185,
+     "text": "Higher high, HH: puncak lebih tinggi daripada puncak sebelumnya. Higher low, HL: lembah lebih tinggi daripada lembah sebelumnya."
+    },
+    {
+     "start": 87.565,
+     "end": 94.105,
+     "text": "Lower high, LH: puncak yang lebih rendah. Lower low, LL: lembah yang lebih rendah."
+    },
+    {
+     "start": 94.485,
+     "end": 99.178,
+     "text": "Perhatikan bahawa swing pertama tidak mempunyai label ini, kerana tiada apa untuk dibandingkan."
+    }
+   ],
+   "end": 100.508
+  },
+  {
+   "start": 100.508,
+   "cues": [
+    {
+     "start": 101.258,
+     "end": 104.505,
+     "text": "Dengan label itu, kita boleh menerangkan tiga keadaan pasaran."
+    },
+    {
+     "start": 104.885,
+     "end": 111.635,
+     "text": "Uptrend: siri higher high dan higher low. Pembeli sanggup bertindak pada harga yang semakin tinggi."
+    },
+    {
+     "start": 112.015,
+     "end": 118.507,
+     "text": "Downtrend: siri lower high dan lower low. Setiap lantunan berhenti lebih rendah daripada yang sebelumnya."
+    },
+    {
+     "start": 118.887,
+     "end": 123.967,
+     "text": "Sideways, atau range: high dan low berada di sekitar kawasan yang hampir sama."
+    },
+    {
+     "start": 124.347,
+     "end": 130.337,
+     "text": "Range bukan masalah untuk diselesaikan. Ia satu keadaan yang sah, dan ia memerlukan pendekatan yang berbeza."
+    }
+   ],
+   "end": 131.667
+  },
+  {
+   "start": 131.667,
+   "cues": [
+    {
+     "start": 132.417,
+     "end": 139.352,
+     "text": "Harga jarang naik dalam garis lurus. Pergerakan sementara menentang trend dipanggil pullback, atau retracement."
+    },
+    {
+     "start": 139.732,
+     "end": 145.511,
+     "text": "Kita boleh mengukur kedalamannya berbanding kenaikan sebelumnya. Di sini, kira-kira 40 peratus."
+    },
+    {
+     "start": 145.891,
+     "end": 149.836,
+     "text": "Pullback yang cetek dan perlahan biasanya menunjukkan tekanan jualan yang terhad."
+    },
+    {
+     "start": 150.216,
+     "end": 155.47,
+     "text": "Pullback yang dalam dan pantas menuntut lebih banyak perhatian, walaupun trend belum semestinya tamat."
+    },
+    {
+     "start": 155.85,
+     "end": 161.319,
+     "text": "Tiada peratusan ajaib yang memisahkan pullback daripada reversal. Struktur swing yang menentukannya."
+    }
+   ],
+   "end": 162.649
+  },
+  {
+   "start": 162.649,
+   "cues": [
+    {
+     "start": 163.399,
+     "end": 166.247,
+     "text": "Apabila harga keluar dari satu julat, kita menggunakan dua istilah."
+    },
+    {
+     "start": 166.627,
+     "end": 170.878,
+     "text": "Breakout: harga bergerak dan ditutup di atas kawasan resistance."
+    },
+    {
+     "start": 171.258,
+     "end": 175.563,
+     "text": "Breakdown: harga bergerak dan ditutup di bawah kawasan support."
+    },
+    {
+     "start": 175.943,
+     "end": 179.137,
+     "text": "Kedua-duanya boleh memulakan trend baharu, atau menyambung trend yang lama."
+    },
+    {
+     "start": 179.517,
+     "end": 183.424,
+     "text": "Dan kedua-duanya boleh gagal. Kita akan melihat contohnya sebentar lagi."
+    }
+   ],
+   "end": 184.754
+  },
+  {
+   "start": 184.754,
+   "cues": [
+    {
+     "start": 185.504,
+     "end": 189.096,
+     "text": "Mari ikuti satu trend dari permulaan hingga perubahan."
+    },
+    {
+     "start": 189.476,
+     "end": 195.208,
+     "text": "Pada mulanya trend bersambung. Setiap high dan low lebih tinggi daripada yang sebelumnya."
+    },
+    {
+     "start": 195.588,
+     "end": 201.181,
+     "text": "Kemudian ia melemah. High baharu masih terbentuk, tetapi hanya sedikit di atas yang lama."
+    },
+    {
+     "start": 201.561,
+     "end": 208.787,
+     "text": "Seterusnya, harga gagal membuat high baharu. Ini lower high yang pertama: satu amaran awal, bukan pengesahan."
+    },
+    {
+     "start": 209.167,
+     "end": 215.092,
+     "text": "Kemudian harga ditutup di bawah higher low terakhir yang bermakna. Struktur uptrend kini rosak."
+    },
+    {
+     "start": 215.472,
+     "end": 222.776,
+     "text": "Kebarangkalian reversal meningkat. Tetapi struktur yang rosak juga boleh menjadi range, bukan semestinya downtrend."
+    },
+    {
+     "start": 223.156,
+     "end": 227.303,
+     "text": "Dalam contoh ini, lower high dan lower low yang seterusnya melengkapkan perubahan itu."
+    }
+   ],
+   "end": 228.633
+  },
+  {
+   "start": 228.633,
+   "cues": [
+    {
+     "start": 229.383,
+     "end": 231.848,
+     "text": "Sekarang kita lihat gambaran yang lebih besar: kitaran pasaran."
+    },
+    {
+     "start": 232.228,
+     "end": 236.753,
+     "text": "Rangka kerja yang dikaitkan dengan Richard Wyckoff membahagikan kitaran ini kepada empat fasa."
+    },
+    {
+     "start": 237.133,
+     "end": 239.664,
+     "text": "Accumulation: julat selepas satu penurunan."
+    },
+    {
+     "start": 240.044,
+     "end": 242.078,
+     "text": "Markup: fasa menaik."
+    },
+    {
+     "start": 242.458,
+     "end": 244.821,
+     "text": "Distribution: julat selepas satu kenaikan."
+    },
+    {
+     "start": 245.201,
+     "end": 247.454,
+     "text": "Dan markdown: fasa menurun."
+    },
+    {
+     "start": 247.834,
+     "end": 252.986,
+     "text": "Ia satu rangka tafsiran. Ia bukan jadual yang mesti diikuti oleh setiap saham."
+    }
+   ],
+   "end": 254.316
+  },
+  {
+   "start": 254.316,
+   "cues": [
+    {
+     "start": 255.066,
+     "end": 260.304,
+     "text": "Accumulation: selepas penurunan yang panjang, harga berhenti membuat kemajuan ke bawah."
+    },
+    {
+     "start": 260.684,
+     "end": 265.399,
+     "text": "Ia bergerak dalam julat. Jualan dan belian menjadi lebih seimbang."
+    },
+    {
+     "start": 265.779,
+     "end": 270.039,
+     "text": "Yang kita perhatikan: low yang bertahan, dan percubaan untuk keluar dari bahagian atas julat."
+    },
+    {
+     "start": 270.419,
+     "end": 274.585,
+     "text": "Kita hanya boleh memanggilnya accumulation dengan lebih yakin selepas harga menembusi ke atas."
+    },
+    {
+     "start": 274.965,
+     "end": 280.524,
+     "text": "Dan carta sahaja tidak membuktikan siapa yang membeli. Nama fasa ini ialah tafsiran."
+    }
+   ],
+   "end": 281.854
+  },
+  {
+   "start": 281.854,
+   "cues": [
+    {
+     "start": 282.604,
+     "end": 287.282,
+     "text": "Markup: harga meninggalkan julat dan membentuk higher high dan higher low."
+    },
+    {
+     "start": 287.662,
+     "end": 290.981,
+     "text": "Pullback adalah normal, dan selalunya berhenti di atas low sebelumnya."
+    },
+    {
+     "start": 291.361,
+     "end": 294.944,
+     "text": "Untuk pendekatan mengikut trend, inilah fasa yang paling mudah dibaca."
+    },
+    {
+     "start": 295.324,
+     "end": 298.97,
+     "text": "Risikonya ialah masuk terlalu lewat, selepas kenaikan yang sudah jauh."
+    }
+   ],
+   "end": 300.3
+  },
+  {
+   "start": 300.3,
+   "cues": [
+    {
+     "start": 301.05,
+     "end": 305.154,
+     "text": "Distribution: selepas kenaikan yang panjang, kemajuan ke atas terhenti."
+    },
+    {
+     "start": 305.534,
+     "end": 309.194,
+     "text": "Harga kembali bergerak dalam julat, dan turun naiknya kadangkala menjadi lebih kasar."
+    },
+    {
+     "start": 309.574,
+     "end": 314.748,
+     "text": "Yang kita perhatikan: high baharu yang gagal bertahan, dan ujian berulang di bahagian bawah julat."
+    },
+    {
+     "start": 315.128,
+     "end": 322.592,
+     "text": "Sekali lagi, ia hanya jelas selepas harga menembusi ke bawah. Sebelum itu, ia mungkin sekadar rehat dalam uptrend."
+    }
+   ],
+   "end": 323.922
+  },
+  {
+   "start": 323.922,
+   "cues": [
+    {
+     "start": 324.672,
+     "end": 329.77,
+     "text": "Markdown: harga jatuh di bawah julat, dan membentuk lower high dan lower low."
+    },
+    {
+     "start": 330.15,
+     "end": 335.253,
+     "text": "Lantunan berlaku, dan ia boleh menjadi pantas. Tetapi ia cenderung berhenti pada paras yang lebih rendah."
+    },
+    {
+     "start": 335.633,
+     "end": 341.093,
+     "text": "Saham yang \"murah\" boleh menjadi lebih murah. Harga rendah sahaja bukan sebab untuk membeli."
+    },
+    {
+     "start": 341.473,
+     "end": 345.35,
+     "text": "Fasa ini akan melemah apabila low berhenti jatuh, dan kitaran mungkin bermula semula."
+    }
+   ],
+   "end": 346.68
+  },
+  {
+   "start": 346.68,
+   "cues": [
+    {
+     "start": 347.43,
+     "end": 350.263,
+     "text": "Kesilapan yang paling biasa ialah menamakan fasa terlalu awal."
+    },
+    {
+     "start": 350.643,
+     "end": 356.026,
+     "text": "Di kiri, satu julat selepas downtrend. Ramai akan memanggilnya accumulation."
+    },
+    {
+     "start": 356.406,
+     "end": 361.726,
+     "text": "Tetapi harga menembusi ke bawah. Julat itu hanyalah rehat sebelum penurunan bersambung."
+    },
+    {
+     "start": 362.106,
+     "end": 367.263,
+     "text": "Di kanan, satu julat selepas uptrend. Ramai akan memanggilnya distribution."
+    },
+    {
+     "start": 367.643,
+     "end": 370.573,
+     "text": "Tetapi harga menembusi ke atas, dan uptrend bersambung."
+    },
+    {
+     "start": 370.953,
+     "end": 374.421,
+     "text": "Jadi sebelum harga keluar, panggil sahaja ia dengan nama sebenarnya: satu range."
+    }
+   ],
+   "end": 375.751
+  },
+  {
+   "start": 375.751,
+   "cues": [
+    {
+     "start": 376.501,
+     "end": 378.722,
+     "text": "Ada dua lagi had yang perlu diterima."
+    },
+    {
+     "start": 379.102,
+     "end": 386.222,
+     "text": "Pertama, breakout tidak selalunya tulen. Harga ditutup di atas resistance, kemudian jatuh semula ke dalam julat."
+    },
+    {
+     "start": 386.602,
+     "end": 392.797,
+     "text": "Kedua, struktur boleh menjadi kabur. Di sini, low lebih rendah, tetapi high pula lebih tinggi."
+    },
+    {
+     "start": 393.177,
+     "end": 396.725,
+     "text": "Ini bukan uptrend yang jelas, dan bukan juga downtrend yang jelas."
+    },
+    {
+     "start": 397.105,
+     "end": 402.668,
+     "text": "\"Saya tidak pasti\" ialah satu analisis yang sah. Anda tidak perlu mempunyai pendapat tentang setiap carta."
+    }
+   ],
+   "end": 403.998
+  },
+  {
+   "start": 403.998,
+   "cues": [
+    {
+     "start": 404.748,
+     "end": 407.318,
+     "text": "Sekarang kita boleh menjawab soalan di awal video."
+    },
+    {
+     "start": 407.698,
+     "end": 410.044,
+     "text": "Carta mingguan saham ini menunjukkan uptrend."
+    },
+    {
+     "start": 410.424,
+     "end": 413.448,
+     "text": "Tetapi enam minggu terakhir pada carta harian menunjukkan penurunan."
+    },
+    {
+     "start": 413.828,
+     "end": 420.105,
+     "text": "Kedua-duanya benar pada masa yang sama. Datanya sama, hanya jaraknya yang berbeza."
+    },
+    {
+     "start": 420.485,
+     "end": 423.408,
+     "text": "Jadi sentiasa sebut timeframe apabila anda bercakap tentang trend."
+    }
+   ],
+   "end": 424.738
+  },
+  {
+   "start": 424.738,
+   "cues": [
+    {
+     "start": 425.488,
+     "end": 427.879,
+     "text": "Gunakan senarai semak ini setiap kali anda menilai trend."
+    },
+    {
+     "start": 428.259,
+     "end": 438.36,
+     "text": "Satu, pilih timeframe. Dua, tandakan swing yang bermakna. Tiga, labelkan HH, HL, LH atau LL."
+    },
+    {
+     "start": 438.74,
+     "end": 443.58,
+     "text": "Empat, namakan keadaannya: uptrend, downtrend, range, atau tidak jelas."
+    },
+    {
+     "start": 443.96,
+     "end": 448.296,
+     "text": "Lima, semak kesihatan trend: adakah kemajuan semakin besar atau semakin kecil?"
+    },
+    {
+     "start": 448.676,
+     "end": 451.47,
+     "text": "Enam, tentukan paras yang akan mengubah pendapat anda."
+    }
+   ],
+   "end": 452.8
+  },
+  {
+   "start": 452.8,
+   "cues": [
+    {
+     "start": 453.55,
+     "end": 457.853,
+     "text": "Semakan pengetahuan. Hentikan video seketika dan cuba jawab dahulu."
+    },
+    {
+     "start": 458.233,
+     "end": 464.247,
+     "text": "Soalan satu. Satu uptrend membentuk lower high yang pertama. Adakah reversal sudah disahkan?"
+    },
+    {
+     "start": 464.627,
+     "end": 470.052,
+     "text": "Tidak. Ia satu amaran awal. Perhatikan higher low terakhir yang bermakna."
+    },
+    {
+     "start": 470.432,
+     "end": 476.978,
+     "text": "Soalan dua. Satu saham bergerak mendatar selepas penurunan yang panjang. Adakah ini accumulation?"
+    },
+    {
+     "start": 477.358,
+     "end": 481.206,
+     "text": "Kita belum tahu. Ia hanyalah range sehingga harga keluar daripadanya."
+    },
+    {
+     "start": 481.586,
+     "end": 488.249,
+     "text": "Soalan tiga. Carta mingguan naik, carta harian turun. Carta mana yang salah?"
+    },
+    {
+     "start": 488.629,
+     "end": 492.052,
+     "text": "Tiada. Setiap satu menerangkan timeframe yang berbeza."
+    }
+   ],
+   "end": 493.782
+  },
+  {
+   "start": 493.782,
+   "cues": [
+    {
+     "start": 494.532,
+     "end": 495.586,
+     "text": "Mari kita rumuskan."
+    },
+    {
+     "start": 495.966,
+     "end": 498.403,
+     "text": "Kenal pasti trend menggunakan swing yang bermakna."
+    },
+    {
+     "start": 498.783,
+     "end": 504.697,
+     "text": "Higher high dan higher low ialah uptrend. Lower high dan lower low ialah downtrend."
+    },
+    {
+     "start": 505.077,
+     "end": 507.055,
+     "text": "Pullback adalah sebahagian normal daripada trend."
+    },
+    {
+     "start": 507.435,
+     "end": 510.33,
+     "text": "Amaran awal tidak sama dengan reversal yang disahkan."
+    },
+    {
+     "start": 510.71,
+     "end": 514.578,
+     "text": "Empat fasa pasaran ialah rangka tafsiran, bukan peraturan."
+    },
+    {
+     "start": 514.958,
+     "end": 516.578,
+     "text": "Dan sentiasa nyatakan timeframe."
+    }
+   ],
+   "end": 518.508
+  },
+  {
+   "start": 518.508,
+   "cues": [
+    {
+     "start": 519.258,
+     "end": 523.821,
+     "text": "Anda telah selesai Video 4. Kita kini di pertengahan modul."
+    },
+    {
+     "start": 524.201,
+     "end": 530.269,
+     "text": "Seterusnya, pelajaran yang sangat penting: mencari setup dalam uptrend menggunakan higher high dan higher low."
+    }
+   ],
+   "end": 532.399
+  },
+  {
+   "start": 532.399,
+   "cues": [
+    {
+     "start": 533.149,
+     "end": 535.753,
+     "text": "Rujukan untuk video ini dipaparkan di skrin."
+    }
+   ],
+   "end": 539.083
+  },
+  {
+   "start": 539.083,
+   "cues": [
+    {
+     "start": 539.833,
+     "end": 547.888,
+     "text": "Video ini untuk tujuan pendidikan sahaja. Ia bukan nasihat pelaburan atau cadangan untuk membeli atau menjual mana-mana sekuriti."
+    },
+    {
+     "start": 548.268,
+     "end": 553.758,
+     "text": "Capital Market Institute. Understanding Markets. Building Knowledge."
+    }
+   ],
+   "end": 557.688
+  }
+ ],
+ "total": 557.688
+}

@@ -1,0 +1,495 @@
+1
+00:00:04,050 --> 00:00:07,243
+Dua orang membeli saham yang sama, dalam uptrend yang sama.
+
+2
+00:00:07,323 --> 00:00:13,314
+Yang pertama membeli di sini, selepas kenaikan yang pantas. Pullback mengenai stop loss-nya.
+
+3
+00:00:13,394 --> 00:00:17,270
+Yang kedua menunggu pullback, dan membeli selepas harga berpatah naik.
+
+4
+00:00:17,350 --> 00:00:22,780
+Arahnya sama. Yang berbeza ialah lokasi, masa, dan pelan.
+
+5
+00:00:24,560 --> 00:00:30,263
+Selamat datang ke Video 5, pelajaran paling penting dalam modul ini: setup yang kita cari.
+
+6
+00:00:30,343 --> 00:00:33,777
+Kita bermula dengan bagaimana uptrend berkembang, langkah demi langkah.
+
+7
+00:00:33,857 --> 00:00:38,181
+Kemudian dua setup: breakout, dan pullback continuation.
+
+8
+00:00:38,261 --> 00:00:45,265
+Untuk setiap satu, kita bina pelan penuh: trigger, invalidation, stop loss, target, dan risk reward.
+
+9
+00:00:45,345 --> 00:00:48,310
+Dan kita belajar bila uptrend itu tidak lagi boleh dipercayai.
+
+10
+00:00:50,590 --> 00:00:55,572
+Mari bina satu uptrend dari kosong. Peringkat satu: harga bergerak naik.
+
+11
+00:00:55,652 --> 00:01:01,154
+Peringkat dua: ia berhenti dan berpatah. Kini kita mempunyai swing high.
+
+12
+00:01:01,234 --> 00:01:08,371
+Peringkat tiga: harga berundur, kemudian berpatah naik di atas titik permulaan. Ini higher low yang berpotensi.
+
+13
+00:01:08,451 --> 00:01:14,689
+Peringkat empat: harga menembusi swing high yang lama. Higher low itu kini lebih bermakna.
+
+14
+00:01:14,769 --> 00:01:17,789
+Peringkat lima: satu higher high baharu terbentuk.
+
+15
+00:01:17,869 --> 00:01:22,622
+Peringkat enam: harga berundur lagi, dan mungkin membentuk satu lagi higher low.
+
+16
+00:01:22,702 --> 00:01:28,344
+Perkataan "mungkin" itu penting. Tiada swing yang dijamin sehingga ia terbentuk.
+
+17
+00:01:30,124 --> 00:01:33,459
+Uptrend mempunyai rentak: impuls, kemudian pullback.
+
+18
+00:01:33,539 --> 00:01:39,540
+Impuls ialah pergerakan searah dengan trend. Selalunya ia lebih panjang dan lebih cergas.
+
+19
+00:01:39,620 --> 00:01:45,333
+Pullback ialah pergerakan menentang trend. Dalam trend yang sihat, ia selalunya lebih pendek.
+
+20
+00:01:45,413 --> 00:01:49,998
+Volume juga boleh membantu: lebih tinggi semasa impuls, lebih rendah semasa pullback.
+
+21
+00:01:50,078 --> 00:01:55,784
+Jika pullback mula lebih besar daripada impuls, rentaknya telah berubah. Berhati-hatilah.
+
+22
+00:01:57,564 --> 00:02:02,267
+Sebelum mencari setup, tanya satu soalan: adakah struktur bullish benar-benar wujud?
+
+23
+00:02:02,347 --> 00:02:07,191
+Carta pertama: higher high dan higher low yang jelas. Ya.
+
+24
+00:02:07,271 --> 00:02:12,409
+Carta kedua: harga sudah berhenti jatuh, tetapi belum membentuk higher high. Belum lagi.
+
+25
+00:02:12,489 --> 00:02:17,129
+Carta ketiga: harga telah jatuh di bawah higher low terakhir. Tidak lagi.
+
+26
+00:02:17,209 --> 00:02:20,359
+Setup dalam video ini hanya terpakai pada carta pertama.
+
+27
+00:02:22,139 --> 00:02:25,059
+Apabila harga berundur, di mana kita patut memberi perhatian?
+
+28
+00:02:25,139 --> 00:02:31,176
+Satu kawasan yang biasa ialah swing high lama yang telah ditembusi. Resistance lama boleh menjadi support.
+
+29
+00:02:31,256 --> 00:02:36,829
+Kawasan lain ialah sekitar higher low sebelumnya, atau purata bergerak yang diikuti oleh harga.
+
+30
+00:02:36,909 --> 00:02:41,726
+Kawasan ini hanya memberitahu kita di mana hendak memerhati. Ia tidak menyuruh kita membeli.
+
+31
+00:02:41,806 --> 00:02:48,008
+Di sini, harga menguji kawasan itu dan menolak harga yang lebih rendah. Sekarang kita ada sesuatu untuk dipertimbangkan.
+
+32
+00:02:49,788 --> 00:02:52,621
+Tidak setiap pullback menghasilkan higher low yang sah.
+
+33
+00:02:52,701 --> 00:02:59,003
+Kes satu: harga jatuh melepasi low sebelumnya. Itu lower low, bukan higher low.
+
+34
+00:02:59,083 --> 00:03:05,327
+Kes dua: satu jeda kecil selama sehari dua. Ia terlalu kecil untuk menjadi swing yang bermakna.
+
+35
+00:03:05,407 --> 00:03:11,532
+Kes tiga: harga mula memantul, tetapi tidak pernah menembusi high. Kemudian ia jatuh semula.
+
+36
+00:03:11,612 --> 00:03:16,740
+Sesuatu higher low menjadi lebih meyakinkan hanya selepas harga menembusi swing high sebelumnya.
+
+37
+00:03:18,520 --> 00:03:20,945
+Ada dua cara untuk bertindak di kawasan ini.
+
+38
+00:03:21,025 --> 00:03:28,357
+Anticipation bermakna masuk sebelum harga membuktikan apa-apa. Confirmation bermakna menunggu harga bertindak dahulu.
+
+39
+00:03:28,437 --> 00:03:32,534
+Anticipation mungkin memberi harga yang lebih baik, dan stop loss yang lebih dekat.
+
+40
+00:03:32,614 --> 00:03:36,873
+Tetapi lebih banyak percubaannya akan gagal, kerana buktinya kurang.
+
+41
+00:03:36,953 --> 00:03:42,261
+Confirmation memberi lebih banyak bukti, tetapi harganya lebih tinggi, dan kadangkala kita terlepas pergerakan itu.
+
+42
+00:03:42,341 --> 00:03:46,850
+Tiada satu pun yang percuma. Dalam video ini, kita memilih confirmation.
+
+43
+00:03:48,630 --> 00:03:54,095
+Setup A: breakout. Pertama, kita memerlukan struktur bullish yang sedia ada.
+
+44
+00:03:54,175 --> 00:04:00,961
+Kedua, satu resistance yang penting. Di sini, swing high sebelumnya, yang telah diuji dua kali.
+
+45
+00:04:01,041 --> 00:04:06,418
+Ketiga, tunggu. Selagi harga di bawah resistance, tiada breakout.
+
+46
+00:04:06,498 --> 00:04:11,506
+Trigger: satu penutupan di atas resistance. Sumbu sahaja tidak mencukupi.
+
+47
+00:04:11,586 --> 00:04:15,820
+Bukti tambahan: badan candle yang kukuh, dan volume di atas purata.
+
+48
+00:04:15,900 --> 00:04:22,275
+Invalidation: jika harga jatuh di bawah low terakhir sebelum breakout, idea ini tidak lagi sah.
+
+49
+00:04:24,055 --> 00:04:30,874
+Sekarang letakkan nombor hipotetikal. Trend: uptrend. Setup: breakout.
+
+50
+00:04:30,954 --> 00:04:34,200
+Entry selepas penutupan itu: RM3.34.
+
+51
+00:04:34,280 --> 00:04:40,953
+Stop loss di bawah low terakhir: RM3.19. Risikonya 15 sen sesaham.
+
+52
+00:04:41,033 --> 00:04:49,558
+Andaikan resistance seterusnya, pada timeframe yang lebih besar, berada sekitar RM3.64. Itu target kita: 30 sen.
+
+53
+00:04:49,638 --> 00:04:53,423
+30 dibahagi 15: risk reward 1 kepada 2.
+
+54
+00:04:53,503 --> 00:05:00,845
+Selepas entry, harga berundur sedikit, kemudian naik. Hasil ini hanyalah satu daripada beberapa kemungkinan.
+
+55
+00:05:02,625 --> 00:05:04,860
+Setup A mempunyai dua risiko utama.
+
+56
+00:05:04,940 --> 00:05:10,560
+Pertama, false breakout: harga ditutup di atas resistance, kemudian jatuh semula ke bawahnya.
+
+57
+00:05:10,640 --> 00:05:17,006
+Confirmation mengurangkan risiko ini, tetapi tidak boleh menghapuskannya. Sebab itu stop loss wujud.
+
+58
+00:05:17,086 --> 00:05:23,439
+Kedua, membeli selepas rally yang terlalu panjang. Di sini, low terakhir berada jauh di bawah.
+
+59
+00:05:23,519 --> 00:05:28,423
+Stop loss yang logik menjadi terlalu jauh, dan pullback biasa boleh terasa seperti satu kegagalan.
+
+60
+00:05:30,203 --> 00:05:36,398
+Setup B: pullback continuation. Sekali lagi, kita bermula dengan uptrend yang sedia ada.
+
+61
+00:05:36,478 --> 00:05:40,270
+Kemudian kita menunggu pullback. Kita tidak mengejar harga.
+
+62
+00:05:40,350 --> 00:05:46,156
+Kita tandakan kawasan di mana higher low mungkin terbentuk. Di sini, swing high lama.
+
+63
+00:05:46,236 --> 00:05:52,000
+Harga memasuki kawasan itu, dan menolak harga yang lebih rendah. Itu amaran untuk bersedia, bukan entry.
+
+64
+00:05:52,080 --> 00:05:59,395
+Confirmation: candle seterusnya ditutup di atas high candle penolakan itu. Entry dibuat selepas penutupan.
+
+65
+00:05:59,475 --> 00:06:06,914
+Invalidation: di bawah low pullback. Jika harga pergi ke situ, higher low yang kita jangka tidak pernah wujud.
+
+66
+00:06:08,694 --> 00:06:14,529
+Pelan untuk Setup B. Trend: uptrend. Setup: pullback continuation.
+
+67
+00:06:14,609 --> 00:06:17,877
+Entry selepas confirmation: RM2.34.
+
+68
+00:06:17,957 --> 00:06:24,173
+Stop loss di bawah low pullback: RM2.20. Risiko 14 sen.
+
+69
+00:06:24,253 --> 00:06:31,762
+Target pertama yang munasabah ialah high sebelumnya, sekitar RM2.55. Ganjaran 21 sen.
+
+70
+00:06:31,842 --> 00:06:36,512
+21 dibahagi 14: risk reward 1 kepada 1.5.
+
+71
+00:06:36,592 --> 00:06:43,315
+Di sini harga sampai ke target. Tetapi pelan ini dinilai sebelum hasilnya diketahui, bukan selepasnya.
+
+72
+00:06:45,095 --> 00:06:47,938
+Risiko utama Setup B ialah masuk terlalu awal.
+
+73
+00:06:48,018 --> 00:06:52,849
+Harga kelihatan "sudah cukup turun", jadi seseorang membeli di tengah-tengah pullback.
+
+74
+00:06:52,929 --> 00:06:57,967
+Tetapi tiada confirmation. Harga terus jatuh, dan stop loss-nya terkena.
+
+75
+00:06:58,047 --> 00:07:03,781
+Kemudian harga berpatah naik. Idea itu betul. Masanya yang salah.
+
+76
+00:07:03,861 --> 00:07:10,207
+Dan kadangkala, harga tidak berpatah langsung. Pullback itu sendiri menjadi permulaan penurunan.
+
+77
+00:07:11,987 --> 00:07:16,919
+Di mana patut stop loss diletakkan? Bukan pada jumlah kerugian yang terasa selesa.
+
+78
+00:07:16,999 --> 00:07:24,692
+Di kiri, stop loss terlalu rapat. Ia berada di dalam turun naik yang biasa, dan terkena walaupun struktur masih utuh.
+
+79
+00:07:24,772 --> 00:07:31,282
+Di kanan, ia berada di bawah higher low. Jika terkena, struktur itu memang telah rosak.
+
+80
+00:07:31,362 --> 00:07:37,111
+Stop yang lebih jauh tidak bermakna risiko yang lebih besar. Kita cuma mengurangkan saiz posisi.
+
+81
+00:07:37,191 --> 00:07:41,986
+Ingat juga, gap boleh menyebabkan harga jualan sebenar lebih rendah daripada stop loss.
+
+82
+00:07:43,766 --> 00:07:51,817
+Lihat bagaimana lokasi entry mengubah segala-galanya. Stop loss kekal RM2.20, dan target kekal RM2.55.
+
+83
+00:07:51,897 --> 00:07:58,478
+Entry pada RM2.30: risiko 10 sen, ganjaran 25 sen. Nisbah 1 kepada 2.5.
+
+84
+00:07:58,558 --> 00:08:03,035
+Entry pada RM2.34, seperti pelan kita: 1 kepada 1.5.
+
+85
+00:08:03,115 --> 00:08:11,113
+Entry lewat pada RM2.45: risiko 25 sen untuk ganjaran 10 sen. Nisbah 1 kepada 0.4.
+
+86
+00:08:11,193 --> 00:08:17,710
+Carta yang sama, tetapi idea yang sangat berbeza. Jika nisbahnya lemah, kita boleh memilih untuk tidak masuk.
+
+87
+00:08:17,790 --> 00:08:23,444
+Dan nisbah yang tinggi tidak bermakna kebarangkalian yang tinggi. Kedua-duanya mesti dinilai bersama.
+
+88
+00:08:25,224 --> 00:08:27,849
+Inilah pelan penuh kita, dalam urutan yang betul.
+
+89
+00:08:27,929 --> 00:08:33,453
+Trend: adakah struktur bullish wujud? Setup: breakout atau pullback?
+
+90
+00:08:33,533 --> 00:08:36,165
+Entry trigger: apa sebenarnya yang mesti berlaku?
+
+91
+00:08:36,245 --> 00:08:41,907
+Invalidation: di mana idea ini salah? Dari situ, kita tentukan stop loss.
+
+92
+00:08:41,987 --> 00:08:44,340
+Target: di mana halangan yang seterusnya?
+
+93
+00:08:44,420 --> 00:08:50,170
+Dan akhirnya risk reward: adakah idea ini berbaloi? Jika tidak, tunggu.
+
+94
+00:08:50,250 --> 00:08:54,752
+Perhatikan bahawa stop loss ditentukan sebelum target, dan kedua-duanya ditentukan sebelum entry.
+
+95
+00:08:56,532 --> 00:09:00,058
+Higher high dan higher low tidak dijamin akan berterusan.
+
+96
+00:09:00,138 --> 00:09:02,334
+Di sini, uptrend ini kelihatan sihat.
+
+97
+00:09:02,414 --> 00:09:09,537
+Kemudian harga gagal membuat higher high. Ini amaran awal. Berhati-hati dengan entry baharu.
+
+98
+00:09:09,617 --> 00:09:15,186
+Kemudian ia ditutup di bawah higher low yang bermakna. Struktur bullish kini rosak.
+
+99
+00:09:15,266 --> 00:09:20,510
+Sekarang setup kita tidak lagi terpakai. Kita berhenti mencari pembelian pada carta ini.
+
+100
+00:09:20,590 --> 00:09:28,592
+Amaran awal meminta kita berhati-hati. Struktur yang rosak meminta kita mengubah pandangan. Jangan campurkan kedua-duanya.
+
+101
+00:09:30,372 --> 00:09:32,408
+Bandingkan kedua-dua setup.
+
+102
+00:09:32,488 --> 00:09:39,187
+Setup A masuk apabila harga menembusi resistance. Setup B masuk selepas harga berundur dan pulih.
+
+103
+00:09:39,267 --> 00:09:44,971
+Risiko utama A ialah false breakout. Risiko utama B ialah masuk terlalu awal.
+
+104
+00:09:45,051 --> 00:09:51,534
+Invalidation A ialah di bawah low terakhir sebelum breakout. Bagi B, di bawah low pullback.
+
+105
+00:09:51,614 --> 00:09:57,620
+Tiada satu yang lebih baik dalam semua keadaan. Pilih yang anda faham, dan ikut pelannya.
+
+106
+00:09:59,400 --> 00:10:04,003
+Semakan pengetahuan. Hentikan video seketika dan cuba jawab dahulu.
+
+107
+00:10:04,083 --> 00:10:11,090
+Soalan satu. Sumbu melepasi resistance, tetapi harga ditutup di bawahnya. Adakah Setup A tercetus?
+
+108
+00:10:11,170 --> 00:10:15,666
+Tidak. Trigger dalam pelajaran ini ialah penutupan di atas resistance.
+
+109
+00:10:15,746 --> 00:10:24,262
+Soalan dua. Entry RM2.50, stop loss RM2.40, target RM2.75. Berapakah risk reward?
+
+110
+00:10:24,342 --> 00:10:29,274
+Ganjaran 25 sen dibahagi risiko 10 sen: 1 kepada 2.5.
+
+111
+00:10:29,354 --> 00:10:36,437
+Soalan tiga. Pullback jatuh di bawah higher low sebelumnya. Adakah ia masih higher low?
+
+112
+00:10:36,517 --> 00:10:41,205
+Tidak. Ia lower low, dan struktur bullish telah rosak.
+
+113
+00:10:43,385 --> 00:10:44,739
+Mari kita rumuskan.
+
+114
+00:10:44,819 --> 00:10:46,916
+Mulakan dengan struktur bullish yang jelas.
+
+115
+00:10:46,996 --> 00:10:49,374
+Untuk breakout, tunggu penutupan.
+
+116
+00:10:49,454 --> 00:10:51,669
+Untuk pullback, tunggu harga berpatah.
+
+117
+00:10:51,749 --> 00:10:54,141
+Stop loss diletakkan di mana idea itu salah.
+
+118
+00:10:54,221 --> 00:10:57,173
+Lokasi entry menentukan risk reward.
+
+119
+00:10:57,253 --> 00:11:00,512
+Dan higher high serta higher low tidak pernah dijamin.
+
+120
+00:11:02,892 --> 00:11:04,954
+Anda telah selesai Video 5.
+
+121
+00:11:05,034 --> 00:11:11,131
+Seterusnya, corak continuation: flag, pennant, triangle, dan cup and handle.
+
+122
+00:11:13,711 --> 00:11:16,615
+Rujukan untuk video ini dipaparkan di skrin.
+
+123
+00:11:20,395 --> 00:11:28,750
+Video ini untuk tujuan pendidikan sahaja. Ia bukan nasihat pelaburan atau cadangan untuk membeli atau menjual mana-mana sekuriti.
+
+124
+00:11:28,830 --> 00:11:34,620
+Capital Market Institute. Understanding Markets. Building Knowledge.
