@@ -43,13 +43,21 @@ docs/       dokumen Fasa 1–5
 - Untuk tujuan pendidikan sahaja. Bukan nasihat kewangan.
 
 ## Equity Series — Modul 3: Reading Chart & Market
-| Video | Status | Fail |
+| Video | Durasi | Fail |
 |---|---|---|
-| 01 · Technical Analysis Overview | Menunggu kelulusan | `episodes/m3v01/build/M3V01.mp4`, `docs/M3_VIDEO01_PRODUCTION.md` |
-| 02–08 | Belum dibina | — |
+| 01 · Technical Analysis Overview | 13:42 | `episodes/m3v01/build/M3V01.mp4`, `docs/M3_VIDEO01_PRODUCTION.md` |
+| 02 · Reading Candlesticks | 12:11 | `episodes/m3v02/build/M3V02.mp4`, `docs/M3_VIDEO02_PRODUCTION.md` |
+| 03 · The 4 Rules of Technical Analysis | 8:20 | `episodes/m3v03/build/M3V03.mp4`, `docs/M3_VIDEO03_PRODUCTION.md` |
+| 04 · Trends & Market Phases | 9:18 | `episodes/m3v04/build/M3V04.mp4`, `docs/M3_VIDEO04_PRODUCTION.md` |
+| 05 · The Setup We Look For: Uptrend (HH, HL) | 11:38 | `episodes/m3v05/build/M3V05.mp4`, `docs/M3_VIDEO05_PRODUCTION.md` |
+| 06 · Continuation Patterns | 10:00 | `episodes/m3v06/build/M3V06.mp4`, `docs/M3_VIDEO06_PRODUCTION.md` |
+| 07 · Reversal Patterns: Double Top & Double Bottom | 9:35 | `episodes/m3v07/build/M3V07.mp4`, `docs/M3_VIDEO07_PRODUCTION.md` |
+| 08 · Support & Resistance | 11:55 | `episodes/m3v08/build/M3V08.mp4`, `docs/M3_VIDEO08_PRODUCTION.md` |
+
+Rujukan modul: `docs/M3_REFERENCES.md`. Babak dikongsi: `episodes/_eqs.js`.
 
 ```bash
-node tools/check_m3v01.js                          # narasi sepadan dengan carta
+node tools/check_m3v01.js; node tools/check_m3.js 02 03 04 05 06 07 08   # narasi sepadan dengan carta
 python3 -I tools/build_audio.py episodes/m3v01     # audio + timeline
 tools/render_par.sh m3v01 4                        # render selari
 ```

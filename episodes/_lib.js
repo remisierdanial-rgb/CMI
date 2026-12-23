@@ -189,7 +189,7 @@
   L.refs = o => ({
     label: 'REFERENCES', hold: 2, cues: [o.say || { t: 'Rujukan untuk video ini dipaparkan di skrin.', en: 'The references for this video are shown on screen.' }], build(S, C) {
       S.el('<div class="kicker">' + (o.kicker || 'REFERENCES · RUJUKAN') + '</div>', { x: 60, y: 40 }, { at: S.at(0, -.3) });
-      S.el('<div class="h3">Primary reading for this video</div>', { x: 60, y: 74 }, { at: S.at(0, -.2) });
+      S.el(`<div class="h3">${o.title || 'Primary reading for this video'}</div>`, { x: 60, y: 74 }, { at: S.at(0, -.2) });
       o.items.forEach((r, i) => S.el(`<div style="display:flex;justify-content:space-between;align-items:center;width:100%"><span style="display:flex;gap:22px"><span class="mono" style="color:#e8b44c;font-size:20px">0${i + 1}</span><span style="font:600 23px Inter">${r[0]}</span></span><span class="small" style="font-size:18px;flex:none;margin-left:20px">${r[1]}</span></div>`, { x: 60, y: 160 + i * 82, w: 1800, h: 66, cls: 'panel', style: 'display:flex;align-items:center;padding:0 26px' }, { at: S.at(0, .4 + i * .35) }));
     }
   });

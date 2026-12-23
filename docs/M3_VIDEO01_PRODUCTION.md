@@ -1,6 +1,6 @@
 # Modul 3 · Video 01 — Technical Analysis Overview: Dokumen Produksi
 
-**Status: menunggu kelulusan.** Video 02–08 hanya dibina selepas Video 01 diluluskan.
+**Status: diluluskan.**
 
 | Perkara | Butiran |
 |---|---|
