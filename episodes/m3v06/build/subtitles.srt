@@ -1,0 +1,483 @@
+1
+00:00:04,050 --> 00:00:09,711
+Harga naik dengan kuat. Kemudian ia berhenti, dan bergerak perlahan selama beberapa minggu.
+
+2
+00:00:09,791 --> 00:00:12,381
+Adakah pergerakan itu sudah tamat, atau hanya berehat?
+
+3
+00:00:12,461 --> 00:00:18,113
+Continuation pattern ialah satu cara untuk mengatur soalan ini. Ia bukan satu jawapan yang pasti.
+
+4
+00:00:19,893 --> 00:00:23,222
+Selamat datang ke Video 6: continuation patterns.
+
+5
+00:00:23,302 --> 00:00:26,190
+Pertama, kenapa harga berhenti seketika di dalam satu trend.
+
+6
+00:00:26,270 --> 00:00:29,246
+Kemudian tujuh corak, dibina langkah demi langkah.
+
+7
+00:00:29,326 --> 00:00:33,552
+Selepas itu, volume, false breakout, dan kegagalan yang biasa.
+
+8
+00:00:33,632 --> 00:00:37,033
+Dan akhirnya, pelan risiko dengan nombor hipotetikal.
+
+9
+00:00:39,313 --> 00:00:45,624
+Continuation pattern ialah satu konsolidasi di dalam trend, yang mungkin diikuti dengan sambungan trend itu.
+
+10
+00:00:45,704 --> 00:00:51,097
+Ia mempunyai dua bahagian. Impuls: pergerakan yang kuat searah dengan trend.
+
+11
+00:00:51,177 --> 00:00:55,206
+Dan konsolidasi: satu tempoh rehat, dengan julat yang lebih sempit.
+
+12
+00:00:55,286 --> 00:01:00,307
+Jika harga keluar searah dengan impuls, corak itu telah berfungsi sebagai continuation.
+
+13
+00:01:00,387 --> 00:01:05,732
+Tetapi kita hanya mengetahuinya selepas ia keluar. Sebelum itu, ia hanya satu calon.
+
+14
+00:01:07,512 --> 00:01:12,820
+Kenapa harga berhenti selepas pergerakan yang kuat? Ada beberapa sebab yang mungkin.
+
+15
+00:01:12,900 --> 00:01:17,087
+Sesetengah pembeli awal mengambil untung, dan jualan mereka memperlahankan kenaikan.
+
+16
+00:01:17,167 --> 00:01:20,527
+Pembeli baharu teragak-agak untuk membayar harga yang sudah tinggi.
+
+17
+00:01:20,607 --> 00:01:23,080
+Atau pasaran menunggu maklumat baharu.
+
+18
+00:01:23,160 --> 00:01:29,880
+Carta tidak memberitahu kita sebab yang mana satu. Ia hanya menunjukkan bahawa kedua-dua pihak lebih seimbang buat sementara waktu.
+
+19
+00:01:31,660 --> 00:01:36,792
+Bull flag. Ia bermula dengan impuls menaik, yang dipanggil tiang bendera.
+
+20
+00:01:36,872 --> 00:01:43,689
+Kemudian harga berundur secara terkawal, di antara dua garis yang hampir selari. Itulah benderanya.
+
+21
+00:01:43,769 --> 00:01:50,199
+Konteks yang sesuai: uptrend yang sedia ada. Tanpa impuls yang jelas, ia bukan flag.
+
+22
+00:01:50,279 --> 00:01:56,594
+Tafsiran yang mungkin: penjual tidak dapat menolak harga jauh ke bawah. Pembeli mungkin kembali.
+
+23
+00:01:56,674 --> 00:02:01,271
+Confirmation: satu penutupan di atas garis atas, sebaiknya dengan volume yang meningkat.
+
+24
+00:02:01,351 --> 00:02:06,126
+Entry boleh dipertimbangkan selepas penutupan itu, atau selepas retest yang bertahan.
+
+25
+00:02:06,206 --> 00:02:09,783
+Invalidation: harga jatuh di bawah low bendera.
+
+26
+00:02:09,863 --> 00:02:14,906
+Kegagalan biasa: pullback menjadi terlalu dalam, dan memadamkan sebahagian besar impuls itu.
+
+27
+00:02:16,686 --> 00:02:21,629
+Bear flag ialah cerminannya. Ia bermula dengan impuls menurun.
+
+28
+00:02:21,709 --> 00:02:26,575
+Kemudian harga melantun perlahan ke atas, sekali lagi di antara dua garis yang hampir selari.
+
+29
+00:02:26,655 --> 00:02:29,101
+Konteksnya ialah downtrend yang sedia ada.
+
+30
+00:02:29,181 --> 00:02:33,621
+Tafsiran yang mungkin: lantunan itu lemah, dan penjual mungkin kembali.
+
+31
+00:02:33,701 --> 00:02:36,576
+Confirmation: satu penutupan di bawah garis bawah.
+
+32
+00:02:36,656 --> 00:02:41,880
+Bagi kebanyakan pelabur saham, ini lebih berguna sebagai isyarat untuk mengelak daripada membeli lantunan itu.
+
+33
+00:02:41,960 --> 00:02:45,569
+Invalidation: harga naik melepasi high bendera.
+
+34
+00:02:45,649 --> 00:02:50,527
+Kegagalan biasa: lantunan itu bertambah kuat, dan menjadi permulaan pemulihan yang sebenar.
+
+35
+00:02:52,307 --> 00:02:55,456
+Bullish pennant juga bermula dengan impuls menaik.
+
+36
+00:02:55,536 --> 00:03:00,102
+Tetapi konsolidasinya padat, dan garis atas serta garis bawahnya menumpu.
+
+37
+00:03:00,182 --> 00:03:07,443
+Konteksnya sama: uptrend dengan impuls yang jelas. Pennant biasanya kecil berbanding tiangnya.
+
+38
+00:03:07,523 --> 00:03:12,346
+Tafsiran yang mungkin: julat mengecil, dan kedua-dua pihak menunggu.
+
+39
+00:03:12,426 --> 00:03:15,156
+Confirmation: penutupan di atas garis atas.
+
+40
+00:03:15,236 --> 00:03:21,701
+Entry selepas penutupan. Elakkan masuk di tengah-tengah corak, kerana arahnya belum diketahui.
+
+41
+00:03:21,781 --> 00:03:25,978
+Invalidation: harga jatuh di bawah low terakhir di dalam pennant.
+
+42
+00:03:26,058 --> 00:03:30,760
+Kegagalan biasa: harga hanyut melepasi hujung corak tanpa sebarang breakout.
+
+43
+00:03:32,540 --> 00:03:35,811
+Bearish pennant: impuls menurun dahulu.
+
+44
+00:03:35,891 --> 00:03:38,713
+Kemudian satu konsolidasi kecil yang menumpu.
+
+45
+00:03:38,793 --> 00:03:40,678
+Konteksnya ialah downtrend.
+
+46
+00:03:40,758 --> 00:03:45,574
+Tafsiran yang mungkin: pasaran berehat, tanpa pemulihan yang bermakna.
+
+47
+00:03:45,654 --> 00:03:48,530
+Confirmation: penutupan di bawah garis bawah.
+
+48
+00:03:48,610 --> 00:03:52,971
+Sekali lagi, bagi pembeli saham, ini terutamanya satu amaran untuk bersabar.
+
+49
+00:03:53,051 --> 00:03:57,216
+Invalidation: harga naik melepasi high terakhir di dalam pennant.
+
+50
+00:03:57,296 --> 00:04:01,637
+Kegagalan biasa: breakdown yang palsu, diikuti dengan lantunan yang pantas.
+
+51
+00:04:03,417 --> 00:04:08,437
+Ascending triangle mempunyai resistance yang hampir mendatar, dan swing low yang semakin tinggi.
+
+52
+00:04:08,517 --> 00:04:15,052
+Harga menguji resistance berulang kali. Setiap kali ia berundur, pullback-nya lebih cetek.
+
+53
+00:04:15,132 --> 00:04:20,077
+Apabila ia terbentuk di dalam uptrend, ia sering dianggap sebagai calon continuation.
+
+54
+00:04:20,157 --> 00:04:26,198
+Tafsiran yang mungkin: pembeli sanggup membayar lebih tinggi, manakala penjual masih bertahan pada satu kawasan.
+
+55
+00:04:26,278 --> 00:04:28,934
+Confirmation: penutupan di atas resistance.
+
+56
+00:04:29,014 --> 00:04:33,672
+Entry selepas penutupan, atau selepas retest pada resistance lama.
+
+57
+00:04:33,752 --> 00:04:37,348
+Invalidation: harga jatuh di bawah swing low terakhir.
+
+58
+00:04:37,428 --> 00:04:43,789
+Dan yang penting: ascending triangle boleh keluar ke mana-mana arah. Jangan andaikan ia mesti ke atas.
+
+59
+00:04:45,569 --> 00:04:50,527
+Descending triangle: support yang hampir mendatar, dan swing high yang semakin rendah.
+
+60
+00:04:50,607 --> 00:04:53,832
+Setiap lantunan dari support berhenti lebih rendah daripada yang sebelumnya.
+
+61
+00:04:53,912 --> 00:04:58,263
+Dalam downtrend, ia sering dianggap sebagai calon continuation ke bawah.
+
+62
+00:04:58,343 --> 00:05:04,007
+Tafsiran yang mungkin: penjual menerima harga yang lebih rendah, manakala pembeli bertahan pada satu kawasan.
+
+63
+00:05:04,087 --> 00:05:06,628
+Confirmation: penutupan di bawah support.
+
+64
+00:05:06,708 --> 00:05:10,206
+Jika anda memegang saham itu, inilah masa untuk menyemak semula pelan anda.
+
+65
+00:05:10,286 --> 00:05:13,919
+Invalidation: harga naik melepasi swing high terakhir.
+
+66
+00:05:13,999 --> 00:05:19,143
+Ia juga boleh gagal. Support mungkin bertahan, dan harga keluar ke atas.
+
+67
+00:05:20,923 --> 00:05:29,212
+Cup and handle. Pertama, satu pemulihan yang membulat. Harga jatuh perlahan, mendatar, kemudian pulih.
+
+68
+00:05:29,292 --> 00:05:34,541
+Kemudian satu pullback yang lebih kecil terbentuk berhampiran resistance lama. Itulah handle-nya.
+
+69
+00:05:34,621 --> 00:05:40,741
+Dalam versi klasik, ia terbentuk selepas satu kenaikan, dan mengambil masa yang agak lama, selalunya berminggu-minggu atau berbulan-bulan.
+
+70
+00:05:40,821 --> 00:05:44,477
+Tafsiran yang mungkin: tekanan jualan berkurangan secara beransur-ansur.
+
+71
+00:05:44,557 --> 00:05:48,218
+Confirmation: penutupan di atas resistance pada bibir cup.
+
+72
+00:05:48,298 --> 00:05:54,130
+Entry selepas penutupan. Handle yang cetek memberi stop loss yang lebih dekat.
+
+73
+00:05:54,210 --> 00:05:57,730
+Invalidation: harga jatuh di bawah low handle.
+
+74
+00:05:57,810 --> 00:06:03,809
+Kegagalan biasa: handle menjadi terlalu dalam, atau kita "melihat" cup pada setiap lengkungan.
+
+75
+00:06:05,589 --> 00:06:09,931
+Bagaimana dengan volume? Buku teks menerangkan satu urutan yang biasa.
+
+76
+00:06:10,011 --> 00:06:13,564
+Lebih tinggi semasa impuls, kerana ramai yang terlibat.
+
+77
+00:06:13,644 --> 00:06:15,825
+Mengecil semasa konsolidasi.
+
+78
+00:06:15,905 --> 00:06:18,013
+Dan meningkat semula pada breakout.
+
+79
+00:06:18,093 --> 00:06:25,760
+Tetapi ini satu kecenderungan, bukan syarat mutlak. Ada breakout yang berjaya tanpa volume tinggi, dan ada yang gagal walaupun volume tinggi.
+
+80
+00:06:27,540 --> 00:06:31,357
+Sekarang bahagian yang ramai langkau: bagaimana corak ini gagal.
+
+81
+00:06:31,437 --> 00:06:37,028
+Satu: pullback terlalu dalam. Ia bukan lagi bendera, tetapi satu penurunan.
+
+82
+00:06:37,108 --> 00:06:43,835
+Dua: false breakout. Harga ditutup di luar corak, kemudian kembali ke dalam dan jatuh.
+
+83
+00:06:43,915 --> 00:06:47,073
+Tiga: ascending triangle yang keluar ke bawah.
+
+84
+00:06:47,153 --> 00:06:50,501
+Empat: cup and handle yang tidak pernah menembusi resistance.
+
+85
+00:06:50,581 --> 00:06:55,134
+Itulah sebabnya setiap corak memerlukan invalidation sebelum entry, bukan selepasnya.
+
+86
+00:06:56,914 --> 00:06:59,557
+Corak hanya bermakna dalam konteksnya.
+
+87
+00:06:59,637 --> 00:07:04,334
+Di kiri, satu konsolidasi selepas impuls yang jelas, di dalam satu trend.
+
+88
+00:07:04,414 --> 00:07:10,639
+Di kanan, bentuk kecil yang serupa muncul di tengah-tengah pasaran yang tiada arah. Tiada apa untuk disambung.
+
+89
+00:07:10,719 --> 00:07:16,803
+Corak menjadi lebih bermakna apabila digabungkan dengan trend, struktur, volume, dan kualiti breakout.
+
+90
+00:07:16,883 --> 00:07:24,611
+Dan berhati-hati dengan dakwaan kadar kejayaan yang tetap. Hasil bergantung kepada definisi, pasaran, dan tempoh yang dikaji.
+
+91
+00:07:26,391 --> 00:07:30,249
+Mari gunakan bull flag tadi untuk satu pelan risiko hipotetikal.
+
+92
+00:07:30,329 --> 00:07:34,150
+Entry selepas penutupan di atas garis atas: RM2.30.
+
+93
+00:07:34,230 --> 00:07:40,859
+Stop loss di bawah low bendera: RM2.16. Risiko 14 sen.
+
+94
+00:07:40,939 --> 00:07:48,600
+Target hipotetikal: RM2.58. Ganjaran 28 sen, jadi risk reward ialah 1 kepada 2.
+
+95
+00:07:48,680 --> 00:07:58,597
+Berapa saham? Andaikan kita sanggup rugi RM700 pada idea ini. RM700 dibahagi RM0.14 ialah 5,000 saham.
+
+96
+00:07:58,677 --> 00:08:02,694
+Kos transaksi dan gap boleh menjadikan kerugian sebenar lebih besar.
+
+97
+00:08:02,774 --> 00:08:06,415
+Perhatikan urutannya: risiko dahulu, saiz posisi kemudian.
+
+98
+00:08:08,195 --> 00:08:10,570
+Mari bandingkan ketujuh-tujuh corak.
+
+99
+00:08:10,650 --> 00:08:16,752
+Flag: garis yang selari. Pennant: garis yang menumpu, dan padat.
+
+100
+00:08:16,832 --> 00:08:20,877
+Triangle: satu sisi mendatar, satu sisi condong.
+
+101
+00:08:20,957 --> 00:08:24,818
+Cup and handle: pemulihan yang membulat, kemudian pullback kecil.
+
+102
+00:08:24,898 --> 00:08:30,966
+Prinsipnya sama untuk semua: tunggu penutupan di luar corak, dan tahu di mana ia tidak sah.
+
+103
+00:08:32,746 --> 00:08:37,349
+Semakan pengetahuan. Hentikan video seketika dan cuba jawab dahulu.
+
+104
+00:08:37,429 --> 00:08:43,678
+Soalan satu. Flag mempunyai garis yang selari. Bagaimana pula dengan garis pennant?
+
+105
+00:08:43,758 --> 00:08:46,374
+Ia menumpu menjadi bentuk yang padat.
+
+106
+00:08:46,454 --> 00:08:50,558
+Soalan dua. Adakah ascending triangle mesti menembusi ke atas?
+
+107
+00:08:50,638 --> 00:08:53,995
+Tidak. Ia boleh keluar ke mana-mana arah.
+
+108
+00:08:54,075 --> 00:09:01,280
+Soalan tiga. Harga menembusi flag, kemudian ditutup di bawah low flag itu. Apa sekarang?
+
+109
+00:09:01,360 --> 00:09:05,858
+Corak itu tidak lagi sah. Ikut pelan anda, dan keluar.
+
+110
+00:09:08,038 --> 00:09:09,392
+Mari kita rumuskan.
+
+111
+00:09:09,472 --> 00:09:12,057
+Impuls dahulu, kemudian konsolidasi.
+
+112
+00:09:12,137 --> 00:09:14,915
+Sebelum breakout, ia hanya satu calon.
+
+113
+00:09:14,995 --> 00:09:17,365
+Sahkan dengan penutupan di luar corak.
+
+114
+00:09:17,445 --> 00:09:19,441
+Volume ialah bukti sokongan.
+
+115
+00:09:19,521 --> 00:09:21,173
+Setiap corak boleh gagal.
+
+116
+00:09:21,253 --> 00:09:24,323
+Dan invalidation mesti ditentukan sebelum entry.
+
+117
+00:09:26,703 --> 00:09:28,782
+Anda telah selesai Video 6.
+
+118
+00:09:28,862 --> 00:09:33,223
+Seterusnya, apabila trend mungkin berubah: Double Top dan Double Bottom.
+
+119
+00:09:35,803 --> 00:09:38,707
+Rujukan untuk video ini dipaparkan di skrin.
+
+120
+00:09:42,487 --> 00:09:50,842
+Video ini untuk tujuan pendidikan sahaja. Ia bukan nasihat pelaburan atau cadangan untuk membeli atau menjual mana-mana sekuriti.
+
+121
+00:09:50,922 --> 00:09:56,711
+Capital Market Institute. Understanding Markets. Building Knowledge.
