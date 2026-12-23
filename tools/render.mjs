@@ -29,15 +29,16 @@ if (opt('stills')) {
 const t0 = +(opt('from') || 0), t1 = Math.min(+(opt('to') || total), total), N = Math.ceil((t1 - t0) * fps);
 const outFile = opt('outfile') || path.join(B, `${ep.toUpperCase()}.mp4`);
 const tmpFile = outFile.replace(/\.mp4$/, '.rendering.mp4');
-const wav = path.join(B, 'narration.wav');
+const wav = args.includes('--noaudio') ? '' : path.join(B, 'narration.wav');
 const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(fps), '-i', '-',
   ...(fs.existsSync(wav) ? ['-ss', String(t0), '-t', String(t1 - t0), '-i', wav] : []),
   '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', String(fps),
   ...(fs.existsSync(wav) ? ['-c:a', 'aac', '-b:a', '160k', '-ar', '44100', '-ac', '2', '-shortest'] : []), '-movflags', '+faststart', tmpFile], { stdio: ['pipe', 'inherit', 'inherit'] });
 const start = Date.now();
+let buf = null;
 for (let f = 0; f < N; f++) {
-  await page.evaluate(t => window.__render(t), t0 + f / fps);
-  const buf = await page.screenshot({ type: 'jpeg', quality: 92 });
+  const changed = await page.evaluate(t => window.__render(t), t0 + f / fps);
+  if (changed || !buf) buf = await page.screenshot({ type: 'jpeg', quality: 95 });   // identical frames are re-used
   if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
   if (f % 300 === 0) { const el = (Date.now() - start) / 1000; console.log(`frame ${f}/${N}  ${(f / Math.max(el, .01)).toFixed(1)} fps`); }
 }

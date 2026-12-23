@@ -82,3 +82,8 @@ table.t tr.hl td{background:rgba(232,180,76,.10)}
 .calc .em{color:var(--amber)}
 .tag{display:inline-block;font:500 17px JBM;letter-spacing:1.4px;padding:6px 12px;border-radius:5px;border:1px solid}
 .statement{font:800 64px/1.2 Inter;letter-spacing:-.6px}
+
+/* CMI Equity Series theme (matched to equity reference video) */
+#stage.eq{background:linear-gradient(rgba(148,170,210,.035) 1px,transparent 1px) 0 0/64px 64px,linear-gradient(90deg,rgba(148,170,210,.035) 1px,transparent 1px) 0 0/64px 64px,radial-gradient(1200px 700px at 45% 40%,#0c1830 0%,#071021 55%,#040b17 100%)}
+#intro{position:absolute;inset:0;background:#fdfdfd;z-index:20;overflow:hidden}
+#intro img{width:1920px;height:1080px;display:block}

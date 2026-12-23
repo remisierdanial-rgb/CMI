@@ -163,7 +163,8 @@
       if (o.titleR) this.trEl = S.el(`<div class="ptitleR">${o.titleR}</div>`, { r: 24, y: 18, parent: box });
       const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('width', o.w); s.setAttribute('height', o.h); s.style.position = 'absolute'; s.style.left = 0; s.style.top = 0; s.style.overflow = 'hidden'; box.appendChild(s); this.svg = s;
       this.pl = 30; this.pt = 70; this.pr = 110; this.pb = 40;
-      this.pw = o.w - this.pl - this.pr; this.ph = o.h - this.pt - this.pb;
+      this.pw = o.w - this.pl - this.pr; this.volH = o.vol ? (o.volH || 90) : 0; this.ph = o.h - this.pt - this.pb - (this.volH ? this.volH + 22 : 0);
+      this.f = p => o.dec ? p.toFixed(o.dec) : fmt(p);
       this.slots = o.slots || o.candles.length + 6;
       this.cw = this.pw / this.slots;
       S.anim(t => this.draw(t));
@@ -183,6 +184,8 @@
     arrow(a) { a.k = 'arrow'; return this.add(a); }
     trade(a) { a.k = 'trade'; return this.add(a); }
     measure(a) { a.k = 'measure'; return this.add(a); }
+    path(a) { a.k = 'path'; return this.add(a); }
+    vline(a) { a.k = 'vline'; return this.add(a); }
     candleHL(a) { a.k = 'chl'; return this.add(a); }
     question(a) { a.k = 'q'; return this.add(a); }
     setTitleR(txt, at) { this.S.anim(t => { if (this.trEl && t >= at) this.trEl.innerHTML = txt; }); }
@@ -192,9 +195,9 @@
       // grid + axis
       const step = o.step || 10, ax = this.pl + this.pw + 8;
       g += `<line x1="${ax}" y1="${this.pt - 30}" x2="${ax}" y2="${this.pt + this.ph + 10}" stroke="rgba(148,170,210,.10)"/>`;
-      for (let p = Math.ceil(o.yMin / step) * step; p <= o.yMax; p += step) {
+      for (let n = Math.ceil(o.yMin / step - 1e-9); n * step <= o.yMax + 1e-9; n++) { const p = n * step;
         g += `<line x1="${this.pl}" x2="${ax}" y1="${Y(p)}" y2="${Y(p)}" stroke="rgba(148,170,210,.045)"/>`;
-        g += `<text x="${ax + 14}" y="${Y(p) + 6}" font-family="JBM" font-size="16" fill="#4a5872">${fmt(p)}</text>`;
+        g += `<text x="${ax + 14}" y="${Y(p) + 6}" font-family="JBM" font-size="16" fill="#4a5872">${this.f(p)}</text>`;
       }
       // annotations below candles
       const vis = a => { let p = ease((t - a.at) / (a.dur || .5)); if (a.until !== undefined) p *= 1 - ease((t - a.until) / .4); return p; };
@@ -208,6 +211,14 @@
         const dim = o.dim && o.dim(i, t) ? .28 : 1;
         g += `<g opacity="${p * dim}"><line x1="${x}" x2="${x}" y1="${yh}" y2="${yl}" stroke="${col}" stroke-width="2"/><rect x="${x - bw / 2}" y="${Math.min(yo, yc)}" width="${bw}" height="${Math.max(2, Math.abs(yc - yo))}" fill="${col}" rx="1"/></g>`;
       });
+      if (o.vol) {
+        const base = this.pt + this.ph + 22 + this.volH, vm = o.volMax || Math.max(...o.vol), va = o.volAt === undefined ? 1 : ease((t - o.volAt) / .8);
+        if (va > 0) {
+          g += `<g opacity="${va}"><line x1="${this.pl}" x2="${ax}" y1="${base}" y2="${base}" stroke="rgba(148,170,210,.18)"/><text x="${ax + 14}" y="${base - 4}" font-family="JBM" font-size="14" fill="#4a5872">VOLUME</text>`;
+          o.candles.forEach((c, i) => { const ct = this.cT[i]; if (ct === undefined) return; const p = ease((t - ct) / .2) * va; if (p <= 0) return; const bw = Math.max(4, this.cw * .62), h = o.vol[i] / vm * this.volH * p; g += `<rect x="${this.X(i) - bw / 2}" y="${base - h}" width="${bw}" height="${h}" fill="${o.volHi && o.volHi(i) ? C.amber : c[3] >= c[0] ? C.bull : C.bear}" opacity="${o.volHi && o.volHi(i) ? .95 : .55}"/>`; });
+          g += '</g>';
+        }
+      }
       for (const a of this.ann) if (!['zone', 'trade', 'chl'].includes(a.k)) { const p = vis(a); if (p > 0) g += this['d_' + a.k](a, p, t); }
       this.svg.innerHTML = g;
     }
@@ -232,9 +243,16 @@
       const x = this.X(a.i), y = this.Y(a.p), up = a.pos !== 'below', col = a.c || C.text;
       let s = `<g opacity="${p}"><circle cx="${x}" cy="${y}" r="${7 + 3 * (1 - p)}" fill="none" stroke="${col}" stroke-width="2.4"/>`;
       if (a.t) s += `<text x="${x + (a.dx || 0)}" y="${up ? y - 18 : y + 34}" text-anchor="middle" font-family="Inter" font-weight="700" font-size="${a.fs || 22}" fill="${col}">${esc(a.t)}</text>`;
-      if (a.price) s += `<text x="${x + (a.dx || 0)}" y="${up ? y - 44 : y + 58}" text-anchor="middle" font-family="JBM" font-size="15" fill="#8794aa">${fmt(a.p)}</text>`;
+      if (a.price) s += `<text x="${x + (a.dx || 0)}" y="${up ? y - 44 : y + 58}" text-anchor="middle" font-family="JBM" font-size="15" fill="#8794aa">${this.f(a.p)}</text>`;
       return s + '</g>';
     }
+    /* polyline through [index, price] points; only points whose candle is already visible are drawn */
+    d_path(a, p, t) {
+      const pts = a.pts.filter(q => a.free || (this.cT[Math.floor(q[0])] !== undefined && t >= this.cT[Math.floor(q[0])])); if (pts.length < 2) return '';
+      const L = pts[pts.length - 1];
+      return `<path d="${pts.map((q, i) => (i ? 'L' : 'M') + this.X(q[0]).toFixed(1) + ',' + this.Y(q[1]).toFixed(1)).join(' ')}" fill="none" stroke="${a.c}" stroke-width="${a.w || 2.6}" stroke-dasharray="${a.dash ? '7 6' : ''}" stroke-linejoin="round" opacity="${p}"/>` + (a.label ? `<text x="${this.X(L[0]) + 10}" y="${this.Y(L[1]) + (a.ly || 5)}" font-family="JBM" font-weight="500" font-size="16" fill="${a.c}" opacity="${p}">${esc(a.label)}</text>` : '');
+    }
+    d_vline(a, p) { const x = this.X(a.i), y1 = this.pt - 14, y2 = this.pt + this.ph; return `<g opacity="${p}"><line x1="${x}" x2="${x}" y1="${y1}" y2="${y1 + (y2 - y1) * p}" stroke="${a.c}" stroke-width="1.8" stroke-dasharray="5 6"/>${a.t ? this.tagBox(x, a.low ? y2 - 6 : y1, a.t, a.c, a.anchor || 'middle') : ''}</g>`; }
     d_label(a, p) { return `<g opacity="${p}">${this.tagBox(this.X(a.i) + (a.dx || 0), this.Y(a.p) + (a.dy || 0), a.t, a.c || C.text, a.anchor || 'middle', a.fill, a.fs)}</g>`; }
     d_arrow(a, p) {
       const x1 = this.X(a.i1), y1 = this.Y(a.p1), x2 = this.X(a.i2), y2 = this.Y(a.p2), xe = x1 + (x2 - x1) * p, ye = y1 + (y2 - y1) * p, an = Math.atan2(y2 - y1, x2 - x1), c = a.c || C.text;
@@ -282,14 +300,15 @@
   /* ---------- player ---------- */
   const P = {
     init(ep, tl) {
-      this.ep = ep; this.tl = tl || estimateTimeline(ep); this.cur = -1; this.S = null;
+      this.ep = ep; this.tl = tl || estimateTimeline(ep); if (ep.theme) document.getElementById('stage').classList.add(ep.theme);
+      if (ep.intro) { const d = document.createElement('div'); d.id = 'intro'; d.innerHTML = '<img src="assets/cmi_logo.png">'; document.getElementById('stage').appendChild(d); this.introEl = d; } this.cur = -1; this.S = null;
       document.getElementById('badge').textContent = ep.badge || 'L9';
       document.getElementById('hl1').textContent = ep.hl1 || 'LEVEL 9 · CMI SMC';
       document.getElementById('hl2').textContent = ep.hl2 || 'SMC TRADING STRATEGY';
       document.getElementById('hr1').textContent = `${ep.video} — ${ep.title.toUpperCase()}`;
     },
     render(t) {
-      const tl = this.tl; let k = tl.scenes.findIndex(s => t >= s.start && t < s.end); if (k < 0) k = t < 0 ? 0 : tl.scenes.length - 1;
+      const tl = this.tl; let k = tl.scenes.findIndex(s => t >= s.start && t < s.end); if (k < 0) k = t < tl.scenes[0].start ? 0 : tl.scenes.length - 1;
       if (k !== this.cur) {
         const content = document.getElementById('content'); content.innerHTML = '';
         const root = document.createElement('div'); root.className = 'scene'; content.appendChild(root);
@@ -303,7 +322,8 @@
       const cue = sc.cues.find(c => t >= c.start - .05 && t < c.end + .3);
       const subs = document.querySelector('#subs span'); const txt = cue ? cue.text : '';
       if (subs.textContent !== txt) subs.textContent = txt;
-      document.getElementById('prog').style.width = (clamp(t / tl.total) * 100) + '%';
+      document.getElementById('prog').style.width = Math.round(clamp(t / tl.total) * W) + 'px';
+      if (this.introEl) { const T = this.ep.intro, o = 1 - clamp((t - T) / .45), d = this.introEl; d.style.opacity = o; d.style.display = o > 0 ? 'block' : 'none'; if (o > 0) d.firstChild.style.transform = `scale(${.98 + .02 * clamp(t / T)})`; }
     }
   };
   window.CMI = { P, C, fmt, ease, estimateTimeline };

@@ -53,10 +53,13 @@ if A.lang == 'en':
             key = f'S{i+1:02d}.{k+1}'; c['say'] = c.get('en') or EN.get(key)
             if not c['say']: missing.append(key)
     if missing: sys.exit('Missing English narration for: ' + ', '.join(missing))
+from concurrent.futures import ThreadPoolExecutor
+with ThreadPoolExecutor(6) as ex: list(ex.map(lambda x: wav_of(x), {say_text(c['say']) for sc in scenes for c in sc['cues']}))
 pcm = array.array('h'); t = 0.0; tl = []
 def silence(sec):
     global t; n = int(round(sec * SR)); pcm.extend([0] * n); t += n / SR
 for sc in scenes:
+    if sc.get('lead'): silence(sc['lead'])
     st = {'start': round(t, 3), 'cues': []}; silence(SCENE_IN)
     for c in sc['cues']:
         data = array.array('h'); data.frombytes(wav_of(say_text(c['say'])))

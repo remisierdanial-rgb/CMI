@@ -41,3 +41,16 @@ docs/       dokumen Fasa 1–5
 - Untuk produksi akhir, suara manusia boleh dirakam menggunakan lajur English dalam `STORYBOARD.md`, diletakkan di `build/narration.wav`, dengan masa cue dilaraskan dalam `timeline.json`.
 - Semua contoh FCPO ialah **ilustrasi hipotetikal**. Sahkan spesifikasi kontrak dengan Bursa Malaysia Derivatives sebelum diterbitkan (lihat V-05 dan V-06).
 - Untuk tujuan pendidikan sahaja. Bukan nasihat kewangan.
+
+## Equity Series — Modul 3: Reading Chart & Market
+| Video | Status | Fail |
+|---|---|---|
+| 01 · Technical Analysis Overview | Menunggu kelulusan | `episodes/m3v01/build/M3V01.mp4`, `docs/M3_VIDEO01_PRODUCTION.md` |
+| 02–08 | Belum dibina | — |
+
+```bash
+node tools/check_m3v01.js                          # narasi sepadan dengan carta
+python3 -I tools/build_audio.py episodes/m3v01     # audio + timeline
+tools/render_par.sh m3v01 4                        # render selari
+```
+Tema: `theme: 'eq'` dan `intro` (logo CMI) dalam spec. Data dan indikator: `episodes/_eq.js`.

@@ -1,0 +1,25 @@
+// Structural assertions: the narration and labels of M3 Video 01 must match the candles actually drawn.
+global.L = require('../episodes/_lib.js'); const Q = require('../episodes/_eq.js'), ep = require('../episodes/m3v01/spec.js'), D = ep.D; let bad = 0;
+const ok = (n, v, x = '') => { if (!v) bad++; console.log(`[${v ? 'OK ' : 'FAIL'}] ${n} ${x}`); };
+const H = k => Math.max(...k.map(x => x[1])), Lo = k => Math.min(...k.map(x => x[2])), e = Q.ext;
+for (const [n, k] of Object.entries(D)) if (Array.isArray(k) && Array.isArray(k[0])) ok(`OHLC valid + continuous: ${n}`, k.every((c, i) => c[1] >= Math.max(c[0], c[3]) && c[2] <= Math.min(c[0], c[3]) && (!i || Math.abs(c[0] - k[i - 1][3]) < 1e-9)));
+ok('news: rally into results, lower afterwards', D.news[32][3] > D.news[12][3] + .3 && D.news.at(-1)[3] < D.news[32][3] - .2);
+ok('news: high is before results', e(D.news, 0, D.news.length - 1, true).i < D.newsI);
+{ const h = e(D.pa, 6, 12, true), l = e(D.pa, 12, 19, false), d = (h.p - l.p) / (h.p - D.pa[3][2]); ok('PA pullback retraces only part', d < .5, d.toFixed(2)); ok('PA later trades above old swing high', H(D.pa.slice(20)) > h.p); }
+for (const [n, k] of [['A', D.vA], ['B', D.vB]]) { const r = H(k.slice(0, 27)); ok(`vol ${n}: breakout closes above resistance`, k[28][3] > r, `${k[28][3]} > ${r}`); ok(`vol ${n}: end ${n === 'A' ? 'above' : 'back inside'}`, n === 'A' ? k.at(-1)[3] > r : k.at(-1)[3] < r); }
+const avg = v => v.slice(0, 27).reduce((a, b) => a + b) / 27; ok('vol A breakout > 1.8x avg', D.vAv[28] > 1.8 * avg(D.vAv) && D.vAv[27] > 1.5 * avg(D.vAv)); ok('vol B breakout < avg', Math.max(D.vBv[27], D.vBv[28]) < avg(D.vBv));
+ok('same range in both volume charts', JSON.stringify(D.vA.slice(0, 27)) === JSON.stringify(D.vB.slice(0, 27)));
+ok('60-min re-aggregates to daily', JSON.stringify(Q.agg(D.hour, 8)) === JSON.stringify(D.day.slice(-5))); ok('daily view ends below its high', D.dayView.at(-1)[3] < H(D.dayView) - .05); ok('weekly rising', D.week.at(-1)[3] > D.week[0][0] + .5, D.week.length);
+{ const m = D.lm, a = [e(m, 4, 9, true).p - e(m, 0, 2, false).p, e(m, 15, 20, true).p - e(m, 8, 13, false).p, e(m, 25, 28, true).p - e(m, 19, 24, false).p]; ok('momentum: shrinking advances, rising highs', a[0] > a[1] && a[1] > a[2] && e(m, 25, 28, true).p > e(m, 15, 20, true).p && e(m, 15, 20, true).p > e(m, 4, 9, true).p, a.map(x => x.toFixed(2))); }
+{ const s = D.ls, h = [e(s, 4, 9, true), e(s, 15, 20, true), e(s, 24, 28, true)].map(x => x.p), l = [e(s, 8, 13, false), e(s, 20, 24, false), e(s, 29, 31, false)].map(x => x.p); ok('structure HH/LH & HL/LL', h[1] > h[0] && h[2] < h[1] && l[1] > l[0] && l[2] < l[1], [h, l].join(' | ')); }
+{ const r = k => k.reduce((a, x) => a + x[1] - x[2], 0) / k.length; ok('volatility expands', r(D.lv.slice(16)) > 2.5 * r(D.lv.slice(0, 16))); }
+{ const k = D.cond, s = Lo(k.slice(22, 45)), b = k.findIndex((x, i) => i > 30 && x[3] < s), rt = e(k, b + 2, b + 8, true); ok('cond: breakdown closes below support', b >= 45, `i=${b}`); ok('cond: retest touches zone but closes below', rt.p >= s - .02 && k.slice(b).every(x => x[3] < s + .003), `${rt.p} vs ${s}`); ok('cond: ends at low', k.at(-1)[3] < s - .2); }
+ok('MA turns up after low', D.smaTurn - D.indLow >= 3, `${D.indLow} → ${D.smaTurn}`); ok('RSI>70 well before the top', D.indTop - D.ob >= 8, `ob ${D.ob} top ${D.indTop} rsi ${D.rsi[D.ob].toFixed(1)}`);
+ok('higher highs after overbought', H(D.ind.slice(D.ob + 1)) > H(D.ind.slice(0, D.ob + 1)) + .1);
+ok('same hammer', JSON.stringify(D.hamA.at(-1)) === JSON.stringify(D.hamB.at(-1)), D.hamB.at(-1)); { const o = e(D.hamB, 4, 9, true), h = D.hamB.at(-1); ok('hammer B tests old resistance zone', h[2] <= o.p + .005 && h[2] >= o.p - .07, `${h[2]} zone ${o.p - .06}-${o.p}`); }
+{ const k = D.hamA, h = k.at(-1), u = H(k), l = Lo(k.slice(0, -1)); ok('hammer A sits mid-range, clear of both edges', h[2] > l + .03 && h[1] < u - .08, `${h[2]}-${h[1]} in ${l}-${u}`); }
+const T = D.trade; ok('stop below pullback low', T.sl < e(D.plan, 20, D.plan.length - 1, false).p); ok('target above previous high', T.tp > H(D.plan)); ok('win: no stop before target', Lo(D.win.slice(T.i)) > T.sl && H(D.win.slice(T.i)) >= T.tp); ok('loss: stop before target', H(D.loss.slice(T.i)) < T.tp && Lo(D.loss.slice(T.i)) <= T.sl);
+ok('RR 3, size 5,000', Math.round((T.tp - T.entry) / (T.entry - T.sl) * 100) === 300 && Math.round(500 / (T.entry - T.sl)) === 5000);
+let long = 0; ep.scenes.forEach((s, i) => s.cues.forEach((q, k) => { if (q.t.length > 150) { long++; console.log('LONG', i + 1, k + 1, q.t.length); } if (!q.en) { bad++; console.log('NO EN', i + 1, k + 1); } })); ok('subtitles fit two lines', !long);
+const src = require('fs').readFileSync(__dirname + '/../episodes/m3v01/spec.js', 'utf8'); ok('no personal name / credential mention', !/remisier|danial|MSTA|CFTe|\bCMT\b|phillip|poems/i.test(src));
+const w = ep.scenes.reduce((a, s) => a + s.cues.reduce((b, q) => b + q.en.split(' ').length, 0), 0); console.log('words', w); process.exit(bad ? 1 : 0);
